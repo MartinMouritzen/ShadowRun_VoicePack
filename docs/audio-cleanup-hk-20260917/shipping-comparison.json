@@ -1,0 +1,233 @@
+[
+  {
+    "character": "narrator",
+    "sourceFile": "narrator/takes/54c696f3303031301d005190_5~g0__0aXOy31Cjamp__1786439279.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/ba9340f1dc5fd68d.ogg",
+    "shippingSha256": "b70161df365dcac5aeb57a9c168f4fee53a394913e598354a7a3592dc83d1bad",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 5.52,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 5.52,
+      "integrated_lufs": -15.18,
+      "true_peak_dbtp": -1.19,
+      "loudness_range_lu": 1.3,
+      "sample_peak_dbfs": -1.417031,
+      "rms_dbfs": -15.389612,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": -1.1699999999999982,
+        "gameDeltaDb": -4.949999999999999
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": -1.2300000000000004,
+        "gameDeltaDb": -5.030000000000001
+      }
+    ]
+  },
+  {
+    "character": "name_duncan",
+    "sourceFile": "name_duncan/takes/54c696f3303031301d005190_142~c0__mag535__1788120900.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/3e5c4fd6e2dc0d2d.ogg",
+    "shippingSha256": "53069b4579cb0ec2b16ffe14f8ec280821b8e8ca604fb4e8f6c995ad5783406c",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 8.08,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 8.08,
+      "integrated_lufs": -14.32,
+      "true_peak_dbtp": -1.21,
+      "loudness_range_lu": 5.4,
+      "sample_peak_dbfs": -1.208597,
+      "rms_dbfs": -14.637733,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": 0.00999999999999801,
+        "gameDeltaDb": -1.8299999999999983
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": 0.0,
+        "gameDeltaDb": -1.8200000000000003
+      }
+    ]
+  },
+  {
+    "character": "name_gobbet",
+    "sourceFile": "name_gobbet/takes/54b96a113063643815000e2e_3__mag687__1786439226.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/73e561e98ce5417d.ogg",
+    "shippingSha256": "32d33741e9d5589e2be4b45b17ca5699145e20cf5a61a6929a339ef000254840",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 5.6,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 5.6,
+      "integrated_lufs": -14.06,
+      "true_peak_dbtp": -1.29,
+      "loudness_range_lu": 0.2,
+      "sample_peak_dbfs": -1.293678,
+      "rms_dbfs": -15.071666,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": -0.7300000000000004,
+        "gameDeltaDb": -0.7699999999999996
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": -0.8500000000000014,
+        "gameDeltaDb": -0.879999999999999
+      }
+    ]
+  },
+  {
+    "character": "name_is0bel",
+    "sourceFile": "name_is0bel/takes/54b99b13306364e41b000280_15__mag536__1786436094.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/5959034454a724bb.ogg",
+    "shippingSha256": "a4759f453758e51e7e46606b4af3b427f677835756d7e83017b61131d9f5564d",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 8.08,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 8.08,
+      "integrated_lufs": -14.44,
+      "true_peak_dbtp": -1.39,
+      "loudness_range_lu": 5.5,
+      "sample_peak_dbfs": -1.401291,
+      "rms_dbfs": -15.953197,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": 0.0,
+        "gameDeltaDb": -3.480000000000002
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": 0.00999999999999801,
+        "gameDeltaDb": -3.4700000000000006
+      }
+    ]
+  },
+  {
+    "character": "name_racter",
+    "sourceFile": "name_racter/takes/54b97f29303031641a004032_6__fng3xojnahJ5__1789217595.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/2a65ef715cbc4009.ogg",
+    "shippingSha256": "e7853dc754d7368b1766baf97e2cd56fea7d6d25b0f778f2631ad02e5fa0762b",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 5.44,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 5.44,
+      "integrated_lufs": -14.8,
+      "true_peak_dbtp": -1.34,
+      "loudness_range_lu": 1.0,
+      "sample_peak_dbfs": -1.336278,
+      "rms_dbfs": -14.266734,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": -0.4299999999999997,
+        "gameDeltaDb": -2.7799999999999976
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": 0.0,
+        "gameDeltaDb": -2.349999999999998
+      }
+    ]
+  },
+  {
+    "character": "name_kindlycheng",
+    "sourceFile": "name_kindlycheng/takes/54c696f3303031301d005190_4__WMKg7TxPpPWC__1788883849.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/44bf15797c1abd0c.ogg",
+    "shippingSha256": "d78b98365d631d2574be6f534f0e2244ae1a35b1bef1a706fa39e97975a4f066",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 5.2,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 5.2,
+      "integrated_lufs": -14.29,
+      "true_peak_dbtp": -1.34,
+      "loudness_range_lu": 0.2,
+      "sample_peak_dbfs": -1.341497,
+      "rms_dbfs": -13.749357,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": -0.33000000000000007,
+        "gameDeltaDb": -1.2800000000000011
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": -0.25,
+        "gameDeltaDb": -1.2200000000000006
+      }
+    ]
+  },
+  {
+    "character": "name_gaichu",
+    "sourceFile": "name_gaichu/takes/54be84343063641c1f00153f_27__mMdTuD2nnFiC__1788113333.mp3",
+    "shippingFile": "games/shadowrun/voicepack/hk/clips/593f1e6afab03d6e.ogg",
+    "shippingSha256": "49465b9403dfd5faa01ffc8d2ce480040e7faf71c61e683337ebf395ca164db3",
+    "shipping": {
+      "codec": "vorbis",
+      "channels": 1,
+      "sample_rate": 44100,
+      "duration_seconds": 6.24,
+      "bit_rate": 140000,
+      "measured_start_seconds": 0,
+      "measured_seconds": 6.24,
+      "integrated_lufs": -14.28,
+      "true_peak_dbtp": -1.12,
+      "loudness_range_lu": 0.3,
+      "sample_peak_dbfs": -1.123795,
+      "rms_dbfs": -14.824017,
+      "notes": []
+    },
+    "variants": [
+      {
+        "strength": "moderate",
+        "sourceDeltaDb": -0.9100000000000001,
+        "gameDeltaDb": -1.3200000000000003
+      },
+      {
+        "strength": "strong",
+        "sourceDeltaDb": -1.0099999999999998,
+        "gameDeltaDb": -1.42
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "character": "narrator",
+    "voice": "Matt - Deep Authoritative Narrator",
+    "sourceLUFS": -18.98,
+    "strongLUFS": -20.21,
+    "sourceShortfallDb": 1.2399999999999987,
+    "previousGameLUFS": -15.18,
+    "gameDeltaDb": -5.030000000000001,
+    "truePeakDbtp": -1.2
+  },
+  {
+    "character": "duncan",
+    "voice": "Walter Briggs",
+    "sourceLUFS": -16.18,
+    "strongLUFS": -16.18,
+    "sourceShortfallDb": 0,
+    "previousGameLUFS": -14.32,
+    "gameDeltaDb": -1.8200000000000003,
+    "truePeakDbtp": -1.38
+  },
+  {
+    "character": "gobbet",
+    "voice": "Clara Devon",
+    "sourceLUFS": -14.12,
+    "strongLUFS": -14.97,
+    "sourceShortfallDb": 0.8500000000000003,
+    "previousGameLUFS": -14.06,
+    "gameDeltaDb": -0.879999999999999,
+    "truePeakDbtp": -1.17
+  },
+  {
+    "character": "is0bel",
+    "voice": "Dana Slate",
+    "sourceLUFS": -17.95,
+    "strongLUFS": -17.94,
+    "sourceShortfallDb": 0,
+    "previousGameLUFS": -14.44,
+    "gameDeltaDb": -3.4700000000000006,
+    "truePeakDbtp": -3.23
+  },
+  {
+    "character": "racter",
+    "voice": "Doc",
+    "sourceLUFS": -17.17,
+    "strongLUFS": -17.17,
+    "sourceShortfallDb": 0,
+    "previousGameLUFS": -14.8,
+    "gameDeltaDb": -2.349999999999998,
+    "truePeakDbtp": -1.32
+  },
+  {
+    "character": "kindlycheng",
+    "voice": " Cruella - Dangerously charming",
+    "sourceLUFS": -15.31,
+    "strongLUFS": -15.56,
+    "sourceShortfallDb": 0.25,
+    "previousGameLUFS": -14.29,
+    "gameDeltaDb": -1.2200000000000006,
+    "truePeakDbtp": -1.16
+  },
+  {
+    "character": "gaichu",
+    "voice": "Zayn - Dark & Cinematic Villain",
+    "sourceLUFS": -14.68,
+    "strongLUFS": -15.69,
+    "sourceShortfallDb": 1.0300000000000002,
+    "previousGameLUFS": -14.28,
+    "gameDeltaDb": -1.42,
+    "truePeakDbtp": -1.09
+  }
+]

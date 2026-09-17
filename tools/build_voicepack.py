@@ -15,7 +15,32 @@ ordering is encoded as list order; the plugin just plays the list. Deterministic
 (hash-named clips, no timestamps).
 """
 import json, os, re, sys, hashlib, subprocess, shutil
+from pathlib import Path
 from bark_attribution import bark_key_issue
+from voice_cleanup import verify_bundle
+
+
+def prepared_cleanup(audio_root, take):
+    """Validate an audition's provenance and return its already verified delivery encode."""
+    processing = take.get('processing')
+    if not processing:
+        return None
+    root = Path(audio_root).resolve()
+    def local(relative):
+        path = (root / relative).resolve()
+        if not path.is_relative_to(root):
+            raise ValueError('Cleanup path escapes the game audio directory')
+        return path
+    master = local(take['file'])
+    report_path = local(processing['reportFile'])
+    if hashlib.sha256(report_path.read_bytes()).hexdigest() != processing['reportSha256']:
+        raise ValueError('Cleanup report changed; render a fresh variant')
+    report = verify_bundle(master.parent, local(processing['sourceTakeFile']))
+    if (report_path != master.parent / 'report.json' or master.name != 'processed.wav' or
+            local(processing['deliveryFile']) != master.parent / 'delivery.ogg' or
+            report['strength'] != processing['strength']):
+        raise ValueError('Cleanup take does not match its measured bundle')
+    return local(processing['deliveryFile'])
 
 # Which game's pack to build (isolated per game). Usage: build_voicepack.py [dms|dragonfall|hk]
 GAME = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else "dms"
@@ -95,6 +120,12 @@ def main():
     chars = jload("characters.json")
     SEGS = jload_opt("line_segments.json", {})   # DMS-only manual multi-char segmentation
     takes = jload_opt("takes.json", {})          # empty until a game has generated takes
+    cleanup_deliveries = {}
+    for entries in takes.values():
+        for entry in entries.values():
+            for take in entry.get('takes', []):
+                if take.get('file') == entry.get('selected') and take.get('processing'):
+                    cleanup_deliveries[take['file']] = prepared_cleanup(AUDIO, take)
     cfg_path = os.path.normpath(os.path.join(ROOT, "..", f"srr-{GAME}", "game.json"))
     cfg = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
     banned = {str(x.get("voiceId") if isinstance(x, dict) else x)
@@ -532,18 +563,22 @@ def main():
         overshoot this check exists to catch. It also prints its stats at INFO level, so running it
         under -v error silently yields no output at all and the check passes by accident. astats
         reports the true float peak and is read the same way, at info level."""
-        r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-i", path,
+        r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-threads", "1", "-filter_threads", "1", "-i", path,
                             "-af", "astats=measure_overall=Peak_level:measure_perchannel=none",
                             "-f", "null", "-"], capture_output=True)
         m = re.search(r"Peak level dB:\s*(-?\d+(?:\.\d+)?)", r.stderr.decode(errors="replace"))
         return float(m.group(1)) if m else None
 
     def transcode(src, ogg_abs):
+        if src in cleanup_deliveries:
+            # No second encode, normalization or limiter after a measured cleanup audition.
+            shutil.copy2(cleanup_deliveries[src], ogg_abs)
+            return subprocess.CompletedProcess([], 0)
         src_abs = os.path.join(AUDIO, *src.split("/"))
         gain = None
         try:
             m = subprocess.run(
-                ["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-i", src_abs,
+                ["ffmpeg", "-nostdin", "-hide_banner", "-nostats", "-threads", "1", "-filter_threads", "1", "-i", src_abs,
                  "-af", "loudnorm=I=%s:TP=%s:LRA=11:print_format=json" % (TARGET_I, CEILING),
                  "-f", "null", "-"], capture_output=True)
             txt = m.stderr.decode(errors="replace")
@@ -567,7 +602,7 @@ def main():
         # Nearly every clip passes first time, so this costs one cheap decode and no loudness.
         ceiling = CEILING
         for _ in range(4):
-            cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", src_abs]
+            cmd = ["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-threads", "1", "-filter_threads", "1", "-i", src_abs]
             if gain is not None:
                 cmd += ["-af", "volume=%.2fdB,alimiter=limit=%.4f:attack=5:release=100:level=disabled"
                         % (gain, 10 ** (ceiling / 20.0))]
@@ -591,15 +626,20 @@ def main():
             ogg_rel = f"clips/{h}.ogg"
             src_to_ogg[src] = ogg_rel
             ogg_abs = os.path.join(OUT, ogg_rel)
-            if not os.path.exists(ogg_abs):
+            if (not os.path.exists(ogg_abs) or (src in cleanup_deliveries and
+                    hashlib.sha256(Path(ogg_abs).read_bytes()).digest() !=
+                    hashlib.sha256(cleanup_deliveries[src].read_bytes()).digest())):
                 jobs.append((src, ogg_rel, ogg_abs))
     if jobs:
-        from concurrent.futures import ThreadPoolExecutor
-        with ThreadPoolExecutor(max_workers=min(8, os.cpu_count() or 4)) as pool:
-            for (src, ogg_rel, ogg_abs), r in zip(jobs, pool.map(lambda a: transcode(a[0], a[2]), jobs)):
+        for src, ogg_rel, ogg_abs in jobs:
+            partial = ogg_abs + '.partial.ogg'
+            try:
+                r = transcode(src, partial)
                 if r.returncode != 0:
-                    print(f"WARN transcode failed for {src}: {r.stderr.decode()[:200]}", file=sys.stderr)
-                    src_to_ogg.pop(src, None)
+                    sys.exit(f'REFUSING: transcode failed for {src}; manifest was not changed')
+                os.replace(partial, ogg_abs)
+            finally:
+                Path(partial).unlink(missing_ok=True)
 
     manifest_lines = {k: [src_to_ogg[s] for s in v if s in src_to_ogg]
                       for k, v in lines.items()}
@@ -687,4 +727,5 @@ def main():
     print(f"  wrote {os.path.join(OUT, 'voicepack.json')}")
 
 if __name__ == "__main__":
-    main()
+    from audio_budget import cli
+    cli(main)

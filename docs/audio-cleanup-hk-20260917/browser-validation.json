@@ -1,0 +1,29 @@
+{
+  "cleanupControls": 1,
+  "variants": 2,
+  "strongVisible": true,
+  "shortfallVisible": true,
+  "overflow": false,
+  "audio": [
+    {
+      "file": "narrator/takes/54c696f3303031301d005190_5~g0__0aXOy31Cjamp__1786439279.mp3",
+      "channels": 1,
+      "samples": 264960,
+      "rate": 48000
+    },
+    {
+      "file": "_cleanup/943e815b57491254341d3738/processed.wav",
+      "channels": 1,
+      "samples": 264960,
+      "rate": 48000
+    },
+    {
+      "file": "_cleanup/943e815b57491254341d3738/delivery.ogg",
+      "channels": 1,
+      "samples": 264960,
+      "rate": 48000
+    }
+  ],
+  "errors": [],
+  "webgl": "prohibited, no context initialized"
+}
