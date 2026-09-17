@@ -30,7 +30,7 @@ if command -v powershell.exe >/dev/null 2>&1; then
 fi
 
 python3 tools/build_voicepack.py "$GAME_ID"
-python3 tools/build_portraits.py "$GAME_ID" || true
+python3 tools/build_portraits.py "$GAME_ID"
 
 if [ ! -d "$GAME" ]; then
   echo "GAME DIR NOT FOUND at $GAME — built voicepack but did not install."

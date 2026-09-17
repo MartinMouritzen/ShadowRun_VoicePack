@@ -1,0 +1,1112 @@
+{
+  "checkedAtUTC": "2026-09-06T14:36:41.490074+00:00",
+  "recordings": [
+    {
+      "key": "bark_b5fd8b32d5540927",
+      "selectedTake": {
+        "file": "_barks/takes/bark_b5fd8b32d5540927__mag503__1788705217.mp3",
+        "voiceId": "mag_503",
+        "voiceName": "Rachel Monroe",
+        "stability": 0,
+        "chars": 8,
+        "textHash": "ca919201fc",
+        "ts": 1788705217
+      },
+      "clips": [
+        {
+          "clip": "clips/44d9d533478b27a5.ogg",
+          "durationSeconds": 1.12,
+          "maxVolumeDb": -1.4,
+          "meanVolumeDb": -16.5,
+          "installedBytesMatch": true,
+          "decodedWithoutErrors": true
+        }
+      ]
+    },
+    {
+      "key": "bark_2240732e9011ae8a",
+      "selectedTake": {
+        "file": "_barks/takes/bark_2240732e9011ae8a__mag503__1788705217.mp3",
+        "voiceId": "mag_503",
+        "voiceName": "Rachel Monroe",
+        "stability": 0,
+        "chars": 27,
+        "textHash": "af13acbe07",
+        "ts": 1788705217
+      },
+      "clips": [
+        {
+          "clip": "clips/0aab7ceba553e4b9.ogg",
+          "durationSeconds": 1.6,
+          "maxVolumeDb": -1.4,
+          "meanVolumeDb": -15.0,
+          "installedBytesMatch": true,
+          "decodedWithoutErrors": true
+        }
+      ]
+    },
+    {
+      "key": "55381b9b3234318c0f004284_14",
+      "selectedTake": {
+        "file": "narrator/takes/55381b9b3234318c0f004284_14__0aXOy31Cjamp__1788097951.mp3",
+        "voiceId": "0aXOy31Cjamp6gJcyqYu",
+        "voiceName": "Matt - Deep Authoritative Narrator",
+        "stability": 0,
+        "chars": 196,
+        "textHash": "9085b10fe1",
+        "ts": 1788097951
+      },
+      "clips": [
+        {
+          "clip": "clips/0e4b11ef8f38f41a.ogg",
+          "durationSeconds": 15.2,
+          "maxVolumeDb": -1.3,
+          "meanVolumeDb": -15.7,
+          "installedBytesMatch": true,
+          "decodedWithoutErrors": true
+        }
+      ]
+    }
+  ],
+  "excludedKeysAbsentFromPack": [
+    "bark_119658e6d99b7e40",
+    "bark_5cedec612e6df2a8",
+    "bark_5d4f21bd572dc24a",
+    "bark_7e85a094aa581ea8"
+  ],
+  "runtimeKeyContract": "Patch_FloatingText trims text, computes bark_ + first 16 MD5 hex characters, then resolves the fixed key; both Tutorial messages match. Narrator node 14 resolves its conversation key.",
+  "inGamePlaybackVerified": false,
+  "reviews": {
+    "bark_b5fd8b32d5540927": {
+      "text": "STUNNED!",
+      "reviewed": "2026-09-06",
+      "sources": [
+        {
+          "scene": "a3_showdown_s1.srt.bytes",
+          "trigger": "MidRing_event_CrazedCivilian_TakeDown",
+          "target": {
+            "call": {
+              "fn": "Triggering Target Actor",
+              "args": []
+            }
+          },
+          "actors": {}
+        }
+      ],
+      "classification": "fixed",
+      "reason": "Tutorial status notification displayed when a CrazedCivilian is taken down with a knockout grenade. Display Text over Actor anchors the message to the affected actor; it does not make the actor its speaker. Preserve this visible status message as voiceable UI narration.",
+      "speaker": "Tutorial",
+      "characterId": "bark:Tutorial"
+    },
+    "bark_2240732e9011ae8a": {
+      "text": "Select a Decker to Jack In.",
+      "reviewed": "2026-09-06",
+      "sources": [
+        {
+          "scene": "a3_tsangtower_s1.srt.bytes",
+          "trigger": "Global_Fake_Jackpoints_LEGACY",
+          "target": {
+            "call": {
+              "fn": "Nearest Tagged Prop to Actor",
+              "args": [
+                {
+                  "call": {
+                    "fn": "Get Map Item (SenseTagList)",
+                    "args": [
+                      {
+                        "s": "isFakeJackPoint"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "call": {
+                    "fn": "Get Map Item (Player)",
+                    "args": [
+                      {
+                        "i": 0
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "actors": {}
+        }
+      ],
+      "classification": "fixed",
+      "reason": "Tutorial instruction asking the player to select a decker for a jackpoint; the player reports seeing it in game. The extracted Tsang Tower occurrence is in a legacy trigger guarded by false IS NOT false, so that occurrence alone does not establish the live display path. Preserve and voice the exact instruction as Tutorial; do not infer global absence from this disabled occurrence.",
+      "speaker": "Tutorial",
+      "characterId": "bark:Tutorial"
+    },
+    "bark_119658e6d99b7e40": {
+      "text": "What the hell! Drop 'em!",
+      "reviewed": "2026-09-06",
+      "sources": [
+        {
+          "scene": "a3_tsangtower_s1.srt.bytes",
+          "trigger": "SubBasement_HostileOnNonHostileJackIn_LEGACY",
+          "target": {
+            "call": {
+              "fn": "Nearest Tagged Actor to Actor",
+              "args": [
+                {
+                  "call": {
+                    "fn": "Get Map Item (SenseTagList)",
+                    "args": [
+                      {
+                        "s": "isSubBasementGuard"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "call": {
+                    "fn": "Triggering Actor",
+                    "args": []
+                  }
+                }
+              ]
+            }
+          },
+          "actors": {
+            "557f71eb303031000f0012e4": {
+              "name": "Tsang Guard",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+              "tags": [
+                "isSubBasementGuard"
+              ]
+            },
+            "557f71f3303031000f0012e5": {
+              "name": "Tsang Enforcer",
+              "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+              "tags": [
+                "isSubBasementGuard"
+              ]
+            },
+            "557f7dec303031441d004d25": {
+              "name": "Tsang Captain",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+              "tags": [
+                "isSubBasementGuard"
+              ]
+            },
+            "557f7e2c303031441d004d27": {
+              "name": "Tsang Enforcer",
+              "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+              "tags": [
+                "isSubBasementGuard"
+              ]
+            }
+          }
+        }
+      ],
+      "classification": "nonvoiceable",
+      "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isSubBasementGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+      "exclusionKind": "disabled-trigger",
+      "sourceSpeakers": [
+        "Tsang Captain",
+        "Tsang Enforcer",
+        "Tsang Guard"
+      ]
+    },
+    "bark_5cedec612e6df2a8": {
+      "text": "Intruders!",
+      "reviewed": "2026-09-06",
+      "sources": [
+        {
+          "scene": "a3_tsangtower_s1.srt.bytes",
+          "trigger": "Office_HostileOnNonHostileJackIn_LEGACY",
+          "target": {
+            "call": {
+              "fn": "Nearest Tagged Actor to Actor",
+              "args": [
+                {
+                  "call": {
+                    "fn": "Get Map Item (SenseTagList)",
+                    "args": [
+                      {
+                        "s": "isOfficeGuard"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "call": {
+                    "fn": "Triggering Actor",
+                    "args": []
+                  }
+                }
+              ]
+            }
+          },
+          "actors": {
+            "55873d633030315c1f004d22": {
+              "name": "Tsang Captain",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+              "tags": [
+                "isOfficeGuard"
+              ]
+            },
+            "5588829c30303188070026d8": {
+              "name": "Tsang Enforcer",
+              "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+              "tags": [
+                "isOfficeGuard"
+              ]
+            },
+            "558882d830303188070026d9": {
+              "name": "Tsang Guard",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai",
+              "tags": [
+                "isOfficeGuard"
+              ]
+            },
+            "55948617303031e01100877c": {
+              "name": "Tsang Enforcer",
+              "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+              "tags": [
+                "isOfficeGuard"
+              ]
+            },
+            "55948631303031e01100877d": {
+              "name": "Tsang Grenadier",
+              "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai",
+              "tags": [
+                "isOfficeGuard"
+              ]
+            },
+            "559487e9303031e01100877f": {
+              "name": "Tsang Conjurer",
+              "model": "HongKong:Tsang Security/OrkFemaleTsangSecurityShaman",
+              "tags": [
+                "isOfficeGuard"
+              ]
+            }
+          }
+        }
+      ],
+      "classification": "nonvoiceable",
+      "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isOfficeGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+      "exclusionKind": "disabled-trigger",
+      "sourceSpeakers": [
+        "Tsang Captain",
+        "Tsang Conjurer",
+        "Tsang Enforcer",
+        "Tsang Grenadier",
+        "Tsang Guard"
+      ]
+    },
+    "bark_5d4f21bd572dc24a": {
+      "text": "Call for back up!",
+      "reviewed": "2026-09-06",
+      "sources": [
+        {
+          "scene": "a3_tsangtower_s1.srt.bytes",
+          "trigger": "MagicLab_HostileOnNonHostileJackIn_LEGACY",
+          "target": {
+            "call": {
+              "fn": "Nearest Tagged Actor to Actor",
+              "args": [
+                {
+                  "call": {
+                    "fn": "Get Map Item (SenseTagList)",
+                    "args": [
+                      {
+                        "s": "isMagicLabGuard"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "call": {
+                    "fn": "Triggering Actor",
+                    "args": []
+                  }
+                }
+              ]
+            }
+          },
+          "actors": {
+            "559af2a2303031081f001ad5": {
+              "name": "Tsang Guard",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai",
+              "tags": [
+                "isMagicLabGuard",
+                "isTalkingGuard"
+              ]
+            },
+            "559af2aa303031081f001ad6": {
+              "name": "Tsang Enforcer",
+              "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+              "tags": [
+                "isMagicLabGuard"
+              ]
+            },
+            "559af2ae303031081f001ad7": {
+              "name": "Tsang Enforcer",
+              "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+              "tags": [
+                "isMagicLabGuard"
+              ]
+            },
+            "559afd42303031281d001b1d": {
+              "name": "Tsang Captain",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+              "tags": [
+                "isMagicLabGuard",
+                "isMagicLabSecGuard"
+              ]
+            },
+            "559c72343030319400001ad5": {
+              "name": "Tsang Grenadier",
+              "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai",
+              "tags": [
+                "isMagicLabGuard",
+                "isMagicLabSecGuard"
+              ]
+            },
+            "559c73b9303031c81e001ada": {
+              "name": "Tsang Guard",
+              "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai",
+              "tags": [
+                "isMagicLabGuard",
+                "isMagicLabSecGuard"
+              ]
+            }
+          }
+        }
+      ],
+      "classification": "nonvoiceable",
+      "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isMagicLabGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+      "exclusionKind": "disabled-trigger",
+      "sourceSpeakers": [
+        "Tsang Captain",
+        "Tsang Enforcer",
+        "Tsang Grenadier",
+        "Tsang Guard"
+      ]
+    },
+    "bark_7e85a094aa581ea8": {
+      "text": "*ZAPPED*",
+      "reviewed": "2026-09-06",
+      "sources": [
+        {
+          "conversation": "55381b9b3234318c0f004284.convo.bytes",
+          "node": 14
+        }
+      ],
+      "classification": "nonvoiceable",
+      "reason": "Electrical sound-effect caption, not dialogue or a player instruction. Conversation node 14 inflicts electric damage, plays HongKong:decker / Matrix_DumpShock, and displays *ZAPPED* in style 2 over the affected actor. The same node narrates the electrical injury and pain; that narration is handled by Narrator. Keep the caption as source evidence without inventing a speaking character.",
+      "exclusionKind": "sound-caption"
+    }
+  },
+  "voiceLabVerification": {
+    "passed": true,
+    "sourceEntries": 4,
+    "castExclusionsVerified": true,
+    "tutorialRetakePayloads": [
+      {
+        "charId": "_barks",
+        "lineKey": "bark_b5fd8b32d5540927",
+        "text": "STUNNED!",
+        "voiceId": "mag_503",
+        "voiceName": "Rachel Monroe",
+        "stability": 0,
+        "game": "srr-hk"
+      },
+      {
+        "charId": "_barks",
+        "lineKey": "bark_2240732e9011ae8a",
+        "text": "Select a Decker to Jack In.",
+        "voiceId": "mag_503",
+        "voiceName": "Rachel Monroe",
+        "stability": 0,
+        "game": "srr-hk"
+      },
+      {
+        "charId": "_barks",
+        "lineKey": "bark_b5fd8b32d5540927",
+        "text": "[clearly] Stunned.",
+        "voiceId": "mag_503",
+        "voiceName": "Rachel Monroe",
+        "stability": 0,
+        "game": "srr-hk"
+      }
+    ],
+    "javascriptErrors": []
+  },
+  "coverageSnapshot": {
+    "game": "hk",
+    "requiredRuntimeLines": 19871,
+    "packedRuntimeLines": 19799,
+    "surfaces": {
+      "dialogue": {
+        "required": 19285,
+        "packed": 19233
+      },
+      "runtime dialogue": {
+        "required": 35,
+        "packed": 35
+      },
+      "screen": {
+        "required": 21,
+        "packed": 21
+      },
+      "actor": {
+        "required": 151,
+        "packed": 147
+      },
+      "runtime bark": {
+        "required": 148,
+        "packed": 132
+      },
+      "point": {
+        "required": 3,
+        "packed": 3
+      },
+      "prop": {
+        "required": 35,
+        "packed": 35
+      },
+      "loadscreen": {
+        "required": 89,
+        "packed": 89
+      },
+      "epilogue": {
+        "required": 26,
+        "packed": 26
+      },
+      "popup": {
+        "required": 3,
+        "packed": 3
+      },
+      "inspection": {
+        "required": 62,
+        "packed": 62
+      },
+      "help tutorial": {
+        "required": 13,
+        "packed": 13
+      }
+    },
+    "missingRuntimeLines": [
+      {
+        "key": "54beba923063641c1f0019a1_20",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_20",
+        "text": "Between you and me, he's... difficult. Which is putting it lightly. Man runs the staff ragged.\n\n{{GM}}He jerks his thumb in the direction of the Veranda.{{/GM}}\n\nThat's his party out there. Richies like him love to display their wealth."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_21",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_21",
+        "text": "{{GM}}He lowers his voice.{{/GM}}\n\nLike you wouldn't believe.\n\nHe once made a handful of us walk all the way out to Shek O to fetch dumplings for his guests. It was pouring out, with winds blowing around fifty kilometers per hour.\n\nPractically a death march in that weather."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_23",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_23",
+        "text": "Ma said the kitchen's dumplings weren't good enough. Called them \"peasant food\" in front of all his guests.\n\nChef Kang was furious, of course. But since Ma's rich, hotel management told us to give him whatever he wanted."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_24",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_24",
+        "text": "By the time we got back from Shek O, the dumplings were cold, the party was over, and Ma had retired to his suite with a pair of starlets.\n\nWe had to pay for those dumplings out of our own damn pockets. Couple days later, Kevin came down with pneumonia from the trip. Lost his job over it."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_25",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_25",
+        "text": "And that's just *one* of our experiences with him. Needless to say, no one here's a fan of the man. But we're paid to serve the tenants here, so that's what we do.\n\n{{GM}}He shrugs.{{/GM}}\n\nIt's a living."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_33",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_33",
+        "text": "Not yet. I can't afford to miss any tips.\n\n{{GM}}He sighs.{{/GM}}\n\nI went to Macau last week, and it wiped me out. Bad luck with the horses, you know?"
+      },
+      {
+        "key": "54beba923063641c1f0019a1_34",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_34",
+        "text": "{{GM}}The waiter stares at you, suspicious, but his desperation gets the better of him.{{/GM}}\n\nI'm listening..."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_36",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_36",
+        "text": "Alright. Whose apartment?"
+      },
+      {
+        "key": "54beba923063641c1f0019a1_37",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_37",
+        "text": "Five hundred nuyen and the code is yours.\n\n{{GM}}He blurts it out without a second thought.{{/GM}}"
+      },
+      {
+        "key": "54beba923063641c1f0019a1_38",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_38",
+        "text": "The code is 1635.\n\n{{GM}}He whips out his PDA and glances at the bank balance. A satisfied grin lights up his face.{{/GM}}\n\nOh, and if you get caught, I didn't tell you anything."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_39",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_39",
+        "text": "{{GM}}His smile widens.{{/GM}}\n\nHave fun with Ma's things. If some were to go missing, maybe wind up at a pawn shop, I doubt they'd be missed."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_40",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_40",
+        "text": "{{GM}}He scowls at you.{{/GM}}\n\n\"Nuyen to spare\" my ass. That makes you a liar *and* a cheapskate.\n\n{{GM}}After a moment, he holds out his hand.{{/GM}}\n\nBut... I'm willing to work with this. Every bit helps."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_41",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_41",
+        "text": "Seriously? Where's your \"nuyen to spare\"? You must be a special kind of deadbeat to show up at a high-class hotel and attempt to bribe its staff with an empty wallet and hot air."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_42",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_42",
+        "text": "{{GM}}Something in the waiter's face softens as he looks at you.{{/GM}}\n\nAaw, hell. If you're really that bad off, you need the money more than I do. The code is 1635. If you get caught, we never talked. Got it? \n\nNow, if you'll excuse me, I have work to do."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_43",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_43",
+        "text": "Suit yourself."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_44#f",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_44",
+        "text": "Alright, $(l.sir). Enjoy your day."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_44#m",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_44",
+        "text": "Alright, $(l.sir). Enjoy your day."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_45",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_45",
+        "text": "Well, it can only get better from here."
+      },
+      {
+        "key": "54beba923063641c1f0019a1_46",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_46",
+        "text": "{{GM}}His brow furrows, but he looks sheepish.{{/GM}}\n\nYeah? What about them?"
+      },
+      {
+        "key": "54beba923063641c1f0019a1_47#f",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_47",
+        "text": "Good evening, $(l.sir). Welcome to the Veranda at... Oh, it's you again. What do you need this time?"
+      },
+      {
+        "key": "54beba923063641c1f0019a1_47#m",
+        "surface": "dialogue",
+        "character": "Waiter",
+        "sourceKey": "54beba923063641c1f0019a1_47",
+        "text": "Good evening, $(l.sir). Welcome to the Veranda at... Oh, it's you again. What do you need this time?"
+      },
+      {
+        "key": "5525b55b30636400170026dc_10",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_10",
+        "text": "{{GM}}Ip crosses his solid chrome arms. Holographic readouts dance constantly over their surface, displaying diagnostic information about their state: operating temperature, servo pressure, and a variety of other minutiae. He has the bearing of someone who could handle himself in a fight.{{/GM}}\n\nI'm certain you have some questions. Ask, and we'll do our best to tell you what we know."
+      },
+      {
+        "key": "5525b55b30636400170026dc_12",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_12",
+        "text": "They started two weeks ago. The first to go was Gan. We found him in his apartment, eviscerated... \n\n{{GM}}Ng swallows, grimacing at the painful memory.{{/GM}}\n\nHe'd been torn apart. His head had been ripped completely off, and most of his skin flayed away. There was so much blood it took us a week to clean out his apartment."
+      },
+      {
+        "key": "5525b55b30636400170026dc_16",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_16",
+        "text": "{{GM}}Seeing Ng's inability to continue, Ip takes over.{{/GM}}\n\n...Inside looked like a bad horror sim. Just like all the other murders.\n\nIt had to have happened after sundown, because I saw his shop was open when I was on my way to get some noodles for dinner."
+      },
+      {
+        "key": "5525b55b30636400170026dc_26",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_26",
+        "text": "{{GM}}Elder Ip laughs, quickly stifling it as Ng and Tang give him a dirty look.{{/GM}}\n\nI can see why Is0bel is on your team. You and she are very much alike, I suspect."
+      },
+      {
+        "key": "5525b55b30636400170026dc_34",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_34",
+        "text": "As for me, I serve as the Resplendent Voltage Spike.\n\n{{GM}}Ip smiles crookedly.{{/GM}}\n\nThat means I shoot people who try to screw with us. It's a fancy title for \"head of security.\""
+      },
+      {
+        "key": "5525b55b30636400170026dc_41",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_41",
+        "text": "They didn't say, and we didn't ask. The HKPF isn't exactly forthcoming about their business, and we've found that the less we know about their interests, the safer Whampoa Garden is. \n\nWhen you take an interest in the police, they return the favor."
+      },
+      {
+        "key": "5525b55b30636400170026dc_52",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_52",
+        "text": "{{GM}}Elder Ip turns the necklace over in his hands, and handing it back after a moment.{{/GM}}\n\nThat definitely belonged to Magpie. Here, take the key to her shop and look around. Just don't break anything, and don't shut off the servers."
+      },
+      {
+        "key": "5525b55b30636400170026dc_54",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_54",
+        "text": "Well, for one, she really wanted me removed from the council of Elders. She said I was too prone to violence.\n\n{{GM}}Ip snorts, shaking his head in annoyance.{{/GM}}\n\nI guess she never saw all the times I kept the Red Dragon from robbing her blind."
+      },
+      {
+        "key": "5525b55b30636400170026dc_57",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_57",
+        "text": "{{GM}}Elder Ip turns the necklace over in his hands, and handing it back after a moment.{{/GM}}\n\nThat definitely belonged to Magpie. Here, take the key to her shop. Just don't break anything, and don't shut off the servers."
+      },
+      {
+        "key": "5525b55b30636400170026dc_74",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_74",
+        "text": "You dare to accuse us of conspiring with a monster and covering it up? You're insane! \n\nThe very idea is preposterous."
+      },
+      {
+        "key": "5525b55b30636400170026dc_80",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_80",
+        "text": "Of course it's not proof. The number of things lost down storm drains in Hong Kong must number in the tens of thousands per year. While unusual, it's hardly evidence of foul play."
+      },
+      {
+        "key": "5525b55b30636400170026dc_81",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_81",
+        "text": "So what? Perhaps she cut herself, and washed the cut off. Or perhaps you are mistaken about it being blood.\n\nYou're simply guessing as to what happened!"
+      },
+      {
+        "key": "5525b55b30636400170026dc_92",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_92",
+        "text": "Obviously, THEY knew what they were searching for.\n\nThat doesn't mean we did."
+      },
+      {
+        "key": "5525b55b30636400170026dc_101",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_101",
+        "text": "Come on, you can't possibly believe this crazy story! It's absolutely insane."
+      },
+      {
+        "key": "5525b55b30636400170026dc_107",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_107",
+        "text": "I concur. \n\nPorter, you know me! You know the kind of person I am! I wouldn't be party to the killing of another Elder! "
+      },
+      {
+        "key": "5525b55b30636400170026dc_111",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_111",
+        "text": "I was only trying to protect you from the Red Spears! They're dangerous, which is why I wanted to deal with them directly."
+      },
+      {
+        "key": "5525b55b30636400170026dc_119",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_119",
+        "text": "Thank you, Porter. \n\nYou disappoint me, $(l.name). You're obviously a fool and a poor choice for hired help. I regret ever contacting you."
+      },
+      {
+        "key": "5525b55b30636400170026dc_122",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_122",
+        "text": "Porter! Do as you're ordered! We are your Elders!\n\n{{GM}}With that, Ip raises his weapon.{{/GM}}"
+      },
+      {
+        "key": "5525b55b30636400170026dc_128",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "5525b55b30636400170026dc_128",
+        "text": "Don't you dare talk to me like that, you disgusting beast!\n\n{{GM}}Ip begins to raise his weapon.{{/GM}}"
+      },
+      {
+        "key": "55392f6b306364bc13007583_5",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "55392f6b306364bc13007583_5",
+        "text": "So ends the terror of Whampoa Garden. After all that blood and death, it's finally over... \n\nThank you. Thank you for your service. I will ensure your payment is wired to your account, and that you will always be welcome here."
+      },
+      {
+        "key": "55392f6b306364bc13007583_10",
+        "surface": "dialogue",
+        "character": "Elder Ip",
+        "sourceKey": "55392f6b306364bc13007583_10",
+        "text": "So ends the terror of Whampoa Garden. After all that blood and death, it's finally over... We'll see that justice is meted out on this killer.\n\nThank you. Thank you for your service. I will ensure your payment is wired to your account, and that you will always be welcome here."
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_205",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_205",
+        "text": ">>>>>[All right. I've got one.\n\nWait for it...]<<<<<\n \n-  Jivebert <10:20:41/08-12-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_206",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_206",
+        "text": ">>>>>[Synthmuscle. Smartlinks.\nNeural boosters. Cyberlimbs.\nAll fall to grenades.]<<<<<\n \n-  Jivebert <10:21:09/08-12-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_214",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_214",
+        "text": ">>>>>[Told you.]<<<<<\n \n-  Jivebert <11:03:28/08-12-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_241",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_241",
+        "text": ">>>>>[A thief on the run.\nA silencer in the dark.\nThe rat shaman lurks.]<<<<<\n \n- Jivebert <05:15:23/08-13-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_242",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_242",
+        "text": ">>>>>[Got one for the coyote shamans, too.\n \nAn unbound Trickster,\nThis shaman fears no peril:\nWily coyote.]<<<<<\n \n- Jivebert <05:18:40/08-13-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_249",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_249",
+        "text": ">>>>>[O graveyard creeper,\nAshen skin, spindly fingers,\nAnd claws freak me out.]<<<<<\n\n- Jivebert <05:48:23/08-13-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_293",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_293",
+        "text": ">>>>>[There's something kind of sad about that. End of an era.]<<<<<\n \n- Jivebert <09:55:17/08-14-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_295",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_295",
+        "text": ">>>>>[Snozzy! You shouldn’t have!]<<<<<\n \n- Jivebert <10:07:11/08-14-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_298",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_298",
+        "text": ">>>>>[Ha ha! That’s brilliant! Now I can hang up my quill.]<<<<<\n\n - Jivebert <10:14:22/08-14-56>"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_305",
+        "surface": "dialogue",
+        "character": "Jivebert",
+        "sourceKey": "54dcfec1303031bc0a006c6f_305",
+        "text": ">>>>>[Um. Well. Look on the bright side... how much damage can a runaway poetry bot do, anyway?]<<<<<\n\n- Jivebert <10:31:04/08-14-56>"
+      },
+      {
+        "key": "bark_c14776ff7297deeb@securitymage",
+        "surface": "runtime bark",
+        "character": "Security Mage",
+        "sourceKey": "bark_c14776ff7297deeb",
+        "text": "Control, we're under attack!"
+      },
+      {
+        "key": "bark_10ebbb97db411af2@securitymage",
+        "surface": "runtime bark",
+        "character": "Security Mage",
+        "sourceKey": "bark_10ebbb97db411af2",
+        "text": "I said there are intruders aboard!"
+      },
+      {
+        "key": "bark_354f052dfb33748c@securitymage",
+        "surface": "runtime bark",
+        "character": "Security Mage",
+        "sourceKey": "bark_354f052dfb33748c",
+        "text": "We've got intruders aboard!"
+      },
+      {
+        "key": "bark_354f052dfb33748c@securityrigger",
+        "surface": "runtime bark",
+        "character": "Security Rigger",
+        "sourceKey": "bark_354f052dfb33748c",
+        "text": "We've got intruders aboard!"
+      },
+      {
+        "key": "bark_9307ed946a6b7dfb@securitycaptain",
+        "surface": "runtime bark",
+        "character": "Security Captain",
+        "sourceKey": "bark_9307ed946a6b7dfb",
+        "text": "I said we're under attack!"
+      },
+      {
+        "key": "bark_0e4bd8765b46a4cd@securitycaptain",
+        "surface": "runtime bark",
+        "character": "Security Captain",
+        "sourceKey": "bark_0e4bd8765b46a4cd",
+        "text": "Raise the alarm, we're under attack!"
+      },
+      {
+        "key": "bark_7f3ed02865435bbe@securitycaptain",
+        "surface": "runtime bark",
+        "character": "Security Captain",
+        "sourceKey": "bark_7f3ed02865435bbe",
+        "text": "Here they are! I've found the intruders!"
+      },
+      {
+        "key": "bark_7f3ed02865435bbe@securitymage",
+        "surface": "runtime bark",
+        "character": "Security Mage",
+        "sourceKey": "bark_7f3ed02865435bbe",
+        "text": "Here they are! I've found the intruders!"
+      },
+      {
+        "key": "bark_7f3ed02865435bbe@securityrigger",
+        "surface": "runtime bark",
+        "character": "Security Rigger",
+        "sourceKey": "bark_7f3ed02865435bbe",
+        "text": "Here they are! I've found the intruders!"
+      },
+      {
+        "key": "bark_9200e18861a6c731@securitycaptain",
+        "surface": "runtime bark",
+        "character": "Security Captain",
+        "sourceKey": "bark_9200e18861a6c731",
+        "text": "We've got intruders aboard! Call for backup!"
+      },
+      {
+        "key": "bark_9200e18861a6c731@securitymage",
+        "surface": "runtime bark",
+        "character": "Security Mage",
+        "sourceKey": "bark_9200e18861a6c731",
+        "text": "We've got intruders aboard! Call for backup!"
+      },
+      {
+        "key": "bark_9200e18861a6c731@securityrigger",
+        "surface": "runtime bark",
+        "character": "Security Rigger",
+        "sourceKey": "bark_9200e18861a6c731",
+        "text": "We've got intruders aboard! Call for backup!"
+      },
+      {
+        "key": "bark_8c62b486da2e05da",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_8c62b486da2e05da",
+        "text": "You gots the uniforms on now, placeholder.",
+        "attribution": "unresolved"
+      },
+      {
+        "key": "bark_638cad19f8f23403@rapidresponsetsanggrenadier",
+        "surface": "runtime bark",
+        "character": "Rapid Response Tsang Grenadier",
+        "sourceKey": "bark_638cad19f8f23403",
+        "text": "Tell the second squad to fall back!"
+      },
+      {
+        "key": "bark_638cad19f8f23403@rapidresponsetsangmage",
+        "surface": "runtime bark",
+        "character": "Rapid Response Tsang  Mage",
+        "sourceKey": "bark_638cad19f8f23403",
+        "text": "Tell the second squad to fall back!"
+      },
+      {
+        "key": "bark_638cad19f8f23403@rapidresponsetsangconjurer",
+        "surface": "runtime bark",
+        "character": "Rapid Response Tsang Conjurer",
+        "sourceKey": "bark_638cad19f8f23403",
+        "text": "Tell the second squad to fall back!"
+      },
+      {
+        "key": "bark_638cad19f8f23403@rapidresponsetsangenforcer",
+        "surface": "runtime bark",
+        "character": "Rapid Response Tsang Enforcer",
+        "sourceKey": "bark_638cad19f8f23403",
+        "text": "Tell the second squad to fall back!"
+      },
+      {
+        "key": "bark_4c1e9077724c18b8",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_4c1e9077724c18b8",
+        "text": "Freeze!",
+        "attribution": "unresolved"
+      },
+      {
+        "key": "bark_f75f77dbd768222e",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_f75f77dbd768222e",
+        "text": "We have company!",
+        "attribution": "unresolved"
+      },
+      {
+        "key": "bark_fe13741ffaf90a43",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_fe13741ffaf90a43",
+        "text": "We got company!",
+        "attribution": "unresolved"
+      }
+    ],
+    "forbiddenPackedKeys": [],
+    "unconfiguredRuntimeSpeakers": [
+      {
+        "sourceKey": "bark_bd452c22d5791272",
+        "text": "Light and dark balance is key to maintain good Qi.",
+        "actorName": "Player character",
+        "reason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+      },
+      {
+        "sourceKey": "bark_4e2974eac256bbd8",
+        "text": "It's open! Let's go!",
+        "actorName": "Player character",
+        "reason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+      }
+    ],
+    "excludedNonvoiceable": [
+      {
+        "key": "554151b23234370831001a80_4",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_14",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_15",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_31",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_56",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_71",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_79",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "55440e133234317419003c72_1",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "556757983234374437006423_0",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "5595ddb430303184110076b4_1",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "5595ddb430303184110076b4_11",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "5595ddb430303184110076b4_19",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_63",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_539",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "55241a7a303031fc22003b34_0",
+        "reason": "Both nodes are instructions from one designer to another about what dialogue should eventually be written, not in-world lines."
+      },
+      {
+        "key": "55241a7a303031fc22003b34_1",
+        "reason": "Both nodes are instructions from one designer to another about what dialogue should eventually be written, not in-world lines."
+      },
+      {
+        "key": "55411f7b303031e412004e47_0",
+        "reason": "Literal development placeholder: 'You have scary placeholder dreams.' It is not shipped dialogue."
+      },
+      {
+        "key": "bark_b0b8f26b21ecb77a",
+        "reason": "Non-speech text"
+      },
+      {
+        "key": "bark_119658e6d99b7e40",
+        "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isSubBasementGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting."
+      },
+      {
+        "key": "bark_5cedec612e6df2a8",
+        "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isOfficeGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting."
+      },
+      {
+        "key": "bark_5d4f21bd572dc24a",
+        "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isMagicLabGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting."
+      },
+      {
+        "key": "bark_7e85a094aa581ea8",
+        "reason": "Electrical sound-effect caption, not dialogue or a player instruction. Conversation node 14 inflicts electric damage, plays HongKong:decker / Matrix_DumpShock, and displays *ZAPPED* in style 2 over the affected actor. The same node narrates the electrical injury and pain; that narration is handled by Narrator. Keep the caption as source evidence without inventing a speaking character."
+      }
+    ],
+    "fullyVoiced": false
+  },
+  "engineAssemblySHA256": "b31caf952431f7315edf8b120fba9d0cf868b3000033f3dfffd23c969cf3fdc5"
+}

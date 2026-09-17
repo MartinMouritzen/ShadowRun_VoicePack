@@ -12,7 +12,29 @@ namespace SRRVoices
     public class VoicePlayer : MonoBehaviour
     {
         AudioSource src;
-        readonly Dictionary<string, AudioClip> cache = new Dictionary<string, AudioClip>();
+        readonly BarkDucking barkDucking = new BarkDucking();
+        float lastDuckUpdate;
+        // Unity 4's WWW.GetAudioClip decodes an OGG into native memory. These games are 32-bit
+        // process, so retaining every clip heard (and every branch preloaded) eventually exhausts
+        // its address space. Keep a deliberately small LRU and Destroy evicted Unity objects: just
+        // removing a managed dictionary entry does not release their native/FMOD allocations.
+        sealed class CacheEntry
+        {
+            public AudioClip clip;
+            public long bytes;
+            public long touched;
+        }
+        readonly Dictionary<string, CacheEntry> cache = new Dictionary<string, CacheEntry>();
+        readonly Dictionary<string, int> cachePins = new Dictionary<string, int>();
+        readonly Dictionary<string, List<Action<AudioClip>>> loading =
+            new Dictionary<string, List<Action<AudioClip>>>();
+        const int MaxCacheClips = 48;
+        const long MaxCacheBytes = 64L * 1024L * 1024L;
+        const int MaxPreloadClips = 12;
+        long cacheBytes = 0;
+        long cacheClock = 0;
+        int cacheEvictions = 0;
+        int preloadToken = 0;
         int playToken = 0;                 // bump to cancel any in-flight sequence
         string root = "";
 
@@ -34,6 +56,7 @@ namespace SRRVoices
             src.ignoreListenerPause = true;
             src.panLevel = 0f;             // Unity 4: 0 = 2D (no 3D spatialization)
             src.volume = Vol();
+            lastDuckUpdate = Time.realtimeSinceStartup;
         }
 
         public void SetRoot(string r) { root = r; }
@@ -72,12 +95,14 @@ namespace SRRVoices
 
         void Update()
         {
+            UpdateBarkVolume();
             int lvl = Application.loadedLevel;
             if (lastLevel < 0) lastLevel = lvl;
-            else if (lvl != lastLevel) { lastLevel = lvl; StopBarks(); }
+            else if (lvl != lastLevel) { lastLevel = lvl; preloadToken++; StopBarks(); }
             // Stretched clips that were flushed while still audible get destroyed here once
             // their source lets go of them (see FlushStretched).
             if (deferredDestroy.Count > 0) SweepDeferred();
+            if (cache.Count > MaxCacheClips || cacheBytes > MaxCacheBytes) TrimCache(null);
             if (Time.realtimeSinceStartup >= nextPackCheck)
             {
                 nextPackCheck = Time.realtimeSinceStartup + 2f;
@@ -130,6 +155,25 @@ namespace SRRVoices
             return (Plugin.CfgSpeed != null) ? Mathf.Clamp(Plugin.CfgSpeed.Value, 0.5f, 2f) : 1f;
         }
 
+        static float DuckLevel()
+        {
+            return Plugin.CfgBarkDuckVolume != null ? BarkDucking.Clamp(Plugin.CfgBarkDuckVolume.Value) : BarkDucking.DefaultLevel;
+        }
+
+        void UpdateBarkVolume()
+        {
+            float now = Time.realtimeSinceStartup;
+            float elapsed = now - lastDuckUpdate;
+            lastDuckUpdate = now;
+            if (barkSrcs == null) return;
+            for (int i = 0; i < barkSrcs.Length; i++)
+                if (barkSrcs[i] != null)
+                {
+                    barkGain[i] = barkDucking.Advance(barkGain[i], elapsed, DuckLevel());
+                    barkSrcs[i].volume = Vol() * barkGain[i];
+                }
+        }
+
         // Identifies the current playback request; used to stop loadscreen narration when the
         // loading screen closes without killing whatever line may have started since.
         public int CurrentToken() { return playToken; }
@@ -151,7 +195,7 @@ namespace SRRVoices
                 for (int i = 0; i < barkSrcs.Length; i++)
                     if (barkSrcs[i] != null)
                     {
-                        barkSrcs[i].volume = Vol();
+                        barkSrcs[i].volume = Vol() * barkGain[i];
                         barkSrcs[i].pitch = Speed() / barkFactor[i];
                     }
         }
@@ -178,7 +222,9 @@ namespace SRRVoices
         {
             bool live = (src != null && src.isPlaying);
             playToken++;
-            if (src != null) src.Stop();
+            barkDucking.Stop();
+            if (src != null) { src.Stop(); src.clip = null; }
+            TrimCache(null);
             if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value && Plugin.Log != null)
                 Plugin.Log.LogInfo("StopVoice(" + why + ") token now " + playToken
                                    + (live ? " — cut a clip that was audible" : " — nothing was audible yet"));
@@ -188,13 +234,15 @@ namespace SRRVoices
         {
             playToken++;
             int myToken = playToken;
-            if (src != null) src.Stop();
+            if (src != null) { src.Stop(); src.clip = null; }
+            if (relPaths == null || relPaths.Length == 0) { barkDucking.Stop(); return; }
+            barkDucking.Begin(myToken);
             // Barks are deliberately NOT stopped here. Combat-end reaction barks (e.g. Paco's "They
             // won't attack us anymore." / Coyote's "Gino? Gino!") fire the same beat a post-combat
             // conversation auto-opens; stopping barks on every dialogue line cut them off a frame
-            // after they fired, before they were ever audible. Barks live on their own overlapping
-            // channel and are short (<=2s), so letting them play out under the opening line is fine.
-            // They are only cleared on a scene change now (Update's level watch).
+            // after they fired, before they were ever audible. Preserve their bubble timing, but
+            // duck them throughout the main sequence so the foreground line stays intelligible.
+            // They are only cleared on a scene change (Update's level watch).
             StartCoroutine(PlaySeq(relPaths, myToken));
         }
 
@@ -232,6 +280,7 @@ namespace SRRVoices
         bool[] barkBusy;
         string[] barkRel;     // first clip of the bark each slot is voicing (echo suppression)
         float[] barkFactor;   // stretch factor baked into the clip each slot is playing
+        float[] barkGain;     // separate fade for existing barks and newly started quiet barks
         int barkGen = 0;      // bump to cancel all in-flight bark sequences
 
         int FreeBarkSlot()
@@ -242,6 +291,7 @@ namespace SRRVoices
                 barkBusy = new bool[3];
                 barkRel = new string[3];
                 barkFactor = new float[] { 1f, 1f, 1f };
+                barkGain = new float[] { 1f, 1f, 1f };
                 for (int i = 0; i < barkSrcs.Length; i++)
                 {
                     AudioSource s = gameObject.AddComponent<AudioSource>();
@@ -335,7 +385,8 @@ namespace SRRVoices
             barkGen++;
             if (barkSrcs == null) return;
             for (int i = 0; i < barkSrcs.Length; i++)
-                if (barkSrcs[i] != null) barkSrcs[i].Stop();
+                if (barkSrcs[i] != null) { barkSrcs[i].Stop(); barkSrcs[i].clip = null; }
+            TrimCache(null);
         }
 
         IEnumerator PlayBarkSeq(int slot, string[] relPaths, int myGen)
@@ -351,29 +402,36 @@ namespace SRRVoices
                 for (int i = 0; i < relPaths.Length; i++)
                 {
                     if (myGen != barkGen) yield break;
+                    string rel = relPaths[i];
+                    Pin(rel);
                     AudioClip clip = null;
-                    if (!cache.TryGetValue(relPaths[i], out clip) || clip == null)
+                    try
                     {
-                        string capture = relPaths[i];
-                        yield return StartCoroutine(LoadClip(capture, delegate(AudioClip c) { clip = c; }));
+                        if (!TryCached(rel, out clip))
+                            yield return StartCoroutine(LoadClip(rel, delegate(AudioClip c) { clip = c; }));
+                        if (myGen != barkGen) yield break;
+                        if (clip == null) continue;
+                        AudioClip toPlay = clip;
+                        // token -1: reuse the stretch cache without touching currentClipFactor
+                        yield return StartCoroutine(StretchAsync(rel, clip, -1,
+                            delegate(AudioClip c) { toPlay = c; }));
+                        if (myGen != barkGen || s == null) yield break;
+                        float factor = (toPlay != clip) ? Speed() : 1f;
+                        barkFactor[slot] = factor;
+                        barkGain[slot] = barkDucking.StartingGain(DuckLevel());
+                        s.volume = Vol() * barkGain[slot];
+                        s.clip = toPlay;
+                        s.pitch = Speed() / factor;
+                        s.Play();
+                        played = true;
+                        while (myGen == barkGen && s != null && s.isPlaying)
+                            yield return null;
+                        if (myGen != barkGen) yield break;
                     }
-                    if (myGen != barkGen) yield break;
-                    if (clip == null) continue;
-                    AudioClip toPlay = clip;
-                    // token -1: reuse the stretch cache without touching currentClipFactor
-                    yield return StartCoroutine(StretchAsync(relPaths[i], clip, -1,
-                        delegate(AudioClip c) { toPlay = c; }));
-                    if (myGen != barkGen || s == null) yield break;
-                    float factor = (toPlay != clip) ? Speed() : 1f;
-                    barkFactor[slot] = factor;
-                    s.volume = Vol();
-                    s.clip = toPlay;
-                    s.pitch = Speed() / factor;
-                    s.Play();
-                    played = true;
-                    while (myGen == barkGen && s != null && s.isPlaying)
-                        yield return null;
-                    if (myGen != barkGen) yield break;
+                    finally
+                    {
+                        Unpin(rel);
+                    }
                     if (i < relPaths.Length - 1)
                     {
                         float gap = (Plugin.CfgSegmentGap != null) ? Mathf.Max(0f, Plugin.CfgSegmentGap.Value) : 0.3f;
@@ -386,7 +444,10 @@ namespace SRRVoices
             }
             finally
             {
+                if (barkSrcs != null && slot >= 0 && slot < barkSrcs.Length && barkSrcs[slot] != null)
+                    barkSrcs[slot].clip = null;
                 barkBusy[slot] = false;
+                TrimCache(null);
                 if (!played && myGen != barkGen && Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value
                     && Plugin.Log != null)
                     Plugin.Log.LogInfo("bark cancelled before it played: " + relPaths[0]);
@@ -411,38 +472,56 @@ namespace SRRVoices
 
         IEnumerator PlaySeq(string[] relPaths, int myToken)
         {
+            try
+            {
+                yield return StartCoroutine(PlayMainSegments(relPaths, myToken));
+            }
+            finally
+            {
+                barkDucking.End(myToken);
+            }
+        }
+
+        IEnumerator PlayMainSegments(string[] relPaths, int myToken)
+        {
             for (int i = 0; i < relPaths.Length; i++)
             {
                 if (myToken != playToken) { CancelLog(relPaths, i, "before load", myToken); yield break; }
+                string rel = relPaths[i];
+                Pin(rel);
                 AudioClip clip = null;
-                if (!cache.TryGetValue(relPaths[i], out clip) || clip == null)
+                try
                 {
-                    string capture = relPaths[i];
-                    yield return StartCoroutine(LoadClip(capture, delegate(AudioClip c) { clip = c; }));
+                    if (!TryCached(rel, out clip))
+                        yield return StartCoroutine(LoadClip(rel, delegate(AudioClip c) { clip = c; }));
+                    if (myToken != playToken) { CancelLog(relPaths, i, "while loading the clip", myToken); yield break; }
+                    if (clip == null) continue;      // failed load -> skip this segment, keep going
+                    AudioClip toPlay = clip;
+                    yield return StartCoroutine(StretchAsync(rel, clip, myToken,
+                        delegate(AudioClip c) { toPlay = c; }));
+                    if (myToken != playToken) { CancelLog(relPaths, i, "while time-stretching", myToken); yield break; }
+                    src.volume = Vol();
+                    src.clip = toPlay;
+                    src.pitch = Speed() / currentClipFactor;
+                    src.Play();
+                    // The other way a segment goes silent without a word in the log: Play() on a clip
+                    // the streamer has not finished decoding is a no-op, isPlaying stays false, the
+                    // wait below falls straight through and the sequence "completes" in one frame.
+                    if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value && Plugin.Log != null
+                        && (src == null || !src.isPlaying))
+                        Plugin.Log.LogWarning("narration SILENT: Play() left the source stopped (segment "
+                                              + (i + 1) + "/" + relPaths.Length + ", vol=" + src.volume
+                                              + ", ready=" + (toPlay != null && toPlay.isReadyToPlay)
+                                              + ") " + rel);
+                    // Wait until this clip finishes or we get preempted (Unity 4 has no WaitWhile).
+                    while (myToken == playToken && src != null && src.isPlaying)
+                        yield return null;
+                    if (myToken != playToken) { CancelLog(relPaths, i, "mid-clip", myToken); yield break; }
                 }
-                if (myToken != playToken) { CancelLog(relPaths, i, "while loading the clip", myToken); yield break; }
-                if (clip == null) continue;      // failed load -> skip this segment, keep going
-                AudioClip toPlay = clip;
-                yield return StartCoroutine(StretchAsync(relPaths[i], clip, myToken,
-                    delegate(AudioClip c) { toPlay = c; }));
-                if (myToken != playToken) { CancelLog(relPaths, i, "while time-stretching", myToken); yield break; }
-                src.volume = Vol();
-                src.clip = toPlay;
-                src.pitch = Speed() / currentClipFactor;
-                src.Play();
-                // The other way a segment goes silent without a word in the log: Play() on a clip
-                // the streamer has not finished decoding is a no-op, isPlaying stays false, the
-                // wait below falls straight through and the sequence "completes" in one frame.
-                if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value && Plugin.Log != null
-                    && (src == null || !src.isPlaying))
-                    Plugin.Log.LogWarning("narration SILENT: Play() left the source stopped (segment "
-                                          + (i + 1) + "/" + relPaths.Length + ", vol=" + src.volume
-                                          + ", ready=" + (toPlay != null && toPlay.isReadyToPlay)
-                                          + ") " + relPaths[i]);
-                // Wait until this clip finishes or we get preempted (Unity 4 has no WaitWhile).
-                while (myToken == playToken && src != null && src.isPlaying)
-                    yield return null;
-                if (myToken != playToken) { CancelLog(relPaths, i, "mid-clip", myToken); yield break; }
+                finally
+                {
+                    Unpin(rel);
+                }
                 // Natural beat between segments (narrator -> character, etc.) so the voice swap
                 // doesn't feel abrupt. Not before the first clip or after the last.
                 if (i < relPaths.Length - 1)
@@ -454,6 +533,8 @@ namespace SRRVoices
                     if (myToken != playToken) yield break;
                 }
             }
+            if (myToken == playToken && src != null) src.clip = null;
+            TrimCache(null);
         }
 
         // ---- pitch-preserving time-stretch (WSOLA) ------------------------------
@@ -724,61 +805,209 @@ namespace SRRVoices
             return sum;
         }
 
-        // Load one OGG clip from disk into the cache. `done` receives the clip (or null on failure).
+        public string CachePolicyDescription()
+        {
+            return "decoded-audio cache: " + MaxCacheClips + " clips / "
+                + (MaxCacheBytes / (1024L * 1024L)) + " MiB LRU; conversation preload: "
+                + MaxPreloadClips + " clips";
+        }
+
+        static long ClipBytes(AudioClip clip)
+        {
+            if (clip == null) return 0;
+            // Unity exposes decoded sample frames. Four bytes/sample is the managed PCM shape and
+            // a useful conservative budget even when FMOD happens to retain a 16-bit backing store.
+            return (long)Mathf.Max(0, clip.samples) * (long)Mathf.Max(1, clip.channels) * 4L;
+        }
+
+        bool TryCached(string rel, out AudioClip clip)
+        {
+            CacheEntry e;
+            if (cache.TryGetValue(rel, out e) && e != null && e.clip != null)
+            {
+                e.touched = ++cacheClock;
+                clip = e.clip;
+                return true;
+            }
+            clip = null;
+            return false;
+        }
+
+        void Pin(string rel)
+        {
+            int n;
+            cachePins.TryGetValue(rel, out n);
+            cachePins[rel] = n + 1;
+        }
+
+        void Unpin(string rel)
+        {
+            int n;
+            if (!cachePins.TryGetValue(rel, out n)) return;
+            if (n <= 1) cachePins.Remove(rel); else cachePins[rel] = n - 1;
+            TrimCache(null);
+        }
+
+        bool Pinned(string rel)
+        {
+            int n;
+            return cachePins.TryGetValue(rel, out n) && n > 0;
+        }
+
+        void CacheClip(string rel, AudioClip clip)
+        {
+            if (clip == null) return;
+            CacheEntry old;
+            if (cache.TryGetValue(rel, out old) && old != null)
+            {
+                if (old.clip == clip) { old.touched = ++cacheClock; return; }
+                cacheBytes -= old.bytes;
+                if (old.clip != null && !ClipInUse(old.clip)) Destroy(old.clip);
+            }
+            CacheEntry e = new CacheEntry();
+            e.clip = clip;
+            e.bytes = ClipBytes(clip);
+            e.touched = ++cacheClock;
+            cache[rel] = e;
+            cacheBytes += e.bytes;
+            TrimCache(rel);
+        }
+
+        void TrimCache(string protectRel)
+        {
+            while (cache.Count > MaxCacheClips || cacheBytes > MaxCacheBytes)
+            {
+                string victim = null;
+                CacheEntry oldest = null;
+                foreach (KeyValuePair<string, CacheEntry> kv in cache)
+                {
+                    if (kv.Key == protectRel || Pinned(kv.Key) || kv.Value == null
+                        || kv.Value.clip == null || ClipInUse(kv.Value.clip)) continue;
+                    if (oldest == null || kv.Value.touched < oldest.touched)
+                    {
+                        victim = kv.Key;
+                        oldest = kv.Value;
+                    }
+                }
+                if (victim == null) break;       // all excess entries are momentarily in use
+                cache.Remove(victim);
+                cacheBytes -= oldest.bytes;
+                if (oldest.clip != null) Destroy(oldest.clip);
+                cacheEvictions++;
+                if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value && Plugin.Log != null
+                    && (cacheEvictions == 1 || cacheEvictions % 100 == 0))
+                    Plugin.Log.LogInfo("audio cache: " + cacheEvictions + " clip(s) evicted; holding "
+                        + cache.Count + " / " + (cacheBytes / (1024L * 1024L)) + " MiB");
+            }
+            if (cacheBytes < 0) cacheBytes = 0;
+        }
+
+        void CompleteLoad(string rel, AudioClip clip, Action<AudioClip> ownerDone)
+        {
+            if (clip != null) CacheClip(rel, clip);
+            List<Action<AudioClip>> waiters;
+            if (loading.TryGetValue(rel, out waiters))
+            {
+                loading.Remove(rel);
+                for (int i = 0; i < waiters.Count; i++) waiters[i](clip);
+            }
+            if (ownerDone != null) ownerDone(clip);
+        }
+
+        // Load one OGG clip from disk into the cache. Concurrent playback + preload requests for
+        // the same path share one WWW decode; without this, the losing AudioClip was overwritten in
+        // the dictionary but its native Unity object remained allocated forever.
         public IEnumerator LoadClip(string rel, Action<AudioClip> done)
         {
             AudioClip existing;
-            if (cache.TryGetValue(rel, out existing) && existing != null)
+            if (TryCached(rel, out existing))
             {
                 if (done != null) done(existing);
                 yield break;
             }
+            List<Action<AudioClip>> waiters;
+            if (loading.TryGetValue(rel, out waiters))
+            {
+                bool finished = false;
+                AudioClip joined = null;
+                waiters.Add(delegate(AudioClip c) { joined = c; finished = true; });
+                while (!finished) yield return null;
+                if (done != null) done(joined);
+                yield break;
+            }
+            loading[rel] = new List<Action<AudioClip>>();
             string full = Path.Combine(root, rel);
             string url;
             try { url = new Uri(full).AbsoluteUri; }        // file:///C:/...%20... handles spaces
             catch (Exception e)
             {
                 if (Plugin.Log != null) Plugin.Log.LogWarning("bad path " + full + ": " + e.Message);
-                if (done != null) done(null);
+                CompleteLoad(rel, null, done);
                 yield break;
             }
-            WWW w = new WWW(url);
+            WWW w = null;
+            try { w = new WWW(url); }
+            catch (Exception e)
+            {
+                if (Plugin.Log != null) Plugin.Log.LogWarning("load failed " + rel + ": " + e.Message);
+                CompleteLoad(rel, null, done);
+                yield break;
+            }
             yield return w;
             if (!string.IsNullOrEmpty(w.error))
             {
                 if (Plugin.Log != null) Plugin.Log.LogWarning("load failed " + rel + ": " + w.error);
-                if (done != null) done(null);
+                try { w.Dispose(); } catch (Exception) { }
+                CompleteLoad(rel, null, done);
                 yield break;
             }
-            AudioClip clip = w.GetAudioClip(false, false, AudioType.OGGVORBIS);
+            AudioClip clip = null;
+            try { clip = w.GetAudioClip(false, false, AudioType.OGGVORBIS); }
+            catch (Exception e)
+            {
+                if (Plugin.Log != null) Plugin.Log.LogWarning("decode failed " + rel + ": " + e.Message);
+            }
             float start = Time.realtimeSinceStartup;   // Unity 4 has no unscaledDeltaTime
             while (clip != null && !clip.isReadyToPlay && (Time.realtimeSinceStartup - start) < 8f)
                 yield return null;
-            if (clip != null) cache[rel] = clip;
-            if (done != null) done(clip);
+            try { w.Dispose(); } catch (Exception) { }
+            CompleteLoad(rel, clip, done);
         }
 
         // Preload a conversation's clips one at a time (avoid a burst of simultaneous WWW loads).
         public void Preload(List<string> rels)
         {
-            StartCoroutine(PreloadSeq(rels));
+            preloadToken++;
+            StartCoroutine(PreloadSeq(rels, preloadToken, Application.loadedLevel));
         }
 
-        IEnumerator PreloadSeq(List<string> rels)
+        IEnumerator PreloadSeq(List<string> rels, int myPreloadToken, int level)
         {
-            for (int i = 0; i < rels.Count; i++)
+            int limit = Mathf.Min(rels.Count, MaxPreloadClips);
+            for (int i = 0; i < limit; i++)
             {
+                if (myPreloadToken != preloadToken || Application.loadedLevel != level) yield break;
+                string rel = rels[i];
+                Pin(rel);
                 AudioClip clip;
-                if (!cache.TryGetValue(rels[i], out clip) || clip == null)
+                try
                 {
-                    AudioClip loaded = null;
-                    yield return StartCoroutine(LoadClip(rels[i], delegate(AudioClip c) { loaded = c; }));
-                    clip = loaded;
+                    if (!TryCached(rel, out clip))
+                    {
+                        AudioClip loaded = null;
+                        yield return StartCoroutine(LoadClip(rel, delegate(AudioClip c) { loaded = c; }));
+                        clip = loaded;
+                    }
+                    if (myPreloadToken != preloadToken || Application.loadedLevel != level) yield break;
+                    // Warm the time-stretch cache too, so line start doesn't pay the stretch latency.
+                    // token -1 never matches playToken, so this can't touch currentClipFactor.
+                    if (clip != null && !stretchBroken && PreservePitch() && Mathf.Abs(Speed() - 1f) >= 0.025f)
+                        yield return StartCoroutine(StretchAsync(rel, clip, -1, delegate(AudioClip c) { }));
                 }
-                // warm the time-stretch cache too, so line start doesn't pay the stretch latency.
-                // token -1 never matches playToken, so this can't touch currentClipFactor.
-                if (clip != null && !stretchBroken && PreservePitch() && Mathf.Abs(Speed() - 1f) >= 0.025f)
-                    yield return StartCoroutine(StretchAsync(rels[i], clip, -1, delegate(AudioClip c) { }));
+                finally
+                {
+                    Unpin(rel);
+                }
             }
         }
 
@@ -809,21 +1038,29 @@ namespace SRRVoices
             catch (Exception) { }
             if (rel == null) yield break;
             int myToken = playToken;
+            Pin(rel);
             AudioClip clip = null;
-            yield return StartCoroutine(LoadClip(rel, delegate(AudioClip c) { clip = c; }));
-            if (clip == null || src == null || playToken != myToken) yield break;   // preempted -> leave it alone
-            float vol = src.volume;
-            src.volume = 0f;
-            src.clip = clip;
-            src.Play();
-            float p0 = Time.realtimeSinceStartup;
-            while (playToken == myToken && src != null && src.isPlaying && (Time.realtimeSinceStartup - p0) < 0.2f)
-                yield return null;
-            if (playToken == myToken && src != null)
+            try
             {
-                src.Stop();
-                src.clip = null;
-                src.volume = vol;
+                yield return StartCoroutine(LoadClip(rel, delegate(AudioClip c) { clip = c; }));
+                if (clip == null || src == null || playToken != myToken) yield break;   // preempted -> leave it alone
+                float vol = src.volume;
+                src.volume = 0f;
+                src.clip = clip;
+                src.Play();
+                float p0 = Time.realtimeSinceStartup;
+                while (playToken == myToken && src != null && src.isPlaying && (Time.realtimeSinceStartup - p0) < 0.2f)
+                    yield return null;
+                if (playToken == myToken && src != null)
+                {
+                    src.Stop();
+                    src.clip = null;
+                    src.volume = vol;
+                }
+            }
+            finally
+            {
+                Unpin(rel);
             }
             if (Plugin.Log != null) Plugin.Log.LogInfo("audio pipeline warmed up.");
         }

@@ -15,7 +15,7 @@ by_id = {c["id"]: c for c in chars["characters"]}
 N = {
 "narrator": ("The unseen game master. Reads every scene description, every consequence, every beat of atmosphere - the most heard voice in the game by far.",
     "Noir gravitas without monotony: a storyteller who can go from dry wit to dread. Distinct from every cast voice.",
-    ["narrator","gravelly","deep","storyteller","noir","documentary"], None, "middle_aged"),
+    ["narrator","gravelly","deep","storyteller","noir","documentary"], "male", "middle_aged"),
 "name_jessicawatts": ("Sam's estranged sister and the public face of the Universal Brotherhood - polished, magnetic, and rotten underneath.",
     "Warm, cultured messiah with a cold fanatic core; should sound trustworthy until you listen closely.",
     ["elegant","calm","villain","sophisticated","cold","cult"], "female", "middle_aged"),

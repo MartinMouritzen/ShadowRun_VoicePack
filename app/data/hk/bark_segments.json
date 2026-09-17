@@ -1,7 +1,7 @@
 {
  "_fingerprint": {
-  "barks.json": "103973e2791ffae6",
-  "text_edits.json": "4bc7b3a2f1acbf04"
+  "barks.json": "546d304bb18219d2",
+  "text_edits.json": "8a866a01a372ff3c"
  },
  "beats": {
   "bark_c34f585d2814c5a4": [
@@ -76,11 +76,6 @@
    "As Jomo pulls your small craft directly up to the bow of the Nalchi, where you're least likely to be spotted. He throws a rope ladder up over the side, hustling you aboard before pulling away.",
    "Time to get to work."
   ],
-  "bark_1bc21e54a0daee63": [
-   "The boat heaves and pitches over the bay as your driver plows through the choppy waves to the drop-off point, leaving the Shangri-La restaurant far behind. Inside, restlessness fills the cabin. You've finished the job. The extraction was a success. And now your client awaits his prize: the triad red pole, Rooster.",
-   "It wasn't easy. It should have been - it *would* have been - if that damned Talon hadn't mangled your plans with his visceral determination. But a little anaphylactic shock, and even a streets-forged ork like the Talon could be incapacitated.",
-   "With the Talon out of the way, your escape from the restaurant to the getaway boat was made smoother. Well, as smooth as wading through a small army of triads and skirting the HKPF dragnet could be. Luckily, Rooster got through the pursuit unharmed - a bonus, according to your client. Sounds like it might even earn you a few extra nuyen. Time to get paid."
-  ],
   "bark_97e9678d30543b2d": [
    "The typhoon pours down as the triad soldiers fan out in front of you, leading the way into Kowloon Walled City. Raymond shuffles along, alert and intent. Although exhausted by all that has gone on, he drives himself forward, and will not accept help from anyone. Wu watches the windows and rooftops, his rifle never leaving his shoulder.",
    "He occasionally risks a glance at his foster-father, concern, frustration, and anger playing over his face like a slideshow.",
@@ -91,11 +86,6 @@
    "The deafening rattle of machinegun fire fills the air behind you, and the metallic tang of blood cuts through the stench of garbage. You press forward, wading through block after block of insanity, chaos, and death. All around you, the Walled City is descending into a churning cauldron of depravity and violence.",
    "The comm's of no use. You've tried several times, but there's still no word from the B-Team - no sign of Raymond, or of Kindly Cheng's triad soldiers. Finally, you reach the center of this hellhole: an industrial hatch with its door ajar.",
    "This is the place where Raymond Black built his infernal machine. The threshold across which Qian Ya, the Queen With a Thousand Teeth, clawed her way into this world."
-  ],
-  "bark_4ac31c506b2c43ca": [
-   "Infiltrating the headquarters of a megacorp and locating Raymond Black will be challenge enough. Extricating him from his mother’s ASIST device before his memories are permanently altered is another thing altogether.",
-   "You hop the MTR South Island Line and roll noisily down to the nearby island of Ap Lei Chau, a dense forest of soaring skyscrapers and corporate greed. Amid them blending innocuously with its neighbors, stands Prosperity Tower. Emerging from the MTR station, you find a delivery van waiting for you. Just where Strangler Bao said it would be.",
-   "You pull the van around the building to the loading dock of Tsang Mechanical Services and its CEO, Josephine Tsang."
   ],
   "bark_f4d622f5bddc2e3a": [
    "Something is wrong.",
@@ -122,34 +112,11 @@
    "The incriminating data from the Den's evidence room should be more than enough to bury Krait, expose her client, and cement your position with Kindly Cheng forever.",
    "Jomo cuts the engines, and the Drunken Mistake drifts toward the station's loading dock. It's go time."
   ],
-  "bark_ccada9b14608e268": [
-   "The sound of gunfire echoes through the halls behind you. You press forward, a sea of blood and corpses in your wake. So far, so good - now all that you need to contend with is a police station overflowing with SDU officers, all of whom want you dead.",
-   "The roof seems the most likely way to get out quickly - with luck you'll be able to dodge the police and take a fire escape down to the docks, where Jomo is waiting to extract you.",
-   "Qiu is deathly silent as you ascend toward the roof, her eyes narrowed to slits. As the door swings open and you step out into the light, you steel yourself for whatever comes next."
-  ],
-  "bark_2440ddaae6e390f6": [
-   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and tears out of the harbor ahead of the medevac transport you called in for Qiu.",
-   "Your mind is a blur, thoughts crashing through it like the Mistake crashes through the waves. You know the inspector will live, but your opportunity to flee back to your old life has now left the table, gone from the moment you torched the warehouse. Just like Duncan - but this time for good, from the sound of things.",
-   "His words echo in the back of your mind, their anger leaving little room for reconciliation.",
-   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. If there's anything you gleaned from Kindly Cheng, it's that you and your team have a long sea voyage ahead of you."
-  ],
   "bark_e149e27c04a4a2b8": [
    "You watch the Benteng drift slowly out of view as the Drunken Mistake bobs turbulently on dark, choppy waves. Angry rain dimples the water's surface and obscures the world around you in a haze. Before long, the warehouses appear on the horizon - great grey silhouettes looming just beyond the docks.",
    "Krait and her people are guarding a warehouse here. You don't know what you're going to find inside, but this is the last lead that you have to follow. If the conspiracy within the SDU is going to be stopped, it has to happen tonight, in that warehouse.",
    "Qiu sits nearby, her fingers pressing into her temples - a sign of her distress, no doubt. But despite her evident discomfort, she still looks present and alert.",
    "Tai Po - once a small fishing village, now encrusted with cheap industrial warehouses - grows ever closer. Water whips down from the sky as you bump up against the docks. You've arrived."
-  ],
-  "bark_74a446c44a276366": [
-   "The night sky stretches out around you like neon-streaked velvet. A pile of corpses litter the streets in your wake.",
-   "If Fuchi or Yamatetsu sent any aircraft to pursue you, Jomo has managed to evade them. Eventually, the faint running lights of the Benteng and the smaller vessels surrounding her appear on the horizon.",
-   "You think back on Lily and her predicament as Jomo brings the chopper in for a landing. With luck, maybe she'll find a doctor to cure her condition. Yamatetsu and Fuchi were probably better options for survival, but is it really survival if you're forced to live as a slave?",
-   "If she dies now, at least she'll do so on her own terms."
-  ],
-  "bark_e9c76dbf4085c0b7": [
-   "The Drunken Mistake's turbocharged motors churn through the open water, leaving a trail of frothy sea behind you. The Aberdeen docks quickly recede into the distance, and Jomo powers you steadily deeper into international waters.",
-   "In the back of the boat, Qiu stands alone, one hand cupped over her ear, shouting into her commlink. You can't make out what she's saying over the roar of the Drunken Mistake's engines, but from the expression on her face, it isn't going well.",
-   "Jomo throttles down the engines, nervously staring into the water just beyond the speedboat's hull. You soon discover why: sea mines. With careful precision, the pirate steers the nimble craft around them, aided only by his skill and a handful of Indonesian curses.",
-   "As Jomo pilots you through the minefield, a jagged shape in the distance begins to grow larger. It's huge - a slab-like ship surrounded by a number of smaller vessels. Grinning, the pirate steers you straight ahead to join them."
   ],
   "bark_34fefa6490b9d94e": [
    "The story of the Walled City riots circulates local news networks for nearly a week. Few outside of Hong Kong hear about the incident, and of those that do, even fewer care. By the end of the month, the city is back to business as usual.",
@@ -372,6 +339,348 @@
    "The Red Dragons prevail in the conflict, and the Hong Kong branch of the Yellow Lotus is completely annihilated; the triad's traditions live on in the Seattle Metroplex, under the stewardship of Zheng Li-kwan and Kindly Cheng. Ares Macrotechnology also takes the contract for the HKPF from Mitsuhama, but you scarcely care by that point. Your life is in Seattle, a half a world away.",
    "For you, all that matters are comfort and prosperity, and those you have in spades. No matter how close your enemies are to catching you, you always slip away at the last minute. Untouchable. Unchallenged. Life is good - almost good enough to let you forget about the dreams of teeth that haunt your sleep.",
    "You sometimes hear a voice in those dreams - deep and sibilant all at once, reminding you how little time you have left before your luck runs out..."
+  ],
+  "bark_a31b036acd49299e": [
+   "The boat ride back to Hong Kong is tense. Even Captain Jomo's jovial nature does little to lighten the mood. The deep storm swirls in the sky behind you, and although you've accomplished your mission, you wonder what is in store once you reach Ho Chung Village.",
+   "What will be waiting for you in Ho Chung? Who will betray whom? And - most importantly - how can you survive the night and still get paid?",
+   "You're certain these mysteries will be revealed, but how you'll learn the answers could be deadly."
+  ],
+  "bark_eb558ddb72176084": [
+   "The boat ride back to Hong Kong is tense. Even Captain Jomo's jovial nature does little to lighten the mood. The deep storm swirls in the sky behind you, and although you've accomplished your mission, you wonder what is in store once you reach Ho Chung Village.",
+   "Why does your mystery caller have your number? In agreeing to meet, will you put your life on the line?",
+   "You're certain these mysteries will be revealed, but how you'll learn the answers could be deadly."
+  ],
+  "bark_5f533267f529c49d": [
+   "The boat ride back to Hong Kong is tense. Even Captain Jomo's jovial nature does little to lighten the mood. The deep storm swirls in the sky behind you, and although you've accomplished your mission, you wonder what is in store once you reach Ho Chung Village.",
+   "If Hwang is telling the truth, was Tigath ever willing to pay you, or have you been an expendible asset the whole time? What will Hwang offer to betray Tigath's trust?",
+   "You're certain these mysteries will be revealed, but how you'll learn the answers could be deadly."
+  ],
+  "bark_951c5b1ab94791d2": [
+   "The boat ride back to Hong Kong is tense. Even Captain Jomo's jovial nature does little to lighten the mood. The deep storm swirls in the sky behind you, and although you've accomplished your mission, you wonder what is in store once you reach Ho Chung Village.",
+   "You hung up on your caller, rather than listen to anything he had to say. Whatever he was offering, it's bad news. Then again, being caught between him and Tigath might be worse.",
+   "Either way, this will all play out before dawn."
+  ],
+  "bark_98a18ae8b8b59588": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "While Penelope Wong is still attached to Promises in Moonlight, the circumstances surrounding Neville Ma's recovery should provide plenty of fodder for Dr. Shenyang's blackmail plans.",
+   "With Ku Feng in hiding, Ma will find himself without his most powerful ally - and unable to protect himself from Shenyang."
+  ],
+  "bark_f2af2f81d7d15428": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "Penelope Wong has been fired from Promises in Moonlight, and Ma will be at a serious disadvantage without her. The whims of trid viewers shift as readily as the tide, and without the starlet's presence, Promises in Moonlight will undoubtedly lose ratings.",
+   "However, with Ku Feng at his side, Neville Ma may be able to thwart any of Dr. Shenyang's attempts to undermine his other business."
+  ],
+  "bark_197fd33cba58f110": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "Penelope Wong has been fired from Promises in Moonlight, and Ma will be at a serious disadvantage without her. The whims of trid viewers shift as readily as the tide, and without the starlet's presence, Promises in Moonlight will undoubtedly lose ratings.",
+   "Without Ku Feng at his side, Nevilla Ma's business should be easy pickings for Dr. Shenyang's underhanded schemes."
+  ],
+  "bark_ed8d3a8df9d63e0e": [
+   "You scramble up a ladder and through an accessway where the sewer system spits you out into the Hong Kong Mass Transit Railway system - the MTR. Crossing the rails, you climb up to the platform and into the station.",
+   "Above you is Heoi, where the rat shaman and the little decker plan to plead your case to Kindly Cheng, the one woman they know who can help you get underground and off the grid fast. But there'll be a price - Cheng is a triad boss whose favors tend to come with strings attached.",
+   "The sounds of a waterfront at night leak down from the stairway to the surface. Peering up the steps, you can catch a glimpse of the night sky, overcast and low."
+  ],
+  "bark_2b919d6f251a3add": [
+   "It's hard to shake off the Walled City. Its gravity clings to you as if wretchedness itself had grown tentacles. The sounds of suffering subside but their echoes still thrum your insides. Is0bel walks quickly, regularly checking over her shoulder as if expecting pursuit from the buildings themselves. She hugs her cyberdeck to her chest as if protecting a small child.",
+   "Wu pauses a moment, and breathes a sigh of relief when you finally reach the streets. But returning to Heoi isn't like coming home. Suspicious looks and closed mouths accent unsmiling faces that billboard a universal message. You don't belong here.",
+   "Time to report back to Kindly Cheng and inform her that the message has been delivered. Get this business over with. Get your SIN burned. Get on to the next step, whatever that is. You leave the City of Darkness behind - head to the mahjong parlor and a date with a crime lord."
+  ],
+  "bark_d6f91f4bf694a11f": [
+   "It's hard to shake off the Walled City. Its gravity clings to you as if wretchedness itself had grown tentacles. The sounds of suffering subside but their echoes still thrum your insides. Gobbet walks slowly, head down and both hands on her stomach, whispering a conversation to someone or something that only she can see. Her rats are silent and remain hidden in her clothing.",
+   "Wu pauses a moment, and breathes a sigh of relief when you finally reach the streets. But returning to Heoi isn't like coming home. Suspicious looks and closed mouths accent unsmiling faces that billboard a universal message. You don't belong here.",
+   "Time to report back to Kindly Cheng and inform her that the message has been delivered. Get this business over with. Get your SIN burned. Get on to the next step, whatever that is. You leave the City of Darkness behind - head to the mahjong parlor and a date with a crime lord."
+  ],
+  "bark_7192697be764cc96": [
+   "Wuxing won't know what hit them. The embarrassment of their own geomantic science turned against them will sit unfavorably on the tongues of Wuxing executives, and maybe even get a few people terminated. They'll know it wasn't just the building you battered - you sent a message. Everyone has a weakness that can be exploited...",
+   "The change in feng shui should keep them spinning for weeks. And while you weren't able to disrupt all their qi, you still managed to waste Wuxing's temple, the most important task in your client's plan. With the company focusing on restoring their temple, it will be some time before they discover the full extent of your assault."
+  ],
+  "bark_12795cba66d6c648": [
+   "Wuxing won't know what hit them. The embarrassment of their own geomantic science turned against them will sit unfavorably on the tongues of Wuxing executives, and maybe even get a few people terminated. They'll know it wasn't just the building you battered - you sent a message. Everyone has a weakness that can be exploited...",
+   "The change in feng shui should keep them spinning for weeks.Possibly even months. The complete disruption of their qi, and destruction of their temple, will cripple the energy at this branch of the company. And with Wuxing focusing on restoring their temple, it willl be a long time before they discover the full extent of your assault."
+  ],
+  "bark_5d7a6c1ec0bfa32b": [
+   "Wuxing won't know what hit them. The embarrassment of their own geomantic science turned against them will sit unfavorably on the tongues of Wuxing executives, and maybe even get a few people terminated. They'll know it wasn't just the building you battered - you sent a message. Everyone has a weakness that can be exploited...",
+   "The change in feng shui should keep them spinning for months. The complete disruption of their qi, and destruction of their temple, will cripple the energy at this branch of the company. And with Wuxing focusing on restoring their temple, it will be a long time before they discover the full extent of your assault."
+  ],
+  "bark_d6e37ede0f3e1f32": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "While Penelope Wong is still attached to Promises in Moonlight, the circumstances surrounding Neville Ma's recovery should provide plenty of fodder for Dr. Shenyang's blackmail plans. With Ku Feng dead, Ma will find himself without his most powerful ally - and unable to protect himself from Shenyang."
+  ],
+  "bark_f59d8ff299cb27be": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "Ma's vampire ally is still on the loose, but the very knowledge of her existence should be enough for Dr. Shenyang to use to his advantage. In addition, ensuring that Penelope Wong will be fired will be sure to please the greasy dwarf."
+  ],
+  "bark_7f2d3fd999ef578a": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "With Ku Feng in hiding and Penelope Wong set to be fired from Ma's trid show, Dr. Shenyang assuredly has everything that he needs to gain the upper hand in their little rivalry."
+  ],
+  "bark_625690c83bac2055": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "While Penelope Wong hasn't been fired from Promises in Moonlight, Ma will be at a serious disadvantage without Ku Feng at his side. Should even a rumor of her existence get out, the glitterarti of the Hong Kong trid industry will undoubtedly turn on Ma."
+  ],
+  "bark_21c6062913360ff6": [
+   "The clink of glasses and sound of Neville Ma's party fades into the distance as you leave the Repulse Bay. As the MTR carries you toward Heoi, the mountains of Hong Kong island roll by as looming masses, obscured by rain and stormclouds.",
+   "Penelope Wong has been fired from Promises in Moonlight, and Ma will be at a serious disadvantage without her. The whims of trid viewers shift as readily as the tide, and without the starlet's presence, Promises in Moonlight will undoubtedly lose ratings.",
+   "What's more, you've managed to turn a powerful foe into a potential ally. Only time will tell how Ku Feng will repay you, however..."
+  ],
+  "bark_5c83c3c64ef1c456": [
+   "The trip from Shek Kip Mei back to Heoi is quiet as you process the information revealed by the Plastic-Faced Man.",
+   "Prosperity is a name - two names, actually. One is a secret project Raymond was working on before he left for Seattle. The other is the corporate headquarters of Tsang Mechanical Services.",
+   "And Prosperity Tower is where Raymond Black is being held - alive. It's also where his memory is is in the process of being reprogrammed by his mother. And time is ticking.",
+   "The Plastic-Faced Man proved surprisingly amenable and quite useful. Before you killed him.",
+   "Your next stop is Kindly Cheng. She'll want to hear this."
+  ],
+  "bark_97548005a666c94d": [
+   "The trip from Shek Kip Mei back to Heoi is quiet as you process the information revealed by the Plastic-Faced Man.",
+   "Prosperity is a name - two names, actually. One is a secret project Raymond was working on before he left for Seattle. The other is the corporate headquarters of Tsang Mechanical Services.",
+   "And Prosperity Tower is where Raymond Black is being held - alive. It's also where his memory is is in the process of being reprogrammed by his mother. And time is ticking.",
+   "The Plastic-Faced Man proved surprisingly amenable and quite useful. Perhaps that's why you let him go.",
+   "Your next stop is Kindly Cheng. She'll want to hear this, although you may leave out the part about letting him go."
+  ],
+  "bark_7dc68a8dd324f3ca": [
+   "The MTR train pulls away from the station, you become lost in the crowd - just another face travelling from Central toward Kowloon. Every second puts blessed distance between you and the hornet's nest of Knight-Errant soldiers you've left in your wake.",
+   "With the data planted and GPS module in your possession, it seems certain that Ares Asia will place the blame for your run at the doorstep of the Red Dragon Association. The loss of the prototype laser is unfortunate, but allies are often more valuable than gear - especially in the shadows.",
+   "With any luck, they'll be able to pay you back soon enough."
+  ],
+  "bark_cb4f66b3bb4c0dbb": [
+   "The MTR train pulls away from the station, you become lost in the crowd - just another face travelling from Central toward Kowloon. Every second puts blessed distance between you and the hornet's nest of Knight-Errant soldiers you've left in your wake.",
+   "With the data planted and GPS module in your possession, it seems certain that Ares Asia will place the blame for your run at the doorstep of the Red Dragon Association."
+  ],
+  "bark_30b0baebd22210e7": [
+   "The sun's rays paint Hong Kong's mountains in a palette of orange and gold as they speed by outside the train. With a final flash, the sun dips below the horizon, foretelling the inevitable descent into night.",
+   "Gaichu is silent as you walk back to the MTR station. His body remains as tense as the cables on a suspension bridge, but his expression is triumphant.",
+   "Ishida has been punished. All that awaits him is a slow descent into hunger, and possibly madness."
+  ],
+  "bark_03f827f6ca446b88": [
+   "The sun's rays paint Hong Kong's mountains in a palette of orange and gold as they speed by outside the train. With a final flash, the sun dips below the horizon, foretelling the inevitable descent into night.",
+   "Gaichu is silent as you walk back to the MTR station. He stares out the window, seeing nothing but the shadows of astral space, lost in thought.",
+   "With Ishida's death, the ties between Gaichu and the Red Samurai have finally - decisively - been severed."
+  ],
+  "bark_bbdf90e3ff4bcdd2": [
+   "You slide down the Sinking Ship's irregular access ladder and pile back into Captain Jomo's speedboat with seconds to spare. Gobbet and Is0bel come crashing down behind you, skidding and sliding across the deck of the pirate vessel. Jomo opens the throttle on the little boat's engine, and an instant later, you're flying.",
+   "The speedboat puts on speed, taking you away from the Sinking Ship and the nightmare that you left on board.",
+   "A series of explosions rocks the enormous raft. Even from this distance, the concussion shakes you like a rag doll; Gobbet is nearly thrown overboard, but Is0bel catches her in a flying tackle and pins her to the deck.",
+   "With a final, sickening crack, the Sinking Ship's back breaks. As it recedes into the distance, you watch the sundered halves of the patchwork raft slip beneath the waves."
+  ],
+  "bark_bb67f27092a974a7": [
+   "Captain Jomo's speedboat carries you away from the Sinking Ship, now liberated from the tyranny of the Rat King once and for all. The Shiny Object rests with Malvina's bones at the bottom of Hung Hom Bay.",
+   "Gobbet stares back at the raft as it recedes into the distance. Her expression is at once happy and sad. Is0bel takes her hand, and together, they turn away.",
+   "Heoi grows closer. You're going home."
+  ],
+  "bark_2333bc35f691bc9f": [
+   "Captain Jomo's speedboat carries you away from the smoldering ruin of the Sinking Ship. Gobbet and Is0bel stare at the patchwork raft in silence; Gobbet's former home is now a floating mausoleum, home only to the dead and dying. Is0bel takes Gobbet's hand, and together, they turn away.",
+   "Heoi grows closer. You're going home."
+  ],
+  "bark_504bab468c725e7b": [
+   "The MTR rockets noiseslessly toward Heoi along the edge of Kowloon bay. The black water glitters in the night with the light of a thousand reflected storefronts.",
+   "Gaichu stares sightlessly out the window, one hand pressed to the glass. The Whampoan Elders are dead - they forced your hand, and paid the price for it. Their story was a cleverly crafted lie, meant to put the ghoul to death for their greed - but was the trade you made worth it?",
+   "The uncertainty of that choice is as clouded as the sky above you."
+  ],
+  "bark_0e398ad310dff9be": [
+   "The MTR rockets noiseslessly toward Heoi along the edge of Kowloon bay. The black water glitters in the night with the light of a thousand reflected storefronts.",
+   "The Whampoan Elders may have lied to you, but business is business - and ghouls are dangerous creatures, even at the best of times.",
+   "Did the ghoul deserve death, though? The uncertainty of that choice is as clouded as the sky above you."
+  ],
+  "bark_b0f76f937d070270": [
+   "The MTR rockets noiseslessly toward Heoi along the edge of Kowloon bay. The black water glitters in the night with the light of a thousand reflected storefronts.",
+   "The Whampoan Elders are dead, as is the ghoul that hunted them. Sometimes, everything goes wrong a job, and you simply have to roll with the punches.",
+   "One certainty is fixed in your mind, however: Kindly Cheng will not be pleased."
+  ],
+  "bark_906ba6c3d37f61a8": [
+   "The MTR rockets noiseslessly toward Heoi along the edge of Kowloon bay. The black water glitters in the night with the light of a thousand reflected storefronts.",
+   "Gaichu stares sightlessly out the window, one hand pressed to the glass. The plot by the Elders is exposed, and Porter Lam is in your debt. You have a new ally, and the respect of the Whampoans.",
+   "Sometimes, everything goes right on a job. You count yourself lucky this was one of those times."
+  ],
+  "bark_bd2caec9c879cc96": [
+   "The bus trip back to Kai Tak is quieter than the ride in was. Your fellow passengers sit crumpled in their seats, barely moving, barely speaking. Their DeckCon 2056 T-shirts hang loose on their frames, and their once-cherished guest badges have been crumpled into their pockets. You've seen more lively groups on their way to the morgue.",
+   "Is0bel looks up at you, her eyes full of the same post-Con fatigue that you see in everyone else's. She gives you a small smile, and taps her temple with a fingernail.",
+   "You've got what you came for. The show is over. It's time to go home."
+  ],
+  "bark_abe7c6a9729ff313": [
+   "Your adrenaline wanes as you fly through the subway tunnels on your way back to Heoi. There isn't much left to do but pick the shards of glass off your clothes and congratulate yourself on one hell of a run. So you didn't manage to loot many antiques. That's not what's important. What's important is that you got your client the artifacts he wanted.",
+   "The damage you caused will likely set the museum's development back even farther. Not enough to cripple the project - just enough to send a message. But at the end of the day, you still managed to break a lot of exhibits, displays, and even the faces of a few tomb crawlers. The presence of which had conveniently slipped Drake's mind. Surprises aside, you came out on top.",
+   "And thanks to some quick thinking on Drake's part, you got the books, and you got out."
+  ],
+  "bark_4375d6aeedfcde72": [
+   "Your adrenaline wanes as you fly through the subway tunnels on your way back to Heoi. There isn't much left to do but pick the shards of glass off your clothes and congratulate yourself on one hell of a run. It's just too bad you couldn't keep the looted antiques. By the end you'd managed to steal over five-thousand nuyen worth of items for your client.",
+   "A number that will hopefully be reflected in your mission pay.",
+   "The damage you caused will likely set the museum's development back even farther. Not enough to cripple the project - just enough to send a message. But at the end of the day, you still managed to break a lot of exhibits, displays, and even the faces of a few tomb crawlers. The presence of which had conveniently slipped Drake's mind. Surprises aside, you came out on top.",
+   "And thanks to some quick thinking on Drake's part, you got the books, and you got out."
+  ],
+  "bark_25806500582cd625": [
+   "Your adrenaline wanes as you fly through the subway tunnels on your way back to Heoi. There isn't much left to do but pick the shards of glass off your clothes and congratulate yourself on one hell of a run. It's just too bad you couldn't keep the looted antiques. By the end you'd managed to steal over ten-thousand nuyen worth of items for your client.",
+   "A number that will hopefully be reflected in your mission pay.",
+   "The damage you caused will likely set the museum's development back even farther. Not enough to cripple the project - just enough to send a message. But at the end of the day, you still managed to break a lot of exhibits, displays, and even the faces of a few tomb crawlers. The presence of which had conveniently slipped Drake's mind. Surprises aside, you came out on top.",
+   "And thanks to some quick thinking on Drake's part, you got the books, and you got out."
+  ],
+  "bark_368c6922bd790075": [
+   "The boat heaves and pitches over the bay as your driver plows through the choppy waves to the drop-off point, leaving the Shangri-La restaurant far behind. Inside, restlessness fills the cabin. You've finished the job. The extraction was a success. And now your client awaits his prize: the triad red pole, Rooster.",
+   "It wasn't easy. It should have been - it *would* have been - if that damned Talon hadn't mangled your plans with his visceral determination. But a little anaphylactic shock, and even a streets-forged ork like the Talon could be incapacitated.",
+   "With the Talon out of the way, your escape from the restaurant to the getaway boat was made smoother. Well, as smooth as wading through a small army of triads and skirting the HKPF dragnet could be. Luckily, Rooster got through the pursuit unharmed - a bonus, according to your client. Sounds like it might even earn you a few extra nuyen. Time to get paid."
+  ],
+  "bark_5e52d1062e0dd582": [
+   "The boat heaves and pitches over the bay as your driver plows through the choppy waves to the drop-off point, leaving the Shangri-La restaurant far behind. Inside, restlessness fills the cabin. You've finished the job. The extraction was a success. And now your client awaits his prize: the triad red pole, Rooster.",
+   "It wasn't easy. It should have been - it *would* have been - if that damned Talon hadn't mangled your plans with his visceral determination. But even a streets-forged ork like the Talon could be stricken down.",
+   "With the Talon dead, your escape from the restaurant to the getaway boat was made smoother. Well, as smooth as wading through a small army of triads and skirting the HKPF dragnet could be. Luckily, Rooster got through the pursuit unharmed. And with the Talon now permanently out of commission, you might earn a few extra nuyen from your client. All in all, a good run."
+  ],
+  "bark_66749e3ff21a0e6c": [
+   "The boat heaves and pitches over the bay as your driver plows through the choppy waves to the drop-off point, leaving the Shangri-La restaurant far behind. Inside, restlessness fills the cabin. You've finished the job. The extraction was a success. And now your client awaits his prize: the triad red pole, Rooster.",
+   "It wasn't easy. It should have been - it *would* have been - if that damned Talon hadn't mangled your plans with his visceral determination. But a little anaphylactic shock, and even a streets-forged ork like the Talon could be incapacitated.",
+   "With the Talon out of the way, your escape from the restaurant to the getaway boat was made smoother. Well, as smooth as wading through a small army of triads and skirting the HKPF dragnet could be. Sure, the Rooster took a few hits, but it could be worse. He could be dead. Now it's time to get paid."
+  ],
+  "bark_c6ddc52f4ebf2e92": [
+   "The boat heaves and pitches over the bay as your driver plows through the choppy waves to the drop-off point, leaving the Shangri-La restaurant far behind. Inside, restlessness fills the cabin. You've finished the job. The extraction was a success. And now your client awaits his prize: the triad red pole, Rooster.",
+   "It wasn't easy. It should have been - it *would* have been - if that damned Talon hadn't mangled your plans with his visceral determination. But even a streets-forged ork like the Talon could be stricken down.",
+   "With the Talon dead, your escape from the restaurant to the getaway boat was made smoother. Well, as smooth as wading through a small army of triads and skirting the HKPF dragnet could be. Sure, the Rooster took a few hits, but who knows - with the Talon permanently out of commission, you might earn a few extra nuyen from your client."
+  ],
+  "bark_d28ff5ddc2979c0c": [
+   "The job is done. Right or wrong, you gave Tigath Wright the data he was looking for, and got paid for it - although admittedly, it was a pittance compared to what you were promised.",
+   "A job's a job, though. Heoi - and further work - awaits."
+  ],
+  "bark_ee2b483ea858c305": [
+   "Things didn't add up - not by a long shot. Your employer was double-crossing you from the start, and after a lot of blood and cordite, you opted for a sane response: side with Tigath's enemy, and make an ally of the Blue Heaven Seoulpa Ring.",
+   "Back to Heoi, and hopefully better work."
+  ],
+  "bark_d4597b804dc087a4": [
+   "It all comes down to one thing: at the end of the day, the only people you can really trust are yourself and your own team. Neither Tigath nor Hwang was on the up and up, and when push comes to shove, you'll stand alone against any odds you please.",
+   "Back to Heoi, and hopefully better work."
+  ],
+  "bark_ee2dec7c46196736": [
+   "You depart from the Prosperity chamber and are instantly caught up in a wave of refugees fleeing for their lives. Struggling through the panicked wave of humanity, you are able to retrace your steps and eventually reach Heoi.",
+   "Although the typhoon has passed, the scene is wet and chaotic. The newly-homeless crowd the streets, dazedly wandering, searching for missing loved-ones, and nursing injuries.",
+   "Relief workers are already on the scene, providing blankets and medical aid. Rescue personnel carry the stunned and wounded to safety. The entire area has been cordoned off by the HKPF while Knight Errant officers and a military peacekeeping force attempt to maintain order."
+  ],
+  "bark_eb7a289c4e609d9f": [
+   "You lead Raymond out of the Prosperity chamber and are instantly caught up in a wave of refugees fleeing for their lives. Struggling through the panicked wave of humanity, you are able to retrace your steps and eventually reach Heoi.",
+   "Although the typhoon has passed, the scene is wet and chaotic. The newly-homeless crowd the streets, dazedly wandering, searching for missing loved-ones, and nursing injuries.",
+   "Relief workers are already on the scene, providing blankets and medical aid. Rescue personnel carry the stunned and wounded to safety. The entire area has been cordoned off by the HKPF while Knight Errant officers and a military peacekeeping force attempt to maintain order."
+  ],
+  "bark_0955d4d903659b5f": [
+   "Alarms blare as you hustle Raymond from the Special Projects section of Prosperity Tower, but you encounter no resistance. Raymond unsteadily gropes his way through the corridors of the corporate headquarters, holding onto your elbow for support. Occasionally, the old man fingers the gauze dressing on his head with his free hand, wincing when he touches a tender patch.",
+   "Tense minutes pass between the time you exit the building and enter the MTR station. The team remains on high-alert, scanning the streets and buildings for signs of Tsang security forces until, like a stream of cockroaches, you scuttle underground into the cool safety of the Mass Transit tunnels.",
+   "You pay the fare, grab Raymond, and make your way to the subway platform, the sound of the old man's ragged breathing loudly rushing past your ear. Seconds tick slowly while you wait for the subway train to arrive."
+  ],
+  "bark_d248dab2980e53d8": [
+   "Infiltrating the headquarters of a megacorp and locating Raymond Black will be challenge enough. Extricating him from his mother’s ASIST device before his memories are permanently altered is another thing altogether.",
+   "You hop the MTR South Island Line and roll noisily down to the nearby island of Ap Lei Chau, a dense forest of soaring skyscrapers and corporate greed. Amid them blending innocuously with its neighbors, stands Prosperity Tower. Emerging from the MTR station, you find a delivery van waiting for you. Just where Strangler Bao said it would be.",
+   "You pull the van around the building to the loading dock of Tsang Mechanical Services and its CEO, Josephine Tsang."
+  ],
+  "bark_af473ddfc0e947a2": [
+   "The sound of gunfire echoes through the halls behind you. You press forward, a sea of blood and corpses in your wake. So far, so good - now all that you need to contend with is a police station overflowing with SDU officers, all of whom want you dead.",
+   "The roof seems the most likely way to get out quickly - with luck you'll be able to dodge the police and take a fire escape down to the docks, where Jomo is waiting to extract you.",
+   "Qiu is deathly silent as you ascend toward the roof, her eyes narrowed to slits. As the door swings open and you step out into the light, you steel yourself for whatever comes next."
+  ],
+  "bark_7f56221613682731": [
+   "The sound of gunfire echoes through the halls behind you. You press forward, a sea of blood and corpses in your wake. So far, so good - now all that you need to contend with is a police station overflowing with SDU officers, all of whom want you dead. The motor pool seems like the best way out - plenty of cover, and a straight exit to the docks where Jomo is waiting to extract you.",
+   "Qiu is deathly silent as you descend toward the motor pool, her eyes narrowed to slits. As the door swings open and you step out into the light, you steel yourself for whatever comes next."
+  ],
+  "bark_03d571a3c85de002": [
+   "Qiu and Duncan wait by your side for the Mitsuhama sub-orbital transport, Duncan looking more and more impatient as the seconds tick by.",
+   "The rest of your group is absent. No, they're not your group anymore. Your time working for Kindly Cheng is done, the other runners now just memories - part of a history to leave behind with Hong Kong.",
+   "The transport arrives and quickly launches you into the sky. Below, a small fleet of aircraft descend like vultures on the Tai Po warehouse. Mitsuhama reclamations teams come flooding in to seize the advanced technology inside. Ares' conspiracy has failed, its secrets laid bare. What happens from here will be in the Executive Council's hands.",
+   "Qiu fades into and out of consciousness as your transport's VTOL engines carry the craft away, out of the shadows and into a different life."
+  ],
+  "bark_ca02eb004d555309": [
+   "Qiu waits by your side for the Mitsuhama sub-orbital transport. The rest of your group is absent. No, they're not *your* group anymore. Your time working for Kindly Cheng is done.",
+   "The transport arrives and quickly launches you into the sky. Below, a small fleet of aircraft descend like vultures on the Tai Po warehouse. Mitsuhama reclamations teams come flooding in to seize the advanced technology inside. Ares' conspiracy has failed, its secrets laid bare. What happens from here will be in the Executive Council's hands.",
+   "Without missing a beat, Qiu calls in evacuation choppers for Duncan and the rest of the task force on the Benteng. The inspector straightens her back in her seat, but weariness hangs heavily on her eyelids, and she soon begins to fade out of consciousness as your transport's VTOL engines carry the craft away, out of the shadows and into a different life."
+  ],
+  "bark_bca3108b5c8d19e7": [
+   "Qiu waits by your side for the Mitsuhama sub-orbital transport. No one else waits with you. Your time working for Kindly Cheng is done.",
+   "The transport arrives and quickly launches you into the sky. Below, a small fleet of aircraft descend like vultures on the Tai Po warehouse. Mitsuhama reclamations teams come flooding in to seize the advanced technology inside. Ares' conspiracy has failed, its secrets laid bare. What happens from here will be in the Executive Council's hands.",
+   "Without missing a beat, Qiu calls in evacuation choppers for the rest of the task force on the Benteng. The inspector straightens her back in her seat, but weariness hangs heavily on her eyelids, and she soon begins to fade out of consciousness as your transport's VTOL engines carry the craft away, out of the shadows and into a different life."
+  ],
+  "bark_4561db8fb6504a4d": [
+   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and takes to the sea, howling wind blotting out all other sounds.",
+   "Your mind is a blur, thoughts crashing through it like the Mistake crashes through the waves. Senior Inspector Qiu is gone, her body left to burn in the warehouse. Your opportunity to flee back to your old life is gone, having died with Qiu. And Duncan is silent - deathly so. His words echo in the back of your mind, their anger leaving little room for reconciliation.",
+   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. If there's anything you gleaned from Kindly Cheng, it's that you and your team have a long sea voyage ahead of you."
+  ],
+  "bark_c51fb01cfa409932": [
+   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and takes to the sea.",
+   "Your mind is a blur, thoughts crashing through it like the Mistake crashes through the waves. Senior Inspector Qiu is gone, her body left to burn in the warehouse. Your opportunity to flee back to your old life is gone, having died with Qiu. Then Jomo's voice cuts through the din of your mind. You don't hear him at first, so he repeats himself - Duncan has left.",
+   "Word travels fast in the shadows, and he's finished with you.",
+   "So. He's gone, too.",
+   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. It seems Kindly Cheng was right. You and your team have a long sea voyage ahead of you."
+  ],
+  "bark_a205f3f200f062a9": [
+   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and takes to the sea.",
+   "Your mind is a blur, thoughts crashing through it like the Mistake crashes through the waves. Senior Inspector Qiu is gone, her body left to burn in the warehouse. Your opportunity to flee back to your old life is gone, having died with Qiu.",
+   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. It seems Kindly Cheng was right. You have a long sea voyage ahead of you."
+  ],
+  "bark_04a4d710af62afb1": [
+   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and tears out of the harbor ahead of the medevac transport you called in for Qiu.",
+   "Your mind is a blur, thoughts crashing through it like the Mistake crashes through the waves. You know the inspector will live, but your opportunity to flee back to your old life has now left the table, gone from the moment you torched the warehouse. Just like Duncan - but this time for good, from the sound of things.",
+   "His words echo in the back of your mind, their anger leaving little room for reconciliation.",
+   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. If there's anything you gleaned from Kindly Cheng, it's that you and your team have a long sea voyage ahead of you."
+  ],
+  "bark_b324cb8f82438fc3": [
+   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and tears out of the harbor ahead of the medevac transport you called in for Qiu.",
+   "Thoughts vibrate within your skull. You know the inspector will live, but your opportunity to flee back to your old life has now left the table, gone from the moment you torched the warehouse. You hear Jomo's voice cut through the howling wind - he says Duncan has left. Word travels fast in the shadows, and he's finished with you.",
+   "So. He's gone, too.",
+   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. It seems Kindly Cheng was right. You and your team have a long sea voyage ahead of you."
+  ],
+  "bark_7acebd7c5bc2ffa5": [
+   "The fire-wreathed warehouse burns at your back - the last of Ares and its legacy, soon to be nothing but a mound of embers. You return to Jomo and the Drunken Mistake. The pirate revs his engine and tears out of the harbor ahead of the medevac transport you called in for Qiu.",
+   "Thoughts vibrate within your skull. You know the inspector will live, but your opportunity to flee back to your old life has now left the table, gone from the moment you torched the warehouse.",
+   "The Drunken Mistake speeds away from the Tai Po harbor, carrying you back toward the Benteng. It seems Kindly Cheng was right. You have a long sea voyage ahead of you."
+  ],
+  "bark_11951ac7c7d60599": [
+   "The night sky stretches out around you like neon-streaked velvet. Vergara and his mercenaries lie dead in the street, and Lily has been safely returned to Fuchi. Maybe she'll live, and maybe she won't - but returning her to Fuchi was the obvious choice, given their familiarity with her condition.",
+   "As the aircraft descends toward the impound lot, you begin gathering your gear, and prepare to disembark."
+  ],
+  "bark_e2373f9ef8089970": [
+   "The night sky stretches out around you like neon-streaked velvet. Hoang and his Fuchi security forces are lying dead in the street, and Lily is safely away with Yamatetsu - though you are unsure for how long. Who knows if Yamatetsu will use Lily as a test subject - but Fuchi had their chance to cure her and failed.",
+   "Maybe this way she'll be able to live longer than a few months, even if it costs her some freedom.",
+   "As the aircraft descends toward the impound lot, you begin gathering your gear, and prepare to disembark."
+  ],
+  "bark_76a22a3e7f8b0874": [
+   "The night sky stretches out around you like neon-streaked velvet. A pile of corpses litter the streets in your wake.",
+   "If Fuchi or Yamatetsu sent any aircraft to pursue you, Jomo has managed to evade them. Eventually, the faint running lights of the Benteng and the smaller vessels surrounding her appear on the horizon.",
+   "You think back on Lily and her predicament as Jomo brings the chopper in for a landing. With luck, maybe she'll find a doctor to cure her condition. Yamatetsu and Fuchi were probably better options for survival, but is it really survival if you're forced to live as a slave?",
+   "If she dies now, at least she'll do so on her own terms."
+  ],
+  "bark_609be5acb54cad15": [
+   "Jomo redlines the submersible's throttle, and you rocket away from the Shiawase lab in record time. The ork remains glued to the sonar and inertial guidance readouts, constantly scanning for pursuit. Thankfully, nobody seems to be on your tail.",
+   "Soon enough, you're ascending toward the impound yard, far from the dangers of a germ warfare lab - back to the land of dour police, a leaking boat, and an unfriendly city.",
+   "Home sweet home."
+  ],
+  "bark_a90450d6680c721b": [
+   "The sea stretches out before you like a black velvet cloth, bare save for the silvery crests of the waves. Vergara and his mercenaries are lying dead in the street, and Lily has been safely returned to Fuchi. Maybe she'll live, and maybe she won't - but returning her to Fuchi was the obvious choice, given their familiarity with her condition.",
+   "As the aircraft descends toward the Benteng, you begin gathering your gear, and prepare to disembark."
+  ],
+  "bark_97738e37a9a0ec5b": [
+   "The sea stretches out before you like a black velvet cloth, bare save for the silvery crests of the waves. Hoang and his Fuchi security forces are lying dead in the street, and Lily is safely away with Yamatetsu - though you are unsure for how long. Who knows if Yamatetsu will use Lily as a test subject - but Fuchi had their chance to cure her and failed.",
+   "Maybe this way she'll be able to live longer than a few months, even if it costs her some freedom.",
+   "As the aircraft descends toward the Benteng, you begin gathering your gear, and prepare to disembark."
+  ],
+  "bark_b3bfa156103778cf": [
+   "The sea stretches out before you like a black velvet cloth, bare save for the silvery crests of the waves. A pile of corpses litter the streets in your wake.",
+   "If Fuchi or Yamatetsu sent any aircraft to pursue you, Jomo has managed to evade them. Eventually, the faint running lights of the Benteng and the smaller vessels surrounding her appear on the horizon.",
+   "You think back on Lily and her predicament as Jomo brings the chopper in for a landing. With luck, maybe she'll find a doctor to cure her condition. Yamatetsu and Fuchi were probably better options for survival, but is it really survival if you're forced to live as a slave?",
+   "If she dies now, at least she'll do so on her own terms."
+  ],
+  "bark_c9bd788c6cf1820c": [
+   "Jomo redlines the submersible's throttle, and you rocket away from the Shiawase lab in record time. The ork remains glued to the sonar and inertial guidance readouts, constantly scanning for pursuit. Thankfully, nobody seems to be on your tail.",
+   "Soon enough, you're ascending toward the Benteng, far from the dangers of a germ warfare lab - back to a world of suspicious pirates, the remnants of a battered task force, and a slowly rusting boat.",
+   "Home sweet home."
+  ],
+  "bark_eb39c3e94bd5d944": [
+   "The Drunken Mistake's turbocharged motors churn through the open water, leaving a trail of frothy sea behind you. The Aberdeen docks quickly recede into the distance, and Jomo powers you steadily deeper into international waters.",
+   "In the back of the boat, Qiu stands alone, one hand cupped over her ear, shouting into her commlink. You can't make out what she's saying over the roar of the Drunken Mistake's engines, but from the expression on her face, it isn't going well.",
+   "Jomo throttles down the engines, nervously staring into the water just beyond the speedboat's hull. You soon discover why: sea mines. With careful precision, the pirate steers the nimble craft around them, aided only by his skill and a handful of Indonesian curses.",
+   "As Jomo pilots you through the minefield, a jagged shape in the distance begins to grow larger. It's huge - a slab-like ship surrounded by a number of smaller vessels. Grinning, the pirate steers you straight ahead to join them."
+  ],
+  "bark_7631454c71c82ed9": [
+   "When traveling to new mission locations you will be able to choose which members of your team to bring, and modify their loadout for the run.",
+   "When members of your team become permanently incapacitated on a mission, they'll be automatically extracted for emergency medical care. They will be patched up and ready for action the next time you return to Heoi. Avoid this loss of firepower by always carrying some DocWagon Trauma Kits into the field."
+  ],
+  "bark_358d75dfef75e9a1": [
+   "In addition to your team, your fixer has access to a small network of mercenaries in the Kowloon area. These runners appear below your core team on the runner selection screen and can be hired on a mission-to-mission basis.",
+   "As you complete missions, both your team members and the available mercenaries will periodically gain access to new equipment and abilities. Any new items, spells, weapons, or weapon abilities that a runner gains will automatically be available for use the next time you take them on a mission."
+  ],
+  "bark_336589935462c94f": [
+   "As you lead your team through the shadows, your companions will continue to develop and learn new combat skills. Clicking the icon in the lower right-hand corner of the screen will open the Crew Advancement menu. When this icon is highlighted, one or more of your companions is eligible to learn a new combat skill.",
+   "At each advancement level, you may choose one of two possible combat skills for each of your runners. Choose wisely."
   ]
  },
  "aliases": {
@@ -495,6 +804,63 @@
   "bark_97e75896737b8712~g2": "bark_9ef0c5f65aa7d51d~g2",
   "bark_97e75896737b8712~g3": "bark_9ef0c5f65aa7d51d~g3",
   "bark_97e75896737b8712~g4": "bark_9ef0c5f65aa7d51d~g4",
-  "bark_97e75896737b8712~g5": "bark_9ef0c5f65aa7d51d~g5"
+  "bark_97e75896737b8712~g5": "bark_9ef0c5f65aa7d51d~g5",
+  "bark_eb558ddb72176084~g0": "bark_a31b036acd49299e~g0",
+  "bark_5f533267f529c49d~g0": "bark_a31b036acd49299e~g0",
+  "bark_951c5b1ab94791d2~g0": "bark_a31b036acd49299e~g0",
+  "bark_eb558ddb72176084~g2": "bark_a31b036acd49299e~g2",
+  "bark_5f533267f529c49d~g2": "bark_a31b036acd49299e~g2",
+  "bark_f2af2f81d7d15428~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_197fd33cba58f110~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_d6e37ede0f3e1f32~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_f59d8ff299cb27be~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_7f2d3fd999ef578a~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_625690c83bac2055~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_21c6062913360ff6~g0": "bark_98a18ae8b8b59588~g0",
+  "bark_197fd33cba58f110~g1": "bark_f2af2f81d7d15428~g1",
+  "bark_21c6062913360ff6~g1": "bark_f2af2f81d7d15428~g1",
+  "bark_d6f91f4bf694a11f~g1": "bark_2b919d6f251a3add~g1",
+  "bark_d6f91f4bf694a11f~g2": "bark_2b919d6f251a3add~g2",
+  "bark_12795cba66d6c648~g0": "bark_7192697be764cc96~g0",
+  "bark_5d7a6c1ec0bfa32b~g0": "bark_7192697be764cc96~g0",
+  "bark_97548005a666c94d~g0": "bark_5c83c3c64ef1c456~g0",
+  "bark_97548005a666c94d~g1": "bark_5c83c3c64ef1c456~g1",
+  "bark_97548005a666c94d~g2": "bark_5c83c3c64ef1c456~g2",
+  "bark_cb4f66b3bb4c0dbb~g0": "bark_7dc68a8dd324f3ca~g0",
+  "bark_03f827f6ca446b88~g0": "bark_30b0baebd22210e7~g0",
+  "bark_2333bc35f691bc9f~g1": "bark_bb67f27092a974a7~g2",
+  "bark_0e398ad310dff9be~g0": "bark_504bab468c725e7b~g0",
+  "bark_b0f76f937d070270~g0": "bark_504bab468c725e7b~g0",
+  "bark_906ba6c3d37f61a8~g0": "bark_504bab468c725e7b~g0",
+  "bark_4375d6aeedfcde72~g2": "bark_abe7c6a9729ff313~g1",
+  "bark_25806500582cd625~g2": "bark_abe7c6a9729ff313~g1",
+  "bark_4375d6aeedfcde72~g3": "bark_abe7c6a9729ff313~g2",
+  "bark_25806500582cd625~g3": "bark_abe7c6a9729ff313~g2",
+  "bark_25806500582cd625~g1": "bark_4375d6aeedfcde72~g1",
+  "bark_5e52d1062e0dd582~g0": "bark_368c6922bd790075~g0",
+  "bark_66749e3ff21a0e6c~g0": "bark_368c6922bd790075~g0",
+  "bark_c6ddc52f4ebf2e92~g0": "bark_368c6922bd790075~g0",
+  "bark_66749e3ff21a0e6c~g1": "bark_368c6922bd790075~g1",
+  "bark_c6ddc52f4ebf2e92~g1": "bark_5e52d1062e0dd582~g1",
+  "bark_d4597b804dc087a4~g1": "bark_ee2b483ea858c305~g1",
+  "bark_eb7a289c4e609d9f~g1": "bark_ee2dec7c46196736~g1",
+  "bark_eb7a289c4e609d9f~g2": "bark_ee2dec7c46196736~g2",
+  "bark_ca02eb004d555309~g1": "bark_03d571a3c85de002~g2",
+  "bark_bca3108b5c8d19e7~g1": "bark_03d571a3c85de002~g2",
+  "bark_04a4d710af62afb1~g3": "bark_4561db8fb6504a4d~g2",
+  "bark_a205f3f200f062a9~g0": "bark_c51fb01cfa409932~g0",
+  "bark_b324cb8f82438fc3~g2": "bark_c51fb01cfa409932~g3",
+  "bark_b324cb8f82438fc3~g3": "bark_c51fb01cfa409932~g4",
+  "bark_7acebd7c5bc2ffa5~g2": "bark_a205f3f200f062a9~g2",
+  "bark_b324cb8f82438fc3~g0": "bark_04a4d710af62afb1~g0",
+  "bark_7acebd7c5bc2ffa5~g0": "bark_04a4d710af62afb1~g0",
+  "bark_e2373f9ef8089970~g2": "bark_11951ac7c7d60599~g1",
+  "bark_97738e37a9a0ec5b~g1": "bark_e2373f9ef8089970~g1",
+  "bark_b3bfa156103778cf~g1": "bark_76a22a3e7f8b0874~g1",
+  "bark_b3bfa156103778cf~g2": "bark_76a22a3e7f8b0874~g2",
+  "bark_b3bfa156103778cf~g3": "bark_76a22a3e7f8b0874~g3",
+  "bark_c9bd788c6cf1820c~g0": "bark_609be5acb54cad15~g0",
+  "bark_c9bd788c6cf1820c~g2": "bark_609be5acb54cad15~g2",
+  "bark_97738e37a9a0ec5b~g2": "bark_a90450d6680c721b~g1"
  }
 }

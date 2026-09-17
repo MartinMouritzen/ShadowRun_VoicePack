@@ -1893,6 +1893,24 @@
     "f": "Well, what would you call her?"
    }
   },
+  "52af576d6161362808001bbe_215": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "\"We\"? Mein Schatz, either we are in the presence of royalty, or he has decided to keep on.",
+    "f": "\"We\"? Mein Schatz, either we are in the presence of royalty, or she has decided to keep on."
+   }
+  },
+  "52af576d6161362808001bbe_221": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "I think the Flux may have him, mein Schatz.",
+    "f": "I think the Flux may have her, mein Schatz."
+   }
+  },
   "521d44a83030319015005ab9_23~c1": {
    "axes": [
     "gender"
@@ -2166,24 +2184,6 @@
     "f": "I'll be waitin' right here, gal. Let me know what happens."
    }
   },
-  "52af576d6161362808001bbe_215": {
-   "axes": [
-    "gender"
-   ],
-   "v": {
-    "m": "\"We\"? Mein Schatz, either we are in the presence of royalty, or he has decided to keep on.",
-    "f": "\"We\"? Mein Schatz, either we are in the presence of royalty, or she has decided to keep on."
-   }
-  },
-  "52af576d6161362808001bbe_221": {
-   "axes": [
-    "gender"
-   ],
-   "v": {
-    "m": "I think the Flux may have him, mein Schatz.",
-    "f": "I think the Flux may have her, mein Schatz."
-   }
-  },
   "52af8c8a6261642819001448_3": {
    "axes": [
     "gender"
@@ -2385,6 +2385,69 @@
     "f": "She nods."
    }
   },
+  "525edc023030318015006801_4~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "His eyes widen.",
+    "f": "Her eyes widen."
+   }
+  },
+  "525edc023030318015006801_5~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "His face clouds.",
+    "f": "Her face clouds."
+   }
+  },
+  "525edc023030318015006801_7~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "His eyes widen.",
+    "f": "Her eyes widen."
+   }
+  },
+  "525edc023030318015006801_8~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "He takes a step back.",
+    "f": "She takes a step back."
+   }
+  },
+  "525edc023030318015006801_9~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "His eyes widen.",
+    "f": "Her eyes widen."
+   }
+  },
+  "525f22003030315416006864_1~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "He pauses for a moment, regarding you with a critical eye. Then he shrugs.",
+    "f": "She pauses for a moment, regarding you with a critical eye. Then she shrugs."
+   }
+  },
+  "525f22003030315416006864_5~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "He scans the jumble of crates and rapidly counts off on his fingers.",
+    "f": "She scans the jumble of crates and rapidly counts off on her fingers."
+   }
+  },
   "52449d8d30303170160026a4_4": {
    "axes": [
     "gender"
@@ -2482,6 +2545,15 @@
    "v": {
     "m": "As per your instructions, we're gonna try to take him out on his way back. He'll be more vulnerable that way. Hopefully injured and low on ammo, too, but only time will tell.",
     "f": "As per your instructions, we're gonna try to take her out on her way back. She'll be more vulnerable that way. Hopefully injured and low on ammo, too, but only time will tell."
+   }
+  },
+  "52af576d6161362808001bbe_5": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Friend? He is Monika's new friend. We don't judge their work. We are grateful.",
+    "f": "Friend? She is Monika's new friend. We don't judge their work. We are grateful."
    }
   },
   "insp_2f26c6e3b7f993e2": {

@@ -10,7 +10,7 @@
    "noir",
    "documentary"
   ],
-  "gender": null,
+  "gender": "male",
   "age": "middle_aged"
  },
  "name_gobbet": {
@@ -222,8 +222,8 @@
   "gender": null,
   "age": null
  },
- "name_merchant": {
-  "bio": "A market hawker pushed out of the old market by the Strangler's men, still loudly pitching his beauties from a new stall.",
+ "name_merchant1": {
+  "bio": "A male trinket hawker pushed out of the old market by the Strangler's men, still loudly pitching his beauties from a new stall.",
   "direction": "Lively bazaar patter, enthusiastic and ingratiating, with an undertone of nerves about the gangs circling his business.",
   "kw": [
    "lively",
@@ -233,8 +233,22 @@
    "chinese",
    "eager"
   ],
-  "gender": null,
+  "gender": "male",
   "age": "middle_aged"
+ },
+ "name_merchant2": {
+  "bio": "A bedraggled old woman selling second-hand clothing from a Walled City stall, fiercely protective of her stock and desperate to make a sale.",
+  "direction": "An elderly woman with insistent market-stall patter: eager and repetitive while selling, then abruptly sharp and indignant when challenged.",
+  "kw": [
+   "elderly",
+   "female",
+   "insistent",
+   "weathered",
+   "hawker",
+   "sharp"
+  ],
+  "gender": "female",
+  "age": "old"
  },
  "name_sceneglobalnamecompelledlocal1": {
   "bio": "A resident of the Sinking Ship raft community during Gobbet's loyalty mission, loyal to Malvina and worn down by the rat infestation below decks.",
@@ -301,7 +315,7 @@
    "fearful",
    "soft"
   ],
-  "gender": null,
+  "gender": "male",
   "age": "middle_aged"
  },
  "name_raymondtsang": {
@@ -616,17 +630,46 @@
   "gender": "female",
   "age": "middle_aged"
  },
- "name_sailor": {
-  "bio": "The Sailor is a superstitious deckhand on a Heoi smuggling crew, rattled by the bad dreams plaguing the harbor and eager to put out to sea.",
-  "direction": "Rough, folksy, and uneasy, with loose working-man's grammar; a weathered voice trying to talk itself out of being scared.",
+ "name_sailor1": {
+  "bio": "The first of three Heoi sailors is an older, rough-hewn man with failing eyes and missing teeth. He knows Crafty, tries to reassure his crew about the harbor's nightmares, and turns prickly when dismissed as a fool.",
+  "direction": "Old, weathered deckhand with rough folksy grammar; usually guarded and matter-of-fact, but capable of a sharp, toothless snarl when his crew is insulted.",
   "kw": [
    "rough",
    "folksy",
-   "uneasy",
+   "elderly",
    "weathered",
-   "drawl"
+   "gravelly",
+   "prickly"
   ],
   "gender": "male",
+  "age": "old"
+ },
+ "name_sailor2": {
+  "bio": "The second Heoi sailor is an anxious man shaken by the recurring dreams, but he is also the crew's mediator, raising his hands to cool tempers and explain their fears to outsiders.",
+  "direction": "Rough working sailor with nervous energy beneath a conciliatory manner; shudders at the dreams, then steadies into earnest, defensive explanation when tempers rise.",
+  "kw": [
+   "rough",
+   "anxious",
+   "earnest",
+   "conciliatory",
+   "weathered",
+   "folksy"
+  ],
+  "gender": "male",
+  "age": "middle_aged"
+ },
+ "name_sailor3": {
+  "bio": "The third Heoi sailor is a watchful woman who spots the player approaching, needles the outsider with 'Landy,' and bluntly announces that the crew will soon leave the troubled harbor behind.",
+  "direction": "Weathered female deckhand: alert, blunt, and quick with a mocking edge; compact seafarer's phrasing with unease kept behind outward toughness.",
+  "kw": [
+   "female",
+   "rough",
+   "blunt",
+   "watchful",
+   "weathered",
+   "mocking"
+  ],
+  "gender": "female",
   "age": "middle_aged"
  },
  "name_tsangreconcommando": {
@@ -839,7 +882,7 @@
    "hissing",
    "layered"
   ],
-  "gender": null,
+  "gender": "female",
   "age": null
  },
  "name_exec": {
@@ -1776,9 +1819,9 @@
   "gender": "male",
   "age": "middle_aged"
  },
- "name_triadenforcer": {
-  "bio": "A low-ranking triad soldier whose tough-guy job description collapses into meek excuses the moment things get scary.",
-  "direction": "Eager 'yessir' snap that shrinks into a small, sheepish mumble; the comedy of a henchman who would very much like to step outside now.",
+ "name_triadenforcer1": {
+  "bio": "Rooster's low-ranking dining-room guard, a young triad soldier whose tough-guy job description collapses into meek excuses the moment the Talon and the rest of the security detail disappear.",
+  "direction": "Start with a quick, eager 'yessir' in a youthful mid register, then lose volume and certainty through every hesitation. Play the retreat sincerely rather than as a caricature: a frightened junior henchman trying to save face while backing toward the door.",
   "kw": [
    "timid",
    "young",
@@ -1788,6 +1831,34 @@
   ],
   "gender": "male",
   "age": "young"
+ },
+ "name_triadenforcer2": {
+  "bio": "A separate 289s gantry guard outside the Shangri-La who spots Rooster's would-be captors and rallies the other gunmen to kill the traitor before he can reveal their secrets.",
+  "direction": "Confident combat bark in a firm medium-to-low register: clipped, fast, and projecting over armed men. He identifies the target, gives the kill order, then punches the promised drink like a gang leader rallying his crew—no hesitation or comic swagger.",
+  "kw": [
+   "aggressive",
+   "commanding",
+   "street",
+   "hard",
+   "urgent",
+   "male"
+  ],
+  "gender": "male",
+  "age": null
+ },
+ "name_triadenforcer3": {
+  "bio": "Kindly Cheng's Heoi gate enforcer, ordered to keep Walled City refugees out. He is cold and threatening toward a desperate woman, but admits that disobedience would endanger his own family inside Heoi.",
+  "direction": "Measured, grounded gatekeeper in a firm conversational register. Keep him controlled and immovable while explaining Kindly's order; let a guarded flash of fear surface when he mentions his own people, then return to quiet, credible menace for the bullet threat. Never broad or theatrical.",
+  "kw": [
+   "hard",
+   "controlled",
+   "threatening",
+   "street",
+   "defensive",
+   "male"
+  ],
+  "gender": "male",
+  "age": null
  },
  "name_maintenanceemployee": {
   "bio": "A terse building maintenance worker who will explain the Yokogawa fire interdiction system in exactly as many words as required and no more.",
@@ -1934,19 +2005,32 @@
   "gender": null,
   "age": null
  },
- "name_inspectorqiu": {
-  "bio": "An HKPF inspector raised alongside the player in Raymond Black's household, who pulls the old crew into police work in the Shadows of Hong Kong campaign.",
-  "direction": "Sharp, driven cop with sisterly familiarity; teasing warmth toward old family that snaps into no-nonsense command on the job.",
+ "name_qiu": {
+  "bio": "Senior Inspector Fiona Qiu, a Mitsuhama corporate liaison and mage assigned to the HKPF task force investigating Krait in Shadows of Hong Kong.",
+  "direction": "Sharp, driven corporate inspector; dry impatience and no-nonsense command under pressure, with grim pragmatism and flashes of vulnerability as magical drain takes hold.",
   "kw": [
    "confident",
    "authoritative",
-   "warm",
+   "dry",
    "chinese",
    "cantonese",
    "determined"
   ],
   "gender": "female",
   "age": "middle_aged"
+ },
+ "name_mitsuhamacorporate": {
+  "bio": "The smooth, professional Mitsuhama Corporate operator who answers Qiu's evacuation call from the Tai Po warehouse.",
+  "direction": "Polished corporate call-center composure; efficient and neutral at first, then increasingly urgent when the caller reports the warehouse burning.",
+  "kw": [
+   "professional",
+   "smooth",
+   "corporate",
+   "neutral",
+   "controlled"
+  ],
+  "gender": null,
+  "age": "adult"
  },
  "name_handsomelee": {
   "bio": "A smooth simsense-chip merchant in Whampoa Garden who sells packaged experiences and takes an oddly principled interest in his customers' wellbeing.",
@@ -3158,6 +3242,20 @@
   "kw": ["male", "elderly", "warm", "humble", "sincere"],
   "gender": "male",
   "age": "old"
+ },
+ "name_humantransient": {
+  "bio": "A white-haired transient in his late thirties, driven into prophetic terror by visions of the Yama Kings before he suddenly collapses and dies.",
+  "direction": "Raw, breathless panic rather than comic madness; veer between frantic accusations, full-throated screams, choking gasps, sobs and terrified whispers.",
+  "kw": ["male", "panicked", "frantic", "intense", "fearful", "unstable"],
+  "gender": "male",
+  "age": "middle_aged"
+ },
+ "name_departingtransient": {
+  "bio": "The shorter of two lifelong Walled City residents abandoning Heoi with his companion Shen after ominous dreams convince them the Yama Kings are coming.",
+  "direction": "Hollow, exhausted and grounded; quiet working-man resignation with fear underneath, never the manic frenzy of the Aneurysm transient.",
+  "kw": ["male", "weary", "hollow", "tired", "natural", "conversational"],
+  "gender": "male",
+  "age": "adult"
  },
  "name_tsunamicaptain": {
   "bio": "The Tsunami mercenary captain commanding Tigath Wright's hired team during the whistleblower operation.",

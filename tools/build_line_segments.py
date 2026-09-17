@@ -11,6 +11,7 @@ Hand files: tools/spoken_hand_rewrites.json + spoken_hand_segments.json (dms, le
             tools/spoken_hand_rewrites_<game>.json + spoken_hand_segments_<game>.json"""
 import json, re, sys, os
 import variants
+from build_unread_message_variants import build as unread_message_variants
 from spoken_rules import mechanical, resolve_speaker_vars, they_disagreement, beats, nuyen, SEG_MAX
 
 GAME = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else "dms"
@@ -256,6 +257,12 @@ def derive(raw_line, ch, g, key, line, record=True, bypass=False):
                 t = nuyen(HAND[key])
             else:
                 t = mechanical(clean(raw))
+            # A punctuation fragment adjacent to a GM tag is stage-direction scaffolding, not a
+            # performance (HK once produced a paid Jomo take whose complete script was "(").
+            # Drop it before assigning segment keys so the actual dialogue is the only char beat.
+            if not re.search(r"[^\W_]", t, re.UNICODE):
+                ci += 1
+                continue
             if record and ("$(" in t or they_disagreement(t, raw)):
                 unresolved.append({"key": key, "char": ch["name"], "seg": f"c{ci}", "text": raw.strip()[:200]})
             for part in (beats(t) or []):
@@ -363,6 +370,9 @@ if os.path.exists(_insp_path):
         _v = {vid: variants.render(_t, b, SCENE_SETS) for vid, b in variants.combos(_ax, SCENE_SETS)}
         if len(set(_v.values())) > 1 and not any(variants.VAR_RE.search(x) for x in _v.values()):
             var_out[_k] = {"axes": sorted(_ax), "v": _v, "hashed": True}
+
+# Narrator-owned computer lines use an explicit bounded count family, including a 7+ case.
+var_out.update(unread_message_variants(c, result))
 
 json.dump({"_scene_sets": SCENE_SETS, "segments": var_out},
           open(os.path.join(ROOT, f"app/data/{GAME}/variants.json"), "w"),

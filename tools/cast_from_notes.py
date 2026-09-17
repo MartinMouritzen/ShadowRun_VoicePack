@@ -34,6 +34,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..")
 D = os.path.join(ROOT, "app", "data", GAME)
 LAB = os.path.normpath(os.path.join(ROOT, "..", "..", "lab"))
+if LAB not in sys.path:
+    sys.path.insert(0, LAB)
+import casting_guard
 
 
 def J(path, default):
@@ -45,9 +48,13 @@ notes = J(os.path.join(D, "char_notes.json"), {})
 picks = J(os.path.join(D, "picks.json"), {})
 scene_actors = J(os.path.join(D, "scene_actors.json"), {})
 hand = J(os.path.join(HERE, f"screen_speakers_{GAME}.json"), {})
-catalog = J(os.path.join(LAB, "magnific_voices.json"), {"voices": []})["voices"]
+manifest = J(os.path.normpath(os.path.join(ROOT, "..", f"srr-{GAME}", "game.json")), {})
+banned = {str(x.get("voiceId") if isinstance(x, dict) else x)
+          for x in (manifest.get("bannedVoices") or [])}
+catalog = [v for v in J(os.path.join(LAB, "magnific_voices.json"), {"voices": []})["voices"]
+           if str(v.get("voice_id")) not in banned]
 local = J(os.path.join(LAB, "local_voices.json"), {"voices": []}).get("voices") or []
-by_vid = {v["voice_id"]: v for v in catalog + local}
+by_vid = {v["voice_id"]: v for v in catalog + local if str(v.get("voice_id")) not in banned}
 
 cast = chars["characters"]
 by_id = {c["id"]: c for c in cast}
@@ -96,7 +103,7 @@ for a, pa in posts.items():
 # ---------------------------------------------------------------- scoring
 def gender_of(cid):
     n = notes.get(cid) or {}
-    return n.get("gender") or (by_id.get(cid) or {}).get("gender")
+    return casting_guard.resolved_gender(n, by_id.get(cid) or {})
 
 
 # When a direction names an accent, the English pool cannot supply it — there is not one
@@ -125,6 +132,8 @@ def wanted_lang(cid):
 
 
 def fits(vid, cid):
+    if str(vid) in banned:
+        return False
     v, want = by_vid.get(vid), gender_of(cid)
     # Retired provider voices stay in the catalog so released casts remain understandable, but a
     # new character cannot be cast with a voice that can no longer generate its first line.
@@ -203,6 +212,10 @@ def run(ids, label):
     made = []
     for cid in ids:
         if cid in picks and picks[cid].get("voiceId"):
+            continue
+        problem = casting_guard.issue(notes.get(cid) or {}, by_id.get(cid) or {})
+        if problem:
+            print(f"  RESEARCH: {problem}", file=sys.stderr)
             continue
         vid = choose(cid)
         if not vid:

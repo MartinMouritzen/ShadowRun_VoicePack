@@ -1,0 +1,93 @@
+{
+  "bark_e8bb8fd6dc6f10a2": {
+    "sourceText": "Ancient Vase: ¥$(scene.Museum_Value_VaseA)",
+    "spoken": "Ancient Vase: 650 nuyen.",
+    "variable": "Museum_Value_VaseA",
+    "value": 650,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_ed87f5b2cdd9937d": {
+    "sourceText": "Neanderthal Skeleton: ¥$(scene.Museum_Value_BonesA)",
+    "spoken": "Neanderthal Skeleton: 1200 nuyen.",
+    "variable": "Museum_Value_BonesA",
+    "value": 1200,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_140c9d7159f75037": {
+    "sourceText": "Valuable Urn: ¥$(scene.Museum_Value_VaseB)",
+    "spoken": "Valuable Urn: 900 nuyen.",
+    "variable": "Museum_Value_VaseB",
+    "value": 900,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_553a6cbf26d3a6fa": {
+    "sourceText": "Royal Flowerpot: ¥$(scene.Museum_Value_VaseC)",
+    "spoken": "Royal Flowerpot: 420 nuyen.",
+    "variable": "Museum_Value_VaseC",
+    "value": 420,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_0a4f5efc6253515a": {
+    "sourceText": "King's Ashes: ¥$(scene.Museum_Value_VaseD)",
+    "spoken": "King's Ashes: 300 nuyen.",
+    "variable": "Museum_Value_VaseD",
+    "value": 300,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_11dd697b460da6cf": {
+    "sourceText": "Replica Royal Vase: ¥$(scene.Museum_Value_VaseE)",
+    "spoken": "Replica Royal Vase: 12 nuyen.",
+    "variable": "Museum_Value_VaseE",
+    "value": 12,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_7a3ca71f0c22566a": {
+    "sourceText": "Authentic Utahraptor Skull: ¥$(scene.Museum_Value_BonesB)",
+    "spoken": "Authentic Utahraptor Skull: 800 nuyen.",
+    "variable": "Museum_Value_BonesB",
+    "value": 800,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_37d1fc421cf716e1": {
+    "sourceText": "Plesiosaur Jawbone: ¥$(scene.Museum_Value_BonesC)",
+    "spoken": "Plesiosaur Jawbone: 980 nuyen.",
+    "variable": "Museum_Value_BonesC",
+    "value": 980,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_ea979502506ff10b": {
+    "sourceText": "Dragon Scales: ¥$(scene.Museum_Value_Scales)",
+    "spoken": "Dragon Scales: 1400 nuyen.",
+    "variable": "Museum_Value_Scales",
+    "value": 1400,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_184fc86199d040b8": {
+    "sourceText": "Mummified Head: ¥$(scene.Museum_Value_Head)",
+    "spoken": "Mummified Head: 950 nuyen.",
+    "variable": "Museum_Value_Head",
+    "value": 950,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_1494e9f59a3377b1": {
+    "sourceText": "Replica Utahraptor Skull: ¥$(scene.Museum_Value_Skull)",
+    "spoken": "Replica Utahraptor Skull: 30 nuyen.",
+    "variable": "Museum_Value_Skull",
+    "value": 30,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_adcc61e12739a401": {
+    "sourceText": "Imbued Pottery: ¥$(scene.Museum_Value_MagicUrn)",
+    "spoken": "Imbued Pottery: 2150 nuyen.",
+    "variable": "Museum_Value_MagicUrn",
+    "value": 2150,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  },
+  "bark_08cc5aed3bbfc96a": {
+    "sourceText": "Mystic's Staff: ¥$(scene.Museum_Value_MagicStaff)",
+    "spoken": "Mystic's Staff: 2600 nuyen.",
+    "variable": "Museum_Value_MagicStaff",
+    "value": 2600,
+    "source": "a2_museum_s1.srt.bytes: SceneDef field 5 integer default"
+  }
+}

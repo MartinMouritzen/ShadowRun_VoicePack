@@ -1,0 +1,445 @@
+{
+ "version": 1,
+ "profiles": {
+  "name_securityguard__1": {
+   "source": "name_securityguard",
+   "name": "Security Guard 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__2": {
+   "source": "name_securityguard",
+   "name": "Security Guard 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__3": {
+   "source": "name_securityguard",
+   "name": "Security Guard 3",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__4": {
+   "source": "name_securityguard",
+   "name": "Security Guard 4",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__5": {
+   "source": "name_securityguard",
+   "name": "Security Guard 5",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__6": {
+   "source": "name_securityguard",
+   "name": "Security Guard 6",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__7": {
+   "source": "name_securityguard",
+   "name": "Security Guard 7",
+   "effectiveCastingMigrated": true
+  },
+  "name_securityguard__8": {
+   "source": "name_securityguard",
+   "name": "Security Guard 8",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangworker__1": {
+   "source": "name_tsangworker",
+   "name": "Tsang Worker 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangworker__2": {
+   "source": "name_tsangworker",
+   "name": "Tsang Worker 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_receptionist__1": {
+   "source": "name_receptionist",
+   "name": "Receptionist 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_receptionist__2": {
+   "source": "name_receptionist",
+   "name": "Receptionist 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_hkpfenforcer__1": {
+   "source": "name_hkpfenforcer",
+   "name": "HKPF Enforcer 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_hkpfenforcer__2": {
+   "source": "name_hkpfenforcer",
+   "name": "HKPF Enforcer 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_resident__1": {
+   "source": "name_resident",
+   "name": "Resident 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_resident__2": {
+   "source": "name_resident",
+   "name": "Resident 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_resident__3": {
+   "source": "name_resident",
+   "name": "Resident 3",
+   "effectiveCastingMigrated": true
+  },
+  "name_resident__4": {
+   "source": "name_resident",
+   "name": "Resident 4",
+   "effectiveCastingMigrated": true
+  },
+  "name_triadthug__1": {
+   "source": "name_triadthug",
+   "name": "Triad Thug 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_triadthug__2": {
+   "source": "name_triadthug",
+   "name": "Triad Thug 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_hotelsecurityguard__1": {
+   "source": "name_hotelsecurityguard",
+   "name": "Hotel Security Guard 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_hotelsecurityguard__2": {
+   "source": "name_hotelsecurityguard",
+   "name": "Hotel Security Guard 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_frightenedresident__1": {
+   "source": "name_frightenedresident",
+   "name": "Frightened Resident 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_frightenedresident__2": {
+   "source": "name_frightenedresident",
+   "name": "Frightened Resident 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_compelledlocal1": {
+   "source": "name_ambushsurvivor",
+   "name": "Kara Leung",
+   "effectiveCastingMigrated": true
+  },
+  "name_compelledlocal2": {
+   "source": "name_ambushsurvivor",
+   "name": "Patrick Lo",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Yellow Lotus Guard__1": {
+   "source": "bark:Yellow Lotus Guard",
+   "name": "Yellow Lotus Guard 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Yellow Lotus Guard__2": {
+   "source": "bark:Yellow Lotus Guard",
+   "name": "Yellow Lotus Guard 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Triad Blue Lantern__1": {
+   "source": "bark:Triad Blue Lantern",
+   "name": "Triad Blue Lantern 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Triad Blue Lantern__2": {
+   "source": "bark:Triad Blue Lantern",
+   "name": "Triad Blue Lantern 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Rigger__1": {
+   "source": "bark:Security Rigger",
+   "name": "Security Rigger 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Rigger__2": {
+   "source": "bark:Security Rigger",
+   "name": "Security Rigger 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Enforcer__1": {
+   "source": "bark:Security Enforcer",
+   "name": "Security Enforcer 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Enforcer__2": {
+   "source": "bark:Security Enforcer",
+   "name": "Security Enforcer 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Enforcer__3": {
+   "source": "bark:Security Enforcer",
+   "name": "Security Enforcer 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Civilian__1": {
+   "source": "bark:New Civilian",
+   "name": "New Civilian 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Civilian__2": {
+   "source": "bark:New Civilian",
+   "name": "New Civilian 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Civilian__3": {
+   "source": "bark:New Civilian",
+   "name": "New Civilian 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Civilian__4": {
+   "source": "bark:New Civilian",
+   "name": "New Civilian 4",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Civilian__5": {
+   "source": "bark:New Civilian",
+   "name": "New Civilian 5",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__1": {
+   "source": "bark:New Actor",
+   "name": "New Actor 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__2": {
+   "source": "bark:New Actor",
+   "name": "New Actor 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__3": {
+   "source": "bark:New Actor",
+   "name": "New Actor 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__4": {
+   "source": "bark:New Actor",
+   "name": "New Actor 4",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__5": {
+   "source": "bark:New Actor",
+   "name": "New Actor 5",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__6": {
+   "source": "bark:New Actor",
+   "name": "New Actor 6",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__7": {
+   "source": "bark:New Actor",
+   "name": "New Actor 7",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__8": {
+   "source": "bark:New Actor",
+   "name": "New Actor 8",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__9": {
+   "source": "bark:New Actor",
+   "name": "New Actor 9",
+   "effectiveCastingMigrated": true
+  },
+  "bark:New Actor__10": {
+   "source": "bark:New Actor",
+   "name": "New Actor 10",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangguard__1": {
+   "source": "name_tsangguard",
+   "name": "Tsang Guard 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangguard__2": {
+   "source": "name_tsangguard",
+   "name": "Tsang Guard 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangguard__3": {
+   "source": "name_tsangguard",
+   "name": "Tsang Guard 3",
+   "effectiveCastingMigrated": true
+  },
+  "name_fuchienforcer__1": {
+   "source": "name_fuchienforcer",
+   "name": "Fuchi Enforcer 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_fuchienforcer__2": {
+   "source": "name_fuchienforcer",
+   "name": "Fuchi Enforcer 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_sducaptain__1": {
+   "source": "name_sducaptain",
+   "name": "SDU Captain 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_sducaptain__2": {
+   "source": "name_sducaptain",
+   "name": "SDU Captain 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_sducaptain__3": {
+   "source": "name_sducaptain",
+   "name": "SDU Captain 3",
+   "effectiveCastingMigrated": true
+  },
+  "name_sducaptain__4": {
+   "source": "name_sducaptain",
+   "name": "SDU Captain 4",
+   "effectiveCastingMigrated": true
+  },
+  "name_sducaptain__5": {
+   "source": "name_sducaptain",
+   "name": "SDU Captain 5",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangenforcer__1": {
+   "source": "name_tsangenforcer",
+   "name": "Tsang Enforcer 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_tsangenforcer__2": {
+   "source": "name_tsangenforcer",
+   "name": "Tsang Enforcer 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_rapidresponsetsangcaptain__1": {
+   "source": "name_rapidresponsetsangcaptain",
+   "name": "Rapid Response Tsang Captain 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_rapidresponsetsangcaptain__2": {
+   "source": "name_rapidresponsetsangcaptain",
+   "name": "Rapid Response Tsang Captain 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_rapidresponsetsangcaptain__3": {
+   "source": "name_rapidresponsetsangcaptain",
+   "name": "Rapid Response Tsang Captain 3",
+   "effectiveCastingMigrated": true
+  },
+  "name_sdumage__1": {
+   "source": "name_sdumage",
+   "name": "SDU Mage 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_sdumage__2": {
+   "source": "name_sdumage",
+   "name": "SDU Mage 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_hkpfcaptain__1": {
+   "source": "name_hkpfcaptain",
+   "name": "HKPF Captain 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_hkpfcaptain__2": {
+   "source": "name_hkpfcaptain",
+   "name": "HKPF Captain 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Mage__1": {
+   "source": "bark:Security Mage",
+   "name": "Security Mage 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Mage__2": {
+   "source": "bark:Security Mage",
+   "name": "Security Mage 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Mage__3": {
+   "source": "bark:Security Mage",
+   "name": "Security Mage 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Captain__1": {
+   "source": "bark:Security Captain",
+   "name": "Security Captain 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Captain__2": {
+   "source": "bark:Security Captain",
+   "name": "Security Captain 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Security Captain__3": {
+   "source": "bark:Security Captain",
+   "name": "Security Captain 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Rapid Response Tsang Grenadier__1": {
+   "source": "bark:Rapid Response Tsang Grenadier",
+   "name": "Rapid Response Tsang Grenadier 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Rapid Response Tsang Grenadier__2": {
+   "source": "bark:Rapid Response Tsang Grenadier",
+   "name": "Rapid Response Tsang Grenadier 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Rapid Response Tsang Grenadier__3": {
+   "source": "bark:Rapid Response Tsang Grenadier",
+   "name": "Rapid Response Tsang Grenadier 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Rapid Response Tsang Enforcer__1": {
+   "source": "bark:Rapid Response Tsang Enforcer",
+   "name": "Rapid Response Tsang Enforcer 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Rapid Response Tsang Enforcer__2": {
+   "source": "bark:Rapid Response Tsang Enforcer",
+   "name": "Rapid Response Tsang Enforcer 2",
+   "effectiveCastingMigrated": true
+  },
+  "bark:Rapid Response Tsang Enforcer__3": {
+   "source": "bark:Rapid Response Tsang Enforcer",
+   "name": "Rapid Response Tsang Enforcer 3",
+   "effectiveCastingMigrated": true
+  },
+  "bark:SDU Shock Trooper__1": {
+   "source": "bark:SDU Shock Trooper",
+   "name": "SDU Shock Trooper 1",
+   "effectiveCastingMigrated": true
+  },
+  "bark:SDU Shock Trooper__2": {
+   "source": "bark:SDU Shock Trooper",
+   "name": "SDU Shock Trooper 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_conventiongoer3__1": {
+   "source": "name_conventiongoer3",
+   "name": "Bierce",
+   "effectiveCastingMigrated": true
+  },
+  "name_conventiongoer3__2": {
+   "source": "name_conventiongoer3",
+   "name": "Convention Attendee 1",
+   "effectiveCastingMigrated": true
+  },
+  "name_conventiongoer3__3": {
+   "source": "name_conventiongoer3",
+   "name": "Convention Attendee 2",
+   "effectiveCastingMigrated": true
+  },
+  "name_conventiongoer3__4": {
+   "source": "name_conventiongoer3",
+   "name": "Convention Attendee 3",
+   "effectiveCastingMigrated": true
+  },
+  "name_conventiongoer3__5": {
+   "source": "name_conventiongoer3",
+   "name": "Convention Attendee 4",
+   "effectiveCastingMigrated": true
+  }
+ }
+}

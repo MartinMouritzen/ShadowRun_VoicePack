@@ -1,0 +1,190 @@
+{
+  "installedAtUTC": "2026-09-06T15:02:16.142208+00:00",
+  "gameDirectory": "/mnt/c/Program Files (x86)/Steam/steamapps/common/Shadowrun Hong Kong",
+  "version": "5.4.23.2",
+  "architecture": "win_x86",
+  "source": {
+    "release": "https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.2",
+    "asset": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.2/BepInEx_win_x86_5.4.23.2.zip",
+    "sha256": "7dd51193587a86c11a58530aeeb4789b15763cc6cf2c55e71785cef4ef214253",
+    "bundledDifferences": []
+  },
+  "entrypoint": {
+    "assembly": "UnityEngine.dll",
+    "type": "Camera",
+    "method": ".cctor"
+  },
+  "files": [
+    {
+      "path": ".doorstop_version",
+      "bytes": 5,
+      "sha256": "2744735fee2ee237e29f592f88ab669dc8d478fca31e6da4caf9a4a1b3abb7f1"
+    },
+    {
+      "path": "changelog.txt",
+      "bytes": 170,
+      "sha256": "903484d2b5053a31037a33d3e0b44f4f85dde99211b18bbefad92f1cc88cb2e6"
+    },
+    {
+      "path": "doorstop_config.ini",
+      "bytes": 1460,
+      "sha256": "4d5c6dfa0f771c6a5b1b0c559aca0bd0ece7d08b08fff894708dc3b73ce73cfc"
+    },
+    {
+      "path": "winhttp.dll",
+      "bytes": 22016,
+      "sha256": "80a5988815fccf70fba37b9baa4fc5e39d869969f7ff9ec77a9efbdcfed10183"
+    },
+    {
+      "path": "BepInEx/core/0Harmony.dll",
+      "bytes": 204800,
+      "sha256": "1a21cc03424fc82c3dd1346905d16494536b9595ae4162228d99fb7c285c1031"
+    },
+    {
+      "path": "BepInEx/core/0Harmony.xml",
+      "bytes": 267107,
+      "sha256": "d1f02fc3ada3a13da307de421225bfe56ebe24064370980979391c4be021672f"
+    },
+    {
+      "path": "BepInEx/core/0Harmony20.dll",
+      "bytes": 111616,
+      "sha256": "d256c5373692a184018f171144712460ced1a6f01562fde26e742b077b36cbd6"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.dll",
+      "bytes": 127488,
+      "sha256": "c65b42034bc8ffb9f0b336e416dc3884e3f99fc5a5a89eb1f2ff7868412322cd"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Harmony.dll",
+      "bytes": 5632,
+      "sha256": "d0739c4a13f369094cb164c205ee4cca5392bdd7241b9f242ee13f0d4c0b1856"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Harmony.xml",
+      "bytes": 4056,
+      "sha256": "a04fedf08f7c81f5d01aba6f2840a7ffce50b79bbd24587d8dbe69ab73971d29"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.dll",
+      "bytes": 42496,
+      "sha256": "116f8b879b1b87566f5ce30106fc5d5718da69d3870315d184a4460379a765c7"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.Preloader.xml",
+      "bytes": 7964,
+      "sha256": "5ccaffcef1c41292d94931b24f140ca82b47a879e3439e89293285054490eb0a"
+    },
+    {
+      "path": "BepInEx/core/BepInEx.xml",
+      "bytes": 89835,
+      "sha256": "c0c7799bbaf1e37398f85f0ba8e02d8136c55a3165db87063942e3fedda0a68c"
+    },
+    {
+      "path": "BepInEx/core/HarmonyXInterop.dll",
+      "bytes": 23552,
+      "sha256": "4d6175fa6dfee743423380f62fb5cc7f1811b469748538bd1b974ded34f3f907"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.dll",
+      "bytes": 339456,
+      "sha256": "7ae470288fff4a402899c254d0a76cefef55877f5c54f96e83c797cc5bb6e2f6"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Mdb.dll",
+      "bytes": 43008,
+      "sha256": "5896d1898f616701fff18f3b2c71e6b844d2390ef9f41e1c5fccce8cb27c698e"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Pdb.dll",
+      "bytes": 86528,
+      "sha256": "174db44a067f58561510af746f3caeb032037762c57a31c8d9ee32db25174984"
+    },
+    {
+      "path": "BepInEx/core/Mono.Cecil.Rocks.dll",
+      "bytes": 27648,
+      "sha256": "54ac539fb5ddc8b44c0e9acd0fcb7324f89d1a072edf8ebc1b06dd691e3d3927"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.dll",
+      "bytes": 105984,
+      "sha256": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.RuntimeDetour.xml",
+      "bytes": 9414,
+      "sha256": "54887808960d156550b37d602d08847607aa9e908d039f2765fb0b5e79394aa4"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.dll",
+      "bytes": 187904,
+      "sha256": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9"
+    },
+    {
+      "path": "BepInEx/core/MonoMod.Utils.xml",
+      "bytes": 78973,
+      "sha256": "0577b362023a3432d6e8d7934c5eddc3e08fdbb19e191af083e341562c5ede38"
+    },
+    {
+      "path": "BepInEx/config/BepInEx.cfg",
+      "bytes": 754,
+      "sha256": "12db431a547ae7fb99ff6798a6c6508909533b52eeb0eb36f7c0bad55e2e5d61"
+    },
+    {
+      "path": "BepInEx/plugins/SRRVoices/options_panel.png",
+      "bytes": 405521,
+      "sha256": "a043b6b49646844e213d0d001c0ca1946814c5e159718b168ec99f4776ef42f7"
+    }
+  ],
+  "checkedAtUTC": "2026-09-06T15:05:01.519372+00:00",
+  "startupVerified": true,
+  "audioWarmupVerified": true,
+  "gameplayListeningVerified": false,
+  "mainMenuReached": true,
+  "voicepackEntries": 19880,
+  "packIndexMatchesBuild": true,
+  "pluginSHA256": "ab1f05d618f680fd1acad3e4c75687891d5f3f682ec2bf5c1b42583667066e73",
+  "logEvidence": [
+    "[Message:   BepInEx] BepInEx 5.4.23.2 - SRHK (7/13/2026 10:39:08 AM)",
+    "[Info   :   BepInEx] Running under Unity v4.6.2.192254",
+    "[Info   :   BepInEx] CLR runtime version: 3.0.40818.0",
+    "[Info   :   BepInEx] Supports SRE: True",
+    "[Info   :   BepInEx] System platform: Windows",
+    "[Message:   BepInEx] Preloader started",
+    "[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.2]",
+    "[Info   :   BepInEx] 1 patcher plugin loaded",
+    "[Info   :   BepInEx] Patching [UnityEngine] with [BepInEx.Chainloader]",
+    "[Message:   BepInEx] Preloader finished",
+    "[Warning:  HarmonyX] AccessTools.Property: Could not find property for type UnityEngine.Application and name isBatchMode",
+    "[Message:   BepInEx] Chainloader ready",
+    "[Message:   BepInEx] Chainloader started",
+    "[Info   :   BepInEx] 1 plugin to load",
+    "[Info   :   BepInEx] Loading [SRR AI Voices 1.9.1]",
+    "[Info   :SRR AI Voices] Voicepack loaded: 19880 voiced nodes from C:\\Program Files (x86)\\Steam\\steamapps\\common\\Shadowrun Hong Kong\\BepInEx\\plugins\\SRRVoices\\voicepack",
+    "[Info   :SRR AI Voices] decoded-audio cache: 48 clips / 64 MiB LRU; conversation preload: 12 clips",
+    "[Info   :SRR AI Voices] Harmony patches applied (ShowNodeText / StartConversation / EndConversation).",
+    "[Info   :SRR AI Voices] Patched 10/10 floating-text methods (inline inspects).",
+    "[Info   :SRR AI Voices] Patched 35/35 help-screen methods (tutorials).",
+    "[Info   :SRR AI Voices] Light-script phase fix installed (PropLightComponent.UpdateLightTransition).",
+    "[Info   :SRR AI Voices] Popup close hook installed (FullscreenPopup.DestroyPopup).",
+    "[Info   :SRR AI Voices] Load-screen narration hook installed (SceneLoader.setupLoadScreenData).",
+    "[Info   :SRR AI Voices] Load-screen close hooks installed on 3 TempLoadScene methods.",
+    "[Info   :SRR AI Voices] Load-screen continue-gate hook installed (SetRequiresContinueButton).",
+    "[Info   :SRR AI Voices] Epilogue narration hook installed (EpilogueScreen.Initialize).",
+    "[Info   :SRR AI Voices] Epilogue close hooks installed on 2 method(s).",
+    "[Info   :SRR AI Voices] Options-screen voice sliders hook installed (OptionsScreen.Initialize).",
+    "[Info   :SRR AI Voices] PDA (Escape menu) voice sliders hook installed (PDAAnchor.Awake).",
+    "[Info   :SRR AI Voices] AI portraits: 0 characters, 0 conversation keys mapped.",
+    "[Info   :SRR AI Voices] SRR AI Voices ready.",
+    "[Message:   BepInEx] Chainloader startup complete",
+    "[Info   :SRR AI Voices] borderless: window 0x14F0A08 class=UnityWndClass title=SRHK",
+    "[Info   :SRR AI Voices] borderless: settled, window 3440x1440 at 0,0, Unity renders 3440x1440",
+    "[Info   :SRR AI Voices] audio pipeline warmed up."
+  ],
+  "voiceLabRuntimeSetup": {
+    "installationFound": true,
+    "missingFiles": [],
+    "playbackVerified": false
+  },
+  "knownRemainingVoiceGaps": 6
+}

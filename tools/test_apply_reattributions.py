@@ -120,6 +120,41 @@ class ApplyReattributionsTests(unittest.TestCase):
         self.assertTrue(live["lines"][0]["nonvoiceable"])
         self.assertEqual("Screen text, not speech.", live["lines"][0]["attributionReason"])
 
+    def test_whole_line_can_move_to_narrator_bucket(self):
+        rule = {"convo": "convo", "nodes": [1], "from": "wrong", "to": "narrator",
+                "reason": "Untagged third-person prose."}
+        self.fixture(rule)
+        self.write("app/data/hk/merges.json", {})
+
+        self.run_tool()
+        data = self.read("app/data/hk/characters.json")
+        self.assertEqual([], next(c for c in data["characters"]
+                                  if c["id"] == "wrong")["lines"])
+        self.assertEqual([1], [line["n"] for line in data["narrator"]["lines"]])
+        self.assertEqual("Untagged third-person prose.",
+                         data["narrator"]["lines"][0]["attributionReason"])
+
+    def test_replay_accepts_later_screen_destination(self):
+        rule = {"convo": "convo", "nodes": [1], "from": "wrong", "to": "intermediate"}
+        self.write("tools/reattributions.json", {"hk": [rule]})
+        self.write("tools/screen_splits_hk.json", {"moves": [
+            {"from": "intermediate", "to": "author", "convo": "convo", "nodes": [1]}
+        ]})
+        self.write("app/data/hk/characters.json", {
+            "characters": [
+                {"id": "intermediate", "name": "Intermediate", "lines": []},
+                {"id": "author", "name": "Author", "lines": [self.line()]},
+            ],
+            "narrator": {"lines": []}, "unattributed": {"lines": []},
+        })
+        self.write("app/data/hk/takes.json", {})
+        self.write("app/data/hk/merges.json", {})
+
+        self.run_tool()
+        data = self.read("app/data/hk/characters.json")
+        self.assertEqual([1], [line["n"] for line in next(
+            c for c in data["characters"] if c["id"] == "author")["lines"]])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,250 @@
+{
+ "version": 1,
+ "lines": {
+  "54bef3b9306364501c001580_38": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 1,
+   "text": "We are?",
+   "conversation": "a2_ExitStageLeft_s1-KuFengSurrender",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "After the player offers to help Ku Feng live up to her potential, Ku Feng asks 'You are?' and Player 1 echoes 'We are?' The following choices branch to Gaichu, Duncan, or the player, but this interjection itself explicitly belongs to whichever companion occupies Player 1."
+  },
+  "54d00020306364a06a008a84_20": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 1,
+   "text": "I know you're in a hurry, but we should hack that terminal. There must be *something* in Ma's files.",
+   "conversation": "a2_ExitStageLeft_s1-InfoUpdateConvo",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "At Neville Ma's terminal, Player 1 urges the team to hack it before moving on. The follow-up branches contain companion-specific reactions, but this opening node explicitly sources the Player 1 spawner, whose actor depends on the selected team."
+  },
+  "54d00020306364a06a008a84_21": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 1,
+   "text": "Tell me again *why* we went on this run without a deck. There was bound to be a computer full of information. Like this one. Right here.",
+   "conversation": "a2_ExitStageLeft_s1-InfoUpdateConvo",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "This is the no-decker version of the terminal exchange: Player 1 complains that the team came without a deck. The source is the runtime Player 1 spawner, not one named companion."
+  },
+  "54d00020306364a06a008a84_22": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 2,
+   "text": "I suppose it's back to scrummaging through Ma's place. Let's get this over with.",
+   "conversation": "a2_ExitStageLeft_s1-InfoUpdateConvo",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "After Player 1 complains about having no deck and the player answers 'Yeah. My bad,' Player 2 says to resume searching Ma's place. The explicit Player 2 source makes this the second selected companion."
+  },
+  "54da5dae306364a88e0035e1_66": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 1,
+   "text": "Did you just hang up on him?",
+   "conversation": "a2_Whistleblower_s1-JohnsonCall",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "After the player hangs up on Hwang and the narrator confirms it, Player 1 asks, 'Did you just hang up on him?' The following player replies both end the call scene. The node explicitly sources the runtime Player 1 spawner."
+  },
+  "54fe411b343061c813005572_7": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 2,
+   "text": "Now's our chance, $(l.name). Security's tied up here. Let's head upstairs.",
+   "conversation": "a2_BadQi_s1-FireAlarmActivatedScene",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "After the Maintenance Employee sends two guards to search the locker room, Player 2 says this diversion is the chance to head upstairs. The node explicitly sources the scene's Player 2 spawner, so the speaker is the companion occupying that slot in this run."
+  },
+  "5524518b3234376c45004dca_26": {
+   "classification": "dynamic",
+   "source": "party-slot",
+   "partySlot": 1,
+   "text": "This place is still under construction. The local Matrix network probably hasn't been hooked up yet.",
+   "conversation": "a2_Museum_s1-CEOComputer",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "Immediately after the CEO computer reports that remote building controls are offline because there is no network connection, Player 1 explains that the unfinished building's Matrix is not connected. The node then returns to the terminal menu; its explicit source is the runtime Player 1 spawner."
+  }
+ }
+}

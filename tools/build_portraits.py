@@ -9,7 +9,7 @@ replaced. Output: games/shadowrun/portraits_pack/<game>/{portraits.index, *.png}
 
 Run: python3 build_portraits.py <dms|dragonfall|hk>
 """
-import json, os, re, sys
+import hashlib, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.join(HERE, "..")
@@ -40,6 +40,7 @@ def main():
     chars = jload(os.path.join(data, "characters.json"), {}).get("characters", [])
     have = jload(os.path.join(data, "portraits_ai.json"), {})
     picks = jload(os.path.join(data, "portrait_picks.json"), {})
+    briefs = jload(os.path.join(data, "portrait_briefs.json"), {})
 
     try:
         from PIL import Image
@@ -47,13 +48,43 @@ def main():
         print("ERROR: pillow required")
         return
 
-    rows, conv_rows, packed, skipped = [], [], 0, 0
+    rows, conv_rows, exact_rows, packed, skipped = [], [], [], 0, 0
     for c in chars:
         cid = c.get("id")
+        if game == 'hk' and not any(l.get('t', '').strip() and not l.get('nonvoiceable') for l in c.get('lines', [])):
+            continue
         if cid in ("narrator", "uinarrator"):
             continue
         if c.get("portraitFile"):
             skipped += 1        # the game already gives this character a portrait
+            continue
+        designs = [(bid, b) for bid, b in briefs.items()
+                   if b.get("characterId", bid.split("@")[0]) == cid]
+        if designs:
+            entry = have.get(cid) or {}
+            for bid, brief in designs:
+                if not brief.get("eligible") or brief.get("runtimeScope") == "lab-only":
+                    continue
+                files = [f for f in entry.get("files", [])
+                         if entry.get("details", {}).get(f, {}).get("briefId", cid) == bid
+                         and entry.get("details", {}).get(f, {}).get("visualReview") not in ("rejected", "needs-regeneration")]
+                fname = picks.get(bid) if picks.get(bid) in files else (files[0] if files else None)
+                if not fname or fname not in files:
+                    continue
+                sp = os.path.join(src, fname)
+                if not os.path.isfile(sp):
+                    continue
+                name = "srrv_design_" + hashlib.sha256(bid.encode()).hexdigest()[:16] + ".png"
+                dst = os.path.join(out, name)
+                im = Image.open(sp).convert("RGB")
+                from PIL import ImageOps
+                ImageOps.fit(im, SIZE, method=Image.LANCZOS, centering=(0.5, 0)).save(dst, "PNG", optimize=True)
+                node_keys = brief.get("nodeKeys")
+                if node_keys is None:
+                    node_keys = sorted({l["c"] + "_" + str(l["n"]) for l in c.get("lines", [])})
+                exact_rows.extend("node:" + k + "\t" + name for k in node_keys)
+                exact_rows.extend("actor:" + k + "\t" + name for k in brief.get("actorIds", []))
+                packed += 1
             continue
         fname = picks.get(cid) or ((have.get(cid) or {}).get("files") or [None])[0]
         if not fname:
@@ -98,19 +129,26 @@ def main():
     dropped_keys = sorted(r for r in conv_rows if r.split("\t")[0] in ambiguous)
     conv_rows = [r for r in conv_rows if r.split("\t")[0] not in ambiguous]
 
+    exact = {}
+    for row in exact_rows:
+        key, file = row.split("\t")
+        if key in exact and exact[key] != file:
+            raise ValueError("Conflicting reviewed portrait designs for " + key)
+        exact[key] = file
+    exact_rows = [k + "\t" + v for k, v in sorted(exact.items())]
     with open(os.path.join(out, "portraits.index"), "w") as f:
-        f.write("\n".join(sorted(rows) + sorted(conv_rows)) + "\n")
+        f.write("\n".join(sorted(rows) + sorted(conv_rows) + exact_rows) + "\n")
 
     # Drop PNGs this build no longer emits. A character that was renamed, merged away or had its
     # AI portrait dropped otherwise leaves its art in the pack forever, and the file being present
     # is exactly what lets a stale index keep serving it -- that is how a deleted "Mental Patient"
     # went on showing his face over Lorraine's dialogue.
-    keep = {r.split("\t")[1] for r in rows + conv_rows}
+    keep = {r.split("\t")[1] for r in rows + conv_rows + exact_rows}
     stale = sorted(f for f in os.listdir(out) if f.endswith(".png") and f not in keep)
     for f in stale:
         os.remove(os.path.join(out, f))
 
-    print(f"[{game}] portrait pack: {packed} portraits, {len(conv_rows)} conversation keys, "
+    print(f"[{game}] portrait pack: {packed} portraits, {len(conv_rows)} conversation keys, {len(exact_rows)} exact keys, "
           f"{skipped} characters kept their own art"
           + (f"; dropped {len(stale)} orphaned file(s): {', '.join(stale)}" if stale else ""))
     if ambiguous:

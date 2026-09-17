@@ -1,0 +1,2423 @@
+{
+ "version": 1,
+ "sourcePacks": [
+  "DragonfallExtended"
+ ],
+ "barks": {
+  "bark_7e3570bf7892b247": {
+   "text": "Hey! Hey, sweetie, over here!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a1_hotel_s1.srt.bytes",
+     "trigger": "Club_SpeechBubblesPartyGirl",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "5264bde33462381005001ad5",
+        "actorName": "Party Girl",
+        "sheetId": "BaseCivilian"
+       }
+      ]
+     },
+     "speaker": "Party Girl",
+     "sheetId": "BaseCivilian"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Party Girl",
+   "sheetId": "BaseCivilian"
+  },
+  "bark_d78645e021ed98a2": {
+   "text": "Come party with me!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a1_hotel_s1.srt.bytes",
+     "trigger": "Club_SpeechBubblesPartyGirl",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "5264bde33462381005001ad5",
+        "actorName": "Party Girl",
+        "sheetId": "BaseCivilian"
+       }
+      ]
+     },
+     "speaker": "Party Girl",
+     "sheetId": "BaseCivilian"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Party Girl",
+   "sheetId": "BaseCivilian"
+  },
+  "bark_df5e76ebb521edaa": {
+   "text": "DEEEESSSSTRRROOOOYYYYY!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a1_hotel_s1.srt.bytes",
+     "trigger": "Troll_SpeechBubbles",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "525eb93d663661c806001ad5",
+        "actorName": "Enraged Troll",
+        "sheetId": "Boss_Doms"
+       }
+      ]
+     },
+     "speaker": "Enraged Troll",
+     "sheetId": "Boss_Doms"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Enraged Troll",
+   "sheetId": "Boss_Doms"
+  },
+  "bark_a1790d35992302eb": {
+   "text": "...let me guess. The nameless troll.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a1_hotel_s1.srt.bytes",
+     "trigger": "Troll_SpeechBubbles_HasHeardHotelStory",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "525dc5b666366184110063ce",
+        "actorName": "Eiger",
+        "sheetId": "Crew_Eiger_Lv1"
+       }
+      ]
+     },
+     "speaker": "Eiger",
+     "sheetId": "Crew_Eiger_Lv1"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Eiger",
+   "sheetId": "Crew_Eiger_Lv1"
+  },
+  "bark_fddf9696d4f1ce2d": {
+   "text": "TARGET ACQUIRED.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a1_intro_s2.srt.bytes",
+     "trigger": "SpeechBubbleDrone",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "524c996e303031941700170f",
+        "actorName": "Automated Security Drone",
+        "sheetId": "Errant_Lv1_Human_Pistol"
+       }
+      ]
+     },
+     "speaker": "Automated Security Drone",
+     "sheetId": "Errant_Lv1_Human_Pistol"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Automated Security Drone",
+   "sheetId": "Errant_Lv1_Human_Pistol"
+  },
+  "bark_17a8891475ed1b7a": {
+   "text": "Target spotted, engaging!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_agchemie_s2.srt.bytes",
+     "trigger": "on24Wave1Trigger",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    },
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_agchemie_s2.srt.bytes",
+     "trigger": "on24Wave4Trigger",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    },
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_agchemie_s2.srt.bytes",
+     "trigger": "on24Wave5Trigger",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_85a9d83f25a951cb": {
+   "text": "Target spotted, activating remote control rig.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_agchemie_s2.srt.bytes",
+     "trigger": "riggerSpotCZ",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_cfef150678d0ef40": {
+   "text": "I don't think these uniforms are going to help any more. Be ready for trouble.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_aztechnologyraid_s3.srt.bytes",
+     "trigger": "WordBubbleOnHostileWithUniforms",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {},
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_e87418e0ea49fc86": {
+   "text": "Hey, boss... I think that you should check this out. It might be important.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_aztechnologyraid_s3.srt.bytes",
+     "trigger": "MoreBloodInforTerminalInteract",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_6ad0e6863131ed92": {
+   "text": "What the hell is going on in this place?",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_aztechnologyraid_s3.srt.bytes",
+     "trigger": "CloneTankBubble",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {},
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_d7b13d5627f9cc19": {
+   "text": "Another locked door. Wonderful.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_aztechnologyraid_s3.srt.bytes",
+     "trigger": "OhGreatTrigger",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_4b98a4664feb6754": {
+   "text": "Hey boss you better come over and talk to this guy.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_aztechnologyraid_s3.srt.bytes",
+     "trigger": "NotPlayer0ClonePopUp",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_d112024c669d5da7": {
+   "text": "Lead the way.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "TeamReunite",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {},
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_76e54524a94f5fa1": {
+   "text": "Heading for the drone control console, I'll get those drones into the fight sir!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "spawnTagStripperRigger",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_49e01cc7922bcf47": {
+   "text": "Scheisse! One of them has overridden our drones!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "riggerAtDroneConsoleOverridden",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_1e6e4b2b9c0695f2": {
+   "text": "Powering drone group one. Just a few more seconds!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "riggerAtDroneConsole1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_cd1ab53d101dba59": {
+   "text": "Launching first wave of drones now! Starting on the second.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "riggerAtDroneConsole2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_3e3cd83ba37e3f75": {
+   "text": "Powering the second wave of drones. Almost there!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "riggerAtDroneConsole3",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_e0646306ed837e40": {
+   "text": "Launching the second wave now!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "riggerAtDroneConsole4",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    },
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_earwig_s1.srt.bytes",
+     "trigger": "riggerAtDroneConsole5",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_5aaf216f6a7bcd08": {
+   "text": "Looks like we're gonna have to fight our way out.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_humanis_s2.srt.bytes",
+     "trigger": "1st5DeadBubble",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ],
+      "raceIsNot": [
+       8,
+       7
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_63dd2c80d477b6f5": {
+   "text": "That's them! Open fire!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Dialog_MercCaptain_hasTeam",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "52a64030663661302600082d",
+        "actorName": "Mercenary Captain",
+        "sheetId": "Errant_Lv1_Captain"
+       }
+      ]
+     },
+     "speaker": "Mercenary Captain",
+     "sheetId": "Errant_Lv1_Captain"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Mercenary Captain",
+   "sheetId": "Errant_Lv1_Captain"
+  },
+  "bark_79dba94c24310564": {
+   "text": "That's $(scene.himher)! Open fire!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Dialog_MercCaptain_Solo",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "52a64030663661302600082d",
+        "actorName": "Mercenary Captain",
+        "sheetId": "Errant_Lv1_Captain"
+       }
+      ]
+     },
+     "speaker": "Mercenary Captain",
+     "sheetId": "Errant_Lv1_Captain"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Mercenary Captain",
+   "sheetId": "Errant_Lv1_Captain"
+  },
+  "bark_d1585d53dfb6f553": {
+   "text": "Target acquired.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Dialog_MercEnforcer",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "52a640516636613026000832",
+        "actorName": "Mercenary Enforcer",
+        "sheetId": "Errant_Lv1_Ork_Shotgun"
+       }
+      ]
+     },
+     "speaker": "Mercenary Enforcer",
+     "sheetId": "Errant_Lv1_Ork_Shotgun"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Mercenary Enforcer",
+   "sheetId": "Errant_Lv1_Ork_Shotgun"
+  },
+  "bark_f508b3fd66933a88": {
+   "text": "Solid hit.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Dialog_MercPistol_HitTarget",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "52a6403e663661302600082f",
+        "actorName": "Mercenary",
+        "sheetId": "Errant_Lv1_Human_Pistol"
+       }
+      ]
+     },
+     "speaker": "Mercenary",
+     "sheetId": "Errant_Lv1_Human_Pistol"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Mercenary",
+   "sheetId": "Errant_Lv1_Human_Pistol"
+  },
+  "bark_a66593e14365e60b": {
+   "text": "Got one.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Dialog_FirstMercKilled",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_6c098dbbf0b32d3f": {
+   "text": "It looks like the whole station's lost power.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Bubbles_WhatNow_ThreePlus",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_c21b526ae4c34307": {
+   "text": "We should try to find a fuse box.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Bubbles_WhatNow_ThreePlus",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "partySlot": 2,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    },
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_lightsout_s1.srt.bytes",
+     "trigger": "Bubbles_WhatNow_Two",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_4f4fb1de633c9e3c": {
+   "text": "Drek, they're back! Intruders!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "room0SpeechBubbles",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_95ead45e529c2ebf": {
+   "text": "We need backup in the main lab, now!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "room1SpeechBubbles",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_e5678c191fb50fd1": {
+   "text": "Shit! Look at that! What happend to him?",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "riggerAtrocityComment1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ],
+      "raceIsNot": [
+       8,
+       7
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_666af3d4292d1c66": {
+   "text": "Drek! What happened in there?",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "riggerAtrocityComment2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ],
+      "raceIsNot": [
+       8,
+       7
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_f344382b0d6bff26": {
+   "text": "Keep them away from the elevator!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "room2SpeechBubbles1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "raceIsNot": [
+       8
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_9c9c321226692bdb": {
+   "text": "Alpha team, be advised we've lost control of the situation.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "room2SpeechBubbles2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "raceIsNot": [
+       8
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_84f184006bca4463": {
+   "text": "As promised, all yours.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_pharma_s1.srt.bytes",
+     "trigger": "riggerAtrocityGivePainInducerToPlayer",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_1cfb417d02c3b09b": {
+   "text": "Ghouls? Fuck.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a2_sewer_s1.srt.bytes",
+     "trigger": "Speech_NoticeGhouls",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {
+      "teamIs": [
+       "LoneStar"
+      ],
+      "raceIs": [
+       6
+      ]
+     },
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_422f6774747636c1": {
+   "text": "Thank you so much!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s1.srt.bytes",
+     "trigger": "floor2DisplacedMetasThankYouRandom0",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_8be278b6ad81ff27": {
+   "text": "You've been so kind! Thank you!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s1.srt.bytes",
+     "trigger": "floor2DisplacedMetasThankYouRandom1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_175ba74e150ed968": {
+   "text": "I'm so glad to finally be going home!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s1.srt.bytes",
+     "trigger": "floor2DisplacedMetasThankYouRandom2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_214d3bc6b392b77d": {
+   "text": "The Communion is life!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_7eff61c018e7645c": {
+   "text": "I must protect the Communion!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_8a7dbfab8922abff": {
+   "text": "Communion guide my hand.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_08c53ce0abbdcbb2": {
+   "text": "United in purpose.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_0ee7cedf10e282b0": {
+   "text": "Communion or oblivion!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_9a9ebfd61af86cdc": {
+   "text": "We are all one!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_e7541060a7978600": {
+   "text": "This threat to Communion must be stopped!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "nodeJunkieReachNode1",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_5573eccb612faab9": {
+   "text": "The Communion calls and we answer!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_b4db2d4424bd1717": {
+   "text": "Defend the Communion!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_5e49fefdccb5bb36": {
+   "text": "My life for the Communion!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_814fd45dff3fa38c": {
+   "text": "Join us!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_7bd599d93a715dab": {
+   "text": "Together we grow strong!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_df9f04292ec22a14": {
+   "text": "I offer my life to the Communion!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "JunkieFlavorDialog2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_b0810c65dd1b9034": {
+   "text": "I will end this before Communion can be damaged!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "nodeJunkieReachNode2",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_7829c594e2a0a3b2": {
+   "text": "This must be the old server facility. APEX's access terminal should be down here... somewhere.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_apexrising_s2.srt.bytes",
+     "trigger": "onInitSpeechBubble",
+     "classification": "dynamic",
+     "target": "Get Map Item (Player)",
+     "constraints": {},
+     "partySlot": 1,
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_46ea785ed7e84d99": {
+   "text": "What the...?",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s1.srt.bytes",
+     "trigger": "WhatTheBubble_OFF",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ],
+      "raceIsNot": [
+       8,
+       7
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_5cee0b07c476559d": {
+   "text": "Can't let you do this, boss.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s3.srt.bytes",
+     "trigger": "TeamBetrayal_Speech_Dietrich",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Drakes"
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_ccc9e5aab5af2c56": {
+   "text": "I won't let you join him.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s3.srt.bytes",
+     "trigger": "TeamBetrayal_Speech_Glory",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Drakes"
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_8f137041bd01cb99": {
+   "text": "I have to keep the Kreuzbasar safe.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s3.srt.bytes",
+     "trigger": "TeamBetrayal_Speech_Eiger",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Drakes"
+      ]
+     },
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_2e091967770326db": {
+   "text": "Vent A safety protocol disengaged.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "Interact_ConsoleA",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_87238a717471d3b6": {
+   "text": "Vent B safety protocol disengaged.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "Interact_ConsoleB",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {},
+     "candidates": []
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": []
+  },
+  "bark_ded6bc03f9cbd853": {
+   "text": "Virus venting... Infusion decelerated.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "Interact_VentA",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    },
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "Interact_VentB",
+     "classification": "dynamic",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "candidates": [
+      {
+       "characterId": "name_blitz",
+       "actorName": "Blitz",
+       "runtimeKey": "blitz"
+      },
+      {
+       "characterId": "name_dietrich",
+       "actorName": "Dietrich",
+       "runtimeKey": "dietrich"
+      },
+      {
+       "characterId": "name_eiger",
+       "actorName": "Eiger",
+       "runtimeKey": "eiger"
+      },
+      {
+       "characterId": "name_glory",
+       "actorName": "Glory",
+       "runtimeKey": "glory"
+      },
+      {
+       "characterId": "name_luckystrike",
+       "actorName": "Lucky Strike",
+       "runtimeKey": "luckystrike"
+      }
+     ]
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_blitz",
+     "actorName": "Blitz",
+     "runtimeKey": "blitz"
+    },
+    {
+     "characterId": "name_dietrich",
+     "actorName": "Dietrich",
+     "runtimeKey": "dietrich"
+    },
+    {
+     "characterId": "name_eiger",
+     "actorName": "Eiger",
+     "runtimeKey": "eiger"
+    },
+    {
+     "characterId": "name_glory",
+     "actorName": "Glory",
+     "runtimeKey": "glory"
+    },
+    {
+     "characterId": "name_luckystrike",
+     "actorName": "Lucky Strike",
+     "runtimeKey": "luckystrike"
+    }
+   ]
+  },
+  "bark_691cd8ae279877ba": {
+   "text": "Keep the process going, Doctor! I'll kill them myself.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "BossSquad_AudranReachesMoveTo",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "528e9287663661f81c0012dc",
+        "actorName": "Audran",
+        "sheetId": "Boss_Audran"
+       }
+      ]
+     },
+     "speaker": "Audran",
+     "sheetId": "Boss_Audran"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Audran",
+   "sheetId": "Boss_Audran"
+  },
+  "bark_e7412e7ad05b47bf": {
+   "text": "One of the runners is down!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "AudranSpeech_KilledPlayer",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "528e9287663661f81c0012dc",
+        "actorName": "Audran",
+        "sheetId": "Boss_Audran"
+       }
+      ]
+     },
+     "speaker": "Audran",
+     "sheetId": "Boss_Audran"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Audran",
+   "sheetId": "Boss_Audran"
+  },
+  "bark_d0469130dfaa6e4c": {
+   "text": "I got another one. We're almost there!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "AudranSpeech_KilledPlayer",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "528e9287663661f81c0012dc",
+        "actorName": "Audran",
+        "sheetId": "Boss_Audran"
+       }
+      ]
+     },
+     "speaker": "Audran",
+     "sheetId": "Boss_Audran"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Audran",
+   "sheetId": "Boss_Audran"
+  },
+  "bark_b0fd1c2d73610ea6": {
+   "text": "Got... to keep going!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "AudranSpeech_Medkit",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "528e9287663661f81c0012dc",
+        "actorName": "Audran",
+        "sheetId": "Boss_Audran"
+       }
+      ]
+     },
+     "speaker": "Audran",
+     "sheetId": "Boss_Audran"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Audran",
+   "sheetId": "Boss_Audran"
+  },
+  "bark_bebb3863db22ae4b": {
+   "text": "I'll kill you myself!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_endgame_s5.srt.bytes",
+     "trigger": "BossSquad_AudranReachesMoveTo",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "528e9287663661f81c0012dc",
+        "actorName": "Audran",
+        "sheetId": "Boss_Audran"
+       }
+      ]
+     },
+     "speaker": "Audran",
+     "sheetId": "Boss_Audran"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Audran",
+   "sheetId": "Boss_Audran"
+  },
+  "bark_e22ff14bd65b89fb": {
+   "text": "Over here, boss!",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_rabbithole_s1.srt.bytes",
+     "trigger": "Bubble_DietrichJoined",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "speaker": "Dietrich",
+     "sheetId": null
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Dietrich",
+   "sheetId": null
+  },
+  "bark_2bfb9b9bd0ee851c": {
+   "text": "Took you long enough.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "a3_rabbithole_s1.srt.bytes",
+     "trigger": "Bubble_GloryJoined",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "speaker": "Glory",
+     "sheetId": null
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Glory",
+   "sheetId": null
+  },
+  "bark_e87ca77cbc2658cc": {
+   "text": "This place is a dump.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "bonus_trust_blitz_s1.srt.bytes",
+     "trigger": "interiorLowSecurity-HasenkampSpeechBubble1",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "53514870373937d059004762",
+        "actorName": "Hasenkamp",
+        "sheetId": "BlitzTrust_Bronn_Lv1"
+       }
+      ]
+     },
+     "speaker": "Hasenkamp",
+     "sheetId": "BlitzTrust_Bronn_Lv1"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Hasenkamp",
+   "sheetId": "BlitzTrust_Bronn_Lv1"
+  },
+  "bark_88ac7e2da5806635": {
+   "text": "Watch your step.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "bonus_trust_blitz_s1.srt.bytes",
+     "trigger": "interiorLowSecurity-HasenkampSpeechBubble2",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "53514870373937d059004762",
+        "actorName": "Hasenkamp",
+        "sheetId": "BlitzTrust_Bronn_Lv1"
+       }
+      ]
+     },
+     "speaker": "Hasenkamp",
+     "sheetId": "BlitzTrust_Bronn_Lv1"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Hasenkamp",
+   "sheetId": "BlitzTrust_Bronn_Lv1"
+  },
+  "bark_5f27df9f19dd4704": {
+   "text": "Look sharp, security... doesn't look like they see us.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "bonus_trust_blitz_s1.srt.bytes",
+     "trigger": "interiorHighSecurity-AlarmTriggered",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "53514870373937d059004762",
+        "actorName": "Hasenkamp",
+        "sheetId": "BlitzTrust_Bronn_Lv1"
+       }
+      ]
+     },
+     "speaker": "Hasenkamp",
+     "sheetId": "BlitzTrust_Bronn_Lv1"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Hasenkamp",
+   "sheetId": "BlitzTrust_Bronn_Lv1"
+  },
+  "bark_05135e69aa7343f1": {
+   "text": "We'll want to stand back a bit.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "bonus_trust_eiger_s1.srt.bytes",
+     "trigger": "Streets_BombPlanted",
+     "classification": "fixed",
+     "target": "Get Map Item (Player)",
+     "constraints": {},
+     "partySlot": 1,
+     "speaker": "Eiger",
+     "sheetId": null
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Eiger",
+   "sheetId": null
+  },
+  "bark_8011807c7b127eb8": {
+   "text": "There's something in there I want to see.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "bonus_trust_glory_s1.srt.bytes",
+     "trigger": "SetPictureObjective",
+     "classification": "fixed",
+     "target": "Get Map Item (Player)",
+     "constraints": {
+      "teamIs": [
+       "Shadowrunners"
+      ]
+     },
+     "partySlot": 1,
+     "speaker": "Glory",
+     "sheetId": null
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Glory",
+   "sheetId": null
+  },
+  "bark_51f84d34f1292f59": {
+   "text": "You lookin' for some magic, meine Freunde?",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "haven.srt.bytes",
+     "trigger": "SpeechBubbleZakkFlash",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "52168d85663661300300153e",
+        "actorName": "Zaak Flash",
+        "sheetId": "BaseCivilian"
+       }
+      ]
+     },
+     "speaker": "Zaak Flash",
+     "sheetId": "BaseCivilian"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Zaak Flash",
+   "sheetId": "BaseCivilian"
+  },
+  "bark_5c97bab8db3c1c6e": {
+   "text": "If you've got the cash, ol' Zaak's got the flash.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "haven.srt.bytes",
+     "trigger": "SpeechBubbleZakkFlash",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "52168d85663661300300153e",
+        "actorName": "Zaak Flash",
+        "sheetId": "BaseCivilian"
+       }
+      ]
+     },
+     "speaker": "Zaak Flash",
+     "sheetId": "BaseCivilian"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Zaak Flash",
+   "sheetId": "BaseCivilian"
+  },
+  "bark_51448bf0e583536b": {
+   "text": "I've got nothin' more to say to you, thief.",
+   "occurrences": [
+    {
+     "pack": "DragonfallExtended",
+     "scene": "haven.srt.bytes",
+     "trigger": "SpeechBubbleSchrotty",
+     "classification": "fixed",
+     "target": "Triggering Actor",
+     "constraints": {
+      "actors": [
+       {
+        "is": true,
+        "expression": "Get Map Item (Actor)",
+        "actorId": "5266f27b663661b825002f47",
+        "actorName": "Schrotty",
+        "sheetId": "BaseCivilian"
+       }
+      ]
+     },
+     "speaker": "Schrotty",
+     "sheetId": "BaseCivilian"
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Schrotty",
+   "sheetId": "BaseCivilian"
+  }
+ },
+ "stats": {
+  "occurrences": 80,
+  "fixedOccurrences": 24,
+  "dynamicOccurrences": 56,
+  "fixedKeys": 24,
+  "dynamicKeys": 51
+ }
+}

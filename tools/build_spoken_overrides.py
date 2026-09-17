@@ -98,6 +98,15 @@ for ch in c["characters"]:
     process(ch["id"], ch["name"], ch["lines"])
 if "narrator" in c:
     process("narrator", "Narrator", c["narrator"]["lines"], is_narrator=True)
+# Runtime-party dialogue deliberately remains in the unattributed source bucket because it has no
+# single owner. It is nevertheless voiceable and needs the same variable cleanup as ordinary cast
+# lines (notably HK's "Now's our chance, $(l.name)").
+dynamic_path = os.path.join(ROOT, f"app/data/{GAME}/dialogue_speakers.json")
+dynamic = (json.load(open(dynamic_path)).get("lines") or {}) if os.path.exists(dynamic_path) else {}
+if dynamic:
+    process("runtime-party", "Runtime party member",
+            [l for l in (c.get("unattributed") or {}).get("lines") or []
+             if f'{l["c"]}_{l["n"]}' in dynamic])
 
 json.dump(overrides, open(os.path.join(ROOT, f"app/data/{GAME}/spoken_overrides.json"), "w"),
           ensure_ascii=False, indent=1)

@@ -1,0 +1,10 @@
+{
+ "_comment": "Runtime-speaking Hong Kong crew candidates. This file feeds metadata extraction only until HK speaker-specific bark audio is generated.",
+ "candidates": [
+  {"characterId":"name_duncan","actorName":"Duncan","runtimeKey":"duncan","race":0},
+  {"characterId":"name_gaichu","actorName":"Gaichu","runtimeKey":"gaichu","race":6},
+  {"characterId":"name_gobbet","actorName":"Gobbet","runtimeKey":"gobbet","race":3},
+  {"characterId":"name_is0bel","actorName":"Is0bel","runtimeKey":"is0bel","race":1},
+  {"characterId":"name_racter","actorName":"Racter","runtimeKey":"racter","race":0}
+ ]
+}

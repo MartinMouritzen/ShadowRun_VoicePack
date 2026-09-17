@@ -3,6 +3,15 @@
 Plays the lab's generated AI voice clips as each dialogue line appears in **Shadowrun Returns
 (Dead Man Switch)**. Narrator and character segments play in order.
 
+Barks keep their authored timing and use 25% of their normal volume while the main voice channel
+plays dialogue, narration, inspections or tutorials. Existing barks fade down over 120 ms and
+return over 350 ms when speech ends; new overlapping barks start at the reduced volume. Ducking
+holds through segment gaps and releases on completion, cancellation or a failed load. The
+`General.BarkVolumeDuringSpeech` config setting defaults to `0.25` (`1` disables ducking, `0` mutes
+overlapping barks) and multiplies the normal voice volume. Voice Lab explains this balance in the
+**Barks & narration** section; ordinary take previews play at full volume. The shared plugin
+applies this behavior to all three Shadowrun games.
+
 ## Status (2026-07-13)
 
 **Built and load-verified.** Everything testable without a human at the running game is done and

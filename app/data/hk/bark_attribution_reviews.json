@@ -1,0 +1,4866 @@
+{
+ "version": 1,
+ "scope": "All 86 entries labeled Unknown in Hong Kong barks.json at review start. Source names and script targets are evidence; voice casting was not changed.",
+ "barks": {
+  "bark_005c1979d3d0a336": {
+   "text": "They're here! Put 'em down!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a1_walledcity_s1.srt.bytes",
+     "trigger": "LotusDen_AmbushTriggered",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Yellow Lotus Guard",
+   "characterId": "bark:Yellow Lotus Guard",
+   "reason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot."
+  },
+  "bark_2d89f3d31ceccd03": {
+   "text": "We should't be here when they come running.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Basement_LockerTeamWarning",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_7165181612e89703": {
+   "text": "Signalling to the Employee, he heads for the checkpoint.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Basement_scene_EmployeeSignal",
+     "target": {
+      "call": {
+       "fn": "Triggering Target Point",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_134157531837b9b7": {
+   "text": "Signalling to the Employee, he heads for the elevator.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Basement_scene_EmployeeSignal",
+     "target": {
+      "call": {
+       "fn": "Triggering Target Point",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_8b10bad775369887": {
+   "text": "Qi Point Found",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_event_DisruptCubicle_Change3",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55034ed0343061a41700702c"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55034ed0343061a41700702c": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "55034ed0343061a41700702c",
+        "prop": "sleekOffice_furniture_desk01",
+        "label": "Offices_prp_Desk",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "Unoverturned_Desk"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_WindowCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55762a6b323431480d002215"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55762a6b323431480d002215": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "55762a6b323431480d002215",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Offices_prp_WindowBreak",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_BankDeskCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55763f4e323431480d00246b"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55763f4e323431480d00246b": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "55763f4e323431480d00246b",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Offices_prp_BankDeskInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_DividerCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54f7597f343061d404006e15"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54f7597f343061d404006e15": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "54f7597f343061d404006e15",
+        "prop": "asylum_misc_roomDivider01",
+        "label": "Offices_prp_MovableDivider1",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "Movable_Divider"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_FountainCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "557727ad323431a81b0039bd"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "557727ad323431a81b0039bd": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "557727ad323431a81b0039bd",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Offices_prp_FountainWallInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Temple_rgn_PlantCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "550c8aaa3430619809004d78"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "550c8aaa3430619809004d78": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "550c8aaa3430619809004d78",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Temple_prp_PlantInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Temple_rgn_PipeCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55763a3e323431480d0023d3"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55763a3e323431480d0023d3": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "55763a3e323431480d0023d3",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Temple_prp_WaterPipeInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Temple_rgn_StatueCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55763af8323431480d0023db"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55763af8323431480d0023db": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "55763af8323431480d0023db",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Temple_prp_StatueInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_LightsCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5577292c323431a81b0039c0"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5577292c323431a81b0039c0": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "5577292c323431a81b0039c0",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Offices_prp_LightsInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_FireCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54f778363430617c150041c3"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54f778363430617c150041c3": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "54f778363430617c150041c3",
+        "prop": "vfx_fx_smallfire",
+        "label": "Offices_fx_Fire1",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "Offices_prp_FireVfx"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_MirrorCheck",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5577264e323431a81b0039b5"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5577264e323431a81b0039b5": [
+       {
+        "file": "a2_badqi_s1.srm.bytes",
+        "id": "5577264e323431a81b0039b5",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Offices_prp_MirrorInteract",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_bd452c22d5791272": {
+   "text": "Light and dark balance is key to maintain good Qi.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_ExecOfficeEnter",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "magic_user"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_rgn_LightsCheck",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "magic_user"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    }
+   ],
+   "reason": "Both occurrences select the nearest magic_user. Global_MageCheck_Specific1/2/3 adds that tag to Gaichu OR Gobbet. Global_MageCheck_Specific0 also tags Player 0 after an ActorAttributes[7] check. Gaichu is eligible, but is not the sole speaker.",
+   "unvoicedTargets": [
+    {
+     "actorName": "Player character",
+     "reason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+    }
+   ]
+  },
+  "bark_aa7d5fbd1998dc9f": {
+   "text": "That doesn't sound good.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_scene_SpiritSpawn_old",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_scene_SpiritSpawn",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_052babe4058294dd": {
+   "text": "Yeah, that sounds like company.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_scene_SpiritSpawn_old",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 2
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Offices_scene_SpiritSpawn",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 2
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 2, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 2
+  },
+  "bark_ade40288949efff4": {
+   "text": "Well, they look happy to see us...",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_badqi_s1.srt.bytes",
+     "trigger": "Temple_rgn_ElevatorExit2",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_e0dfd02880ab38e1": {
+   "text": "Why is it so cold in here?",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_exitstageleft_s1.srt.bytes",
+     "trigger": "Penthouse_ChillCommentary",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_a09954fee0b93336": {
+   "text": "I can see my breath.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_exitstageleft_s1.srt.bytes",
+     "trigger": "Penthouse_ChillCommentary",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 2
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 2, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 2
+  },
+  "bark_a97e6ebebcf8bed1": {
+   "text": "HKPF is inbound.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_extraction_s1.srt.bytes",
+     "trigger": "Simsense_HKPF_Inbound_Speech",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "Triggering Actor must be a Shadowrunner other than Player 0 and cannot be a controlled spirit/drone; any speaking companion can own this line."
+  },
+  "bark_5b74b4ccf39621ea": {
+   "text": "Activate a drone to send into the vent.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_extraction_s1.srt.bytes",
+     "trigger": "Apartment_DroneVentStart_TurnBased",
+     "target": {
+      "call": {
+       "fn": "Active Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_falseflag_s1.srt.bytes",
+     "trigger": "1st_DroneVentStart_TurnBased",
+     "target": {
+      "call": {
+       "fn": "Active Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_gaichutrust_s1.srt.bytes",
+     "trigger": "Warehouse_DroneVentStart_TurnBased",
+     "target": {
+      "call": {
+       "fn": "Active Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_is0beltrust_s1.srt.bytes",
+     "trigger": "Convention_DroneVentStart_TurnBased",
+     "target": {
+      "call": {
+       "fn": "Active Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "mc_a2_kidnapping_s1.srt.bytes",
+     "trigger": "apt_DroneVentStart_TurnBased",
+     "target": {
+      "call": {
+       "fn": "Active Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "LowSecOnEntry_DroneVentStart_TurnBased",
+     "target": {
+      "call": {
+       "fn": "Active Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_c595cdacdcc57e7c": {
+   "text": "I've picked my teeth with tougher bastards than you!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_falseflag_s1.srt.bytes",
+     "trigger": "2nd_CombatShoutRunner1",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Bull",
+   "characterId": "name_bull",
+   "reason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot."
+  },
+  "bark_c645ea646ead8246": {
+   "text": "Raven sends his regards, asshole!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_falseflag_s1.srt.bytes",
+     "trigger": "2nd_CombatShoutRunner2",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Opti",
+   "characterId": "name_opti",
+   "reason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot."
+  },
+  "bark_d8d50e7580c85f8d": {
+   "text": "Guns are no match for my fists!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_falseflag_s1.srt.bytes",
+     "trigger": "2nd_CombatShoutRunner3",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Dizzy",
+   "characterId": "name_dizzy",
+   "reason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot."
+  },
+  "bark_4039cf5f6310e960": {
+   "text": "Target neutralized!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_falseflag_s1.srt.bytes",
+     "trigger": "2nd_CombatShoutRunner4",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "The Jarl",
+   "characterId": "name_thejarl",
+   "reason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot."
+  },
+  "bark_6b7acb280d88c7c5": {
+   "text": "There they are!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_falseflag_s2.srt.bytes",
+     "trigger": "1stZone_KESightsYou",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_knighterrantenforcer",
+     "actorName": "Knight-Errant Enforcer",
+     "runtimeKey": "knighterrantenforcer",
+     "sourceActors": [
+      {
+       "id": "55086639306364d409000189",
+       "label": "KEAmbShotgun",
+       "model": "Berlin:KnightErrants/OrkFemaleKnightErrant"
+      }
+     ]
+    },
+    {
+     "characterId": "name_knighterrantcaptain",
+     "actorName": "Knight-Errant Captain",
+     "runtimeKey": "knighterrantcaptain",
+     "sourceActors": [
+      {
+       "id": "55086655306364d40900018a",
+       "label": "KEAmbCap",
+       "model": "Seattle:Lonestar/HumanFemaleLonestarCaptain"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Knight-Errant Conjurer",
+     "actorName": "Knight-Errant Conjurer",
+     "runtimeKey": "knighterrantconjurer",
+     "sourceActors": [
+      {
+       "id": "55086656306364d40900018b",
+       "label": "KEAmbConj",
+       "model": "Seattle:Lonestar/HumanMaleLonestarShaman"
+      }
+     ]
+    }
+   ],
+   "reason": "Triggering Actor must carry Amb1. Three scene actors have this tag: the Knight-Errant enforcer, captain and conjurer. The nearest/first spotter varies."
+  },
+  "bark_2d104d7e3403088a": {
+   "text": "Hostiles spotted.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gaichutrust_s1.srt.bytes",
+     "trigger": "Exterior_HostilesSpotted",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_16b6fd4a9b185204": {
+   "text": "Devil rats! Don't let them bite you!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_event_RatAmbush1",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isIs0bel"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Is0bel",
+   "characterId": "name_is0bel",
+   "reason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner."
+  },
+  "bark_8a9aa0e492c32d7a": {
+   "text": "Nothing here.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract1",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55305988323431c41a004066"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55305988323431c41a004066": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55305988323431c41a004066",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract1",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "1"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract2",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5530598d323431c41a004067"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5530598d323431c41a004067": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "5530598d323431c41a004067",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract2",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "2"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract3",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55305984323431c41a004065"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55305984323431c41a004065": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55305984323431c41a004065",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract3",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "3"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract4",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55303402323431c41a003dd6"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55303402323431c41a003dd6": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55303402323431c41a003dd6",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract4",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "4"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract5",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55305bbe323431c41a00406a"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55305bbe323431c41a00406a": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55305bbe323431c41a00406a",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract5",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "5"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_307f0749b18d90e7": {
+   "text": "As you sift through the pile, you hear a rustling sound. Two beady eyes lock with yours.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract1_Rat",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55305988323431c41a004066"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55305988323431c41a004066": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55305988323431c41a004066",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract1",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "1"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract2_Rat",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5530598d323431c41a004067"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5530598d323431c41a004067": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "5530598d323431c41a004067",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract2",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "2"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract3_Rat",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55305984323431c41a004065"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55305984323431c41a004065": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55305984323431c41a004065",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract3",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "3"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract4_Rat",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55303402323431c41a003dd6"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55303402323431c41a003dd6": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55303402323431c41a003dd6",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract4",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "4"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_prp_TrashInteract5_Rat",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55305bbe323431c41a00406a"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55305bbe323431c41a00406a": [
+       {
+        "file": "a2_gobbettrust_s1.srm.bytes",
+        "id": "55305bbe323431c41a00406a",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "FirstDeck_prp_TrashInteract5",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "TrashPile",
+         "5"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_292be986ce683a71": {
+   "text": "Incoming!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "FirstDeck_event_RatAmbush2",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isIs0bel"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Is0bel",
+   "characterId": "name_is0bel",
+   "reason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner."
+  },
+  "bark_9a71021f1f1d2733": {
+   "text": "They're still coming!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "LowerDeck_event_RatAmbush1",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGobbet"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Gobbet",
+   "characterId": "name_gobbet",
+   "reason": "The target or an equality condition explicitly selects the character tag isGobbet. Every occurrence of this text has the same owner."
+  },
+  "bark_b03a8723a21f4ad4": {
+   "text": "Energy courses through Gobbet's body. She flexes and the Rat King's servitors move in response.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_gobbettrust_s1.srt.bytes",
+     "trigger": "LowerDeck_scene_ThroneRoom_ShinyAttuned",
+     "target": {
+      "call": {
+       "fn": "Triggering Target Point",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_f2971f63868c2b5a": {
+   "text": "You better find someplace indoors to sleep, Yan. The streets are dangerous lately.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_grendel_s1.srt.bytes",
+     "trigger": "street_FireBarrelJabber",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55270597306364f817002c76"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55270597306364f817002c76": [
+       {
+        "file": "a2_grendel_s1.srm.bytes",
+        "id": "55270597306364f817002c76",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Streets_BarrelTalk",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Grendel resident by the fire barrel",
+   "characterId": "bark:Grendel resident by the fire barrel",
+   "knownCharacter": false
+  },
+  "bark_c9a7d8c112597644": {
+   "text": "The Elders don't want anyone to go inside without their permission. It must be pretty bad in there.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_grendel_s1.srt.bytes",
+     "trigger": "street_LargeCrowdJabber",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "552705ee306364f817002c7d"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "552705ee306364f817002c7d": [
+       {
+        "file": "a2_grendel_s1.srm.bytes",
+        "id": "552705ee306364f817002c7d",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Street_LargeCrowdTalk",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Grendel resident in the large crowd",
+   "characterId": "bark:Grendel resident in the large crowd",
+   "knownCharacter": false
+  },
+  "bark_6662c91c7d22aaae": {
+   "text": "I don't know. I just don't feel safe here any more!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_grendel_s1.srt.bytes",
+     "trigger": "street_SmallCrowdJabber2",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "552705bf306364f817002c79"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "552705bf306364f817002c79": [
+       {
+        "file": "a2_grendel_s1.srm.bytes",
+        "id": "552705bf306364f817002c79",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Street_SmallCrowd2Talk",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Grendel resident in the second small crowd",
+   "characterId": "bark:Grendel resident in the second small crowd",
+   "knownCharacter": false
+  },
+  "bark_e9bf538ccda510f0": {
+   "text": "I heard he's not just dead, he's been all cut up...",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_grendel_s1.srt.bytes",
+     "trigger": "street_SmallCrowdJabber1",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "552705db306364f817002c7b"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "552705db306364f817002c7b": [
+       {
+        "file": "a2_grendel_s1.srm.bytes",
+        "id": "552705db306364f817002c7b",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Street_SmallCrowd1Talk",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Grendel resident in the first small crowd",
+   "characterId": "bark:Grendel resident in the first small crowd",
+   "knownCharacter": false
+  },
+  "bark_7c3a94457d1fa5d0": {
+   "text": "That's got it, this way to the suites!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_is0beltrust_s1.srt.bytes",
+     "trigger": "Convention_VIPOpen",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Prop",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isIs0bel"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Prop)",
+          "args": [
+           {
+            "s": "5570f688323431541e006267"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5570f688323431541e006267": [
+       {
+        "file": "a2_is0beltrust_s1.srm.bytes",
+        "id": "5570f688323431541e006267",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Convention_prp_VIPDoorOpen",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Is0bel",
+   "characterId": "name_is0bel",
+   "reason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner."
+  },
+  "bark_559b3394af1c1f92": {
+   "text": "Oh boy.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "ExecOffice_PartyLights_Speech",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isRunner"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character."
+  },
+  "bark_60ac90e9261a83d4": {
+   "text": "Interesting.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "ExecOffice_BookcaseOpened_Speech",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Prop",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isRunner"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Prop)",
+          "args": [
+           {
+            "s": "54e392083234371c2e0010e6"
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54e392083234371c2e0010e6": [
+       {
+        "file": "a2_museum_s1.srm.bytes",
+        "id": "54e392083234371c2e0010e6",
+        "prop": "telestrianEstate_wall_edge03",
+        "label": "ExecOffice_Prop_BookcaseDoor",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character."
+  },
+  "bark_cbaafdb41303212e": {
+   "text": "What the hell was that?",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Tomb_MummyGrabAttack_A",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isNotGrabbed"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Target Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character."
+  },
+  "bark_93a1e5edf254ec29": {
+   "text": "Watch out!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Tomb_MummyGrabAttack_B",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isNotGrabbed"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Target Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character."
+  },
+  "bark_a74fce5388301926": {
+   "text": "...Where did they go?",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Tomb_PlayerWasMummyNapped_Speech",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character."
+  },
+  "bark_a08aed7f9c816a69": {
+   "text": "Buckle up.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_DuncanGobbet",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isDuncan"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_DuncanGaichu",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isDuncan"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_DuncanRacter",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isDuncan"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Duncan",
+   "characterId": "name_duncan",
+   "reason": "The target or an equality condition explicitly selects the character tag isDuncan. Every occurrence of this text has the same owner."
+  },
+  "bark_ceaed999ffdd6931": {
+   "text": "I thought we were through the worst of it.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_DuncanGobbet",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGobbet"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_GobbetIs0bel",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGobbet"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Gobbet",
+   "characterId": "name_gobbet",
+   "reason": "The target or an equality condition explicitly selects the character tag isGobbet. Every occurrence of this text has the same owner."
+  },
+  "bark_3e2f2069baca0bb0": {
+   "text": "Only a minor annoyance.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_DuncanGaichu",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGaichu"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_GobbetGaichu",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGaichu"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Gaichû",
+   "characterId": "name_gaichu",
+   "reason": "The target or an equality condition explicitly selects the character tag isGaichu. Every occurrence of this text has the same owner."
+  },
+  "bark_85a18cfbbbb51823": {
+   "text": "Another roadblock. Of course.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_DuncanRacter",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isRacter"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_GobbetRacter",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isRacter"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Racter",
+   "characterId": "name_racter",
+   "reason": "The target or an equality condition explicitly selects the character tag isRacter. Every occurrence of this text has the same owner."
+  },
+  "bark_9fbd1ced6be9b26b": {
+   "text": "Here we go again.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_GobbetIs0bel",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isIs0bel"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Is0bel",
+   "characterId": "name_is0bel",
+   "reason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner."
+  },
+  "bark_2a095c04b89c99a7": {
+   "text": "More hostiles.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_GobbetGaichu",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGobbet"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Escape_PartySpeech_GobbetRacter",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isGobbet"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Gobbet",
+   "characterId": "name_gobbet",
+   "reason": "The target or an equality condition explicitly selects the character tag isGobbet. Every occurrence of this text has the same owner."
+  },
+  "bark_b454c6226ce9168a": {
+   "text": "Do you see that?",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_museum_s1.srt.bytes",
+     "trigger": "Tomb_PartySpeech_NoticedMummies",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_4e2974eac256bbd8": {
+   "text": "It's open! Let's go!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_shangrila_s1.srt.bytes",
+     "trigger": "Gantry_scene_DoorOpeningComplete",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Tag From String",
+          "args": [
+           {
+            "call": {
+             "fn": "Get Variable (string)",
+             "args": [
+              {
+               "s": "scene_crewMemberOnDoor"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    },
+    {
+     "characterId": "name_cheungsingroosterlo",
+     "actorName": "Cheung-Sing “Rooster” Lo ",
+     "runtimeKey": "cheungsingroosterlo"
+    }
+   ],
+   "reason": "The gantry conversation 54e3cf8e653937dc01000fd2 sets scene_crewMemberOnDoor to isDuncan, isGobbet, isGaichu, isRacter, isIs0bel, isRooster, or isPlayer. The assigned door worker speaks.",
+   "unvoicedTargets": [
+    {
+     "actorName": "Player character",
+     "reason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+    }
+   ]
+  },
+  "bark_f9c844017c889cc0": {
+   "text": "Hey! Jackpoint over here!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_shangrila_s1.srt.bytes",
+     "trigger": "Gantry_rgn_JackPointCallout",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_1c7b593f60102caf": {
+   "text": "I can't believe they are late again.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_shangrila_s1.srt.bytes",
+     "trigger": "FirstFloor_rgn_PatronShout2",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "55c93f733234315019006e65"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55c93f733234315019006e65": [
+       {
+        "file": "a2_shangrila_s1.srm.bytes",
+        "id": "55c93f733234315019006e65",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "LonelyLady",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "The bubble anchor is the invisible prop LonelyLady. This identifies an unnamed female patron, but not a known named character. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Shangri-La waiting woman",
+   "characterId": "bark:Shangri-La waiting woman",
+   "knownCharacter": false,
+   "gender": "female",
+   "genderEvidence": "The source bubble anchor is labeled LonelyLady."
+  },
+  "bark_b8a1b4ba58364b4e": {
+   "text": "We're under attack, I said!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_Pylon1OnTrigger",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_securityguard",
+     "actorName": "Security Guard",
+     "runtimeKey": "securityguard",
+     "sourceActors": [
+      {
+       "id": "54cbcb063063641c16007e9c",
+       "label": "Group1_Guard",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Mage",
+     "actorName": "Security Mage",
+     "runtimeKey": "securitymage",
+     "sourceActors": [
+      {
+       "id": "54cbcb153063641c16007e9d",
+       "label": "Group1_Mage",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Conjurer",
+     "actorName": "Security Conjurer",
+     "runtimeKey": "securityconjurer",
+     "sourceActors": [
+      {
+       "id": "54d3e58f3063647476005e09",
+       "label": "Group1_ShamanRoam",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardShaman"
+      }
+     ]
+    }
+   ],
+   "reason": "Topdeck_Group1AlerterFunction selects the nearest Topdeck_Guards1 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller."
+  },
+  "bark_cca9d455fd2c394f": {
+   "text": "Alarm raised!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_Pylon1InteractionEffects",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54cfa6d8306364f0930041c2"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54cfa6d8306364f0930041c2": [
+       {
+        "file": "a2_whistleblower_s1.srm.bytes",
+        "id": "54cfa6d8306364f0930041c2",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "AlertPylon1",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "AlertPylon"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_Pylon2InteractionEffects",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54cfa6c4306364f0930041c0"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54cfa6c4306364f0930041c0": [
+       {
+        "file": "a2_whistleblower_s1.srm.bytes",
+        "id": "54cfa6c4306364f0930041c0",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "AlertPylon2",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "AlertPylon"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_Pylon3InteractionEffects",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54cfa6a0306364f0930041bd"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54cfa6a0306364f0930041bd": [
+       {
+        "file": "a2_whistleblower_s1.srm.bytes",
+        "id": "54cfa6a0306364f0930041bd",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "AlertPylon3",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "AlertPylon"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_c14776ff7297deeb": {
+   "text": "Control, we're under attack!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_AlertArrestMaintain1",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_securityguard",
+     "actorName": "Security Guard",
+     "runtimeKey": "securityguard",
+     "sourceActors": [
+      {
+       "id": "54cbcb063063641c16007e9c",
+       "label": "Group1_Guard",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Mage",
+     "actorName": "Security Mage",
+     "runtimeKey": "securitymage",
+     "sourceActors": [
+      {
+       "id": "54cbcb153063641c16007e9d",
+       "label": "Group1_Mage",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Conjurer",
+     "actorName": "Security Conjurer",
+     "runtimeKey": "securityconjurer",
+     "sourceActors": [
+      {
+       "id": "54d3e58f3063647476005e09",
+       "label": "Group1_ShamanRoam",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardShaman"
+      }
+     ]
+    }
+   ],
+   "reason": "Topdeck_Group1AlerterFunction selects the nearest Topdeck_Guards1 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller."
+  },
+  "bark_120ca8de9009d189": {
+   "text": "Say again? I didn't copy that.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_AlertArrestMaintain1",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54cfa6d8306364f0930041c2"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54cfa6d8306364f0930041c2": [
+       {
+        "file": "a2_whistleblower_s1.srm.bytes",
+        "id": "54cfa6d8306364f0930041c2",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "AlertPylon1",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "AlertPylon"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Reply from ship radio control, displayed over AlertPylon1/2/3 after a guard calls control. No source actor identifies the controller as the Security Captain or another known NPC. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Whistleblower radio control",
+   "characterId": "bark:Whistleblower radio control",
+   "knownCharacter": false
+  },
+  "bark_10ebbb97db411af2": {
+   "text": "I said there are intruders aboard!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_Pylon2OnTrigger",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "bark:Security Captain",
+     "actorName": "Security Captain",
+     "runtimeKey": "securitycaptain",
+     "sourceActors": [
+      {
+       "id": "54cc19013063641c16007ebc",
+       "label": "Group2_Captain",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardCaptain"
+      }
+     ]
+    },
+    {
+     "characterId": "name_securityguard",
+     "actorName": "Security Guard",
+     "runtimeKey": "securityguard",
+     "sourceActors": [
+      {
+       "id": "54cc19173063641c16007ebd",
+       "label": "Group2_GuardRoam",
+       "model": "HongKong:Security Guards/HumanFemaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Mage",
+     "actorName": "Security Mage",
+     "runtimeKey": "securitymage",
+     "sourceActors": [
+      {
+       "id": "54cc20533063641c16007efb",
+       "label": "Group2_Mage",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Rigger",
+     "actorName": "Security Rigger",
+     "runtimeKey": "securityrigger",
+     "sourceActors": [
+      {
+       "id": "54d3ff813063647009000126",
+       "label": "Topdeck_Rigger",
+       "model": "HongKong:Security Guards/HumanFemaleSecurityGuard"
+      }
+     ]
+    }
+   ],
+   "reason": "Topdeck_Group2AlerterFunction selects the nearest Topdeck_Guards2 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller."
+  },
+  "bark_354f052dfb33748c": {
+   "text": "We've got intruders aboard!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_AlertArrestMaintain2",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "bark:Security Captain",
+     "actorName": "Security Captain",
+     "runtimeKey": "securitycaptain",
+     "sourceActors": [
+      {
+       "id": "54cc19013063641c16007ebc",
+       "label": "Group2_Captain",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardCaptain"
+      }
+     ]
+    },
+    {
+     "characterId": "name_securityguard",
+     "actorName": "Security Guard",
+     "runtimeKey": "securityguard",
+     "sourceActors": [
+      {
+       "id": "54cc19173063641c16007ebd",
+       "label": "Group2_GuardRoam",
+       "model": "HongKong:Security Guards/HumanFemaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Mage",
+     "actorName": "Security Mage",
+     "runtimeKey": "securitymage",
+     "sourceActors": [
+      {
+       "id": "54cc20533063641c16007efb",
+       "label": "Group2_Mage",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Rigger",
+     "actorName": "Security Rigger",
+     "runtimeKey": "securityrigger",
+     "sourceActors": [
+      {
+       "id": "54d3ff813063647009000126",
+       "label": "Topdeck_Rigger",
+       "model": "HongKong:Security Guards/HumanFemaleSecurityGuard"
+      }
+     ]
+    }
+   ],
+   "reason": "Topdeck_Group2AlerterFunction selects the nearest Topdeck_Guards2 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller."
+  },
+  "bark_9c8c140a2a68f918": {
+   "text": "Please repeat, we didn't copy that.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_AlertArrestMaintain2",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54cfa6c4306364f0930041c0"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54cfa6c4306364f0930041c0": [
+       {
+        "file": "a2_whistleblower_s1.srm.bytes",
+        "id": "54cfa6c4306364f0930041c0",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "AlertPylon2",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "AlertPylon"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Reply from ship radio control, displayed over AlertPylon1/2/3 after a guard calls control. No source actor identifies the controller as the Security Captain or another known NPC. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Whistleblower radio control",
+   "characterId": "bark:Whistleblower radio control",
+   "knownCharacter": false
+  },
+  "bark_9307ed946a6b7dfb": {
+   "text": "I said we're under attack!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_Pylon3OnTrigger",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "bark:Security Enforcer",
+     "actorName": "Security Enforcer",
+     "runtimeKey": "securityenforcer",
+     "sourceActors": [
+      {
+       "id": "54d10fc5306364f4140041e4",
+       "label": "Group3_ShotgunRoam",
+       "model": "HongKong:Security Guards/OrkMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Sniper",
+     "actorName": "Security Sniper",
+     "runtimeKey": "securitysniper",
+     "sourceActors": [
+      {
+       "id": "54d10fcd306364f4140041e5",
+       "label": "Group3_Sniper",
+       "model": "HongKong:Security Guards/OrkMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Captain",
+     "actorName": "Security Captain",
+     "runtimeKey": "securitycaptain",
+     "sourceActors": [
+      {
+       "id": "54d110b1306364f4140041e6",
+       "label": "Group3_Captain",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardCaptain"
+      }
+     ]
+    }
+   ],
+   "reason": "Topdeck_Group3AlerterFunction selects the nearest Topdeck_Guards3 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller."
+  },
+  "bark_0e4bd8765b46a4cd": {
+   "text": "Raise the alarm, we're under attack!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_AlertArrestMaintain3",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "bark:Security Enforcer",
+     "actorName": "Security Enforcer",
+     "runtimeKey": "securityenforcer",
+     "sourceActors": [
+      {
+       "id": "54d10fc5306364f4140041e4",
+       "label": "Group3_ShotgunRoam",
+       "model": "HongKong:Security Guards/OrkMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Sniper",
+     "actorName": "Security Sniper",
+     "runtimeKey": "securitysniper",
+     "sourceActors": [
+      {
+       "id": "54d10fcd306364f4140041e5",
+       "label": "Group3_Sniper",
+       "model": "HongKong:Security Guards/OrkMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Captain",
+     "actorName": "Security Captain",
+     "runtimeKey": "securitycaptain",
+     "sourceActors": [
+      {
+       "id": "54d110b1306364f4140041e6",
+       "label": "Group3_Captain",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardCaptain"
+      }
+     ]
+    }
+   ],
+   "reason": "Topdeck_Group3AlerterFunction selects the nearest Topdeck_Guards3 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller."
+  },
+  "bark_e2038c45b1abbaf4": {
+   "text": "Say again, patrol 3? We couldn't hear you.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_AlertArrestMaintain3",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "54cfa6a0306364f0930041bd"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "54cfa6a0306364f0930041bd": [
+       {
+        "file": "a2_whistleblower_s1.srm.bytes",
+        "id": "54cfa6a0306364f0930041bd",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "AlertPylon3",
+        "name": null,
+        "sheet": null,
+        "tags": [
+         "AlertPylon"
+        ],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Reply from ship radio control, displayed over AlertPylon1/2/3 after a guard calls control. No source actor identifies the controller as the Security Captain or another known NPC. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+   "speaker": "Whistleblower radio control",
+   "characterId": "bark:Whistleblower radio control",
+   "knownCharacter": false
+  },
+  "bark_798ec61ec2f7dcff": {
+   "text": "Stop them before they raise the alarm!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Topdeck_FriendlyAlertCallout",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_ce26725af1db0515": {
+   "text": "We're gonna have company soon.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Belowdecks_BackupAlertedProcessing",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_7f3ed02865435bbe": {
+   "text": "Here they are! I've found the intruders!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Belowdecks_PreAlertedShout",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "bark:Security Enforcer",
+     "actorName": "Security Enforcer",
+     "runtimeKey": "securityenforcer",
+     "sourceActors": [
+      {
+       "id": "54d3e5333063647476005e07",
+       "label": "Belowdecks_Enforcer",
+       "model": "HongKong:Security Guards/TrollMaleSecurityGuard"
+      },
+      {
+       "id": "54d4fff0306364544f000178",
+       "label": "Belowdecks_Enforcer2",
+       "model": "HongKong:Security Guards/HumanFemaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Captain",
+     "actorName": "Security Captain",
+     "runtimeKey": "securitycaptain",
+     "sourceActors": [
+      {
+       "id": "54d3e62a3063647476005e0b",
+       "label": "Belowdecks_Captain",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardCaptain"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Mage",
+     "actorName": "Security Mage",
+     "runtimeKey": "securitymage",
+     "sourceActors": [
+      {
+       "id": "54d3e65a3063647476005e0d",
+       "label": "Belowdecks_Mage",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Rigger",
+     "actorName": "Security Rigger",
+     "runtimeKey": "securityrigger",
+     "sourceActors": [
+      {
+       "id": "54d3ff633063647009000125",
+       "label": "Belowdecks_Rigger",
+       "model": "HongKong:Security Guards/TrollMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "name_securityguard",
+     "actorName": "Security Guard",
+     "runtimeKey": "securityguard",
+     "sourceActors": [
+      {
+       "id": "54d4ff9b306364544f000176",
+       "label": "Kitchen_Guard2",
+       "model": "HongKong:Security Guards/TrollMaleSecurityGuard"
+      },
+      {
+       "id": "54d4ffd7306364544f000177",
+       "label": "Kitchen_Guard1",
+       "model": "HongKong:Security Guards/OrkMaleSecurityGuard"
+      }
+     ]
+    }
+   ],
+   "reason": "Triggering Actor must carry Belowdecks and have spotted the Shadowrunners. The tagged security guards/enforcers/captain/mage/rigger are all possible speakers."
+  },
+  "bark_9200e18861a6c731": {
+   "text": "We've got intruders aboard! Call for backup!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Belowdecks_NonAlertedShout",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "bark:Security Enforcer",
+     "actorName": "Security Enforcer",
+     "runtimeKey": "securityenforcer",
+     "sourceActors": [
+      {
+       "id": "54d3e5333063647476005e07",
+       "label": "Belowdecks_Enforcer",
+       "model": "HongKong:Security Guards/TrollMaleSecurityGuard"
+      },
+      {
+       "id": "54d4fff0306364544f000178",
+       "label": "Belowdecks_Enforcer2",
+       "model": "HongKong:Security Guards/HumanFemaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Captain",
+     "actorName": "Security Captain",
+     "runtimeKey": "securitycaptain",
+     "sourceActors": [
+      {
+       "id": "54d3e62a3063647476005e0b",
+       "label": "Belowdecks_Captain",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardCaptain"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Mage",
+     "actorName": "Security Mage",
+     "runtimeKey": "securitymage",
+     "sourceActors": [
+      {
+       "id": "54d3e65a3063647476005e0d",
+       "label": "Belowdecks_Mage",
+       "model": "HongKong:Security Guards/HumanMaleSecurityGuardMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Security Rigger",
+     "actorName": "Security Rigger",
+     "runtimeKey": "securityrigger",
+     "sourceActors": [
+      {
+       "id": "54d3ff633063647009000125",
+       "label": "Belowdecks_Rigger",
+       "model": "HongKong:Security Guards/TrollMaleSecurityGuard"
+      }
+     ]
+    },
+    {
+     "characterId": "name_securityguard",
+     "actorName": "Security Guard",
+     "runtimeKey": "securityguard",
+     "sourceActors": [
+      {
+       "id": "54d4ff9b306364544f000176",
+       "label": "Kitchen_Guard2",
+       "model": "HongKong:Security Guards/TrollMaleSecurityGuard"
+      },
+      {
+       "id": "54d4ffd7306364544f000177",
+       "label": "Kitchen_Guard1",
+       "model": "HongKong:Security Guards/OrkMaleSecurityGuard"
+      }
+     ]
+    }
+   ],
+   "reason": "Triggering Actor must carry Belowdecks and have spotted the Shadowrunners. The tagged security guards/enforcers/captain/mage/rigger are all possible speakers."
+  },
+  "bark_051550d0201a6a3b": {
+   "text": "I think that's the last of them...",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a2_whistleblower_s1.srt.bytes",
+     "trigger": "Belowdecks_CombatEndShout",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_b5fd8b32d5540927": {
+   "text": "STUNNED!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_showdown_s1.srt.bytes",
+     "trigger": "MidRing_event_CrazedCivilian_TakeDown",
+     "target": {
+      "call": {
+       "fn": "Triggering Target Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Tutorial status notification displayed when a CrazedCivilian is taken down with a knockout grenade. Display Text over Actor anchors the message to the affected actor; it does not make the actor its speaker. Preserve this visible status message as voiceable UI narration.",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial"
+  },
+  "bark_ec38928a7d7f78bc": {
+   "text": "Got to be some way to get this door open.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_showdown_s2.srt.bytes",
+     "trigger": "BossPhase0_Inspect_ProsperityDoor",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_6cd6b42837f7c4b5": {
+   "text": "You're insane.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_showdown_s2.srt.bytes",
+     "trigger": "TeamBetrayal_Speech_Duncan",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Duncan",
+   "characterId": "name_duncan",
+   "reason": "The target or an equality condition explicitly selects the character tag isDuncan. Every occurrence of this text has the same owner."
+  },
+  "bark_0915c8b7b077374b": {
+   "text": "Stop this, now!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_showdown_s2.srt.bytes",
+     "trigger": "TeamBetrayal_Speech_Is0bel",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Is0bel",
+   "characterId": "name_is0bel",
+   "reason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner."
+  },
+  "bark_6d63da263de6d791": {
+   "text": "Bad move.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_showdown_s2.srt.bytes",
+     "trigger": "TeamBetrayal_Speech_Gobbet",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    },
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "Office_GuardAttacksAfterWarning",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Actor)",
+       "args": [
+        {
+         "s": "558882d830303188070026d9"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "558882d830303188070026d9": [
+       {
+        "file": "a3_tsangtower_s1.srt.bytes",
+        "id": "558882d830303188070026d9",
+        "prop": "chars_icon_playerIcon",
+        "label": "Office_ReceptionAttacker",
+        "name": "Tsang Guard",
+        "sheet": "Errant_Lv1_Human_Pistol",
+        "tags": [
+         "isOfficeGuard"
+        ],
+        "ciTags": [
+         "isOfficeGuard"
+        ],
+        "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai"
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_tsangguard",
+     "actorName": "Tsang Guard",
+     "runtimeKey": "tsangguard"
+    }
+   ],
+   "reason": "Two distinct source occurrences: TeamBetrayal_Speech_Gobbet in a3_showdown_s2 explicitly compares to isGobbet; Office_GuardAttacksAfterWarning in a3_tsangtower_s1 targets Tsang Guard 558882d830303188070026d9. Both require actor-qualified audio; a text-only take would conflate them."
+  },
+  "bark_2240732e9011ae8a": {
+   "text": "Select a Decker to Jack In.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "Global_Fake_Jackpoints_LEGACY",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Prop to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isFakeJackPoint"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "reason": "Tutorial instruction asking the player to select a decker for a jackpoint; the player reports seeing it in game. The extracted Tsang Tower occurrence is in a legacy trigger guarded by false IS NOT false, so that occurrence alone does not establish the live display path. Preserve and voice the exact instruction as Tutorial; do not infer global absence from this disabled occurrence.",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial"
+  },
+  "bark_e940aafbc217ecac": {
+   "text": "We are going to have company!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "Reinforcements_Lobby",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 1
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_duncan",
+     "actorName": "Duncan",
+     "runtimeKey": "duncan"
+    },
+    {
+     "characterId": "name_gaichu",
+     "actorName": "Gaichu",
+     "runtimeKey": "gaichu"
+    },
+    {
+     "characterId": "name_gobbet",
+     "actorName": "Gobbet",
+     "runtimeKey": "gobbet"
+    },
+    {
+     "characterId": "name_is0bel",
+     "actorName": "Is0bel",
+     "runtimeKey": "is0bel"
+    },
+    {
+     "characterId": "name_racter",
+     "actorName": "Racter",
+     "runtimeKey": "racter"
+    }
+   ],
+   "reason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+   "partySlot": 1
+  },
+  "bark_8c62b486da2e05da": {
+   "text": "You gots the uniforms on now, placeholder.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "SubBasement_GiveCrewUniforms",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Player)",
+       "args": [
+        {
+         "i": 0
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "unresolved",
+   "reason": "Explicit developer placeholder text targeted at Player 0. No final dialogue or named companion attribution is supported; requires source/reachability review before voicing."
+  },
+  "bark_119658e6d99b7e40": {
+   "text": "What the hell! Drop 'em!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "SubBasement_HostileOnNonHostileJackIn_LEGACY",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isSubBasementGuard"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {
+      "557f71eb303031000f0012e4": {
+       "name": "Tsang Guard",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+       "tags": [
+        "isSubBasementGuard"
+       ]
+      },
+      "557f71f3303031000f0012e5": {
+       "name": "Tsang Enforcer",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+       "tags": [
+        "isSubBasementGuard"
+       ]
+      },
+      "557f7dec303031441d004d25": {
+       "name": "Tsang Captain",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+       "tags": [
+        "isSubBasementGuard"
+       ]
+      },
+      "557f7e2c303031441d004d27": {
+       "name": "Tsang Enforcer",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+       "tags": [
+        "isSubBasementGuard"
+       ]
+      }
+     }
+    }
+   ],
+   "classification": "nonvoiceable",
+   "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isSubBasementGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+   "exclusionKind": "disabled-trigger",
+   "sourceSpeakers": [
+    "Tsang Captain",
+    "Tsang Enforcer",
+    "Tsang Guard"
+   ]
+  },
+  "bark_5cedec612e6df2a8": {
+   "text": "Intruders!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "Office_HostileOnNonHostileJackIn_LEGACY",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isOfficeGuard"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {
+      "55873d633030315c1f004d22": {
+       "name": "Tsang Captain",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+       "tags": [
+        "isOfficeGuard"
+       ]
+      },
+      "5588829c30303188070026d8": {
+       "name": "Tsang Enforcer",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+       "tags": [
+        "isOfficeGuard"
+       ]
+      },
+      "558882d830303188070026d9": {
+       "name": "Tsang Guard",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai",
+       "tags": [
+        "isOfficeGuard"
+       ]
+      },
+      "55948617303031e01100877c": {
+       "name": "Tsang Enforcer",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+       "tags": [
+        "isOfficeGuard"
+       ]
+      },
+      "55948631303031e01100877d": {
+       "name": "Tsang Grenadier",
+       "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai",
+       "tags": [
+        "isOfficeGuard"
+       ]
+      },
+      "559487e9303031e01100877f": {
+       "name": "Tsang Conjurer",
+       "model": "HongKong:Tsang Security/OrkFemaleTsangSecurityShaman",
+       "tags": [
+        "isOfficeGuard"
+       ]
+      }
+     }
+    }
+   ],
+   "classification": "nonvoiceable",
+   "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isOfficeGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+   "exclusionKind": "disabled-trigger",
+   "sourceSpeakers": [
+    "Tsang Captain",
+    "Tsang Conjurer",
+    "Tsang Enforcer",
+    "Tsang Grenadier",
+    "Tsang Guard"
+   ]
+  },
+  "bark_5d4f21bd572dc24a": {
+   "text": "Call for back up!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s1.srt.bytes",
+     "trigger": "MagicLab_HostileOnNonHostileJackIn_LEGACY",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isMagicLabGuard"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Triggering Actor",
+          "args": []
+         }
+        }
+       ]
+      }
+     },
+     "actors": {
+      "559af2a2303031081f001ad5": {
+       "name": "Tsang Guard",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai",
+       "tags": [
+        "isMagicLabGuard",
+        "isTalkingGuard"
+       ]
+      },
+      "559af2aa303031081f001ad6": {
+       "name": "Tsang Enforcer",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+       "tags": [
+        "isMagicLabGuard"
+       ]
+      },
+      "559af2ae303031081f001ad7": {
+       "name": "Tsang Enforcer",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai",
+       "tags": [
+        "isMagicLabGuard"
+       ]
+      },
+      "559afd42303031281d001b1d": {
+       "name": "Tsang Captain",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain",
+       "tags": [
+        "isMagicLabGuard",
+        "isMagicLabSecGuard"
+       ]
+      },
+      "559c72343030319400001ad5": {
+       "name": "Tsang Grenadier",
+       "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai",
+       "tags": [
+        "isMagicLabGuard",
+        "isMagicLabSecGuard"
+       ]
+      },
+      "559c73b9303031c81e001ada": {
+       "name": "Tsang Guard",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecuritySamurai",
+       "tags": [
+        "isMagicLabGuard",
+        "isMagicLabSecGuard"
+       ]
+      }
+     }
+    }
+   ],
+   "classification": "nonvoiceable",
+   "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isMagicLabGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+   "exclusionKind": "disabled-trigger",
+   "sourceSpeakers": [
+    "Tsang Captain",
+    "Tsang Enforcer",
+    "Tsang Grenadier",
+    "Tsang Guard"
+   ]
+  },
+  "bark_638cad19f8f23403": {
+   "text": "Tell the second squad to fall back!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "a3_tsangtower_s2.srt.bytes",
+     "trigger": "Lab_SecondToLastRefSurviorPopUp",
+     "target": {
+      "call": {
+       "fn": "Nearest Tagged Actor to Actor",
+       "args": [
+        {
+         "call": {
+          "fn": "Get Map Item (SenseTagList)",
+          "args": [
+           {
+            "s": "isRefSquad"
+           }
+          ]
+         }
+        },
+        {
+         "call": {
+          "fn": "Get Map Item (Player)",
+          "args": [
+           {
+            "i": 0
+           }
+          ]
+         }
+        }
+       ]
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "dynamic",
+   "candidates": [
+    {
+     "characterId": "name_rapidresponsetsangcaptain",
+     "actorName": "Rapid Response Tsang Captain",
+     "runtimeKey": "rapidresponsetsangcaptain",
+     "sourceActors": [
+      {
+       "id": "558c759e3030319409006a3b",
+       "label": "Squad 1:Captian",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain"
+      },
+      {
+       "id": "55dbba7c643661fc12003cd7",
+       "label": "Wave 3: Captian 2 Sniper Replacement",
+       "model": "HongKong:Tsang Security/HumanMaleTsangSecurityCaptain"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Rapid Response Tsang Grenadier",
+     "actorName": "Rapid Response Tsang Grenadier",
+     "runtimeKey": "rapidresponsetsanggrenadier",
+     "sourceActors": [
+      {
+       "id": "558c75a33030319409006a3c",
+       "label": "Squad 1:Explosive",
+       "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai"
+      },
+      {
+       "id": "558c77733030319409006a44",
+       "label": "Wave 3: Explosive 2",
+       "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai"
+      },
+      {
+       "id": "558c777d3030319409006a46",
+       "label": "Wave 3: Explosive",
+       "model": "HongKong:Tsang Security/TrollMaleTsangSecuritySamurai"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Rapid Response Tsang  Mage",
+     "actorName": "Rapid Response Tsang  Mage",
+     "runtimeKey": "rapidresponsetsangmage",
+     "sourceActors": [
+      {
+       "id": "558c75a63030319409006a3d",
+       "label": "Squad 1:Mage",
+       "model": "HongKong:Tsang Security/ElfMaleTsangSecurityMage"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Rapid Response Tsang Conjurer",
+     "actorName": "Rapid Response Tsang Conjurer",
+     "runtimeKey": "rapidresponsetsangconjurer",
+     "sourceActors": [
+      {
+       "id": "558c75ae3030319409006a3f",
+       "label": "Squad 1:Shaman",
+       "model": "HongKong:Tsang Security/OrkFemaleTsangSecurityShaman"
+      }
+     ]
+    },
+    {
+     "characterId": "bark:Rapid Response Tsang Enforcer",
+     "actorName": "Rapid Response Tsang Enforcer",
+     "runtimeKey": "rapidresponsetsangenforcer",
+     "sourceActors": [
+      {
+       "id": "558c75bf3030319409006a42",
+       "label": "Wave 2: Shotgun 2",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai"
+      },
+      {
+       "id": "558c75c13030319409006a43",
+       "label": "Wave 2: Shotgun",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai"
+      },
+      {
+       "id": "55dbba2a643661fc12003cd6",
+       "label": "Wave 3: Shotgun 3 Sniper Replacement",
+       "model": "HongKong:Tsang Security/OrkMaleTsangSecuritySamurai"
+      }
+     ]
+    }
+   ],
+   "reason": "The target is the nearest surviving actor tagged isRefSquad. The tag includes rapid-response captains, grenadiers, mages, conjurers and enforcers; the wording does not prove a captain speaks."
+  },
+  "bark_4c1e9077724c18b8": {
+   "text": "Freeze!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a1_intro_s1.srt.bytes",
+     "trigger": "Street1_PatrolBubble_1",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "unresolved",
+   "reason": "Trigger compares to actor ID 560daac9643661e016004ea5, which has no actor definition in the shipped scene/maps. Context suggests an HKPF patrol, but cannot establish the exact officer."
+  },
+  "bark_16b1ba7a83dabb3e": {
+   "text": "Stay where you are!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a1_intro_s1.srt.bytes",
+     "trigger": "Street1_PatrolBubble_2",
+     "target": {
+      "call": {
+       "fn": "Triggering Actor",
+       "args": []
+      }
+     },
+     "actors": {}
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "HKPF Mage",
+   "characterId": "bark:HKPF Mage",
+   "reason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot."
+  },
+  "bark_738f2aa1870a3ec4": {
+   "text": "You hear a telecom begin to ring, near the cryotanks.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_plaguebearer_s1.srt.bytes",
+     "trigger": "lab2_RingingStarts",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "56008e293063649008006f23"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56008e293063649008006f23": [
+       {
+        "file": "mc_a2_plaguebearer_s1.srm.bytes",
+        "id": "56008e293063649008006f23",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "Lab2_RingingPhone",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_263a7181a1cdfda3": {
+   "text": "You disengage the locks on the hot lab safe.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_plaguebearer_s1.srt.bytes",
+     "trigger": "matrix_SafeHacked",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "56143afb3063646417005ee2"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56143afb3063646417005ee2": [
+       {
+        "file": "mc_a2_plaguebearer_s1.srm.bytes",
+        "id": "56143afb3063646417005ee2",
+        "prop": "system_invisible_nonsolidProp",
+        "label": "matrix_SafeDialog",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Narrator",
+   "characterId": "narrator",
+   "reason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor."
+  },
+  "bark_2b13b674402d56a2": {
+   "text": "First floor cameras hacked.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_MatrixObject_CameraFirstFloor_Interact",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5639789e6436612817000906"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5639789e6436612817000906": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "5639789e6436612817000906",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "First Floor Camera Controls",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_49229cbac57638a9": {
+   "text": "Clearance Upgraded",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_ComHubPopUp_OFF",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "563ac90e6436617c15000127"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "563ac90e6436617c15000127": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "563ac90e6436617c15000127",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "Communications Hub",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_46dc69de210f9b65": {
+   "text": "Secure floor cameras hacked.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_MatrixObject_CameraSecureFloor_Interact",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5639789e6436612817000906"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5639789e6436612817000906": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "5639789e6436612817000906",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "First Floor Camera Controls",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_000b7278c87f8f53": {
+   "text": "Armory access panel set to maintenance mode.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_MatrixObject_ArmoryAccess",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "56427f45643661bc13002531"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56427f45643661bc13002531": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "56427f45643661bc13002531",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "Armory Access",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_a4e3924f2589a8ba": {
+   "text": "Medical access panel set to maintenance mode.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_MatrixObject_MedicalAccess",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5643d87064366194140065ea"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5643d87064366194140065ea": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "5643d87064366194140065ea",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "Medical Access",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_303c579459a1d079": {
+   "text": "Already accessible at panel with PDA.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_AlreadyHaveAccessCommunication",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5643d87064366194140065ea"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56427f45643661bc13002531": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "56427f45643661bc13002531",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "Armory Access",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    },
+    {
+     "scene": "mc_a2_stationrun_s1.srt.bytes",
+     "trigger": "Matrix_AlreadyHaveAccessCommunication",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "5643d87064366194140065ea"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "5643d87064366194140065ea": [
+       {
+        "file": "mc_a2_stationrun_s1.srm.bytes",
+        "id": "5643d87064366194140065ea",
+        "prop": "matrixHK_tech_nodeOpen01",
+        "label": "Medical Access",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_f75f77dbd768222e": {
+   "text": "We have company!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s2.srt.bytes",
+     "trigger": "RoofTop1_TeamArrives",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Actor)",
+       "args": [
+        {
+         "s": "56a15d776436619405001e32"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56a15d776436619405001e32": null
+     }
+    }
+   ],
+   "classification": "unresolved",
+   "reason": "Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+  },
+  "bark_fe13741ffaf90a43": {
+   "text": "We got company!",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a2_stationrun_s2.srt.bytes",
+     "trigger": "MotorPool_TeamArrives",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Actor)",
+       "args": [
+        {
+         "s": "56a15d776436619405001e32"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56a15d776436619405001e32": null
+     }
+    }
+   ],
+   "classification": "unresolved",
+   "reason": "Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+  },
+  "bark_369d1aa3d0e652ec": {
+   "text": "Data already downloaded.",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "scene": "mc_a3_taipo.srt.bytes",
+     "trigger": "Matrix_Office_DoAlreadyAccessedData",
+     "target": {
+      "call": {
+       "fn": "Get Map Item (Prop)",
+       "args": [
+        {
+         "s": "56609965643661f81500306a"
+        }
+       ]
+      }
+     },
+     "actors": {
+      "56609965643661f81500306a": [
+       {
+        "file": "mc_a3_taipo.srm.bytes",
+        "id": "56609965643661f81500306a",
+        "prop": "office_wall_greyDoorMid03",
+        "label": "Door 1B",
+        "name": null,
+        "sheet": null,
+        "tags": [],
+        "ciTags": [],
+        "model": null
+       }
+      ]
+     }
+    }
+   ],
+   "classification": "fixed",
+   "speaker": "Tutorial",
+   "characterId": "bark:Tutorial",
+   "reason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker."
+  },
+  "bark_7e85a094aa581ea8": {
+   "text": "*ZAPPED*",
+   "reviewed": "2026-09-06",
+   "sources": [
+    {
+     "conversation": "55381b9b3234318c0f004284.convo.bytes",
+     "node": 14
+    }
+   ],
+   "classification": "nonvoiceable",
+   "reason": "Electrical sound-effect caption, not dialogue or a player instruction. Conversation node 14 inflicts electric damage, plays HongKong:decker / Matrix_DumpShock, and displays *ZAPPED* in style 2 over the affected actor. The same node narrates the electrical injury and pain; that narration is handled by Narrator. Keep the caption as source evidence without inventing a speaking character.",
+   "exclusionKind": "sound-caption"
+  }
+ }
+}

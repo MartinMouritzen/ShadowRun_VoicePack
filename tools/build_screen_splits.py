@@ -45,6 +45,7 @@ chars = json.load(open(CH_PATH))
 cast = chars["characters"]
 by_id = {c["id"]: c for c in cast}
 by_name = {c["name"]: c for c in cast}
+ownership_buckets = cast + [{"id": "narrator", "lines": chars.get("narrator", {}).get("lines", [])}]
 
 hand = json.load(open(HAND_PATH)) if os.path.exists(HAND_PATH) else {}
 # What apply_screen_splits.py actually moved, used to pull those lines back into the parse so a
@@ -60,7 +61,8 @@ PEOPLE = hand.get("people") or {}
 ALIASES = hand.get("aliases") or {}
 KEEP = set(hand.get("keep") or [])
 TRANSCRIPTS = hand.get("transcripts") or {}
-CONTAINERS = hand.get("containers") or []
+SCOPED_CONTAINERS = hand.get("scoped_containers") or {}
+CONTAINERS = list(dict.fromkeys((hand.get("containers") or []) + list(SCOPED_CONTAINERS)))
 
 MACHINE = "machine"
 # A whole line can belong to the NARRATOR rather than to any character: third-person prose the
@@ -101,6 +103,9 @@ def main():
             continue
         byconv = defaultdict(list)
         for l in c["lines"]:
+            scoped = SCOPED_CONTAINERS.get(container)
+            if scoped is not None and l["n"] not in set(scoped.get(l["c"]) or []):
+                continue
             byconv[l["c"]].append(l)
 
         # Re-running after apply_screen_splits.py must reproduce the SAME plan, not an empty one:
@@ -112,8 +117,13 @@ def main():
         # Reassembling by CHARACTER instead would drag in a split-out person's own dialogue:
         # Paul Amsel has 354 lines of it and shares some of these conversations.
         want = {(m["convo"], n) for m in PREVIOUS if m["from"] == container for n in m["nodes"]}
+        # A scoped container is already an exact reviewed allow-list, so it can recover its nodes
+        # even if an older buggy rebuild dropped a narrator move from the applied snapshot.
+        scoped = SCOPED_CONTAINERS.get(container)
+        if scoped is not None:
+            want.update((conv, n) for conv, nodes in scoped.items() for n in nodes)
         if want:
-            for other in cast:
+            for other in ownership_buckets:
                 if other["id"] == container:
                     continue
                 for l in other["lines"]:
@@ -131,6 +141,10 @@ def main():
                 kind, who = entry["kind"], entry.get("who")
 
                 override = NODES.get(key, None)
+                override_kind = None
+                if isinstance(override, dict):
+                    override_kind = override.get("kind")
+                    override = override.get("speaker")
                 if override is None and kind == st.UNKNOWN:
                     override = cdefault
                 if override == MACHINE:
@@ -145,7 +159,12 @@ def main():
                     stats["moved"] += 1
                     continue
                 if override:
-                    who, kind = override, kind if kind != st.UNKNOWN else "hand"
+                    # A reviewed node override is authoritative about both identity and the fact
+                    # that this is human-authored text. Keeping the parser's MACHINE kind here
+                    # made an explicit person ineffective whenever a header happened to look like
+                    # status furniture (for example HK NEWSWIRE's ``[from: ...]`` opener): the
+                    # code set ``who`` and then immediately discarded the line as machine below.
+                    who, kind = override, override_kind or "hand"
 
                 if kind == st.MACHINE:
                     stats["machine"] += 1
@@ -185,6 +204,13 @@ def main():
                     continue
 
                 pid, pname, pkind = resolved
+                if pid == container:
+                    # A scoped surface can include a message already owned by its true author so
+                    # its header/signature still gets a spoken-text cleanup. It needs no move.
+                    spoken[key] = st.spoken_body(
+                        l["t"], kind if kind in (st.BBS, st.MAIL, st.LABELED) else st.BBS)
+                    stats["kept"] += 1
+                    continue
                 m = moves[(container, conv, pid)]
                 m["nodes"].append(l["n"])
                 m["from"], m["to"], m["convo"], m["cn"] = container, pid, conv, l["cn"]
@@ -192,7 +218,8 @@ def main():
                 # The words this person actually says, with the terminal's furniture taken off.
                 # Carried in the plan rather than re-derived, so build_spoken_overrides.py speaks
                 # exactly what the split was decided on: one source of truth, and a diffable one.
-                spoken[key] = st.spoken_body(l["t"], kind if kind in (st.BBS, st.MAIL) else st.BBS)
+                spoken[key] = st.spoken_body(
+                    l["t"], kind if kind in (st.BBS, st.MAIL, st.LABELED) else st.BBS)
                 stats["moved"] += 1
 
     out = {

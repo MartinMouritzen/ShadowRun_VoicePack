@@ -102,6 +102,22 @@
    ]
   },
   {
+   "from": "name_gobbet",
+   "to": "name_ansonchungsun",
+   "to_name": "Anson Chung-Sun",
+   "kind": "new",
+   "convo": "55440e133234317419003c72",
+   "cn": "a2_GobbetTrust_s1-MidDeck_Terminal",
+   "nodes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_archaeopteryx",
    "to_name": "Archaeopteryx",
@@ -276,6 +292,30 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_captainlokang",
+   "to_name": "Captain Lo-Kang",
+   "kind": "new",
+   "convo": "55a46e58303031641b0033aa",
+   "cn": "a3_TsangTower_s1-MagicLab_SecureDataStore",
+   "nodes": [
+    6,
+    7
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_captainlokang",
+   "to_name": "Captain Lo-Kang",
+   "kind": "new",
+   "convo": "55cd842b643661e81700138c",
+   "cn": "a3_TsangTower_s1-MagicLab_SecureDataStore_ReInteract",
+   "nodes": [
+    2,
+    3
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_captainscone",
    "to_name": "CaptainScone",
@@ -322,6 +362,7 @@
     380,
     381,
     382,
+    434,
     435,
     436,
     438
@@ -407,6 +448,22 @@
    "cn": "MC_Hub_Global-MissionComputer",
    "nodes": [
     178
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_davidyu",
+   "to_name": "David Yu",
+   "kind": "new",
+   "convo": "5595deaf30303184110076c7",
+   "cn": "a3_TsangTower_s1-CoreSystem_SpecialProjectsCommunicationArchive",
+   "nodes": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
    ]
   },
   {
@@ -634,7 +691,6 @@
    "convo": "54d501c5306364544f000196",
    "cn": "a2_Whistleblower_s1-TestDataComp",
    "nodes": [
-    0,
     1,
     2,
     3,
@@ -1278,6 +1334,19 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_josephinetsang",
+   "to_name": "Josephine Tsang",
+   "kind": "new",
+   "convo": "5595deaf30303184110076c7",
+   "cn": "a3_TsangTower_s1-CoreSystem_SpecialProjectsCommunicationArchive",
+   "nodes": [
+    1,
+    5,
+    8
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_k0ngming",
    "to_name": "K0ngMing",
@@ -1393,6 +1462,20 @@
    ]
   },
   {
+   "from": "name_qiu",
+   "to": "name_krait",
+   "to_name": "Krait",
+   "kind": "existing",
+   "convo": "565f3a6b62663208210043e7",
+   "cn": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    25,
+    26,
+    82,
+    83
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_lam",
    "to_name": "Senior Inspector Lam",
@@ -1404,6 +1487,22 @@
     39,
     40,
     42
+   ]
+  },
+  {
+   "from": "name_qiu",
+   "to": "name_lam",
+   "to_name": "Senior Inspector Lam",
+   "kind": "existing",
+   "convo": "565f3a6b62663208210043e7",
+   "cn": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    33,
+    35,
+    36,
+    38,
+    47,
+    48
    ]
   },
   {
@@ -1592,6 +1691,34 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_meilinjiao",
+   "to_name": "Mei Lin-Jiao",
+   "kind": "new",
+   "convo": "5583852530303198170031ca",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore",
+   "nodes": [
+    8,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_meilinjiao",
+   "to_name": "Mei Lin-Jiao",
+   "kind": "new",
+   "convo": "55ce278b643661e81700140a",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore_ReInteract",
+   "nodes": [
+    4,
+    5,
+    8,
+    9
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_melissasung",
    "to_name": "Melissa Sung",
@@ -1602,6 +1729,17 @@
     11,
     12,
     13
+   ]
+  },
+  {
+   "from": "name_is0bel",
+   "to": "name_millionshuang",
+   "to_name": "Millions Huang",
+   "kind": "new",
+   "convo": "556d00e43234312c01003a3c",
+   "cn": "a2_Is0belTrust_s1-AlarmPanel",
+   "nodes": [
+    6
    ]
   },
   {
@@ -1664,8 +1802,6 @@
     4,
     5,
     6,
-    8,
-    9,
     11,
     12
    ]
@@ -1685,8 +1821,6 @@
     271,
     272,
     273,
-    308,
-    309,
     396,
     397,
     398,
@@ -2120,6 +2254,34 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_shanlee",
+   "to_name": "Shan Lee",
+   "kind": "new",
+   "convo": "5583852530303198170031ca",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore",
+   "nodes": [
+    6,
+    7,
+    10,
+    11
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_shanlee",
+   "to_name": "Shan Lee",
+   "kind": "new",
+   "convo": "55ce278b643661e81700140a",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore_ReInteract",
+   "nodes": [
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_shenzhenjoe",
    "to_name": "ShenzhenJoe",
@@ -2288,7 +2450,21 @@
     218,
     219,
     220,
-    222
+    222,
+    308,
+    309
+   ]
+  },
+  {
+   "from": "name_newscaster",
+   "to": "name_sunnycheung",
+   "to_name": "Sunny Cheung",
+   "kind": "new",
+   "convo": "54dcfec1303031bc0a006c6f",
+   "cn": "HK_Hub-Global_MissionComputer",
+   "nodes": [
+    308,
+    309
    ]
   },
   {
@@ -2439,6 +2615,54 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_tsangmaintenance",
+   "to_name": "Tsang Maintenance",
+   "kind": "new",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
+   "nodes": [
+    6,
+    8
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_tsangmaintenance",
+   "to_name": "Tsang Maintenance",
+   "kind": "new",
+   "convo": "55ce2801643661e81700148c",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore_ReInteract",
+   "nodes": [
+    2,
+    4
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_tsangsecurity",
+   "to_name": "Tsang Security",
+   "kind": "new",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
+   "nodes": [
+    7,
+    9
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_tsangsecurity",
+   "to_name": "Tsang Security",
+   "kind": "new",
+   "convo": "55ce2801643661e81700148c",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore_ReInteract",
+   "nodes": [
+    3,
+    5
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_tungsten",
    "to_name": "Tungsten",
@@ -2479,9 +2703,23 @@
    "convo": "5578c5833234318018008611",
    "cn": "a2_Is0belTrust_s1-AdminComputer",
    "nodes": [
+    8,
+    9,
     14,
     15,
     16
+   ]
+  },
+  {
+   "from": "name_nancyhopang",
+   "to": "name_tziwing",
+   "to_name": "Tzi Wing",
+   "kind": "new",
+   "convo": "5578c5833234318018008611",
+   "cn": "a2_Is0belTrust_s1-AdminComputer",
+   "nodes": [
+    8,
+    9
    ]
   },
   {
@@ -2538,6 +2776,46 @@
    "cn": "MC_a2_Plaguebearer_s1-Lab1Computer2",
    "nodes": [
     9
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_vincentsecurityengineer",
+   "to_name": "Vincent, Security Engineer",
+   "kind": "new",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
+   "nodes": [
+    10,
+    11
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_vincentsecurityengineer",
+   "to_name": "Vincent, Security Engineer",
+   "kind": "new",
+   "convo": "55ce2801643661e81700148c",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore_ReInteract",
+   "nodes": [
+    6,
+    7
+   ]
+  },
+  {
+   "from": "name_qiu",
+   "to": "name_wallacekoo",
+   "to_name": "Wallace Koo",
+   "kind": "existing",
+   "convo": "565f3a6b62663208210043e7",
+   "cn": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    17,
+    20,
+    73,
+    74,
+    75,
+    77
    ]
   },
   {
@@ -2673,66 +2951,78 @@
    ]
   },
   {
-   "from": "name_computer",
+   "from": "name_talker",
    "to": "narrator",
    "to_name": "Narrator",
    "kind": "narrator",
-   "convo": "55847bc2303031201800016e",
-   "cn": "a3_TsangTower_s1-SB_FirstAidRoomKeypad",
+   "convo": "5583852530303198170031ca",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore",
    "nodes": [
-    0
-   ]
-  },
-  {
-   "from": "name_computer",
-   "to": "narrator",
-   "to_name": "Narrator",
-   "kind": "narrator",
-   "convo": "559b0021303031281d001b57",
-   "cn": "a3_TsangTower_s1-MagicLab_SecurityStationKeypad",
-   "nodes": [
-    0
-   ]
-  },
-  {
-   "from": "name_computer",
-   "to": "narrator",
-   "to_name": "Narrator",
-   "kind": "narrator",
-   "convo": "559efc5a303031d41c00654d",
-   "cn": "a3_TsangTower_s1-MagicLab_MiniLabKeypad",
-   "nodes": [
-    0
-   ]
-  },
-  {
-   "from": "name_computer",
-   "to": "narrator",
-   "to_name": "Narrator",
-   "kind": "narrator",
-   "convo": "55a83fa1303031401e006bb0",
-   "cn": "a3_TsangTower_s1-ContainmentLabTerminalWithFormula",
-   "nodes": [
+    0,
     1,
     2,
-    3,
-    4
+    3
    ]
   },
   {
-   "from": "name_computer",
+   "from": "name_talker",
    "to": "narrator",
    "to_name": "Narrator",
    "kind": "narrator",
-   "convo": "564397ba643661780e006f09",
-   "cn": "MC_a2_StationRun_s1-PanelForSecondFloorElevator",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
    "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "narrator",
+   "to_name": "Narrator",
+   "kind": "narrator",
+   "convo": "5595ddb430303184110076b4",
+   "cn": "a3_TsangTower_s1-CoreSystem_TsangBusinessRecords",
+   "nodes": [
+    4,
+    5,
+    12,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "narrator",
+   "to_name": "Narrator",
+   "kind": "narrator",
+   "convo": "55a46e58303031641b0033aa",
+   "cn": "a3_TsangTower_s1-MagicLab_SecureDataStore",
+   "nodes": [
+    0,
+    1,
+    2,
     3
    ]
   }
  ],
  "inline": {},
  "spoken": {
+  "54d501c5306364544f000196_1": "Initial research into metagenetics presents a singular challenge: to wit, the study not of genes themselves, but of the interaction between genetics and the unseen world of astral space.\n\nIf the creation of a particular metatype or magically-expressed phenotype was as simple as the recombination of given amino acid sequences, then the creation of mages would be as simple as the expression of a given eye color or skin tone.",
+  "54d501c5306364544f000196_2": "Unfortunately, such expressions are far more complex. The expression of traits previously considered to be 'supernatural' is a complex interplay between mundane DNA, the condition of the ambient manasphere at the time of development, and the interactions between genes and what we have dubbed 'astral shadows.'\n\nAny research into these is fraught with difficulty, due to their resistance to traditional - that is to say - technological - instruments.",
+  "54d501c5306364544f000196_3": "Ergo, Omega Sequence #358G is a project de-coupled from the usual safeguards against project overruns. We have been granted extensive magical assistance in our pursuit of higher metagenetic understanding - as well as autonomy from legal concerns.\n\nAs such, Omega Sequence project materials must be kept in Eastern Tiger secure facilities only. Deviation from this may result in local law enforcement interest, and subsequent cleanup costs can be prohibitive. <<",
+  "54d501c5306364544f000196_4": "Phenotypic alteration is the key process which allows for the Omega Sequence project to progress. Ordinarily, an organism's phenotype is set and cannot be changed after a very early point in development. Morphology, phenology, replication processes: any alteration in the coding sequence of a living organism is invariably fatal.\n\nExcept in the case of the Omega Sequence.",
+  "54d501c5306364544f000196_5": "A combination of alkylating agents, ambient mana control, and potent alpha emitters allow us to control the replication of the Omega Sequence metagene. \n\nThis is accomplished through alteration of the interactions between DNA and their astral shadows - the building blocks of metagenetics and mana-based abilities.",
+  "54d501c5306364544f000196_6": "To understand this concept, consider an Indonesian shadowplay. The story one watches is not of the puppets, but the shadows they cast. A skillful puppeteer manipulates not just the puppets, but the space between the screen and the viewer.\n\nSo, too, is it with metagenetics. Magical aptitude, metagenetic traits, and formerly unknown parazoology are revealed when mana levels reach a sufficient point to allow the astral shadows of DNA to engage in their delicate, powerful dance of replication.",
+  "54d501c5306364544f000196_7": "To change the metagenetics of an organism, we do not manipulate only the subject's DNA, but the space between that DNA and the astral plane. We cast the requisite shadows, engendering change that cannot be explained solely by base pairs, alleles, and nucleotides.\n\nControl is our challenge. Control is a delicate art: it requires patience and perseverance, as well as scientific acumen. But with a fine enough degree of control, we will be able to replicate magical abilities, trait expression, and 'black swan' effects.",
+  "54d501c5306364544f000196_8": "What are these 'black swan' traits? Individuals born during events which cause ambient mana to spike have been known to express extreme magical potential and metatraits not possessed by the majority of their metatype. Research into Homo Sapiens Nobilis subjects born during the Awakening, for instance, indicate that ordinary Elven longevity simply does not apply - that there is no upper bound to their telometric regeneration. \n\nEffectively, they appear to be immortal. <<",
+  "54d501c5306364544f000196_9": "The goal of the Omega Sequence project is to harness and unlock these black swan metatraits, beginning with the question of the longevity factor in Homo Sapiens Nobilis. \n\nTreatments for extending human lifespans already exist, of course: organ transplantation can extend life by up to fifty years, and Leonization treatment can theoretically extend life for several hundred. Yet the drawbacks of these are apparent to any who scratch the surface.",
+  "54d501c5306364544f000196_10": "Leonization is prohibitively expensive, and erodes the patient's essence with every treatment, leading to eventual systemic collapse. Organ transplants can preserve the body, but plaques build up in the patient's neural tissue, and the patient must take a cornucopia of immunosuppressants for the duration of their life.\n\nTrue longevity lies in preventing aging from occurring at all.",
+  "54d501c5306364544f000196_11": "Omega Sequence #358G represents our most advanced metagenetic prototype yet. Preliminary results indicate that the test clone's age will lock at 19 years, and progress no further. In order to test this, we have induced artificial aging of the clone through our FastGro organ replacement process.\n\nUnfortunately, this has lead to an explosive cancer and mutation rate, rendering it non-viable for any other types of metagenetic research. Even so, the value of this test subject cannot be overstated. <<",
   "54dcfec1303031bc0a006c6f_3": "$(l.name),\n\nOn behalf of your friends at The Heoi Chamber of Commerce and the Swift Winds Mahjong Parlor, I welcome you to the community of Heoi and to our new business venture.",
   "54dcfec1303031bc0a006c6f_4": "I have already lined up three jobs for you. The details of each are contained in a separate computer message. Remember to check your messages often as I will update you with new opportunities as they occur.",
   "54dcfec1303031bc0a006c6f_5": "Hey, $(l.name). I've set up your mission computer to automatically collect and collate news reports, information and media that might be of interest to you. Some of the keywords I've got it trolling for are things like \"Raymond,\" \"Duncan,\" \"Walled City,\" et cetera.",
@@ -3104,6 +3394,7 @@
   "54dcfec1303031bc0a006c6f_430": "Um… We can wait a little longer.",
   "54dcfec1303031bc0a006c6f_431": "Meet me. You guys are starting to get a bad rap, you know. Jinxed.",
   "54dcfec1303031bc0a006c6f_433": "As some of you know, I have a keen interest in urban planning, geophysics, and anything involving our eventual and inevitable destruction. Appended is a recent summary on rising sea level in Hong Kong. It expresses the issue well in lay terms.\n\nFreedom Cowboy: You complained my post titles are a bit sterile. How's this one?",
+  "54dcfec1303031bc0a006c6f_434": "The Joint Corporate Development Bureau has released a report on sea-level rise in Hong Kong over the next fifty years.",
   "54dcfec1303031bc0a006c6f_435": "Since the year 2000, Hong Kong experienced nine to thirteen meters of water level rise, varying by location.\n\nGeologists cite a combination of Antactic ice melting, the natural sinking of Hong Kong's artificial fill shorefronts, and forced subsidence caused by massive urban construction.",
   "54dcfec1303031bc0a006c6f_436": "Geologists predict a continued rise in water levels over the next fifty years, with slowing land subsidence being offset by the accelerating collapse of the Antarctic ice sheet.\n\nQuoting from government geologist Au Mingxia:",
   "54dcfec1303031bc0a006c6f_437": "{{GM}}Dr. Au Mingxa:{{/GM}}\n\nWith up to fifteen meters of subsidence expected over the next half-century, a large fraction of current Hong Kong will become submarine.\n\nDue to our population and small land base, abandonment of flooded land is no longer practical. Rigorous amphibious retrofitting of the city will need to continue. By 2100, the current coastal buildings will mostly rise from a canal environment.",
@@ -3254,6 +3545,40 @@
   "54dcfec1303031bc0a006c6f_597": "This week it's a methamphetamine lab. Next week it will be a BTL factory solvent spill. The week after that, more riots. When do we say \"enough is enough\"?",
   "54dcfec1303031bc0a006c6f_598": "Mrs. Tsang should be exercising her fiduciary responsibility to her shareholders, not hand-wringing over people who won't help themselves...",
   "54dcfec1303031bc0a006c6f_617": "Hey, $(l.name). I was able to cut out the proprietary bits of the files we recovered that work a few nuyen, but there was a lot of junk data none of the buyers wanted. I've decided to archive the leftover paperwork, requisition orders, etc. Nothing special, but I figured I'd keep it on hand.",
+  "54f9e71c30636498130044b1_4": "Attention: Ares Asia Holdings employees and residents.\n\nLast week, Knight-Errant officers responsible for the security of this facility received several reports of suspicious activity in the public area of the building. At 13:31 last Tuesday, security footage shows a Troll, approximately 20-28 years of age, entering the public mezzanine areas of the building. The subject was seen attempting to gain access to restricted areas.",
+  "54f9e71c30636498130044b1_5": "The subject exited the facility before Knight-Errant could intercept and question him. Reports from Ares citizenry indicates the subject was asking about research labs working on directed energy weapons.\n\nSeveral hours later, the subject was seen re-entering the building from a side entrance, wearing a custodial uniform.",
+  "54f9e71c30636498130044b1_6": "Knight-Errant guards attempted to detain the subject, but during their arrest attempt both guards were severely injured.\n\nAny employee or resident should contact security immediately if they see this troll. Do not attempt to detain him or interact with him in any way. The subject is considered highly dangerous.",
+  "54f9e71c30636498130044b1_7": "{{GM}}There is a note attached from Knight-Errant security.{{/GM}}\n\nDr. Taylor, it's come to our attention that you have not been treating this threat with the seriousness we believe it deserves. Please remember that the safety of your person and your research is not solely your concern - a strike against you is a strike against all of Ares Macrotechnology. When engaging in off-site entertainment from now on, we would request that you travel with a group. Thank you.",
+  "54f9e71c30636498130044b1_8": "I've had to change the emitter and focusing array in our latest MP IV \"Redline\" prototype. Prior to this, we were using the same emitter array as the MP Laser III, since it's a proven design. Unfortunately, that array is too large to continue using at this point, and there's legacy software that we need to update. The largest problem is that the outer lens is 3 milimeters too large for our new housing.",
+  "54f9e71c30636498130044b1_9": "In light of that, I've commissioned twenty new focusing arrays. They're being manufactured in Detroit, but should arrive next week at the latest. The fabrication technique is the same type that we acquired from Zeiss last year - it should give us superior beam coherence even in high dust and fog situations.",
+  "54f9e71c30636498130044b1_10": "Personal notes on MP Laser I research.\n\nI've been going back through the files from Ares Arms research on the original MP Laser. A lot of the work was done by one Dr. Elliot Mills-Fargo. Unfortunately, Mills-Fargo is dead. From what I can gather, his son killed him during a drunken argument. What's curious is that most of the research files have been heavily redacted. It's all very curious.",
+  "54f9e71c30636498130044b1_11": "It's almost as if Ares Arms doesn't want anyone to know anything about the initial research. It's very curious, given that we're all supposed to be working toward the same thing. Aren't we?\n\nFrom what I can gather, Mills-Fargo had a radically different design philosophy than Hardingham and I.",
+  "54f9e71c30636498130044b1_12": "Most of Mills-Fargo's notes indicate he was primarily interested in purely vector soliton fiber lasers, rather than our own dye-doped Matrix technology. From what I understand, that's also the basis for Winter Systems' own attempts at a man-portable laser solution. I can't find any evidence of how they would have developed that technology without access to Mills-Fargo's work, though. Curious.",
+  "54f9e71c30636498130044b1_15": "Hardingham, I cannot BELIEVE you. Did you tattle on me to Knight-Errant, saying I'd blown off the security brief and ran to go drink alone? Psh, I'm a senior researcher, not a bloody prisoner. If I decide to go have a drink on my own, that's my business. Besides, Central and Admiralty are both crawling with police at any hour. They're AAA-secure, for god's sake.",
+  "54f9e71c30636498130044b1_16": "Listen, H. I really do hear what you're saying about security, and I promise I'm not taking it lightly. I was thinking we could hit up The Pawn after the meeting tomorrow. I've got eight or so takers from the lab, and Knight-Errant promised to loan us a low-profile bodyguard to make sure nothing goes awry. How's that sound to you?",
+  "54f9e71c30636498130044b1_18": "H, one of the researchers downstairs hit me up in a meeting about supporting something called \"Project 2231\". It's headquartered in the Algonquin-Manitou Council - some godforsaken black site called Complex #68G. I guess it has something to do with that debacle in Chicago - research into cleaning up the CEZ and whatnot. I thought it'd be nice if we could give them a hand - just lend them a prototype or the specs, let 'em test the laser out there.",
+  "54fa209630636430190044d6_3": "Preliminary reports aren't good. We can miniaturize the aperture and emission array from the MP Laser III, and it's definitely possible to get down to a handheld size, but that's never been a problem. \n\nEnergy density is the core concern. Our batteries just aren't up to snuff if we shrink them down to pistol size.",
+  "54fa209630636430190044d6_4": "Without the MP Laser III's battery pack, we'll be lucky if we ever find a way to break six or seven shots. It's a terrible problem, and one the boys over in Materials Science have been dragging their feet on.\n\nI've been checking into using some of the new dual-phase batteries, but the cost seems prohibitive.",
+  "54fa209630636430190044d6_5": "I've made a note to Director Hui asking if we could get some help from Ares Arms Europe - the Firelance research team's made a great deal of headway using staged graphene capacitors. Maybe there's something we could learn from them.",
+  "54fa209630636430190044d6_12": "I believe we can increase efficiency in these cases by including a supercooling medium - liquid nitrogen or the like - to reduce the heat pump's draw from the power systems. Maybe something like we worked out for the Sentinel P Series berths.",
+  "54fa209630636430190044d6_13": "Ares Asia Holdings integrated email system.\n\"Security. Safety. Progress.\"\n\nEnter query.",
+  "54fa209630636430190044d6_14": "Taylor, I don't think you're taking this security breach seriously enough. A bloody troll tried to waltz into the building not just once, but twice. He beat up some of the bullyboys downstairs, and he's definitely after our work. And you want to waltz off to the pub like nothing's happened? At least go in a group, man!",
+  "54fa209630636430190044d6_15": "Listen, I don't know how you managed to beat me in that last game, but I know you're cheating. All the data checks out, but I can't believe your aim's suddenly gotten so much better than mine. When I find out what hack you cooked up, you're going to owe me fifty nuyen. Either that, or your characters are all going to be wearing bright green lime costumes from now on.",
+  "54fa209630636430190044d6_16": "Dr. Taylor, we appreciate your concern about the threat neutalization system leaking from your office air vent. Your safety - and the safety of the lab - are our topmost priorities. Until we can get maintenance to inspect the valve, you can access the security control for Vent 3 via the Matrix. The Blocker IC code is c0rt3xFRZ. \n\nShould any further leaks occur, please contact us again.",
+  "54fa209630636430190044d6_17": "Okay, Taylor. If you've gotten eight people AND a bodyguard together for a pint or two after we have our meeting, I'm game. Sorry about being so testy earlier. I just don't relish the idea of being beaten to a bloody pulp by some trog with an interest in my research.",
+  "54fa290d3063643019004546_0": "Ares Asia Directed Energy Weapons Laboratory Annex\n\"Aut viam inveniam aut faciam\"\n\nPlease direct your query.",
+  "54fa290d3063643019004546_1": "Auto-Repair Project\n\nAttention: all information contained herein is considered SECRET/ORCON. Duplication of files forbidden. Authorized eyes only.\n\nSelect file.",
+  "54fa290d3063643019004546_2": "Ares Asia Holdings laboratory records system.\n\"Security. Safety. Progress.\"\n\nEnter query.",
+  "54fa290d3063643019004546_3": "Congratulations, everyone! \n\nAres Europe's given us the go-ahead on entering the Griffin drone prototypes into this season of Desert Wars. Between the auto-repair circuitry, the MP laser prototypes, and the self-organizing threat assessment programs, I think we've got a great chance at being one of the stand-out stars this season. Obviously, we have a lot of work to do between now and the kickoff event, so I'm expecting plenty of crunch time.",
+  "54fa290d3063643019004546_4": "I know each and every one of you wants this as much as I do. It's hard for me to express how proud I am of this team and all the hard work you've put in over the past year. If we can pull this off, we're positioned to be one of the biggest teams in security drone hardware in the past ten years. If we buckle down and put in the hours required, I know we can do it.\n\nGlenlivet my office. Come get some.",
+  "54fa290d3063643019004546_8": "Hey, Ian... I've been encountering a worrying bug in the latest multi-drone mesh network tests. After checking on it, I'm pretty sure it originates in the self-organization subroutines. \n\nWhen the Griffin drones go into self-diagnostic mode and start sharing their telemetry data after field activity, they stop responding to external commands. Even kicking the debugger over to admin mode won't stop them.",
+  "54fa290d3063643019004546_9": "It looks like they're not responding to outside commands because they're identifying activity orders as non-critical in comparison to their attempts to share and learn from each other's telemetry.",
+  "54fa290d3063643019004546_10": "It's downright spooky. They tried to push me out of the room during one of the tests, because one started firing the onShareCleanupBasecamp function, and the rest picked up on it. They identified me as an object to be removed from their secure space - and the worst part is that the trigger condition was me trying to shut down the mesh network.",
+  "54fa290d3063643019004546_11": "I don't know, Ian. I don't like the idea of drones making value judgements about administrator orders. I'd like to strip out the self-organization code for future tests until I can debug it. I understand that we're trying to play catch-up with Renraku on the pseudo-intelligence front, but the fallout if this bug spreads could be pretty catastrophic.",
+  "54fa290d3063643019004546_12": "Just a heads up for the team - hold on further self-organization tests until you get the all clear from me, Taylor, or Yan.\n\nThere's a bug where the drone network refuses external orders while they're pursuing their self-generated directives: data sharing, learning, battle examination, et cetera.",
+  "54fa290d3063643019004546_13": "It's nothing critical, but it's going to make debugging other systems a pain in the ass until we get it sorted out. General tests are still a go.",
+  "54fa290d3063643019004546_25": "I mean, yeah, I'm all for equality... But the olympics? That's about brotherly love, the spirit of cooperation, and the unity of mankind. I can't imagine anyone using them for such transparently political purposes. It breaks my heart.",
+  "54fa290d3063643019004546_26": "Xia, I was hoping to take a look at your power output test data some time soon. I'm going to be in and out of the office all day, so just let yourself in and put them on my desk. The code is 98144.",
   "5524518b3234376c45004dca_8": "RE: Museum Details\n\nChou,\n\nPer our previous discussion, I've attached to this email the revised museum blueprints. The prints outline various changes to the structure and building materials that need to be implemented as soon as possible.",
   "5524518b3234376c45004dca_9": "Some backtracking may be necessary, but it will cut supply and building costs by over thirteen percent without compromising the museum's size and grandeur.\n\nI know you're against it, but production output will have to increase in order to meet our end-of-year unveiling. I'll leave it up to you to figure out the details. But if I find that you and your team are slacking off again, more cuts will be made.",
   "5524518b3234376c45004dca_10": "As to the loss of your worker, Mr. Fei, I offer you my condolences. However, we both know construction is dangerous work, and accidents are commonplace. You can look at this as an opportunity to hire someone more competent, and who won't get himself killed.\n\nZheng, Lao\nGanxian Enterprises",
@@ -3262,6 +3587,9 @@
   "5524518b3234376c45004dca_13": "I'll forward you the contact information of a Ganxian-funded organization that can assist you with such matters.\n\nSung, Melissa\nQilin Legal Practice, \nA Ganxian Subsidiary",
   "5524518b3234376c45004dca_14": "RE: Retracting Investment\n\nDear Mr. Ping,\n\nI can assure you that the recent rumors regarding construction infractions, worker fatalities, and malpractice are all untrue. Complete fiction invented by the local gossip circuits to stir up trouble for hardworking men like myself.",
   "5524518b3234376c45004dca_15": "I've taken every possible precaution with this museum, and have spared no expense. Should you need proof, I'll send you my lawyer's contact information. I promise you'll find no infractions filed against me or Ganxian Enterprises. Your investment is sound.\n\nYour friend,\nZheng, Lao\nGanxian Enterprises",
+  "55393bf1306364bc13007a89_3": "Vasilisa - We've got a window for the shipment. We're going to have to get to the harbor in the next few hours. Tell Galina and the others to pack up everything you've got and get ready to haul it through the storm drains toward the meeting spot.\n\nWe can't afford to miss this opportunity.",
+  "55393bf1306364bc13007a89_4": "Hey, Yaroslav... Aleksandr's still not back from his scouting trip yet. He said he found a stockroom behind Mrs. Yang's Jade Mountain restaurant. There were also a bunch of keycards for it - belonged to some woman named Magpie. He's out through it now. We can't just leave him behind! Can't you delay this hand-off a few more hours?",
+  "55393bf1306364bc13007a89_6": "No, Vasilisa, I can't delay the hand-off. The ship will leave when it leaves... If Aleksandr's not back in time to make it, it's his own damn fault.\n\nNow get your crew in high gear and make sure we've got the goods by the time things are set!",
   "560196f43063640011003b25_2": "Cheung, how are we coming with the next revision of the 'Reaper' personafix chips? Yamada says that the cyberware suite adjustments have been made, and I'm anxious to get them into preliminary testing before the month is out. If anything is blocking you, let me know - I'll get you what you need right away.\n\n- J. Ngai, Senior Researcher",
   "560196f43063640011003b25_3": "Everything is on schedule. We had to take some of the sleep cycle subroutines out and revise them in simulation; they were adversely affecting norepinephrine production, and our subjects weren't generating the hostility levels that we were looking for.\n\nWe should have the new chips ready in the next few days. After that, we can run a few subjects in live tests. Do you have a preferred locale in mind?\n\n- Dr. Cheung, Neural Engineering Team Lead",
   "560196f43063640011003b25_4": "I'll have to check with the transport division, but I'm guessing that Sham Shui Po is our best bet. Any tests that we conduct will get written off as the kind of random violence that's endemic among the SINless population there.\n\nWe don't want the authorities - or, heaven forbid, another megacorp - taking an interest in the tests we're running.\n\n- J. Ngai, Senior Researcher",
@@ -3442,55 +3770,10 @@
   "56200fb93063645c12004357_5": "Got it. We'll shift priorities immediately.\n\n- Winston Deng, Logistics Officer",
   "56200fb93063645c12004357_6": "Okay, people. We've had to change the code for the weapons locker again. Our security drones kept crashing whenever anyone input the previous code.\n\nQA has managed to track the problem down to an easter egg that somebody wrote into their object recognition code. I guess that '1337' has some significance to some joker on the Engineering team.",
   "56200fb93063645c12004357_7": "Given this new information, we've changed the code to 4077. Hopefully this will resolve our random drone crashes.\n\n- Y. Furukawa, Security Division",
-  "54f9e71c30636498130044b1_4": "Attention: Ares Asia Holdings employees and residents.\n\nLast week, Knight-Errant officers responsible for the security of this facility received several reports of suspicious activity in the public area of the building. At 13:31 last Tuesday, security footage shows a Troll, approximately 20-28 years of age, entering the public mezzanine areas of the building. The subject was seen attempting to gain access to restricted areas.",
-  "54f9e71c30636498130044b1_5": "The subject exited the facility before Knight-Errant could intercept and question him. Reports from Ares citizenry indicates the subject was asking about research labs working on directed energy weapons.\n\nSeveral hours later, the subject was seen re-entering the building from a side entrance, wearing a custodial uniform.",
-  "54f9e71c30636498130044b1_6": "Knight-Errant guards attempted to detain the subject, but during their arrest attempt both guards were severely injured.\n\nAny employee or resident should contact security immediately if they see this troll. Do not attempt to detain him or interact with him in any way. The subject is considered highly dangerous.",
-  "54f9e71c30636498130044b1_7": "{{GM}}There is a note attached from Knight-Errant security.{{/GM}}\n\nDr. Taylor, it's come to our attention that you have not been treating this threat with the seriousness we believe it deserves. Please remember that the safety of your person and your research is not solely your concern - a strike against you is a strike against all of Ares Macrotechnology. When engaging in off-site entertainment from now on, we would request that you travel with a group. Thank you.",
-  "54f9e71c30636498130044b1_8": "I've had to change the emitter and focusing array in our latest MP IV \"Redline\" prototype. Prior to this, we were using the same emitter array as the MP Laser III, since it's a proven design. Unfortunately, that array is too large to continue using at this point, and there's legacy software that we need to update. The largest problem is that the outer lens is 3 milimeters too large for our new housing.",
-  "54f9e71c30636498130044b1_9": "In light of that, I've commissioned twenty new focusing arrays. They're being manufactured in Detroit, but should arrive next week at the latest. The fabrication technique is the same type that we acquired from Zeiss last year - it should give us superior beam coherence even in high dust and fog situations.",
-  "54f9e71c30636498130044b1_10": "Personal notes on MP Laser I research.\n\nI've been going back through the files from Ares Arms research on the original MP Laser. A lot of the work was done by one Dr. Elliot Mills-Fargo. Unfortunately, Mills-Fargo is dead. From what I can gather, his son killed him during a drunken argument. What's curious is that most of the research files have been heavily redacted. It's all very curious.",
-  "54f9e71c30636498130044b1_11": "It's almost as if Ares Arms doesn't want anyone to know anything about the initial research. It's very curious, given that we're all supposed to be working toward the same thing. Aren't we?\n\nFrom what I can gather, Mills-Fargo had a radically different design philosophy than Hardingham and I.",
-  "54f9e71c30636498130044b1_12": "Most of Mills-Fargo's notes indicate he was primarily interested in purely vector soliton fiber lasers, rather than our own dye-doped Matrix technology. From what I understand, that's also the basis for Winter Systems' own attempts at a man-portable laser solution. I can't find any evidence of how they would have developed that technology without access to Mills-Fargo's work, though. Curious.",
-  "54f9e71c30636498130044b1_15": "Hardingham, I cannot BELIEVE you. Did you tattle on me to Knight-Errant, saying I'd blown off the security brief and ran to go drink alone? Psh, I'm a senior researcher, not a bloody prisoner. If I decide to go have a drink on my own, that's my business. Besides, Central and Admiralty are both crawling with police at any hour. They're AAA-secure, for god's sake.",
-  "54f9e71c30636498130044b1_16": "Listen, H. I really do hear what you're saying about security, and I promise I'm not taking it lightly. I was thinking we could hit up The Pawn after the meeting tomorrow. I've got eight or so takers from the lab, and Knight-Errant promised to loan us a low-profile bodyguard to make sure nothing goes awry. How's that sound to you?",
-  "54f9e71c30636498130044b1_18": "H, one of the researchers downstairs hit me up in a meeting about supporting something called \"Project 2231\". It's headquartered in the Algonquin-Manitou Council - some godforsaken black site called Complex #68G. I guess it has something to do with that debacle in Chicago - research into cleaning up the CEZ and whatnot. I thought it'd be nice if we could give them a hand - just lend them a prototype or the specs, let 'em test the laser out there.",
-  "54fa209630636430190044d6_3": "Preliminary reports aren't good. We can miniaturize the aperture and emission array from the MP Laser III, and it's definitely possible to get down to a handheld size, but that's never been a problem. \n\nEnergy density is the core concern. Our batteries just aren't up to snuff if we shrink them down to pistol size.",
-  "54fa209630636430190044d6_4": "Without the MP Laser III's battery pack, we'll be lucky if we ever find a way to break six or seven shots. It's a terrible problem, and one the boys over in Materials Science have been dragging their feet on.\n\nI've been checking into using some of the new dual-phase batteries, but the cost seems prohibitive.",
-  "54fa209630636430190044d6_5": "I've made a note to Director Hui asking if we could get some help from Ares Arms Europe - the Firelance research team's made a great deal of headway using staged graphene capacitors. Maybe there's something we could learn from them.",
-  "54fa209630636430190044d6_12": "I believe we can increase efficiency in these cases by including a supercooling medium - liquid nitrogen or the like - to reduce the heat pump's draw from the power systems. Maybe something like we worked out for the Sentinel P Series berths.",
-  "54fa209630636430190044d6_13": "Ares Asia Holdings integrated email system.\n\"Security. Safety. Progress.\"\n\nEnter query.",
-  "54fa209630636430190044d6_14": "Taylor, I don't think you're taking this security breach seriously enough. A bloody troll tried to waltz into the building not just once, but twice. He beat up some of the bullyboys downstairs, and he's definitely after our work. And you want to waltz off to the pub like nothing's happened? At least go in a group, man!",
-  "54fa209630636430190044d6_15": "Listen, I don't know how you managed to beat me in that last game, but I know you're cheating. All the data checks out, but I can't believe your aim's suddenly gotten so much better than mine. When I find out what hack you cooked up, you're going to owe me fifty nuyen. Either that, or your characters are all going to be wearing bright green lime costumes from now on.",
-  "54fa209630636430190044d6_16": "Dr. Taylor, we appreciate your concern about the threat neutalization system leaking from your office air vent. Your safety - and the safety of the lab - are our topmost priorities. Until we can get maintenance to inspect the valve, you can access the security control for Vent 3 via the Matrix. The Blocker IC code is c0rt3xFRZ. \n\nShould any further leaks occur, please contact us again.",
-  "54fa209630636430190044d6_17": "Okay, Taylor. If you've gotten eight people AND a bodyguard together for a pint or two after we have our meeting, I'm game. Sorry about being so testy earlier. I just don't relish the idea of being beaten to a bloody pulp by some trog with an interest in my research.",
-  "54fa290d3063643019004546_0": "Ares Asia Directed Energy Weapons Laboratory Annex\n\"Aut viam inveniam aut faciam\"\n\nPlease direct your query.",
-  "54fa290d3063643019004546_1": "Auto-Repair Project\n\nAttention: all information contained herein is considered SECRET/ORCON. Duplication of files forbidden. Authorized eyes only.\n\nSelect file.",
-  "54fa290d3063643019004546_2": "Ares Asia Holdings laboratory records system.\n\"Security. Safety. Progress.\"\n\nEnter query.",
-  "54fa290d3063643019004546_3": "Congratulations, everyone! \n\nAres Europe's given us the go-ahead on entering the Griffin drone prototypes into this season of Desert Wars. Between the auto-repair circuitry, the MP laser prototypes, and the self-organizing threat assessment programs, I think we've got a great chance at being one of the stand-out stars this season. Obviously, we have a lot of work to do between now and the kickoff event, so I'm expecting plenty of crunch time.",
-  "54fa290d3063643019004546_4": "I know each and every one of you wants this as much as I do. It's hard for me to express how proud I am of this team and all the hard work you've put in over the past year. If we can pull this off, we're positioned to be one of the biggest teams in security drone hardware in the past ten years. If we buckle down and put in the hours required, I know we can do it.\n\nGlenlivet my office. Come get some.",
-  "54fa290d3063643019004546_8": "Hey, Ian... I've been encountering a worrying bug in the latest multi-drone mesh network tests. After checking on it, I'm pretty sure it originates in the self-organization subroutines. \n\nWhen the Griffin drones go into self-diagnostic mode and start sharing their telemetry data after field activity, they stop responding to external commands. Even kicking the debugger over to admin mode won't stop them.",
-  "54fa290d3063643019004546_9": "It looks like they're not responding to outside commands because they're identifying activity orders as non-critical in comparison to their attempts to share and learn from each other's telemetry.",
-  "54fa290d3063643019004546_10": "It's downright spooky. They tried to push me out of the room during one of the tests, because one started firing the onShareCleanupBasecamp function, and the rest picked up on it. They identified me as an object to be removed from their secure space - and the worst part is that the trigger condition was me trying to shut down the mesh network.",
-  "54fa290d3063643019004546_11": "I don't know, Ian. I don't like the idea of drones making value judgements about administrator orders. I'd like to strip out the self-organization code for future tests until I can debug it. I understand that we're trying to play catch-up with Renraku on the pseudo-intelligence front, but the fallout if this bug spreads could be pretty catastrophic.",
-  "54fa290d3063643019004546_12": "Just a heads up for the team - hold on further self-organization tests until you get the all clear from me, Taylor, or Yan.\n\nThere's a bug where the drone network refuses external orders while they're pursuing their self-generated directives: data sharing, learning, battle examination, et cetera.",
-  "54fa290d3063643019004546_13": "It's nothing critical, but it's going to make debugging other systems a pain in the ass until we get it sorted out. General tests are still a go.",
-  "54fa290d3063643019004546_25": "I mean, yeah, I'm all for equality... But the olympics? That's about brotherly love, the spirit of cooperation, and the unity of mankind. I can't imagine anyone using them for such transparently political purposes. It breaks my heart.",
-  "54fa290d3063643019004546_26": "Xia, I was hoping to take a look at your power output test data some time soon. I'm going to be in and out of the office all day, so just let yourself in and put them on my desk. The code is 98144.",
-  "55393bf1306364bc13007a89_3": "Vasilisa - We've got a window for the shipment. We're going to have to get to the harbor in the next few hours. Tell Galina and the others to pack up everything you've got and get ready to haul it through the storm drains toward the meeting spot.\n\nWe can't afford to miss this opportunity.",
-  "55393bf1306364bc13007a89_4": "Hey, Yaroslav... Aleksandr's still not back from his scouting trip yet. He said he found a stockroom behind Mrs. Yang's Jade Mountain restaurant. There were also a bunch of keycards for it - belonged to some woman named Magpie. He's out through it now. We can't just leave him behind! Can't you delay this hand-off a few more hours?",
-  "55393bf1306364bc13007a89_6": "No, Vasilisa, I can't delay the hand-off. The ship will leave when it leaves... If Aleksandr's not back in time to make it, it's his own damn fault.\n\nNow get your crew in high gear and make sure we've got the goods by the time things are set!",
   "55834c0d30303120180000a8_2": "{{GM}}A muffled, annoyed voice shouts from the other side.{{/GM}}",
   "55834c0d30303120180000a8_3": "All deliveries go through the maintenance manager.\n\nHer office is right around the corner. Got a big sign on the front. Can't miss it.",
   "55834c0d30303120180000a8_5": "Lucky you. One second, and I'll let you fill out the property-damage forms on our terminal.",
   "55834c0d30303120180000a8_6": "All right, come on in.\n\nJust don't go poking around the security system - stick to the forms. Terminal's in the back.",
-  "55847bc2303031201800016e_0": "This room is secured by a small keypad.",
-  "559b0021303031281d001b57_0": "This dated door lock looks like it's recently been upgraded with a keycard scanner.",
-  "559efc5a303031d41c00654d_0": "A simple keypad with worn buttons.",
-  "55a83fa1303031401e006bb0_1": "The files are a collection of research notes regarding a creature, simply referred to as the \"subject,\" held within the containment chamber. After clicking through a few files, you manage to find a few choice bits.",
-  "55a83fa1303031401e006bb0_2": "It appears the researcher in charge of this project was tasked with destroying the creature's connection to what's vaguely called \"Something Else.\" According to the notes, the creature's tie to the Else is through its aura. Experiments to sever the connection have thus far been unsuccessful, and have yielded unpredictable results.",
-  "55a83fa1303031401e006bb0_3": "One of the more productive experiments involved igniting a magical powder under extreme heat to sever the connection via shock. It was ultimately ineffective, but the researcher highlights the ending result as significant. While the method failed, the aural influence of the Else retreated from the auras of all the metahumans in the vicinity.",
-  "55a83fa1303031401e006bb0_4": "Immediately afterward, all the researchers involved with the test felt different. Better. Their fears surrounding the project lessened, and they became more clearheaded. The effect has lasted and appears to be permanent. Further investigation revealed that the reason for the Else's aural retreat was due to the superheated formula's astral reaction. Its explosion apparently ripped holes into the astral plane, cutting off influence from the aura of the Else.",
-  "564397ba643661780e006f09_3": "You slide the barcoded section of your visitor pass through the reader.\n\nA moment later, a light above the elevator flashes red, and a harsh warning tone screeches out from the door panel's speakers.",
   "564397ba643661780e006f09_8": "Of course I do. I've got a keycard. But if you think I'm gonna use it to let someone without the proper clearance up there, you're dreaming.\n\nNow get to the front desk, and talk to the sergeant on duty. And don't bother me again unless you've gotten your badge upgraded.",
   "564397ba643661780e006f09_9": "...Oh, and take that ghoul with you. He doesn't bother me none - my uncle has HMHVV. But he's liable to give my fellow constables a heart attack.",
   "564397ba643661780e006f09_10": "{{GM}}She raises a hand to stop you.{{/GM}}\n\nSpare me. I know a ghoul when I see one. But right at this moment, you know what he isn't? \n\nMy problem.",
@@ -3499,18 +3782,6 @@
   "564397ba643661780e006f09_13": "See that he does. He goes wandering off, somebody might kill him.",
   "564397ba643661780e006f09_15": "Look. If the desk sergeant didn't upgrade your badge, you're out of luck. \n\n{{GM}}She raises a hand.{{/GM}}\n\nAnd before you ask, don't even think about trying to convince me to use my keycard. It isn't my job to let you up there, it's my job to keep unauthorized people *out.*",
   "564397ba643661780e006f09_22": "Best of luck, then. Now get the hell out of my face.\n\nIf you try to swipe that badge again without the proper clearance, I promise you, you're gonna regret it.",
-  "54d501c5306364544f000196_0": "Eastern Tiger FileOS 2.2.1\n\nFiles:\n1.) Development Diary - Project Overview\n2.) Development Diary - Phenotypic Alteration\n3.) Development Diary - Longevity research\n\nPlease select file data.",
-  "54d501c5306364544f000196_1": "Initial research into metagenetics presents a singular challenge: to wit, the study not of genes themselves, but of the interaction between genetics and the unseen world of astral space.\n\nIf the creation of a particular metatype or magically-expressed phenotype was as simple as the recombination of given amino acid sequences, then the creation of mages would be as simple as the expression of a given eye color or skin tone.",
-  "54d501c5306364544f000196_2": "Unfortunately, such expressions are far more complex. The expression of traits previously considered to be 'supernatural' is a complex interplay between mundane DNA, the condition of the ambient manasphere at the time of development, and the interactions between genes and what we have dubbed 'astral shadows.'\n\nAny research into these is fraught with difficulty, due to their resistance to traditional - that is to say - technological - instruments.",
-  "54d501c5306364544f000196_3": "Ergo, Omega Sequence #358G is a project de-coupled from the usual safeguards against project overruns. We have been granted extensive magical assistance in our pursuit of higher metagenetic understanding - as well as autonomy from legal concerns.\n\nAs such, Omega Sequence project materials must be kept in Eastern Tiger secure facilities only. Deviation from this may result in local law enforcement interest, and subsequent cleanup costs can be prohibitive. <<",
-  "54d501c5306364544f000196_4": "Phenotypic alteration is the key process which allows for the Omega Sequence project to progress. Ordinarily, an organism's phenotype is set and cannot be changed after a very early point in development. Morphology, phenology, replication processes: any alteration in the coding sequence of a living organism is invariably fatal.\n\nExcept in the case of the Omega Sequence.",
-  "54d501c5306364544f000196_5": "A combination of alkylating agents, ambient mana control, and potent alpha emitters allow us to control the replication of the Omega Sequence metagene. \n\nThis is accomplished through alteration of the interactions between DNA and their astral shadows - the building blocks of metagenetics and mana-based abilities.",
-  "54d501c5306364544f000196_6": "To understand this concept, consider an Indonesian shadowplay. The story one watches is not of the puppets, but the shadows they cast. A skillful puppeteer manipulates not just the puppets, but the space between the screen and the viewer.\n\nSo, too, is it with metagenetics. Magical aptitude, metagenetic traits, and formerly unknown parazoology are revealed when mana levels reach a sufficient point to allow the astral shadows of DNA to engage in their delicate, powerful dance of replication.",
-  "54d501c5306364544f000196_7": "To change the metagenetics of an organism, we do not manipulate only the subject's DNA, but the space between that DNA and the astral plane. We cast the requisite shadows, engendering change that cannot be explained solely by base pairs, alleles, and nucleotides.\n\nControl is our challenge. Control is a delicate art: it requires patience and perseverance, as well as scientific acumen. But with a fine enough degree of control, we will be able to replicate magical abilities, trait expression, and 'black swan' effects.",
-  "54d501c5306364544f000196_8": "What are these 'black swan' traits? Individuals born during events which cause ambient mana to spike have been known to express extreme magical potential and metatraits not possessed by the majority of their metatype. Research into Homo Sapiens Nobilis subjects born during the Awakening, for instance, indicate that ordinary Elven longevity simply does not apply - that there is no upper bound to their telometric regeneration. \n\nEffectively, they appear to be immortal. <<",
-  "54d501c5306364544f000196_9": "The goal of the Omega Sequence project is to harness and unlock these black swan metatraits, beginning with the question of the longevity factor in Homo Sapiens Nobilis. \n\nTreatments for extending human lifespans already exist, of course: organ transplantation can extend life by up to fifty years, and Leonization treatment can theoretically extend life for several hundred. Yet the drawbacks of these are apparent to any who scratch the surface.",
-  "54d501c5306364544f000196_10": "Leonization is prohibitively expensive, and erodes the patient's essence with every treatment, leading to eventual systemic collapse. Organ transplants can preserve the body, but plaques build up in the patient's neural tissue, and the patient must take a cornucopia of immunosuppressants for the duration of their life.\n\nTrue longevity lies in preventing aging from occurring at all.",
-  "54d501c5306364544f000196_11": "Omega Sequence #358G represents our most advanced metagenetic prototype yet. Preliminary results indicate that the test clone's age will lock at 19 years, and progress no further. In order to test this, we have induced artificial aging of the clone through our FastGro organ replacement process.\n\nUnfortunately, this has lead to an explosive cancer and mutation rate, rendering it non-viable for any other types of metagenetic research. Even so, the value of this test subject cannot be overstated. <<",
   "5578c5833234318018008611_0": "{{GM}}Is0bel takes a quick glance at the terminal.{{/GM}}\n\nI'll be damned. It's logged into an admin inbox, and somebody left it unlocked.\n\nI can't open the door for you from here, but we can read the messages if you want.",
   "5578c5833234318018008611_4": "Look. I'm gonna come right out and say it: the security guys are right. There's something horribly wrong with that Noodle Extruder.",
   "5578c5833234318018008611_5": "I ran a diagnostic on it this afternoon. I was halfway through recalibrating the broth nozzles when the damned thing started humming. And, sure enough, it started churning out steaming-hot jook-sing noodles... just dumping 'em into the palms of my hands.\n\nYou don't even want to see the blisters I'm sporting right now.",
@@ -3530,10 +3801,99 @@
   "5578c5833234318018008611_19": "{{GM}}She shrugs.{{/GM}}\n\nAll right. Your call.",
   "558f20f53234311c0f00323e_5": "{{GM}}She manipulates the electrical panel in front of her and some lights flicker and fade from the display.{{/GM}}",
   "558f20f53234311c0f00323e_6": "It is rudimentary. Poorly secured.\n\n{{GM}}His voice takes on a scolding tone.{{/GM}}\n\nShoddy handiwork, all around. To be fair, this shouldn't come as a surprise, given how quickly Tsang's people must have thrown this up.\n\nNow, if they were really smart, they would have interla--",
-  "558f20f53234311c0f00323e_7": "Yes, yes, of course. Rewiring it to unleash hell on the Tsang security forces would be a trivial matter - wouldn't take me five minutes.\n\n{{GM}}He raises an eyebrow with a smile.{{/GM}}\n\nWould you like me to do that?"
+  "558f20f53234311c0f00323e_7": "Yes, yes, of course. Rewiring it to unleash hell on the Tsang security forces would be a trivial matter - wouldn't take me five minutes.\n\n{{GM}}He raises an eyebrow with a smile.{{/GM}}\n\nWould you like me to do that?",
+  "565f3a6b62663208210043e7_17": "Everything is ready on our end. Now you need to hold up your end of the deal.\n\nThe package has to be delivered before the wildcard leaves the Evidence Room, or this whole thing is going to get messy.",
+  "565f3a6b62663208210043e7_20": "If things do get messy, it's your ass, Lam. Krait wants this to go by the numbers, and that means both the package and the wildcard caught in the same trap. We can't chance the package catching a bullet before we can question her, and a firefight in the hallway could raise questions.\n\nYou know your job. Do it well, and you'll get what you were promised.",
+  "565f3a6b62663208210043e7_25": "Mr. Lam,\n\nMuch as I appreciate your concern for the citizens of Hong Kong, it is not your place to question my tactics. The behavior of the SDU is none of your concern.",
+  "565f3a6b62663208210043e7_26": "The changes that you hope to see will never come about while Mitsuhama is viewed favorably by the Executive Council. Our client wants to see its reputation tarnished, and a certain amount of heavy-handedness on our part is necessary to make that happen.\n\nIt's all a part of the plan, Senior Inspector. You do your job, and let me do mine.",
+  "565f3a6b62663208210043e7_33": "All right, Koo. I've reconsidered your proposal, and I want in.\n\nYou were right - Qiu is a lost cause. She's corporate to the bone, and trying to argue with her is like talking to a brick wall. She doesn't give a damn about what the HKPF is supposed to stand for. All that matters to her is the company's bottom line.",
+  "565f3a6b62663208210043e7_35": "It's funny. I used to be such an idealist... I joined the HKPF because I wanted to help people. But that isn't what this organization is about, whatever the recruiters say.\n\nGood cops don't have a place in Mitsuhama's police force. The corporate culture of the HKPF either changes them if they're weak, or chews them up if they're strong. Either way, they wind up broken, and I can't be a part of that machine any more.",
+  "565f3a6b62663208210043e7_36": "The big change you're talking about... it's a chance to fix things. A real, honest-to-God chance. And so, as much as I hate your methods, I'm going to help you.\n\nI'm not doing it for the money. I'm doing it because I want the HKPF to be better, and this is a chance to make that happen. A remote chance, maybe, but it's better than nothing.",
+  "565f3a6b62663208210043e7_38": "Tell Krait I'm in. I can bring you Qiu, and I can help you to dismantle this task force. But you should know that if you've been bullshitting me - if things *don't* change for the better - I'm coming after you. You can count on that.",
+  "565f3a6b62663208210043e7_47": "Irene,\n\nI know that you have every reason to hate the police, but hear me out. What happened to your family was wrong. I'm gonna do everything I can to make it right.",
+  "565f3a6b62663208210043e7_48": "I can't bring your husband back, but I can help make sure that the constables who killed him pay for their crime. Big changes are coming - I promise.\n\nBetween then and now, please allow me to cover your mortgage payments. I've recently come into a large sum of money, and I want you to have it. Consider it a show of good faith until I can bring you the justice that you deserve.",
+  "565f3a6b62663208210043e7_73": "Don't make me regret the fact that I brought you onto this team. Quit haranguing Krait with your high-minded bullshit - she's a busy woman, and she doesn't want to hear it.",
+  "565f3a6b62663208210043e7_74": "Krait is a businesswoman. She's isn't in this to change things, she just wants to get paid.\n\nIf you keep harping about what \"the people\" need, you're gonna piss her off, and then we'll both land on her shit list.",
+  "565f3a6b62663208210043e7_75": "I get that you have ideals. I respect them. But repeat this to yourself until it sinks in: \"the people\" aren't paying us. *Ares* is.\n\nWe do what they say, and sometimes that means hurting people. Sack up and deal with it.",
+  "565f3a6b62663208210043e7_77": "Remember, Lam: ultimately, everything we're doing is for the greater good. Just wait until you see what's happening in Tai Po with your own eyes... the change that you're looking for is coming, and as long as everything goes according to plan, it'll be here before you know it.\n\nPlay it cool, and everything will be just fine.",
+  "565f3a6b62663208210043e7_82": "Mr. Koo tells me that you've accepted our offer. Welcome aboard.",
+  "565f3a6b62663208210043e7_83": "Once you've delivered Qiu, report to me and we'll have you relocated to the Tai Po facility. You'll be safe there; we have the location under 24-hour guard, for obvious reasons.\n\nFrom there on out, all that you need to do is keep your head down and count your money. You keep up your end, and you're soon to be a very wealthy - and influential - man.",
+  "55440e133234317419003c72_2": "We need to talk about these new regulations that you keep handing down. Look, I used to be a merchant marine - I get it, I know how important procedure is on a boat, and I know the mindset that you're working against. But some of these new regs are bordering on draconian, and they're getting in the way of our maintenance crews downstairs.",
+  "55440e133234317419003c72_3": "Order is a good thing. Micromanaging isn't. So let's talk about it, okay?",
+  "55440e133234317419003c72_4": "We've got a hell of an infestation going on in the lower levels, and we need to start doing something about it. Can I count on you and your boys to help me with this? I know that M. would frown on what I'm proposing, but she isn't doing anything to help. We have to take matters into our own hands before things get ugly.",
+  "55440e133234317419003c72_5": "This was exactly what I was afraid of, C. Those bloody rats have eaten us out of house and home, and now that their food supply is gone, they've decided to turn on us.\n\nIt's pretty clear that M. can't - or won't - use her magic to fix this. So it's on us to deal with the fallout.",
+  "55440e133234317419003c72_6": "I've had the upstairs maintenance crews set aside a couple of containers as a quarantine area/sickroom. It's inevitable that we're gonna start seeing people getting sick, and we need a place to shelve them.\n\nIf we don't do this, we're going to have a panic on our hands. VITAS deaths aren't pretty.",
+  "55440e133234317419003c72_7": "Yas,\n\nTell your brother that I got his note, and that I'll be there. I don't know what all of this is about, but I have a guess, and if I'm right... well, I'm in. Things have to change around here, for all of our sakes.",
+  "556d00e43234312c01003a3c_6": "The damned sprinklers went off again. The entire kitchen was flooded, and Chef Bun quit.\n\nWe're going to have to go with third-party caterers for the big event this weekend, because we sure as hell can't steam a few thousand clams without any kitchen staff.",
+  "5595deaf30303184110076c7_1": "Dr. Yu,\n\nAs I expressed in person, the ASIST-based security project is on an accelerated timetable. As such, I require regular updates to track progress. What is the status of the device?",
+  "5595deaf30303184110076c7_2": "RE: Progress Report \n\nMrs. Tsang, \n\nPlease forgive my lack of proactive communication. I have been working around the clock to meet your timetable and was ignoring my mail in order to focus on the task.",
+  "5595deaf30303184110076c7_3": "Lab Twelve has already been refitted to support the ASIST project, and I have several noted experts on memory modification contracted. The security project is ahead of schedule, despite the timing concerns that I articulated in our initial conversation.",
+  "5595deaf30303184110076c7_4": "I must stress, however, that even though we are ahead of schedule, the operation's probability of success is low. I just wish to set the appropriate level of expectations.\n\nBest Regards,\nDavid Yu",
+  "5595deaf30303184110076c7_5": "RE:RE: Progress Report \n\nI am pleased that you are ahead of schedule, Mr. Yu, but let us be clear - my expectations are already set. \n\nI expect success.",
+  "5595deaf30303184110076c7_6": "RE:RE:RE: Progress Report \n\nMrs. Tsang,\n\nWere this a simple memory wipe or even a straight replacement, e.g., swapping one discrete memory for another, my confidence would be quite high. The technology and techniques are mature and well documented.",
+  "5595deaf30303184110076c7_7": "The process of replacing a seminal event in a subject's time line and then revising its myriad downstream memories is daunting work even in an open-ended time frame. Given the duration of the task, I cannot, in good conscience, predict higher than a slim probability of success.\n\nRespectfully,\nDavid Yu",
+  "5595deaf30303184110076c7_8": "RE:RE:RE:RE: Progress Report \n\nDeal with the seminal event within the proscribed timetable. Edward is 65. If the downstream memories appear contradictory or confusing, we will \"treat him\" for a medical condition linked to senility while we work the bugs out.",
+  "5595deaf30303184110076c7_9": "RE:RE:RE:RE:RE: Progress Report \n\nYes, madam.",
+  "55a46e58303031641b0033aa_0": "INTERNAL ANNOUNCEMENT: Tsang Security Increase\n\nThe Tsang company has increased its security measures in a company-wide movement to protect its investments. Tsang's actions on this matter are to remain company knowledge only. Any mention or leak of this information will not be tolerated. Employees found guilty of divulging said security movement to outside parties will be blacklisted and purged from Tsang Mechanical Services.",
+  "55a46e58303031641b0033aa_1": "Security protocols will double throughout Tsang proper. In the case of Laboratory Twelve, security will be enhanced threefold for optimum protection. Those who work in Laboratory Twelve will be upgraded to Omega-level clearance. Admittance to the laboratory will be heavily monitored, and all visitors must have Omega clearance or higher with critical business in the area.",
+  "55a46e58303031641b0033aa_2": "The captain of this station has preapproved a limited release of Laboratory Twelve's elevator code to Omega personnel. Receipt of this message is proof of your authorization.\n\nWarning: This information is highly sensitive and should remain restricted to Omega-plus knowledge only. Violators will experience aforementioned blacklisting and company purging.",
+  "55a46e58303031641b0033aa_3": "The captain of this station has preapproved a limited release of Laboratory Twelve's elevator code to Omega personnel. Receipt of this message is proof of your authorization.\n\nWarning: This information is highly sensitive and should remain restricted to Omega-plus knowledge only. Violators will experience aforementioned blacklisting and company purging.",
+  "55a46e58303031641b0033aa_6": "ATTENTION:\n\nOur security staff has been allocated extra gear to assist in the containment of our high-priority test subject. Effective immediately, all gear assigned to this floor's patrols is to *remain* on this floor. No more lending or borrowing with other stations' staff.",
+  "55a46e58303031641b0033aa_7": "To ensure that others do not take our property, we've changed the code to the equipment room, which is now 8974. This code is not to be shared outside our department.\n\nCaptain Lo-Kang\nLab Head of Security",
+  "55cd842b643661e81700138c_2": "ATTENTION:\n\nOur security staff has been allocated extra gear to assist in the containment of our high-priority test subject. Effective immediately, all gear assigned to this floor's patrols is to *remain* on this floor. No more lending or borrowing with other stations' staff.",
+  "55cd842b643661e81700138c_3": "To ensure that others do not take our property, we've changed the code to the equipment room, which is now 8974. This code is not to be shared outside our department.\n\nCaptain Lo-Kang\nLab Head of Security",
+  "5583852530303198170031ca_0": "INTERNAL ANNOUNCEMENT: Tsang Security Increase\n\nThe Tsang company has increased its security measures in a company-wide movement to protect its investments. Tsang's actions on this matter are to remain company knowledge only. Any mention or leak of this information will not be tolerated. Employees found guilty of divulging said security movement to outside parties will be blacklisted and purged from Tsang Mechanical Services.",
+  "5583852530303198170031ca_1": "Security protocols will double throughout Tsang proper. In the case of Laboratory Twelve, security will be enhanced threefold for optimum protection. Those who work in Laboratory Twelve will be upgraded to Omega-level clearance. Admittance to the laboratory will be heavily monitored, and all visitors must have Omega clearance or higher with critical business in the area.",
+  "5583852530303198170031ca_2": "The captain of this station has preapproved a limited release of Laboratory Twelve's elevator code to Omega personnel. Receipt of this message is proof of your authorization.\n\nWarning: This information is highly sensitive and should remain restricted to Omega-plus knowledge only. Violators will experience the aforementioned blacklisting and company purging.",
+  "5583852530303198170031ca_3": "The captain of this station has preapproved a limited release of Laboratory Twelve's elevator code to Omega personnel. Receipt of this message is proof of your authorization.\n\nWarning: This information is highly sensitive and should remain restricted to Omega-plus knowledge only. Violators will experience the aforementioned blacklisting and company purging.",
+  "5583852530303198170031ca_6": "{{GM}}>>Datastore Passcodes Request\n*Lee, Shan*\n\nI was informed that you're the best person to contact regarding the passcodes for the magical research center.",
+  "5583852530303198170031ca_7": "As a new recruit to the accounting team, and with security being so tight, I lack access to the center's files that are necessary to perform my biannual accounting report. I'd appreciate it if you'd send me the codes by EoD today.\n\nShan Lee,\nAccounting Specialist",
+  "5583852530303198170031ca_8": "{{GM}}>>RE: Datastore Passcodes Request\n*Magical Research*",
+  "5583852530303198170031ca_9": "What you're asking is extremely unorthodox and in blatant disregard of company protocol. My department is under constant scrutiny, and I can't afford a leak. You'll have to go through the proper channels and fill out the required paperwork if you want the passcodes.\n\nMei Lin-Jiao\nVice President of Magical Research",
+  "5583852530303198170031ca_10": "{{GM}}>>RE:RE: Datastore Passcodes Request\n*Lee, Shan*\n\nDear Ms. Lin-Jiao,\n\nAllow me to rephrase my earlier request: you send me the passcodes, and I'll review the magical research center's finances.",
+  "5583852530303198170031ca_11": "I heard that your lab's been hemorrhaging funds this last quarter. Perhaps I could massage those numbers to make the lab appear more... monetarily efficient.\n\nShan Lee,\nAccounting Specialist",
+  "5583852530303198170031ca_12": "{{GM}}>>RE: Datastore Passcodes Request\n*Vice President of Magical Research*\n\nAttached are the passcodes for my department's core system terminal. You will access the system only under my direct supervision.",
+  "5583852530303198170031ca_13": "Welcome to Tsang Mechanical Services.\n\nMei Lin-Jiao\nVice President of Magical Research",
+  "55ce278b643661e81700140a_2": "{{GM}}>>Datastore Passcodes Request\n*Lee, Shan*\n\nI was informed that you're the best person to contact regarding the passcodes for the magical research center.",
+  "55ce278b643661e81700140a_3": "As a new recruit to the accounting team, and with security being so tight, I lack access to the center's files that are necessary to perform my biannual accounting report. I'd appreciate it if you'd send me the codes by EoD today.\n\nShan Lee,\nAccounting Specialist",
+  "55ce278b643661e81700140a_4": "{{GM}}>>RE: Datastore Passcodes Request\n*Magical Research*",
+  "55ce278b643661e81700140a_5": "What you're asking is extremely unorthodox and in blatant disregard of company protocol. My department is under constant scrutiny, and I can't afford a leak. You'll have to go through the proper channels and fill out the required paperwork if you want the passcodes.\n\nMei Lin-Jiao\nVice President of Magical Research",
+  "55ce278b643661e81700140a_6": "{{GM}}>>RE:RE: Datastore Passcodes Request\n*Lee, Shan*\n\nDear Ms. Lin-Jiao,\n\nAllow me to rephrase my earlier request: you send me the passcodes, and I'll review the magical research center's finances.",
+  "55ce278b643661e81700140a_7": "I heard that your lab's been hemorrhaging funds this last quarter. Perhaps I could massage those numbers to make the lab appear more... monetarily efficient.\n\nShan Lee,\nAccounting Specialist",
+  "55ce278b643661e81700140a_8": "{{GM}}>>RE: Datastore Passcodes Request\n*Vice President of Magical Research*\n\nAttached are the passcodes for my department's core system terminal. You will access the system only under my direct supervision.",
+  "55ce278b643661e81700140a_9": "Welcome to Tsang Mechanical Services.\n\nMei Lin-Jiao\nVice President of Magical Research",
+  "558854693030316418005590_0": "INTERNAL ANNOUNCEMENT: Tsang Security Increase\n\nThe Tsang company has increased its security measures in a company-wide movement to protect its investments. Tsang's actions on this matter are to remain company knowledge only. Any mention or leak of this information will not be tolerated. Employees found guilty of divulging said security movement to outside parties will be black-listed and purged from Tsang Mechanical Services.",
+  "558854693030316418005590_1": "Security protocols will double throughout Tsang proper. In the case of Laboratory Twelve, security will be enhanced threefold for optimum protection. Those who work in Laboratory Twelve will be upgraded to Omega-level clearance. Admittance to the laboratory will be heavily monitored, and all visitors must have Omega clearance or higher with critical business in the area.",
+  "558854693030316418005590_2": "The captain of this station has pre-approved a limited release of Laboratory Twelve's elevator code to Omega personnel. Receipt of this message is proof of your authorization.\n\nWarning: this information is highly sensitive and should remain restricted to Omega-plus knowledge only. Violators will experience aforementioned black-listing and company purging.",
+  "558854693030316418005590_3": "The captain of this station has pre-approved a limited release of Laboratory Twelve's elevator code to Omega personnel. Receipt of this message is proof of your authorization.\n\nWarning: this information is highly sensitive and should remain restricted to Omega-plus knowledge only. Violators will experience aforementioned black-listing and company purging.",
+  "558854693030316418005590_6": "Did you asses change the locker code again?",
+  "558854693030316418005590_7": "Sure did. But only because your department forgot to do it.",
+  "558854693030316418005590_8": "I don't need your sass, I need the damn locker code.",
+  "558854693030316418005590_9": "2626. You're welcome.",
+  "558854693030316418005590_10": "Notice of Security Update:\n\nApparently those dicks over at maintenance have been tossing their crappy broken gear into the first-aid room. So I changed the door code. It's now 4990.",
+  "558854693030316418005590_11": "If they get pissed, just remember that it's a medical facility. The pricks'll be spewing up thanks the next time they hack someone's arm off with a loader or whatever.\n\nSigned,\nVincent - Security Engineer",
+  "55ce2801643661e81700148c_2": "Did you asses change the locker code again?",
+  "55ce2801643661e81700148c_3": "Sure did. But only because your department forgot to do it.",
+  "55ce2801643661e81700148c_4": "I don't need your sass, I need the damn locker code.",
+  "55ce2801643661e81700148c_5": "2626. You're welcome.",
+  "55ce2801643661e81700148c_6": "Notice of Security Update:\n\nApparently those dicks over at maintenance have been tossing their crappy broken gear into the first-aid room. So I changed the door code. It's now 4990.",
+  "55ce2801643661e81700148c_7": "If they get pissed, just remember that it's a medical facility. The pricks'll be spewing up thanks the next time they hack someone's arm off with a loader or whatever.\n\nSigned,\nVincent - Security Engineer",
+  "5595ddb430303184110076b4_4": "{{GM}}Most is a dense description of cost targets, metrics, financial analysis, and accounting methods. However, a short section of the final paragraph stands out.{{/GM}}\n\n...achieved 35% diversion of funds, while maintaining workmanship at generally acceptable levels. Severe downward cost pressures, large finance risk, and information control presented major challenges in executing a financial strategy for the WCLIHP.",
+  "5595ddb430303184110076b4_5": "The co-construction of two concurrent initiatives (WCLIHP, PROSPERITY) presented a major financial as well as operational challenge. Such large funding diversions are difficult to adequately obfuscate.\n\nThe author again wishes to note that the WCLIHP official records, in their current form, still may not withstand scrutiny during the post-project audit by the Executive Council. Deep revision ex post facto is advised.",
+  "5595ddb430303184110076b4_12": "{{GM}}This is an enormous scrolling list of Walled City construction expenses. Next to each is a single word.{{/GM}}\n\nREDACTED",
+  "5595ddb430303184110076b4_14": "{{GM}}An organizational hierarchy forms beside the system chart, listing upper management of the utilities component. At the top, you see a familiar name.{{/GM}} \n\nEdward Tsang, Vice President of Special Projects.",
+  "5595ddb430303184110076b4_15": "{{GM}}Directly beneath him are two subordinates.{{/GM}}\n\nCameron Yu, Construction Engineer, Excavation and Utilities.\n\n{{GM}}Under Cameron Yu, a full organizational chart fans out dozens of names and positions.{{/GM}}",
+  "5595ddb430303184110076b4_16": "{{GM}}The name of the second subordinate is missing. In its place is a single word.{{/GM}}\n\nREDACTED\n\n{{GM}}Under the second subordinate, a much larger organizational chart appears, with hundreds of nodes. In this second chart, however, the same word accompanies every node.{{/GM}}\n\nREDACTED",
+  "5595ddb430303184110076b4_17": "{{GM}}Thin threads of yellow light spring from numerous nodes in the huge system chart and begin flowing through others. \n\nThe yellow threads snake down below, bouncing through a series of nodes and changing colors, until they converge into a single brilliant point. An incandescent white word appears beside it.{{/GM}}\n\nPROSPERITY"
  },
  "unplaced": {},
  "unknown": [
+  {
+   "key": "54d5495c306364bc7300017a_24",
+   "cn": "a2_Whistleblower_s1-TissueStorage",
+   "why": "unknown, no speaker",
+   "text": ">> Eastern Tiger CoolCore Pro, v2.2.6\n\nPlease input command."
+  },
   {
    "key": "54f600cd30636414040016c0_5",
    "cn": "a2_FalseFlag_s1-1stOfficeComp",
@@ -3643,28 +4003,46 @@
    "text": "EMPLOYEE FILE: \n\nNAME: Charles Pang\nPOSITION: Data Analyst\nOFFICE: FLOOR 23\nACCESS LEVEL: Limited. Floor 1 - 24. Maintenance & Research Access.\nLAST CHECK-IN: 1"
   },
   {
+   "key": "54ff738f306364380e004946_0",
+   "cn": "a2_FalseFlag_s1-2ndSecTermInteract",
+   "why": "unknown, no speaker",
+   "text": "> Ares Asia Holdings Directed Energy Lab\n\nPlease input command."
+  },
+  {
+   "key": "54ff738f306364380e004946_1",
+   "cn": "a2_FalseFlag_s1-2ndSecTermInteract",
+   "why": "unknown, no speaker",
+   "text": "Cannot disengage door lock while alarm is active. Please verify that all alarm is off and try again."
+  },
+  {
+   "key": "54ff738f306364380e004946_2",
+   "cn": "a2_FalseFlag_s1-2ndSecTermInteract",
+   "why": "unknown, no speaker",
+   "text": "> Ares Asia Holdings Directed Energy Lab\n\nPlease input command."
+  },
+  {
    "key": "5500c9a3343061ac1b004de3_2",
    "cn": "a2_BadQi_s1-MainframePowerTerminal",
    "why": "unknown, no speaker",
    "text": "Passcode confirmed. System access now granted.\n\nChoose Action:"
   },
   {
-   "key": "552845bc323437943b0066bc_2",
-   "cn": "a2_Museum_s1-SecurityOfficeTerminal",
-   "why": "unknown, no speaker",
-   "text": "This is the one. Flip the switch on the bottom right, then plug in my datachip. The script will doctor the security logs so we can sneak you out."
-  },
-  {
-   "key": "552845bc323437943b0066bc_3",
-   "cn": "a2_Museum_s1-SecurityOfficeTerminal",
-   "why": "unknown, no speaker",
-   "text": "It's executing now.\n\n{{GM}}There's a pause. You can hear him clicking his tongue like a metronome.{{/GM}}\n\nAnd... done. Get out of there."
-  },
-  {
    "key": "55393bf1306364bc13007a89_1",
    "cn": "a2_Grendel_s1-VoryPDA",
    "why": "unknown, no speaker",
    "text": ">> Nadir O.S. 3.11 Email Client\n\nPlease select a file."
+  },
+  {
+   "key": "5578d424303031181c00695b_2",
+   "cn": "a3_TsangTower_s1-Elevator",
+   "why": "unknown, no speaker",
+   "text": "VERIFYING...\n\nSequence accepted: access to Special Projects granted. Please have your Omega ID ready at check-in."
+  },
+  {
+   "key": "5578d424303031181c00695b_4",
+   "cn": "a3_TsangTower_s1-Elevator",
+   "why": "unknown, no speaker",
+   "text": "VERIFYING...\n\nSequence accepted: access to Special Projects granted. Please have your Omega ID ready at check-in."
   },
   {
    "key": "55946dcd303031e01100856b_1",
@@ -3679,10 +4057,28 @@
    "text": "A quick look is all it takes to reveal that this terminal is an unnetworked workstation.\n\nSitting there all unattended and vulnerable, it's just asking - beggin"
   },
   {
+   "key": "55be5bc8306364001b00a06f_0",
+   "cn": "a2_FalseFlag_s1-SecuritySchedulerLocked",
+   "why": "unknown, no speaker",
+   "text": ">> WARNING: ACTIVE ALERT IN PROGRESS.\n\nACTIVE SECURITY ORDERS SUPERCEDE REGULAR SCHEDULES.\n\nPLEASE CONTACT ADMINISTRATOR FOR MORE INFORMATION."
+  },
+  {
+   "key": "5604464e3063648823004d0d_20",
+   "cn": "MC_a2_Plaguebearer_s1-Lab3PostResearcher",
+   "why": "unknown, no speaker",
+   "text": "{{GM}}A siren blares over the intercoms as the lab's monitors replace Commander Garra's hard features with a countdown timer.\n\nMoments later, a computer-generat"
+  },
+  {
    "key": "5609b6333063641833004dad_0",
    "cn": "MC_a2_Plaguebearer_s1-Lab3Comp3",
    "why": "unknown, no speaker",
    "text": "> Undersea Research Laboratory \"Namazu\"\n> Virology Containment Laboratory\n>>MATRIX ACCESS TERMINAL\n\nWelcome, DR. TANG."
+  },
+  {
+   "key": "56492cab6436617415001286_2",
+   "cn": "MC_a2_StationRun_s1-MotorPoolChargingPanel",
+   "why": "unknown, no speaker",
+   "text": ">>Password Accepted! Please select from the categories below:\n\n1.) Help\n2.) System Setup\n3.) Diagnostics\n4.) About"
   }
  ]
 }

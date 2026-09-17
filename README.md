@@ -24,18 +24,18 @@ Each game is shipped as **its own release / Nexus mod** — same repo, separate 
 - **Terminals / machines** use local Windows SAPI voices (David / Zira / Mark) for a synthetic feel, at zero API cost.
 - Segmented lines play in order (narrator, then character) with a natural beat between voice swaps.
 - Config toggles to enable/disable inspect voicing and combat-bark voicing independently (both default on).
-- **Borderless fullscreen (default on)**, so the game stops minimizing every time it loses focus. Toggle it in-game from the options panel, or with `BorderlessFullscreen` in the config. See [docs/BORDERLESS.md](docs/BORDERLESS.md) (including the launch-option route for Hong Kong, which has no plugin yet).
+- **Borderless fullscreen (default on)**, so the game stops minimizing every time it loses focus. Toggle it in-game from the options panel, or with `BorderlessFullscreen` in the config. See [docs/BORDERLESS.md](docs/BORDERLESS.md) for all three Shadowrun games and the launch-option fallback.
 
 ## Repo layout
 
 | Path | What |
 |---|---|
 | `plugin/SRRVoices/` | The BepInEx 5 (win_x86) plugin: conversation/inspect/bark Harmony patches, OGG streaming voice player, borderless window. `bin/SRRVoices.dll` is the built plugin (shared across all three games — the ShadowrunDTO schema is identical). |
-| `app/` | The Voice Lab: `server.py` (game-aware ElevenLabs + Magnific generation, take management), `lab.html` (character casting), `barks.html` (combat barks), `nav.js` (shared game/view top-nav). |
+| `app/` | Shadowrun data and generated audio consumed by the repository-wide integrated Voice Lab at `../../lab/lab.html`. Casting, dialogue, combat barks, take management, and generation live in that single UI. |
 | `app/data/<game>/` | Per-game content + casting state: `characters.json`, `barks.json`, `inspect.json`, `scene_actors.json`, `picks.json`, `takes.json`, `line_segments.json`, etc. `<game>` is `dms`, `dragonfall`, or `hk`. |
 | `app/data/` (root) | Shared voice catalog + ElevenLabs account state: `el_voices.json`, `magnific_voices.json`, `protected_voices.json`, `voice_slots.json`. |
 | `app/audio/<game>/` | Per-game generated take audio (not in git). |
-| `tools/` | Extraction (`extract_game.py`, `extract_extras_game.py`), per-game voicepack build (`build_voicepack.py <game>`), per-game install (`sync_to_game.sh <game>`, `build_dist.sh <game>`, `install.ps1 -Game <game>`). |
+| `tools/` | Extraction (`extract_game.py`, `extract_extras_game.py`, `extract_bark_speakers.py`), per-game voicepack build (`build_voicepack.py <game>`), per-game install (`sync_to_game.sh <game>`, `build_dist.sh <game>`, `install.ps1 -Game <game>`). |
 | `voicepack/<game>/` | Per-game `voicepack.index` / `voicepack.json` manifests (the OGG clips ship in each game's Release). |
 | `docs/` | Plugin plan and notes. |
 
@@ -43,16 +43,80 @@ Each game is shipped as **its own release / Nexus mod** — same repo, separate 
 
 Run `yarn dev [port]` (default 3717, or `./app/serve.sh` / `python3 app/server.py` directly) and open `lab.html`. The top nav switches between the three games and between the **Characters** and **Combat Barks** views; the active game is carried in the `?game=` query param. The ElevenLabs/Magnific voice catalog is shared across all three games; casting, takes, and generated audio are isolated per game.
 
+In the integrated Voice Lab, the Narrator page also lists inspection descriptions, and the Tutorial
+page lists engine help popups. These sections support text edits, explicit variants, voice overrides,
+previewing and selecting takes, and generation with the character's direction prefix. Tutorial audio
+uses the Tutorial casting even though its historical take-storage bucket is `narrator`.
+
 ## Mapping a game's conversations
 
 ```
 python3 tools/extract_game.py        "<ContentPacks dir>" app/data/<game> <pack1[,pack2,...]>
 python3 tools/extract_extras_game.py "<ContentPacks dir>" app/data/<game> <pack1[,pack2,...]>
+python3 tools/extract_bark_speakers.py "<ContentPacks dir>" app/data/<game> <pack1[,pack2,...]> [--apply-fixed]
+python3 tools/build_dialogue_context.py "<ContentPacks dir>" app/data/<game> <pack1[,pack2,...]>
 ```
 
-`extract_game.py` writes `characters.json` (attributed dialogue). `extract_extras_game.py` writes `barks.json`, `inspect.json`, and `scene_actors.json`. Char sheets are read from all packs; conversations/scenes only from the listed packs. Example for Hong Kong: `... "<...>/SRHK_Data/StreamingAssets/ContentPacks" app/data/hk HongKong,hk_coda`.
+`extract_game.py` writes `characters.json` (attributed dialogue). `extract_extras_game.py` writes `barks.json`, `inspect.json`, and `scene_actors.json`. `build_dialogue_context.py` writes the `nodes.json` and `context.json` that Voice Lab uses to show the real preceding line, player choice, and following branch; it reads `ConversationLink.nextNodeIndex`, materializes embedded player choices, and collapses silent control nodes. `extract_bark_speakers.py` is the authoritative second pass for actor-targeted barks: it records proven fixed speakers separately from runtime-dependent `Triggering Actor` and numbered Player-party-slot speakers in `bark_speakers.json`. `--apply-fixed` updates only the proven fixed entries in `barks.json`; dynamic candidates come from the reviewed per-game `bark_party_candidates.json`. Char sheets are read from all packs; conversations/scenes only from the listed packs. Example for Hong Kong: `... "<...>/SRHK_Data/StreamingAssets/ContentPacks" app/data/hk HongKong,hk_coda`.
+
+Hong Kong's [line-by-line Unknown review](docs/HK_UNKNOWN_BARK_REVIEW.md) is stored in
+`app/data/hk/bark_attribution_reviews.json`. The second pass overlays these audited decisions,
+including scene-tag targets, multiple speakers sharing one text, unnamed roles, unresolved actor
+references and unspoken captions. With a review file, `--apply-fixed` also applies those statuses
+and source evidence to `barks.json`. Voice Lab displays the evidence and every eligible runtime
+variant; generation and pack builds exclude generic runtime fallback takes.
+
+### Attribution safety
+
+Actorless conversation nodes are never allowed to borrow a trigger actor from another scene. A
+trigger is accepted only when the conversation's `<scene>-<label>` prefix exactly matches the
+scene that binds it; ambiguous or cross-scene bindings stay in the top-level `unattributed` bucket.
+Voice Lab renders that bucket as **Attribution Review**, with casting and generation disabled.
+
+Speaker attribution is independently checked at every expensive or shippable boundary:
+
+1. `tools/gen_batch.py` removes contradictory or wrong-owner jobs before calculating cost.
+2. `lab/server.py` repeats the check before any provider request, covering the browser and direct
+   API callers.
+3. `tools/build_voicepack.py` refuses selected keepers for the same flagged segments, so historical
+   wrong-speaker audio cannot enter a release.
+
+The conservative check compares character gender metadata with speaker-directed `{{GM}}` stage
+directions and verifies that the requested take bucket owns the dialogue node. Correct the owner in
+the extraction/reattribution data whenever possible. A genuine writing exception may be explicitly
+reviewed in `app/data/<game>/attribution_reviews.json` as
+`{"<convo>_<node>": {"owner": "<character-id>", "status": "confirmed"}}`; reviews are
+owner-specific and stop applying automatically if the line moves.
+
+Dynamic takes use an `@<runtime-actor>` qualifier. For floating barks that is
+`bark_<hash>@<actor>`; for conversation nodes sourced from numbered party spawners it is
+`<conversation>_<node>@<actor>`. At playback the plugin resolves the actor the game actually put in
+that slot and selects the matching qualified take. Conversation nodes deliberately have no generic
+fallback: every eligible party member is shown on their own Voice Lab page and must be voiced, so a
+single wrong voice cannot silently stand in for several valid party compositions.
 
 All three games are already mapped. Both extractors **refuse to overwrite existing output** (pass `--force` to re-map) so a re-run can't destroy the manual attribution corrections layered onto `app/data/dms/` (Tweaker split, Ghoul→Jake, Player-1, etc.).
+
+Hong Kong's engine help bodies are extracted with `tools/extract_tutorials.py hk <resources.assets>
+--write`; the reviewed method and text list is `tools/tutorial_keep_hk.json`. The extractor reads
+multiline popup literals from the adjacent `Managed/Assembly-CSharp.dll`. Museum price-label speech
+is resolved from the scene's constant integer values by `tools/resolve_museum_prices.py`; the source
+evidence is recorded in [docs/HK_MUSEUM_PRICE_SPEECH.json](docs/HK_MUSEUM_PRICE_SPEECH.json).
+
+## Auditing voice coverage
+
+After building a pack, run `python3 tools/audit_coverage.py hk --output coverage.json`. This checks
+every extracted runtime key, including characters without voices or takes, explicit speaker/text
+variants, loading screens, endings, inspections and help tutorials. It also reports unresolved player
+speaker cases and forbidden generic fallback keys, and exits with status 1 while coverage is incomplete.
+The locked generation queue alone is insufficient: it deliberately skips unlocked profiles.
+The Hong Kong Voice Lab exposes the same audit through **Game coverage** below the cast list.
+It includes missing audio files, unconfigured player speaker cases, links to each visible line,
+and a separate check for required local mod-loader files.
+
+Use `tools/audit_voicepack.py hk --json` to check the actual audio and manifest integrity separately.
+The current Hong Kong findings and exact remaining keys are recorded in
+[docs/HK_FULL_VOICE_COVERAGE.md](docs/HK_FULL_VOICE_COVERAGE.md).
 
 ## Installing (players)
 
@@ -68,7 +132,7 @@ Distributed as **one self-contained ZIP** (bundles BepInEx). The same file cover
 ## Building & installing a pack (per game)
 
 ```
-bash tools/build_voicepack.py <game>   # export selected takes -> voicepack/<game>/
+python3 tools/build_voicepack.py <game> # export selected takes -> voicepack/<game>/
 bash tools/build_dist.sh      <game>   # assemble dist/<game>/ (BepInEx + plugin + voicepack)
 powershell -File tools/install.ps1 -Game <game>   # install into the game folder
 ```

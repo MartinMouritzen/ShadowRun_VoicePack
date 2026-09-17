@@ -1,0 +1,939 @@
+{
+  "reviewed": "2026-09-07",
+  "evidence": "Installed Hong Kong Assembly-CSharp.dll ConversationManager.ShowNodeText and ShadowrunDTO.dll isogame.ConversationNode: field 14 is an embedded message; field 15 is independently active. Full main-campaign and hk_coda scan.",
+  "people": {
+    "55c2d426623666941d005fda": {
+      "characterId": "name_duncan",
+      "name": "Duncan",
+      "reason": "The registry notes identify Flashback Duncan; younger portrait is the same person."
+    },
+    "5592d4f1306364442300609c": {
+      "characterId": "name_yanglawyer",
+      "name": "Yang (Lawyer)",
+      "reason": "Spider Shen calls this male elf Yang and explicitly identifies him as his lawyer in nodes 43 and 46. He is a separate person from Spider Shen and from the troll interrogator Mr. Yang."
+    },
+    "55a540933063644818003dd8": {
+      "characterId": "name_keungha",
+      "name": "Keung Ha",
+      "reason": "The flying drone relays Keung Ha’s voice to Reliable Matthew; the device is not a separate speaking person."
+    },
+    "558f10216266321026004301": {
+      "characterId": "name_racter",
+      "name": "Racter",
+      "reason": "Registry note explicitly says Racter - No Portrait. His Russian-accented workshop introduction confirms the alias."
+    },
+    "559f14286236656409000ab3": {
+      "characterId": "name_sailor1",
+      "name": "Sailor 1",
+      "reason": "Registry note identifies Dreams Sailor 1; the dialogue distinguishes first, second and third sailors."
+    },
+    "559f144d6236656409000ab4": {
+      "characterId": "name_sailor2",
+      "name": "Sailor 2",
+      "reason": "Registry note identifies Dreams Sailor 2."
+    },
+    "559f145f6236656409000ab5": {
+      "characterId": "name_sailor3",
+      "name": "Sailor 3",
+      "reason": "Registry note identifies Dreams Sailor 3; narration calls the third sailor she."
+    },
+    "55be8e783063649410007b1a": {
+      "characterId": "name_johnathanchou",
+      "name": "Johnathan Chou",
+      "reason": "The broadcast interview introduces Johnathan Chou as its financial analyst; retain the named interviewee."
+    },
+    "55897a5a613464581a001ae7": {
+      "characterId": "name_youngshipinhabitant",
+      "name": "Young Ship Inhabitant",
+      "reason": "Young Squatter is the hostile opening label in the same trash-can crew conversation. It belongs with the young local, not the explicitly decrepit older man; no evidence of another named identity."
+    },
+    "55897a5a613464581a001adf": {
+      "characterId": "name_oldshipinhabitant",
+      "name": "Old Ship Inhabitant",
+      "reason": "Decrepit Local is the old man in the trash-can crew; nodes 8, 19, 24 and 31 identify his age and protective relationship explicitly."
+    },
+    "55897a5a613464581a001ae6": {
+      "characterId": "name_youngshipinhabitant",
+      "name": "Young Ship Inhabitant",
+      "reason": "Young Raft-Dweller is the younger trash-can crew member; nodes 11, 12 and 18 establish his age, five years on the raft, and relationship to the old local."
+    },
+    "55897a5a613464581a001ae4": {
+      "characterId": "name_raymond",
+      "name": "Raymond",
+      "reason": "Raymond Black is the canonical Raymond; this registry uses his alternate original portrait."
+    },
+    "5627c6b86266323023001c68": {
+      "characterId": "name_raymond",
+      "name": "Raymond",
+      "reason": "The mission-computer message is signed by Raymond; registry note confirms the same identity."
+    },
+    "55897a5a613464581a001ae1": {
+      "characterId": "name_kufeng",
+      "name": "Ku Feng",
+      "reason": "Registry note explicitly identifies Ku Feng in Showdown."
+    },
+    "5679db9b626632ec3000165d": {
+      "characterId": "name_mryang",
+      "name": "Mr. Yang",
+      "reason": "The story variable supplies Mr. Yang’s name; lit and silhouetted interrogator portraits are the same character."
+    },
+    "56a975446266322c25001a87": {
+      "characterId": "name_lam",
+      "name": "Lam",
+      "reason": "Registry note says Crispy Lam; this is injured Senior Inspector Lam."
+    },
+    "569fe2e962663298280047f7": {
+      "characterId": "name_mitsuhamacorporate",
+      "name": "Mitsuhama Corporate Operator",
+      "reason": "The remote dispatcher answers Mitsuhama Corporate and handles the same evacuation call."
+    }
+  },
+  "sourceSurfaces": {
+    "55897a5a613464581a001ad9": {
+      "name": "Computer",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55897a5a613464581a001ad8": {
+      "name": "Terminal",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595dc5d6266328c23005d20": {
+      "name": "Prosperity Project Admin Terminal",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55897a5a613464581a001ad5": {
+      "name": "Elevator Panel",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55bd4ced6236657417001d0a": {
+      "name": "Datastore",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55897a5a613464581a001ad6": {
+      "name": "Keypad",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56ac4cf6366437601d007c9f": {
+      "name": "Handwritten Note",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "569ab841626632ac1d003236": {
+      "name": "Internal Communications Archive",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "569ad478626632ac1d003989": {
+      "name": "POWERPOOL Charging Grid Management System",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5665d987626632682e001697": {
+      "name": "Recovered PDA",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56afd09f643661a0170014b7": {
+      "name": "Data Archive",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    }
+  },
+  "lineOwners": {
+    "54d501c5306364544f000196_0": {
+      "characterId": "name_computer",
+      "sourceHash": "02869c55008ffd7754db1d308d34ce0c9f66d7abfd5aa93f0c1c20d4595f70f6",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54dcfec1303031bc0a006c6f_218": {
+      "characterId": "name_sunnycheung",
+      "sourceHash": "a21af1ca1f71c3b4026a9d3799f4dc3d3d8aa4d8102f456944d7546072d3409b",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+    },
+    "54dcfec1303031bc0a006c6f_219": {
+      "characterId": "name_sunnycheung",
+      "sourceHash": "453e7927eeb5647969e64991fb3753b351836f1174e740dd5ffcf919fcc7ad96",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+    },
+    "54dcfec1303031bc0a006c6f_220": {
+      "characterId": "name_sunnycheung",
+      "sourceHash": "f0f901bda875fdebaccdeb7c2d9f0be7830c16ee16311d9ddcdbc1a6e5fc3ee0",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+    },
+    "54dcfec1303031bc0a006c6f_222": {
+      "characterId": "name_sunnycheung",
+      "sourceHash": "1f23d543a6d15982b6dc33e7a76de59a74e47d9da2a325e6835b6989420b76e6",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+    },
+    "54dcfec1303031bc0a006c6f_308": {
+      "characterId": "name_sunnycheung",
+      "sourceHash": "07a1ddf715fc5a00e070e6f6163b093689f01aca6c7065a0f8dd5480872157d3",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+    },
+    "54dcfec1303031bc0a006c6f_309": {
+      "characterId": "name_sunnycheung",
+      "sourceHash": "5b9226ae5d311a47fabcf6761366fa447c1fc5db2cfcdf51ebfd3b94ccf98e87",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+    },
+    "54ebb78f343061700700140c_0": {
+      "characterId": "name_computer",
+      "sourceHash": "be24c9e853cb00878352131f6d2d1d6fba31a0d7390d0ac9d150a812aaaaaf68",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54ebb78f343061700700140c_1": {
+      "characterId": "name_computer",
+      "sourceHash": "0933af34cb76dd824befff1d5c400a858d11175472fb8017ca5ea427dd27c44b",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54ebb78f343061700700140c_2": {
+      "characterId": "name_computer",
+      "sourceHash": "a95671b2a6f6eef1f444e91f30c0ab2e9276255a6a6bcf96e24c2c67aaaf3a1d",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54ebb78f343061700700140c_3": {
+      "characterId": "name_computer",
+      "sourceHash": "b722a3e662f6cb5e62215d283d8456270f583f4a3e44ee37253168318f12a434",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54ebb78f343061700700140c_4": {
+      "characterId": "name_computer",
+      "sourceHash": "d0ab887d6fbd9d4cccbdbc053ef53c3ac202dca361984676b311c9ff3987b296",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54ebb78f343061700700140c_5": {
+      "characterId": "name_computer",
+      "sourceHash": "17c354686a97c1e457e830f482c4d38b96290e34a61310fd69805173bebd91c5",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54f741823063648c02004280_1": {
+      "characterId": "name_arestechnicianlee",
+      "sourceHash": "e0f7f9ca69e7d089afa4bb53a311dac0ee58279cd83d4a6b12451389ac8d67fe",
+      "reason": "The game references a missing registry ID on written notes. The text identifies the reviewed author; retain that author rather than inventing a speaker."
+    },
+    "54fa5ce23430614c0f004dee_0": {
+      "characterId": "name_computer",
+      "sourceHash": "3cdb84f4c97f94f0b8cb10967f70dadc2c8cf0226b106fa1a95591e56a23fbdd",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fa5ce23430614c0f004dee_1": {
+      "characterId": "name_computer",
+      "sourceHash": "2264e5b6a38fb4406921b1634426d27be09c3b35b2ec4e27955f20804740f588",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fa5ce23430614c0f004dee_2": {
+      "characterId": "name_computer",
+      "sourceHash": "c9038c55f3f3d400ced268ca3c7250f083e800a610cf95bacb64d699a54a6ff9",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fa5ce23430614c0f004dee_3": {
+      "characterId": "name_computer",
+      "sourceHash": "ba95e4edee7cd928466494a0ba56482683fb2a42d2812a311df6869b6aad2bd4",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fa5ce23430614c0f004dee_4": {
+      "characterId": "name_computer",
+      "sourceHash": "43ee7c69a72e5bfcd598a7e21fcacd2ac57557cc1546d845ce7552540b22893a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fa5ce23430614c0f004dee_5": {
+      "characterId": "name_computer",
+      "sourceHash": "379426b1139b0f3f1d8c35ac9ac9e72d9c95e46283453fffb12f114f8e2dec02",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fa5ce23430614c0f004dee_6": {
+      "characterId": "name_computer",
+      "sourceHash": "b3aa23bffd4a90e14732785711643ec3ff48be68ce50bfb34a71e7c10011030f",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_0": {
+      "characterId": "name_computer",
+      "sourceHash": "59b0b21219a736a2cc005ba2b9562014c49f9e909e010a3f02c9a926edad146e",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_1": {
+      "characterId": "name_computer",
+      "sourceHash": "6aa8d26f38a62235626767785127f732110e358699a5c1d031c8ed2df5483981",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_2": {
+      "characterId": "name_computer",
+      "sourceHash": "ed881f19c30b4d408cb11d778ff7173a2e52ad785f42e2de01a447daf8f70c86",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_3": {
+      "characterId": "name_computer",
+      "sourceHash": "828b15f9146c03b13a75ba53b2b442d63f901a6eeaaa3202a6f68dfcab532db5",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_4": {
+      "characterId": "name_computer",
+      "sourceHash": "0b989fff3436625805deab1a096886ba891e1fbd1fffe6971a11f8cb437fef78",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_5": {
+      "characterId": "name_computer",
+      "sourceHash": "2891f5a117a3e8a5bf09a4c0f21bb02a51b1ada6f892c68c8bcada7088c4d8f7",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_6": {
+      "characterId": "name_computer",
+      "sourceHash": "6aa8d26f38a62235626767785127f732110e358699a5c1d031c8ed2df5483981",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_7": {
+      "characterId": "name_computer",
+      "sourceHash": "ed881f19c30b4d408cb11d778ff7173a2e52ad785f42e2de01a447daf8f70c86",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_8": {
+      "characterId": "name_computer",
+      "sourceHash": "828b15f9146c03b13a75ba53b2b442d63f901a6eeaaa3202a6f68dfcab532db5",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_9": {
+      "characterId": "name_computer",
+      "sourceHash": "0b989fff3436625805deab1a096886ba891e1fbd1fffe6971a11f8cb437fef78",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_10": {
+      "characterId": "name_computer",
+      "sourceHash": "2c80ebe10a0de09243cf1979c22ddf27c77b007e4e2536f75444436fed89ec95",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_11": {
+      "characterId": "name_computer",
+      "sourceHash": "7565f2dae3ee8538b5651b99606b363eb32786dd08395317cfe409fe53934a93",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_13": {
+      "characterId": "name_computer",
+      "sourceHash": "3f3717e1f3ba9721d3d7d8122c9f70eb5123e05a391473a3a8fdf2596fe1f6f5",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fdd9da3430610419004db9_15": {
+      "characterId": "name_computer",
+      "sourceHash": "66c0d4e1b571959c1e53f244b637acf2ffac576113ab070811b4b953cd3154fc",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fe2ee0343061c8130053e9_0": {
+      "characterId": "name_computer",
+      "sourceHash": "eff4c6f20bcf05954deb518c3d57dc41a491ada435b942daa12237a220b91695",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fe2ee0343061c8130053e9_2": {
+      "characterId": "name_computer",
+      "sourceHash": "f777ed237754a572714351e5b600540c17506901979281cd7f94eee71ee96062",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "54fe2ee0343061c8130053e9_7": {
+      "characterId": "name_computer",
+      "sourceHash": "ad8a018d9390b89bde86c38b24327690266cf2ec4bd08b3b17262419630a46da",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5500c9a3343061ac1b004de3_2": {
+      "characterId": "name_computer",
+      "sourceHash": "accb4bbd04c24bed9073b6416715ebaa896cdb0bda414b50d93cc5a412aea879",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5526a1423063648c15002707_2": {
+      "characterId": "name_computer",
+      "sourceHash": "b02c3f231ae400c22a5b0a154f93142563bfcd0522b699a26a639f47d5585ea0",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "552fd5cf306364d01000702b_21": {
+      "characterId": "name_eldermagpie",
+      "sourceHash": "52e9a3383414be0bb3f6beaa378a4f62a111c852d3f7c2ce453ea0698149afc3",
+      "reason": "The game references a missing registry ID on written notes. The text identifies the reviewed author; retain that author rather than inventing a speaker."
+    },
+    "554151b23234370831001a80_4": {
+      "characterId": "name_computer",
+      "sourceHash": "3ecebae3139a247b9ba7c773ea5b70abe9fb2fe765ada5d3bfa9f7a15d8a03da",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "556d00e43234312c01003a3c_6": {
+      "characterId": "name_millionshuang",
+      "sourceHash": "6fe77a4d44852d8dba4646de10efb3df7e39803c594a98ae0f19422301066817",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5578d424303031181c00695b_2": {
+      "characterId": "name_computer",
+      "sourceHash": "1f0eb95b6605529c7b20373fd843a43569d8a6366558cb47d51bf3b7819c5ea8",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5578d424303031181c00695b_4": {
+      "characterId": "name_computer",
+      "sourceHash": "1f0eb95b6605529c7b20373fd843a43569d8a6366558cb47d51bf3b7819c5ea8",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_0": {
+      "characterId": "narrator",
+      "sourceHash": "791a817238af877903711a1da3b7aded0d6c7b8950c60e1d1f12bf0375b35767",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_1": {
+      "characterId": "narrator",
+      "sourceHash": "bfd4eba4a67a07a5889b361bddc5418824cb930d36d52d6a94348fc894144837",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_2": {
+      "characterId": "narrator",
+      "sourceHash": "91d9e9e8f5d530ea2491ef9d383ca48404d4bfbb984b8cf29cb65b71dd1380cf",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_3": {
+      "characterId": "narrator",
+      "sourceHash": "91d9e9e8f5d530ea2491ef9d383ca48404d4bfbb984b8cf29cb65b71dd1380cf",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_6": {
+      "characterId": "name_shanlee",
+      "sourceHash": "85697f0602d210fc29dcd7ea28b23830675af11b5834eb661ae03eb3cc93b2e3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_7": {
+      "characterId": "name_shanlee",
+      "sourceHash": "f24a78a93e1156b0bbf0e2aa918910b53e472af5c6a2ea4396858f88f1ee91b3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_8": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "4ea11db493683d8ccfb850b8fd2e570af07e974495d5414c06f4f6fc2de384f6",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_9": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "6b070247a1bc1c92531cb0cd8e0018e63c8f498f4f6e26458d1427d26e2a7c06",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_10": {
+      "characterId": "name_shanlee",
+      "sourceHash": "3b86dbf66e69f9d101bd11892e24ef0d3872d8a82af092b8f78a39a4e7e1ec3a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_11": {
+      "characterId": "name_shanlee",
+      "sourceHash": "e70c8d167bc3452bbacdf3fbec200fab0d6dfaeb7e58152d1fdcfb4a60793cbd",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_12": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "501f98e6a245888cf74322624e4ceb373cb3e835381d197ccdbf126d2f8a36cd",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5583852530303198170031ca_13": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "0c3c6f3cc4dada5fba67e15008080151d0241c5cd47e8583c4bd6df8282fe1eb",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_0": {
+      "characterId": "narrator",
+      "sourceHash": "aa86bea4027d47826a7b6cde7629d5c5562dc16443b2cb586bc84f853d6e3f42",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_1": {
+      "characterId": "narrator",
+      "sourceHash": "bfd4eba4a67a07a5889b361bddc5418824cb930d36d52d6a94348fc894144837",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_2": {
+      "characterId": "narrator",
+      "sourceHash": "2bd43e3eb2417e0ffee620c92da5fdf26be108a997e720df88be8562357cc156",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_3": {
+      "characterId": "narrator",
+      "sourceHash": "2bd43e3eb2417e0ffee620c92da5fdf26be108a997e720df88be8562357cc156",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_6": {
+      "characterId": "name_tsangmaintenance",
+      "sourceHash": "0b4c6c8f5072104cb182f49933363e773de23e684ff9fb1c7925c99828d2085a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_7": {
+      "characterId": "name_tsangsecurity",
+      "sourceHash": "571ee7e2d39f5a0ceda44984b214d217ac8fe9b19e3d78117f2636a50dc8bd9c",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_8": {
+      "characterId": "name_tsangmaintenance",
+      "sourceHash": "52093263ff2b23b12bdb00e6885e2de5ff61305f4755debf0b3a3295fdd4c968",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_9": {
+      "characterId": "name_tsangsecurity",
+      "sourceHash": "529c0786094b72c527b4f09ad9d847209d0ebe85a5c1d342a596ca1464b0c0d3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_10": {
+      "characterId": "name_vincentsecurityengineer",
+      "sourceHash": "19afbcb0507cf021bdbaa0b826b576543f6f9bed3d5cf0027ce1773120417516",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "558854693030316418005590_11": {
+      "characterId": "name_vincentsecurityengineer",
+      "sourceHash": "7c4c187c50e17355a982acf06ea1160bdc04a9ea78e3366df5b9deaa9c972b50",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5589da2e323431781400188a_0": {
+      "characterId": "name_computer",
+      "sourceHash": "38a18da3dedb639bdef2746f51eec1b517948ee7969a649f68ae96db64821613",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_1": {
+      "characterId": "name_computer",
+      "sourceHash": "fc71943c1cc0d07353a11a3bd4183e5b541e01bf92217b0eeb53efe1c5acbde1",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_4": {
+      "characterId": "narrator",
+      "sourceHash": "2befdeb6e03eb581992f65a3970c7e64546f04a23b2f70389fd695b3268ff793",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_5": {
+      "characterId": "narrator",
+      "sourceHash": "2a9efb1556910769e93a43d8d458f207cbd3aa607cd9026dce578d1e4ff14a74",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_11": {
+      "characterId": "name_computer",
+      "sourceHash": "21586908d6d3bb8af7d2ea024a3db352059f86170e29c6953fe2ba047aecb3e8",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_12": {
+      "characterId": "narrator",
+      "sourceHash": "89e608a0c52ea6e4e7c193ec1c352b34e383e0d77aa53fea56bca1a19b4a5386",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_14": {
+      "characterId": "narrator",
+      "sourceHash": "a021fb0ffd4cc0d3803f325de97107a8c054f4908a6e1d4a58d9cf645b55a0f2",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_15": {
+      "characterId": "narrator",
+      "sourceHash": "27b306efc49cb86bd06a6526098fe8f5204c42fb4763cb26dcbfb2c9601c1960",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_16": {
+      "characterId": "narrator",
+      "sourceHash": "ad35209cb452925907341c6ec68793bce4f91c4285f5a8a8f2117ed3c19d3473",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_17": {
+      "characterId": "narrator",
+      "sourceHash": "d031dda7f55b45e84885bfdec07a84d77536d831bed99bcf1b7b09216db25f0d",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595ddb430303184110076b4_19": {
+      "characterId": "name_computer",
+      "sourceHash": "b11f8bd925ac0144812e5af055127bd5a1786831f621e9bf8f545924a5e6041b",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_1": {
+      "characterId": "name_josephinetsang",
+      "sourceHash": "1bb29796f3d5f6cf3d0e1bb10edac1c33b73354050d0c008f1b02bea598b1771",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_2": {
+      "characterId": "name_davidyu",
+      "sourceHash": "97016ce10830f0951b1e18dbe3d0ae9dca1c09dd9c743ccf95c93533fca24056",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_3": {
+      "characterId": "name_davidyu",
+      "sourceHash": "a5ecc6856cfb005a6ec6bf69d9f3fd466af79f4550d62c36cd6735daf6aaad16",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_4": {
+      "characterId": "name_davidyu",
+      "sourceHash": "7d64e6f5c88782e45739fd2bae7fd8bcfa0e898cbf4a41695223e77865ab8fd7",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_5": {
+      "characterId": "name_josephinetsang",
+      "sourceHash": "82d6c7e084fc1ae98fa73d894c96af39c319cbe23b5a80855665b0b16ee60437",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_6": {
+      "characterId": "name_davidyu",
+      "sourceHash": "81f4545a53f6b6b4be16470aabde02526a2ee34b3bf40bf94b3874438394b0be",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_7": {
+      "characterId": "name_davidyu",
+      "sourceHash": "88d7f161288b51ffc824e003abd7d4ece8d56af0a7cec3163f91dd6f62b99c7c",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_8": {
+      "characterId": "name_josephinetsang",
+      "sourceHash": "98f30fb8e67726f44855d981727244f22fba1ee3418e342e722648e9f4b29095",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5595deaf30303184110076c7_9": {
+      "characterId": "name_davidyu",
+      "sourceHash": "2843ac43e1260e2dba8ca047e169dd133bb532e919b1b6b4cac8fc7d25036dc6",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "559c578d303031141700325c_3": {
+      "characterId": "name_computer",
+      "sourceHash": "1d8e27a64ce44260676f79c75b4edcb179ed687a76b4a6f4e073e590e557da6a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "559c578d303031141700325c_12": {
+      "characterId": "name_computer",
+      "sourceHash": "349cc1f96d6ef6e58267f6b394f636a66ed5ad96d5348daa63b35489a35fb866",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55a46e58303031641b0033aa_0": {
+      "characterId": "narrator",
+      "sourceHash": "791a817238af877903711a1da3b7aded0d6c7b8950c60e1d1f12bf0375b35767",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55a46e58303031641b0033aa_1": {
+      "characterId": "narrator",
+      "sourceHash": "bfd4eba4a67a07a5889b361bddc5418824cb930d36d52d6a94348fc894144837",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55a46e58303031641b0033aa_2": {
+      "characterId": "narrator",
+      "sourceHash": "36c36c08bab0d65896c035f3efd478d84e4cf0297a3453ba95bf558f510f59e9",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55a46e58303031641b0033aa_3": {
+      "characterId": "narrator",
+      "sourceHash": "36c36c08bab0d65896c035f3efd478d84e4cf0297a3453ba95bf558f510f59e9",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55a46e58303031641b0033aa_6": {
+      "characterId": "name_captainlokang",
+      "sourceHash": "d69bc515ebe7ed93a2836e0e9c5ecd06ac724b9375ececa64769f6a4c12526b3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55a46e58303031641b0033aa_7": {
+      "characterId": "name_captainlokang",
+      "sourceHash": "f412896529943c8b5e81820e0d88a48eafdd644579e9720fd90f7cdf613fe4c5",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55be5bc8306364001b00a06f_0": {
+      "characterId": "name_computer",
+      "sourceHash": "52005e8baeb3f6b30563045a357abde8fcabf431cd4aa0cd89264a7f10a55b16",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55cd842b643661e81700138c_2": {
+      "characterId": "name_captainlokang",
+      "sourceHash": "d69bc515ebe7ed93a2836e0e9c5ecd06ac724b9375ececa64769f6a4c12526b3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55cd842b643661e81700138c_3": {
+      "characterId": "name_captainlokang",
+      "sourceHash": "f412896529943c8b5e81820e0d88a48eafdd644579e9720fd90f7cdf613fe4c5",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_2": {
+      "characterId": "name_shanlee",
+      "sourceHash": "85697f0602d210fc29dcd7ea28b23830675af11b5834eb661ae03eb3cc93b2e3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_3": {
+      "characterId": "name_shanlee",
+      "sourceHash": "f24a78a93e1156b0bbf0e2aa918910b53e472af5c6a2ea4396858f88f1ee91b3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_4": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "4ea11db493683d8ccfb850b8fd2e570af07e974495d5414c06f4f6fc2de384f6",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_5": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "6b070247a1bc1c92531cb0cd8e0018e63c8f498f4f6e26458d1427d26e2a7c06",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_6": {
+      "characterId": "name_shanlee",
+      "sourceHash": "3b86dbf66e69f9d101bd11892e24ef0d3872d8a82af092b8f78a39a4e7e1ec3a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_7": {
+      "characterId": "name_shanlee",
+      "sourceHash": "e70c8d167bc3452bbacdf3fbec200fab0d6dfaeb7e58152d1fdcfb4a60793cbd",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_8": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "501f98e6a245888cf74322624e4ceb373cb3e835381d197ccdbf126d2f8a36cd",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce278b643661e81700140a_9": {
+      "characterId": "name_meilinjiao",
+      "sourceHash": "0c3c6f3cc4dada5fba67e15008080151d0241c5cd47e8583c4bd6df8282fe1eb",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce2801643661e81700148c_2": {
+      "characterId": "name_tsangmaintenance",
+      "sourceHash": "0b4c6c8f5072104cb182f49933363e773de23e684ff9fb1c7925c99828d2085a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce2801643661e81700148c_3": {
+      "characterId": "name_tsangsecurity",
+      "sourceHash": "571ee7e2d39f5a0ceda44984b214d217ac8fe9b19e3d78117f2636a50dc8bd9c",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce2801643661e81700148c_4": {
+      "characterId": "name_tsangmaintenance",
+      "sourceHash": "52093263ff2b23b12bdb00e6885e2de5ff61305f4755debf0b3a3295fdd4c968",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce2801643661e81700148c_5": {
+      "characterId": "name_tsangsecurity",
+      "sourceHash": "529c0786094b72c527b4f09ad9d847209d0ebe85a5c1d342a596ca1464b0c0d3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce2801643661e81700148c_6": {
+      "characterId": "name_vincentsecurityengineer",
+      "sourceHash": "19afbcb0507cf021bdbaa0b826b576543f6f9bed3d5cf0027ce1773120417516",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "55ce2801643661e81700148c_7": {
+      "characterId": "name_vincentsecurityengineer",
+      "sourceHash": "7c4c187c50e17355a982acf06ea1160bdc04a9ea78e3366df5b9deaa9c972b50",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "560304c33063643816003264_0": {
+      "characterId": "name_computer",
+      "sourceHash": "8fc561fcefc59b7970708ab486767aaaea517a874b001dc5f1919a63c2f72f8a",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "5604464e3063648823004d0d_20": {
+      "characterId": "name_computer",
+      "sourceHash": "7903adedd5c9c3eab70b3bcff596e419e3ade758c1db27ebfaa97c73d53b2a96",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56098865643661c8160012df_143": {
+      "characterId": "name_kiluminatialabrad",
+      "sourceHash": "0aaee07e9fec8b29855504e90253fa4db315846656b988f9de4a9f668fb3fca0",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56098865643661c8160012df_144": {
+      "characterId": "name_xfloh",
+      "sourceHash": "a47f160ab6fa4413ed6109e76e96c80e39bb5eacccb8fb37f3be03b8c8cb3f63",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_1": {
+      "characterId": "name_computer",
+      "sourceHash": "054a1292a37005b816c53e99bbf780c349093a075512ee755aff3e2592b049cc",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_2": {
+      "characterId": "name_computer",
+      "sourceHash": "8ddd7d36245877ee3b0ab9d20a2eb8054bf5dc261f5f1897e20a51e784b8ebe8",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_3": {
+      "characterId": "name_computer",
+      "sourceHash": "795f6ab769deb0ba4be3ed0c23c13eb69da62acefc85362ee067c5da061b55d3",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_4": {
+      "characterId": "name_computer",
+      "sourceHash": "6118ed732259a4071419878332addf2888aa9b0cac96afd1755d90d67efcbe80",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_5": {
+      "characterId": "name_computer",
+      "sourceHash": "81e97a86338a9200cb55dc83ebae05a42eaacf9385c25a196a8c4e6eba5662cc",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_6": {
+      "characterId": "name_computer",
+      "sourceHash": "6118ed732259a4071419878332addf2888aa9b0cac96afd1755d90d67efcbe80",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_7": {
+      "characterId": "name_computer",
+      "sourceHash": "6c333d79e8d3ef9da7e875850887f1ea738d180748eeebade102e9046ab8f3a8",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_8": {
+      "characterId": "name_computer",
+      "sourceHash": "0632731fce894650d85157d4bb064750493b9f29e83e5b00efcac67052b456a9",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_9": {
+      "characterId": "name_computer",
+      "sourceHash": "306955147ac4f0a13a3f8a8ce9e63560cd28925f9c0a25487ebc17907253a68f",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "563a9c5e64366184140001a6_10": {
+      "characterId": "name_computer",
+      "sourceHash": "4736ee3b3496ee97a5a29317a5940e88d44ae13f43edda3893a60e9a8c236376",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56492cab6436617415001286_2": {
+      "characterId": "name_computer",
+      "sourceHash": "d165d36063447d345a772dd7050c6f1d094ca31b82f7d1b4a578c8b71dfbdd28",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_14": {
+      "characterId": "name_computer",
+      "sourceHash": "b46fd84adc870ca78e42c20aa025b28b2e0913529b047cfc49748da60333c49d",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_15": {
+      "characterId": "name_computer",
+      "sourceHash": "c72f840e098442ef948c7d3709fd523bfd917bf65a34a1a636a345b02dec9323",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_17": {
+      "characterId": "name_wallacekoo",
+      "sourceHash": "12a343f73ee680ab994128a5b1b92b34d20ba6d56ef10036da47d34c71aa2492",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_20": {
+      "characterId": "name_wallacekoo",
+      "sourceHash": "c675ffc78461412edbe11093a06e3be312bbc687bc44b98da55169976fb872a8",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_25": {
+      "characterId": "name_krait",
+      "sourceHash": "2a6bc747b21a5159efd08418bf88426d7b2a5e1919fe563b9b59e7105f3d3f57",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_26": {
+      "characterId": "name_krait",
+      "sourceHash": "f4133fb53d8fba2fed44f1700c256896894b2a28b1499f804be3c5d46a0f020e",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_31": {
+      "characterId": "name_computer",
+      "sourceHash": "a07198f349bad33dfcdf9e01853d0332fda4243e648a2e46cd75d35ec53f5ed6",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_33": {
+      "characterId": "name_lam",
+      "sourceHash": "99e2406dbccb85e2066a96920cdc52a27026cd16e4dffd66b02b351bb934de58",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_35": {
+      "characterId": "name_lam",
+      "sourceHash": "7b17adb3d76294ebc3e2b19a34c23e29101ecb9f35245891eb49d7fceb1afd08",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_36": {
+      "characterId": "name_lam",
+      "sourceHash": "883856f6663e90c0d298fa35c7523e0b9f755fb120dddb7222e82218a444b2d6",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_38": {
+      "characterId": "name_lam",
+      "sourceHash": "1f5e180b072bf93901bbcb79a48c50970a3624a0305850ce22f3df1a9f83f240",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_47": {
+      "characterId": "name_lam",
+      "sourceHash": "ac19d487396bd36c06c8378ba8c70ae03465420449bb46ab24f0233fa3b832b2",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_48": {
+      "characterId": "name_lam",
+      "sourceHash": "ddef440025dfdc6a87e2644133aa65e84bd6012009d4826ae2b86e70f0708752",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_56": {
+      "characterId": "name_computer",
+      "sourceHash": "79fb75091f1d6d7464d7ecc6a8d10d7621253046ab8fdee14741796b92d90f1d",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_57": {
+      "characterId": "name_lam",
+      "sourceHash": "8d0511d5731249d31a15fff514271839f75fc05172637eed2e35292f143e9e30",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_58": {
+      "characterId": "name_qiu",
+      "sourceHash": "4a016114a0d075cc2a8d4e93aac0bfbf7a90dd612bc501552b5a577821f027f2",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_59": {
+      "characterId": "name_lam",
+      "sourceHash": "7454a5562be1745b62987b35a1fe3b1b1ee1844c4bd4343f980088c7a96ce36b",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_60": {
+      "characterId": "name_qiu",
+      "sourceHash": "dff353ae3b1b9e41278af049bb0dbabbba896289560a3e85f33931e91f230588",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_61": {
+      "characterId": "name_lam",
+      "sourceHash": "0e90db90336661a56c4c7b95e62eab29a6c41bb344889f052d78c984c316a276",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_62": {
+      "characterId": "name_qiu",
+      "sourceHash": "5fe1bf8c817a9a47ef62d01c190183118d9353bef8d08eba4d8a3b2ab163b480",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_63": {
+      "characterId": "name_lam",
+      "sourceHash": "813706c242e63bfd1f1213c6b24b572b2a091708919409abc9d9dce747e28226",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_64": {
+      "characterId": "name_qiu",
+      "sourceHash": "657e1403761137df8a464eda67fe98a2baea4cdbce90bedd59534544bed8d76b",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_65": {
+      "characterId": "name_lam",
+      "sourceHash": "347614d7a1bab17b1a6cd2b8112e40f57e84cd0d0efb4d596bf3f45ffbf88009",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_71": {
+      "characterId": "name_computer",
+      "sourceHash": "b3bd34275c985bec96cfda769651da31adbd571c200941ac5126d37d224d62bf",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_73": {
+      "characterId": "name_wallacekoo",
+      "sourceHash": "c68def5f46241ecd4dca8a8fdb9375570a945929de8cf1ba02d7a7d36536b301",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_74": {
+      "characterId": "name_wallacekoo",
+      "sourceHash": "485137b0a0b0b7622e7ee6059e25dca8d26495cb971bb26b40a469da57c75763",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_75": {
+      "characterId": "name_wallacekoo",
+      "sourceHash": "b4d42bb1c001d27f0c8d0c2f0b1bf99db0d3d572b9a485c5cfa48a400f6622fe",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_77": {
+      "characterId": "name_wallacekoo",
+      "sourceHash": "bc6222859260b3c39e301cea59565446a8e08f794005155121de722dcd7bdb10",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_79": {
+      "characterId": "name_computer",
+      "sourceHash": "5d61c41bfb2e40299bb7c438dd3e1b62fae6fb15cd3657a689be1590caf09d0e",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_82": {
+      "characterId": "name_krait",
+      "sourceHash": "999ae10f94c9fb9d8d4767de3f9b8d32262a0543acceb6cf7b6a50b25c578619",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "565f3a6b62663208210043e7_83": {
+      "characterId": "name_krait",
+      "sourceHash": "1bf34307e4e3e6f803bd22ceb067de9b40a618344afbb6caaa56a435aced8d58",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56afcfb2643661a01700140e_1": {
+      "characterId": "name_exec",
+      "sourceHash": "3a20484653b659b714eae1354d02b2fbebbff51899af63bbc86a0a6ffc30d4d0",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    },
+    "56afcfb2643661a01700140e_2": {
+      "characterId": "name_exec",
+      "sourceHash": "1b809d28a129381b685820a2871168526aea05fe8e90d92f200d8dc4b0b404dc",
+      "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+    }
+  }
+}

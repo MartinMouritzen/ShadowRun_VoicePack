@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace SRRVoices
 {
-    [BepInPlugin(GUID, "SRR AI Voices", "1.9.0")]
+    [BepInPlugin(GUID, "SRR AI Voices", "1.9.1")]
     public class Plugin : BaseUnityPlugin
     {
         public const string GUID = "com.mmo.srrvoices";
@@ -21,6 +21,7 @@ namespace SRRVoices
         public static ConfigEntry<bool> CfgBarks;
         public static ConfigEntry<bool> CfgLoadScreens;
         public static ConfigEntry<float> CfgVolume;
+        public static ConfigEntry<float> CfgBarkDuckVolume;
         public static ConfigEntry<float> CfgSpeed;
         public static ConfigEntry<bool> CfgPreservePitch;
         public static ConfigEntry<float> CfgSegmentGap;
@@ -101,6 +102,10 @@ namespace SRRVoices
             CfgBarks = Config.Bind("General", "VoiceCombatBarks", true, "Voice combat barks (lines actors shout in a fight). Set false to keep barks silent.");
             CfgLoadScreens = Config.Bind("General", "VoiceLoadScreens", true, "Narrate the loading-screen scene descriptions. Set false to keep load screens silent.");
             CfgVolume = Config.Bind("General", "Volume", 1f, "Voice volume, 0..1.");
+            CfgBarkDuckVolume = Config.Bind("General", "BarkVolumeDuringSpeech", BarkDucking.DefaultLevel,
+                "Bark volume multiplier while dialogue or narration plays, including inspect and tutorial speech. "
+                + "0.25 = quarter normal bark volume; 1 = no ducking; 0 = mute overlapping barks. "
+                + "Barks keep their original timing and fade back up when speech ends.");
             CfgSpeed = Config.Bind("General", "PlaybackSpeed", 1f,
                 "Voice playback speed multiplier (1 = normal, clamped 0.5..2).");
             CfgPreservePitch = Config.Bind("General", "PreservePitch", true,
@@ -143,6 +148,7 @@ namespace SRRVoices
             DontDestroyOnLoad(go);
             go.hideFlags = HideFlags.HideAndDontSave;
             Player = go.AddComponent<VoicePlayer>();
+            Log.LogInfo(Player.CachePolicyDescription());
             if (Pack != null) { Player.SetRoot(Pack.Root); Player.Warmup(); }
 
             var harmony = new Harmony(GUID);

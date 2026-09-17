@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Reflection;
+using System.Text;
 using HarmonyLib;
 using isogame;
 
@@ -14,7 +15,42 @@ namespace SRRVoices
         static readonly FieldInfo ConvoField =
             AccessTools.Field(typeof(ConversationManager), "thisConvoDef");
 
-        static void Postfix(ConversationManager __instance, ConversationNode node)
+        static Player RuntimeSpeaker(ConversationNode node, Player incoming)
+        {
+            Player speaker = incoming;
+            var rm = RunManager.Instance;
+            if (rm != null && rm.grid != null && rm.grid.allPlayers != null)
+            {
+                if (node.sourceInSceneRef != null)
+                {
+                    foreach (Player p in rm.grid.allPlayers)
+                        if (p != null && p.getIdRef().id == node.sourceInSceneRef.id) { speaker = p; break; }
+                }
+                else if (!string.IsNullOrEmpty(node.sourceWithTagInScene))
+                {
+                    bool found = false;
+                    foreach (Player p in rm.grid.allPlayers)
+                    {
+                        if (p == null || p.generalTags == null) continue;
+                        foreach (string tag in p.generalTags)
+                            if (tag == node.sourceWithTagInScene) { speaker = p; found = true; break; }
+                        if (found) break;
+                    }
+                }
+            }
+            return speaker;
+        }
+
+        static string RuntimeSpeakerKey(Player speaker)
+        {
+            if (speaker == null || string.IsNullOrEmpty(speaker.actorName)) return null;
+            StringBuilder normalized = new StringBuilder();
+            foreach (char c in speaker.actorName.ToLowerInvariant())
+                if (char.IsLetterOrDigit(c)) normalized.Append(c);
+            return normalized.Length > 0 ? normalized.ToString() : null;
+        }
+
+        static void Postfix(ConversationManager __instance, ConversationNode node, Player thisSpeaker)
         {
             if (Plugin.CfgEnabled == null || !Plugin.CfgEnabled.Value) return;
             if (Plugin.Pack == null || Plugin.Player == null || node == null) return;
@@ -31,13 +67,24 @@ namespace SRRVoices
             if (convo == null || convo.idRef == null) return;
 
             string key = convo.idRef.id + "_" + node.index;
-            string[] clips;
-            // Variants first: a line that says $(l.race) has a clip per metatype. Falls back to the
-            // generic clip when this line does not vary, or when that variant was never generated.
-            if (Variants.TryGet(Plugin.Pack, key, out clips))
+            string[] clips = null;
+            Player speaker = RuntimeSpeaker(node, thisSpeaker);
+            string runtime = RuntimeSpeakerKey(speaker);
+            string actorId = speaker != null && speaker.getIdRef() != null
+                ? speaker.getIdRef().id : null;
+            string qualified = string.IsNullOrEmpty(runtime) ? null : key + "@" + runtime;
+            // Variants first: a line that says $(l.race) has an explicit clip per metatype.
+            // Plain keys exist only for lines that do not vary.
+            string resolvedKey;
+            bool qualifiedFound = SpeakerRouting.TryQualified(key, actorId, runtime,
+                delegate(string candidate, out string[] audio) { return Variants.TryGet(Plugin.Pack, candidate, out audio); },
+                out resolvedKey, out clips);
+            if (qualifiedFound || Variants.TryGet(Plugin.Pack, key, out clips))
             {
+                string playedKey = qualifiedFound ? resolvedKey : key;
                 if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value)
-                    Plugin.Log.LogInfo("play " + key + " (" + clips.Length + " clips)");
+                    Plugin.Log.LogInfo("play " + playedKey + " (" + clips.Length + " clips)"
+                        + (qualified != null && !qualifiedFound ? " — no " + qualified : ""));
                 Plugin.Player.PlaySequence(clips);
             }
             else
@@ -109,7 +156,8 @@ namespace SRRVoices
         }
     }
 
-    // Preload the conversation's clips so per-node playback is instant.
+    // Warm a small look-ahead set so nearby nodes start instantly. VoicePlayer deliberately caps
+    // this: decoding every branch of a large conversation exhausted the games' 32-bit address space.
     [HarmonyPatch(typeof(ConversationManager), "StartConversation")]
     public static class Patch_StartConversation
     {

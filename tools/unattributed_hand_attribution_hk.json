@@ -101,8 +101,14 @@
    "nodes": {
     "29": "narrator",
     "44": "name_racter",
-    "143": "skip",
-    "144": "skip"
+    "143": {
+     "to": "name_kiluminatialabrad",
+     "why": "The preceding narrator node says the player finds a note; the following node signs it 'Kiluminati & X-Floh'. The two consecutive note nodes are assigned in signature order, with Kiluminati reading the opening section."
+    },
+    "144": {
+     "to": "name_xfloh",
+     "why": "This closes the shared note with the signature 'Kiluminati & X-Floh'. The two consecutive note nodes are assigned in signature order, with X-Floh reading the closing section."
+    }
    }
   },
   "55a5eef9623666b819004add": {
@@ -318,7 +324,11 @@
   "54fe411b343061c813005572": {
    "cn": "a2_BadQi_s1-FireAlarmActivatedScene",
    "nodes": {
-    "7": "skip"
+    "7": {
+     "dynamic": true,
+     "partySlot": 2,
+     "why": "After the Maintenance Employee sends two guards to search the locker room, Player 2 says this diversion is the chance to head upstairs. The node explicitly sources the scene's Player 2 spawner, so the speaker is the companion occupying that slot in this run."
+    }
    },
    "why": "The explicit source is runtime party slot Player 2. The actual companion, and therefore voice, changes with team composition; a fixed speaker would be wrong in valid playthroughs."
   },
@@ -339,13 +349,33 @@
   },
   "54d00020306364a06a008a84": {
    "cn": "a2_ExitStageLeft_s1-InfoUpdateConvo",
-   "skip": true,
-   "why": "All three explicit sources are two runtime New Actor party spawners. Their identities vary with the selected team, so no stable character voice exists for these keys."
+   "nodes": {
+    "20": {
+     "dynamic": true,
+     "partySlot": 1,
+     "why": "At Neville Ma's terminal, Player 1 urges the team to hack it before moving on. The follow-up branches contain companion-specific reactions, but this opening node explicitly sources the Player 1 spawner, whose actor depends on the selected team."
+    },
+    "21": {
+     "dynamic": true,
+     "partySlot": 1,
+     "why": "This is the no-decker version of the terminal exchange: Player 1 complains that the team came without a deck. The source is the runtime Player 1 spawner, not one named companion."
+    },
+    "22": {
+     "dynamic": true,
+     "partySlot": 2,
+     "why": "After Player 1 complains about having no deck and the player answers 'Yeah. My bad,' Player 2 says to resume searching Ma's place. The explicit Player 2 source makes this the second selected companion."
+    }
+   },
+   "why": "The three nodes explicitly source numbered runtime party spawners. Their correct voices are speaker-qualified variants for whoever occupies those slots."
   },
   "54bef3b9306364501c001580": {
    "cn": "a2_ExitStageLeft_s1-KuFengSurrender",
    "nodes": {
-    "38": "skip"
+    "38": {
+     "dynamic": true,
+     "partySlot": 1,
+     "why": "After the player offers to help Ku Feng live up to her potential, Ku Feng asks 'You are?' and Player 1 echoes 'We are?' The following choices branch to Gaichu, Duncan, or the player, but this interjection itself explicitly belongs to whichever companion occupies Player 1."
+    }
    },
    "why": "The explicit source is a runtime New Actor party spawner. The actual companion varies with team composition."
   },
@@ -404,7 +434,11 @@
   "5524518b3234376c45004dca": {
    "cn": "a2_Museum_s1-CEOComputer",
    "nodes": {
-    "26": "skip"
+    "26": {
+     "dynamic": true,
+     "partySlot": 1,
+     "why": "Immediately after the CEO computer reports that remote building controls are offline because there is no network connection, Player 1 explains that the unfinished building's Matrix is not connected. The node then returns to the terminal menu; its explicit source is the runtime Player 1 spawner."
+    }
    },
    "why": "The explicit source is a runtime New Actor party spawner. The companion who observes the disconnected Matrix varies with team composition."
   },
@@ -438,7 +472,11 @@
     "1": "name_jomo",
     "2": "name_jomo",
     "23": "name_unknowncaller",
-    "66": "skip"
+    "66": {
+     "dynamic": true,
+     "partySlot": 1,
+     "why": "After the player hangs up on Hwang and the narrator confirms it, Player 1 asks, 'Did you just hang up on him?' The following player replies both end the call scene. The node explicitly sources the runtime Player 1 spawner."
+    }
    },
    "why": "Nodes 1/2 name Jomo and show him on the commlink; node 23 continues the digitized Unknown Caller's nodes 22-26. Node 66 points at a runtime New Actor party slot, so its companion voice is not stable."
   },

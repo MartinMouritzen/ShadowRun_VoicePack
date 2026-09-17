@@ -1,5 +1,6 @@
 using System;
 using System.Reflection;
+using System.Globalization;
 using HarmonyLib;
 
 namespace SRRVoices
@@ -14,9 +15,8 @@ namespace SRRVoices
     // The values are not guessed from the player object. The game already owns a substitution
     // routine, and asking it to expand "$(l.race)" returns exactly the word the on-screen text
     // will use — so the audio can never disagree with what is written, even if a mod or a later
-    // patch changes how a metatype is spelled. If that method cannot be found the resolver simply
-    // reports "no variant" and every line falls back to its generic clip, which is the behaviour
-    // the pack had before variants existed.
+    // patch changes how a metatype is spelled. If that method cannot be found the resolver reports
+    // "no variant"; variable-bearing nodes then stay silent rather than playing mismatched words.
     //
     // WHICH routine matters, and so does what it is handed. This bound to the private
     // ParseTextExpansion(text, startIndex, listener, speaker, type, storyVars) and filled every
@@ -64,7 +64,7 @@ namespace SRRVoices
                 }
             }
             if (_expand == null && Plugin.Log != null)
-                Plugin.Log.LogWarning("variants: TextExpansion not found — every line uses its generic clip");
+                Plugin.Log.LogWarning("variants: TextExpansion not found — variable-bearing lines cannot play");
             return _expand;
         }
 
@@ -181,7 +181,7 @@ namespace SRRVoices
                 _announced = _cached;
                 if (Plugin.Log != null)
                     Plugin.Log.LogInfo("variants: this playthrough is '" +
-                        (_cached ?? "(unresolved - using generic clips)") + "'");
+                        (_cached ?? "(unresolved - variable lines disabled)") + "'");
             }
             return _cached;
         }
@@ -191,14 +191,34 @@ namespace SRRVoices
             return s == "human" || s == "elf" || s == "dwarf" || s == "ork" || s == "troll";
         }
 
+        // The counter can change while the computer conversation stays open. Resolve it on
+        // every lookup with the same scene-variable expansion used by the displayed text.
+        // Unknown or negative values cannot select the 7+ recording or an old plain-key take.
+        public static string UnreadMessageVariant(string expanded)
+        {
+            int count;
+            if (!int.TryParse(expanded, NumberStyles.Integer, CultureInfo.InvariantCulture, out count)
+                || count < 0) return null;
+            return count <= 6 ? "unread" + count.ToString(CultureInfo.InvariantCulture) : "unreadmany";
+        }
+
         /// The pack lookup for a dialogue key, preferring the most specific variant that exists.
         /// Order matters: a line that varies on both axes ships "m.elf", one that varies on race
-        /// alone ships "elf", gender alone ships "m". Falling through to `key` is always valid,
-        /// because the generic clip is generated for every line whether it varies or not.
+        /// alone ships "elf", gender alone ships "m". Variable-bearing nodes do not ship a plain
+        /// key; the final lookup serves ordinary non-variable lines only.
         public static bool TryGet(VoicePack pack, string key, out string[] clips)
         {
             clips = null;
             if (pack == null || key == null) return false;
+            if (pack.HasUnreadMessageVariants(key))
+            {
+                string countVariant = UnreadMessageVariant(ExpandText("$(scene.numUnreadMessages)"));
+                bool found = countVariant != null && pack.TryGet(key + "#" + countVariant, out clips);
+                if (Plugin.Log != null)
+                    Plugin.Log.LogInfo("variants: " + key + "#" + (countVariant ?? "unresolved")
+                        + (found ? "" : " (no audio)"));
+                return found;
+            }
             string v = Current();
             if (v != null)
             {

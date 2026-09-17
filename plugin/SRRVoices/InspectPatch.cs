@@ -195,16 +195,36 @@ namespace SRRVoices
                     {
                         MethodInfo[] all = u.GetMethods(BindingFlags.Public | BindingFlags.Static);
                         for (int i = 0; i < all.Length; i++)
-                            if (all[i].Name == "TextExpansion" && all[i].ReturnType == typeof(string)
-                                && all[i].GetParameters().Length == 4)
-                            { expandMethod = all[i]; break; }
+                        {
+                            ParameterInfo[] ps = all[i].GetParameters();
+                            // Returns/Dragonfall: (text, listener, speaker, storyVars).
+                            // Hong Kong adds overrideSpeaker before storyVars. Optional parameters
+                            // still count in reflection and Invoke needs a slot for every one.
+                            if (all[i].Name != "TextExpansion" || all[i].ReturnType != typeof(string)
+                                || (ps.Length != 4 && ps.Length != 5)
+                                || ps[0].ParameterType != typeof(string)) continue;
+                            bool acceptsNull = true;
+                            for (int p = 1; p < ps.Length; p++)
+                                if (ps[p].ParameterType.IsValueType || ps[p].ParameterType.IsByRef)
+                                    acceptsNull = false;
+                            if (!acceptsNull) continue;
+                            expandMethod = all[i];
+                            break;
+                        }
                     }
                     if (expandMethod == null && Plugin.Log != null)
-                        Plugin.Log.LogWarning("loadscreen: Utilities.TextExpansion(string,_,_,_) not "
+                        Plugin.Log.LogWarning("loadscreen: Utilities.TextExpansion with 4 or 5 arguments not "
                             + "found — story-variable load screens will stay silent.");
+                    else if (expandMethod != null && Plugin.Log != null)
+                        Plugin.Log.LogInfo("loadscreen: using Utilities.TextExpansion with "
+                            + expandMethod.GetParameters().Length + " arguments.");
                 }
                 if (expandMethod == null) return text;
-                string done = expandMethod.Invoke(null, new object[] { text, null, null, null }) as string;
+                // Null storyVars tells the game to use the current RunManager story state.
+                // No listener/speaker/override is needed for a scene synopsis.
+                object[] args = new object[expandMethod.GetParameters().Length];
+                args[0] = text;
+                string done = expandMethod.Invoke(null, args) as string;
                 return string.IsNullOrEmpty(done) ? text : done;
             }
             catch (Exception e)
@@ -346,6 +366,57 @@ namespace SRRVoices
             return (w > 60f) ? 60f : w;   // a cue a minute out is a data error, not a stagger
         }
 
+        // DisplayTextOverActor's first scene-action input resolves to the Player whose head owns the
+        // bubble. Dynamic party barks use that player at runtime, so a text hash alone is not enough:
+        // the same words need a different take for Glory, Eiger, Blitz, etc.
+        //
+        // Do not try to rediscover this conversion through TsEnvironment.ToType reflection. The
+        // shipped Returns, Dragonfall and Hong Kong runtimes expose only the NON-generic
+        // ToType(object, TsType), while an earlier version of this hook looked exclusively for a
+        // nonexistent ToType<T>(object). The games' own DisplayTextOverActor implementation calls
+        // TScript.Ops.Shadowrun.ToPlayer(env, value), so use that exact public helper here too.
+        static string RuntimeActorKey(object[] args, System.Reflection.MethodBase method,
+                                      out string actorName, out string actorId)
+        {
+            actorName = null;
+            actorId = null;
+            if (method == null || method.Name != "DisplayTextOverActor" || args == null) return null;
+            try
+            {
+                object[] inputs = (args.Length > 1) ? args[1] as object[] : null;
+                if (inputs == null || inputs.Length == 0) return null;
+                object actor = null;
+                TScript.TsEnvironment env = (args.Length > 0) ? args[0] as TScript.TsEnvironment : null;
+                if (env != null)
+                {
+                    Player resolved = TScript.Ops.Shadowrun.ToPlayer(env, inputs[0]);
+                    if (resolved != null) actor = resolved;
+                }
+                // Static/test callers can already supply the Actor. Scene actions normally take the
+                // ToPlayer path above; retain this fallback without mistaking a failed expression
+                // conversion for a successfully resolved actor.
+                if (actor == null && inputs[0] is Actor) actor = inputs[0];
+                if (actor == null) return null;
+                Actor actualActor = actor as Actor;
+                if (actualActor != null && actualActor.getIdRef() != null) actorId = actualActor.getIdRef().id;
+                Type t = actor.GetType();
+                object value = null;
+                FieldInfo fi = t.GetField("actorName", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+                if (fi != null) value = fi.GetValue(actor);
+                if (value == null)
+                {
+                    PropertyInfo pi = t.GetProperty("actorName", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+                    if (pi != null) value = pi.GetValue(actor, null);
+                }
+                actorName = value as string;
+                if (string.IsNullOrEmpty(actorName)) return null;
+                StringBuilder sb = new StringBuilder();
+                foreach (char c in actorName.ToLowerInvariant()) if (char.IsLetterOrDigit(c)) sb.Append(c);
+                return sb.Length > 0 ? sb.ToString() : null;
+            }
+            catch (Exception) { return null; }
+        }
+
         public static void Postfix(object[] __args, System.Reflection.MethodBase __originalMethod)
         {
             if (Plugin.CfgEnabled == null || !Plugin.CfgEnabled.Value) return;
@@ -381,8 +452,40 @@ namespace SRRVoices
                 }
                 string md5 = Patch_Inspect.Md5Hex16(text);
                 string[] clips = null;
-                string key = "bark_" + md5;                                   // combat bark?
-                if (!Plugin.Pack.TryGet(key, out clips)) { key = "insp_" + md5; if (!Plugin.Pack.TryGet(key, out clips)) clips = null; }  // else inspect?
+                string baseKey = "bark_" + md5;
+                string key = baseKey;                                          // combat bark?
+                string actorName, actorId;
+                string actorKey = RuntimeActorKey(__args, __originalMethod, out actorName, out actorId);
+                string qualifiedKey = null;
+                bool qualifiedFound = false;
+                // Speaker-qualified takes are optional. Packs made before this feature, Hong Kong's
+                // metadata-only pass, and actors without an appointed voice all fall back to the
+                // existing text-only bark without losing audio.
+                qualifiedFound = SpeakerRouting.TryQualified(baseKey, actorId, actorKey,
+                    delegate(string candidate, out string[] audio) { return Plugin.Pack.TryGet(candidate, out audio); },
+                    out qualifiedKey, out clips);
+                if (qualifiedFound) key = qualifiedKey;
+                // Log the raw game field as well as its normalized pack suffix. The play line below
+                // proves which clip won, but without this diagnostic a typo such as "LuckyStrike"
+                // versus "Lucky Strike" merely looks like an ordinary base-key fallback.
+                if (log && __originalMethod.Name == "DisplayTextOverActor")
+                {
+                    if (!string.IsNullOrEmpty(actorKey))
+                        Plugin.Log.LogInfo("FT runtime actor '" + actorName + "' -> @" + actorKey
+                            + "; " + qualifiedKey + (qualifiedFound ? " FOUND" : " MISSING — trying " + baseKey));
+                    else
+                    {
+                        object[] runtimeInputs = (__args.Length > 1) ? __args[1] as object[] : null;
+                        object target = (runtimeInputs != null && runtimeInputs.Length > 0) ? runtimeInputs[0] : null;
+                        Plugin.Log.LogInfo("FT runtime actor UNRESOLVED (input type "
+                            + (target == null ? "null" : target.GetType().FullName) + ") — trying " + baseKey);
+                    }
+                }
+                if (clips == null && !Plugin.Pack.TryGet(baseKey, out clips))
+                {
+                    key = "insp_" + md5;
+                    if (!Plugin.Pack.TryGet(key, out clips)) clips = null;
+                }
                 if (clips != null && clips.Length > 0)
                 {
                     if (key[0] == 'b' && Plugin.CfgBarks != null && !Plugin.CfgBarks.Value) return;      // bark_ disabled
@@ -399,7 +502,7 @@ namespace SRRVoices
                     // adding audio, not part of the game we are voicing. So it is spoken only for
                     // the conversation it was written to follow, and stays silent otherwise.
                     string[] wantConvo;
-                    if (Plugin.Pack.TryGetGate(key, out wantConvo) && !ConvoGate.Allows(wantConvo))
+                    if (Plugin.Pack.TryGetGate(baseKey, out wantConvo) && !ConvoGate.Allows(wantConvo))
                     {
                         if (log) Plugin.Log.LogInfo("gated FT[" + __originalMethod.Name + "] " + key
                                                     + " — wants convo " + string.Join("/", wantConvo)
@@ -407,7 +510,10 @@ namespace SRRVoices
                         return;
                     }
 
-                    if (Plugin.InspectDebounced(key)) return;
+                    // All speaker variants are one on-screen bark. Debounce the text identity so
+                    // two Harmony layers cannot play two variants of the same bubble.
+                    string debounceKey = key[0] == 'b' ? baseKey : key;
+                    if (Plugin.InspectDebounced(debounceKey)) return;
                     float wait = WaitOf(__args, __originalMethod);
                     if (log) Plugin.Log.LogInfo("play FT[" + __originalMethod.Name + "] " + key + " (" + clips.Length + " clips)"
                                                 + (wait > 0f ? ", after the bubble's " + wait + "s wait" : ""));

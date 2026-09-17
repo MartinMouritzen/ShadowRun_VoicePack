@@ -19,7 +19,7 @@ characters earn..." from "Are you sure you would like to rewind this save game..
 
 Usage: extract_tutorials.py <game> <resources.assets path> [--write]
 """
-import hashlib, json, os, re, sys
+import hashlib, json, os, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GAME = sys.argv[1] if len(sys.argv) > 1 else "dragonfall"
@@ -73,6 +73,47 @@ def looks_like_tutorial(s, use_reject=True):
     return True
 
 
+def method_strings(assembly, wanted):
+    """Read reviewed popup methods' literal strings, including bodies with paragraph breaks.
+
+    The old printable string-table scan cannot see multiline popups. Method ownership plus the
+    explicit opening-text allowlist below distinguishes real help from tooltips and menu errors.
+    """
+    import dnfile
+    pe = dnfile.dnPE(assembly)
+    try:
+        out = []
+        for typ in pe.net.mdtables.TypeDef:
+            for item in typ.MethodList:
+                method = item.row
+                name = f"{typ.TypeName}.{method.Name}"
+                if name not in wanted or not method.Rva:
+                    continue
+                offset = pe.get_offset_from_rva(method.Rva)
+                blob = pe.__data__
+                if blob[offset] & 3 == 2:
+                    start, size = offset + 1, blob[offset] >> 2
+                elif blob[offset] & 3 == 3:
+                    header = struct.unpack_from("<H", blob, offset)[0]
+                    start = offset + 4 * (header >> 12)
+                    size = struct.unpack_from("<I", blob, offset + 4)[0]
+                else:
+                    raise ValueError(f"Unrecognized IL body for {name}")
+                code = blob[start:start + size]
+                for i in range(len(code) - 4):
+                    if code[i] != 0x72:  # ldstr followed by a #US metadata token
+                        continue
+                    token = struct.unpack_from("<I", code, i + 1)[0]
+                    if token >> 24 != 0x70:
+                        continue
+                    value = pe.net.user_strings.get(token & 0xffffff)
+                    if value and value.value:
+                        out.append((value.value, name))
+        return out
+    finally:
+        pe.close()
+
+
 def main():
     if not (ASSETS and os.path.exists(ASSETS)):
         sys.exit("usage: extract_tutorials.py <game> <path to resources.assets> [--write]")
@@ -81,19 +122,32 @@ def main():
     if not strs:
         sys.exit("could not find the UI string table (anchor string missing)")
     keep = None
+    hand = {}
     if os.path.exists(HAND):
-        keep = list(json.load(open(HAND)).get("keep") or [])
+        hand = json.load(open(HAND))
+        keep = list(hand.get("keep") or [])
     cands = [s for s in dict.fromkeys(strs) if looks_like_tutorial(s, use_reject=keep is None)]
+    sources = [(s, "resources.assets UI strings") for s in cands]
+    if hand.get("methods"):
+        assembly = os.path.join(os.path.dirname(ASSETS), "Managed", "Assembly-CSharp.dll")
+        sources = method_strings(assembly, set(hand["methods"]))
     out = {}
-    for s in cands:
+    for s, source in sources:
         text = re.sub(r"\s+", " ", s).strip()
         # Matched on a distinctive opening substring, so the list survives a wording tweak that a
         # hash would not - and reads as English rather than as sixteen md5s.
         if keep is not None and not any(text.startswith(k) or k in text for k in keep):
             continue
-        out["tut_" + hashlib.md5(text.encode()).hexdigest()[:16]] = {
+        entry = out.setdefault("tut_" + hashlib.md5(text.encode()).hexdigest()[:16], {
             "text": text, "speaker": "Tutorial", "kind": "helpscreen", "nonverbal": False,
-        }
+            "sources": [],
+        })
+        if source not in entry["sources"]:
+            entry["sources"].append(source)
+    if hand.get("methods"):
+        missing = [prefix for prefix in keep if not any(prefix in e["text"] for e in out.values())]
+        if missing:
+            raise ValueError(f"Reviewed tutorial bodies missing from assembly: {missing}")
     print(f"[{GAME}] string table: {len(strs)} strings | {len(cands)} shaped like tutorials"
           f"{f' | {len(out)} kept by hand list' if keep is not None else ''}")
     if not WRITE:

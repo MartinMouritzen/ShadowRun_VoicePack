@@ -50,23 +50,26 @@ def tts_text(cid, l):
     return re.sub(r'\s+', ' ', re.sub(r'\{\{/?[A-Za-z]*\}\}', '', t)).strip()
 
 BARKS = J("barks.json", {})
-BARK_OV = J("bark_overrides.json", {})
+CASTING = server.BarkCasting(chars, BARKS, J("bark_speakers.json", {}).get("barks", {}), J("merges.json", {}), picks)
+PREFIXES = J("directed_prefix.json", {})
 
 BARK_SEGS = (J("bark_segments.json", {}) or {}).get("beats") or {}
 
 def text_for(cid, seg_key):
     """The exact string the lab would submit for this segment key."""
-    bark_base = seg_key.split("~")[0]
-    if bark_base in BARKS:          # barks live in their own store, not in characters.json
-        # A hand edit still wins here, exactly as it does in the lab (genBark sends the edited
-        # script). bark_overrides.json is a VOICE map, not a text one — reading it here used to
-        # hand the TTS a {"voiceId": ...} dict for any bark with a per-line voice.
-        if EDITS.get(seg_key) is not None: return EDITS[seg_key]
-        if seg_key != bark_base:    # one beat of a long piece of narration
-            beats = BARK_SEGS.get(bark_base) or []
-            i = int(seg_key[len(bark_base) + 2:] or 0)
-            return beats[i] if i < len(beats) else None
-        return BARKS[bark_base]["text"]
+    stem = seg_key.split("~", 1)[0]
+    bark_base = stem.split("@", 1)[0]
+    if bark_base in BARKS:
+        raw = BARKS[bark_base]["text"]
+        if stem != seg_key:
+            beats = BARK_SEGS.get(stem) or BARK_SEGS.get(bark_base) or []
+            i = int(seg_key.split("~g", 1)[1])
+            raw = beats[i] if i < len(beats) else None
+        else:
+            raw = EDITS.get(bark_base, DIRECTED.get(bark_base, raw))
+        text = EDITS.get(seg_key, DIRECTED.get(seg_key, raw))
+        prefix = PREFIXES.get(CASTING.owner(seg_key)) or ""
+        return prefix + text if text and prefix and not text.startswith(prefix) else text
     base = seg_key.split("~")[0]
     tail = seg_key[len(base):]
     if EDITS.get(seg_key) is not None: return EDITS[seg_key]
@@ -91,16 +94,15 @@ for cid, seg_key in pairs:
     if cid not in byid and cid not in takes: sys.exit(f"ERROR: unknown bucket '{cid}'")
     t = text_for(cid, seg_key)
     if not t: sys.exit(f"ERROR: no text for {cid}:{seg_key}")
-    bark_base = seg_key.split("~")[0]
-    if bark_base in BARKS:          # bark voices are cast per SPEAKER NAME, not per bucket
-        pick = (BARK_OV.get(bark_base)
-                or J("bark_picks.json", {}).get(BARKS[bark_base]["speaker"]))
+    bark_base = seg_key.split("~", 1)[0].split("@", 1)[0]
+    if bark_base in BARKS:
+        pick = CASTING.voice(seg_key)
     else:
         pick = SEGOV.get(seg_key) or picks.get(cid)
-    if not pick:      # mixed bucket with no character pick: reuse whatever voice made the last take
-        e = takes.get(cid, {}).get(seg_key) or {}
-        prev = next((x for x in e.get("takes", []) if x["file"] == e.get("selected")), None)
-        if prev: pick = {"voiceId": prev["voiceId"], "voiceName": prev["voiceName"]}
+        if not pick:  # Historical dialogue auditions remain reusable; never fall back for barks.
+            e = takes.get(cid, {}).get(seg_key) or {}
+            prev = next((x for x in e.get("takes", []) if x["file"] == e.get("selected")), None)
+            if prev: pick = {"voiceId": prev["voiceId"], "voiceName": prev["voiceName"]}
     if not pick: sys.exit(f"ERROR: no voice for {cid}:{seg_key}")
     jobs.append({"cid": cid, "key": seg_key, "text": t, **pick})
 

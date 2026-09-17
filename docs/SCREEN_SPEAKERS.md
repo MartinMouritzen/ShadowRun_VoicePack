@@ -68,6 +68,12 @@ character only as the take bucket.
 | `tools/screen_cast_<game>.json` | handle → `{voiceId, voiceName}` |
 | `tools/apply_screen_cast.py <game>` | writes `picks.json`, never overwriting an existing pick |
 
+`scoped_containers` covers the same failure when a screen was extracted under a named character
+or a generic placeholder such as `Talker`. It lists the exact conversation/node set to inspect, so
+adding Qiu's mailbox does not reinterpret Qiu's ordinary dialogue. A node override may be an object
+such as `{"speaker": "Krait", "kind": "mail"}`; `kind: "labeled"` removes a leading
+`Maintenance:`/`Security:` transcript label from the spoken text.
+
 There is exactly **one** implementation of the move. `apply_reattributions.py` already carries lines,
 take records and the audio on disk between buckets, and creating a second copy of the repo's most
 dangerous logic (a `shutil.move` loop with idempotency and take-key matching) to do the same job
@@ -243,6 +249,7 @@ Slots into the documented re-extract order, after step 3 (`merge_characters.py`)
 5.  build_spoken_overrides.py <game> ; build_line_segments.py <game>
 6.  extras / loadscreens / epilogue
 7.  extract_portraits_game.py ; build_char_notes_game.py <game>
+7a. apply_identity_splits.py <game>   # REQUIRED for HK: restore reviewed people, actor-specific keys, casting and portraits after extraction
 8.  lab/tools/build_directed.py --game srr-<game>     # REQUIRED: directed.json beats the override
 9.  lab/tools/build_dupes.py --game srr-<game>
 ```

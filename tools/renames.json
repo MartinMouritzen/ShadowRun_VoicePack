@@ -67,6 +67,24 @@
    "to": "name_cadmussupporter",
    "name": "Cadmus Supporter",
    "reason": "The scene fills this name from the Kickstarter backer list at runtime, so there is no value to resolve it to and apply_hk_names.py leaves the token standing. The lab showed the raw '$(...)' as the character's name and it would have been unlistenable to cast from. Renamed to what the character IS - taken from the portrait key where there is one, and from their own scene and stage directions where there is not."
+  },
+  {
+   "from": "name_merchant",
+   "to": "name_merchant1",
+   "name": "Merchant 1",
+   "reason": "The generic Merchant bucket combined two Walled City stallholders who are explicitly different people. After the elderly female clothing vendor's lines are split to Merchant 2, the remaining male trinket vendor becomes Merchant 1 and keeps the existing casting and take."
+  },
+  {
+   "from": "name_sailor",
+   "to": "name_sailor1",
+   "name": "Sailor 1",
+   "reason": "The Sailor bucket combined three members of one crew. After the hidden speaker UIDs separate Sailors 2 and 3, the remaining eight nodes all carry UID 559f14286236656409000ab3; node 3 explicitly calls him the first sailor and node 14 confirms he is male. Existing casting and keeper audio stay with this first sailor."
+  },
+  {
+   "from": "name_triadenforcer",
+   "to": "name_triadenforcer1",
+   "name": "Triad Enforcer 1",
+   "reason": "The generic Triad Enforcer bucket combined three distinct scene actors. After the gantry guard and Heoi gatekeeper move to their own identities, the remaining five DiningRoomConvo nodes all explicitly reference Rooster's guard actor 54dd4299653937e813004237; existing casting and takes stay with him."
   }
  ],
  "dragonfall": [

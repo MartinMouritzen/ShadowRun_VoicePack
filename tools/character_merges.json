@@ -67,6 +67,11 @@
    "from": "name_inspectorlam",
    "to": "name_lam",
    "reason": "Senior Inspector Andy Lam, who introduces himself by that full title in MC_Hub_Impound-InspectorBriefing. Same portrait (NPC_HumanMale_Shadows_Andy); the short entry holds his briefing dialogue and the long one his mission-computer mail signed 'Senior Inspector Lam'."
+  },
+  {
+   "from": "name_inspectorqiu",
+   "to": "name_qiu",
+   "reason": "Senior Inspector Fiona Qiu. Both buckets use the exact NPC_ElfFemale_Shadows_Fiona portrait and the game consistently identifies Qiu as the same Mitsuhama liaison. The short label is used in hub scenes and the titled label in mission scenes; wrong Duncan, Lam and Corporate Operator nodes are reattributed before this identity merge."
   }
  ]
 }

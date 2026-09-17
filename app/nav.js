@@ -1,6 +1,5 @@
-// Shared top navigation for the Voice Lab: three isolated game packs, each with a Characters
-// view (lab.html) and a Combat Barks view (barks.html). Included by both pages so the chrome is
-// identical everywhere. Uses the CSS custom properties both pages already define (--panel/--acc/…).
+// Legacy Shadowrun-only lab navigation. The repository-wide integrated lab is authoritative;
+// this remaining page has no separate combat-barks route.
 const GAMES = [
   { id: 'dms',        name: "Dead Man's Switch", sub: 'Shadowrun Returns' },
   { id: 'dragonfall', name: 'Dragonfall',        sub: "Director's Cut"     },
@@ -28,7 +27,7 @@ function currentGame() {
   #topnav .navright{margin-left:auto; display:flex; align-items:center; padding:0 16px; font-size:12.5px; color:var(--dim); white-space:nowrap}
   #topnav .navright a{color:var(--acc); text-decoration:none}
   #topnav .navright a:hover{text-decoration:underline}
-  /* Characters / Barks view tabs — live at the top of the left sidebar (#sidetabs) */
+  /* View tab at the top of the left sidebar (#sidetabs). */
   #sidetabs{display:flex; border-bottom:1px solid var(--edge)}
   #sidetabs .stab{flex:1; text-align:center; padding:11px 6px; text-decoration:none; color:var(--dim);
     font-weight:600; font-size:13px; border-right:1px solid var(--edge)}
@@ -41,12 +40,10 @@ function currentGame() {
   `;
   const s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
 })();
-// view: 'characters' (lab.html) or 'barks' (barks.html). Switching games preserves the current view.
-// The top nav holds the brand + the three game tabs; the Characters/Barks view tabs live in the
-// sidebar (renderSideTabs), so both pages share the sidebar+main shell.
+// The top nav holds the brand + the three game tabs.
 function renderNav(view) {
   const g = currentGame();
-  const page = view === 'barks' ? 'barks.html' : 'lab.html';
+  const page = 'lab.html';
   const el = document.getElementById('topnav');
   if (!el) return;
   const gtabs = GAMES.map(x =>
@@ -67,12 +64,10 @@ function renderNavStatus(mcpConnected) {
     : '<a href="/oauth/login">⚡ Connect Magnific (one-time login)</a>';
 }
 
-// Characters/Barks tabs at the top of the left sidebar (#sidetabs). Switching games is preserved.
+// The old standalone bark page was removed; combat barks live in the integrated repository lab.
 function renderSideTabs(view) {
   const g = currentGame();
   const el = document.getElementById('sidetabs');
   if (!el) return;
-  el.innerHTML =
-    `<a class="stab ${view === 'characters' ? 'on' : ''}" href="lab.html?game=${g}">🎭 Characters</a>
-     <a class="stab ${view === 'barks' ? 'on' : ''}" href="barks.html?game=${g}">⚔ Barks</a>`;
+  el.innerHTML = `<a class="stab on" href="lab.html?game=${g}">🎭 Characters</a>`;
 }

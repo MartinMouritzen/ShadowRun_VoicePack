@@ -1,5 +1,4 @@
-// Shared voice-picker modal used by BOTH the character lab (lab.html) and the combat-barks page
-// (barks.html) — one component, one behaviour. Filters: search + gender + age + language.
+// Voice-picker modal for the legacy Shadowrun-only character lab. Filters: search + gender + age + language.
 // Magnific voices first, then a separator, then the account's (metered) ElevenLabs voices.
 //
 // Host calls VoicePicker.open(config). Row buttons dispatch to internal handlers by index, so no
@@ -44,6 +43,7 @@ const VoicePicker = (function () {
     .vp-row .vd{font-size:12.5px;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:520px}
     .vp-row .act{margin-left:auto;display:flex;gap:8px;flex:none}
     .vp-tag{font-size:11px;color:var(--acc2,var(--acc));border:1px solid var(--edge,var(--line,#2a2a38));border-radius:10px;padding:1px 8px;margin-left:6px}
+    .vp-new{font-size:10px;font-weight:750;letter-spacing:.04em;color:var(--good,#68d391);background:rgba(104,211,145,.12);border-color:rgba(104,211,145,.35);white-space:nowrap}
     .vp-sep{position:sticky;top:0;margin:10px 2px 4px;padding:6px 10px;font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--bad);
       background:rgba(246,102,102,.13);border-radius:6px;text-align:center}
     .vp-btn{font:inherit;background:var(--panel2);color:var(--txt);border:1px solid var(--edge,var(--line,#2a2a38));border-radius:7px;padding:4px 10px;cursor:pointer;font-size:12.5px;flex:none}
@@ -81,13 +81,30 @@ const VoicePicker = (function () {
   const $ = id => document.getElementById(id);
   const esc = t => { const d = document.createElement('div'); d.textContent = t == null ? '' : t; return d.innerHTML; };
   const isMag = v => v.source === 'magnific';
+
+  function newBadge(v) {
+    if (v.legacy || v.source === 'local') return '';
+    const published = Number(v.date_unix);
+    const hasPublished = Number.isFinite(published) && published > 0;
+    const timestamp = hasPublished ? published : Number(v.first_seen_at);
+    const age = Date.now() / 1000 - timestamp;
+    if (!Number.isFinite(timestamp) || timestamp <= 0 || age < 0 || age >= 7 * 24 * 60 * 60) return '';
+    const origin = hasPublished ? 'Added to the provider catalog' : 'First discovered in Voice Lab';
+    const title = origin + ' on ' + new Date(timestamp * 1000).toLocaleDateString() + '. New within the past 7 days.';
+    return `<span class="vp-tag vp-new" title="${esc(title)}">NEW</span>`;
+  }
   const ageOf = v => (v.age || '').toLowerCase().replace(/-/g, '_');
   const langOf = v => isMag(v) ? (v.lang || 'English') : 'my ElevenLabs';
 
   function populateLangs(voices, want) {
     const counts = {};
     for (const v of voices) { const l = langOf(v); counts[l] = (counts[l] || 0) + 1; }
-    const order = Object.entries(counts).sort((a, b) => (b[0] === 'English') - (a[0] === 'English') || b[1] - a[1]);
+    const pinned = { English: 0, 'my ElevenLabs': 1 };
+    const order = Object.entries(counts).sort((a, b) => {
+      const aRank = pinned[a[0]] ?? 2;
+      const bRank = pinned[b[0]] ?? 2;
+      return aRank - bRank || a[0].localeCompare(b[0], undefined, { sensitivity: 'base' });
+    });
     const sel = $('vplang');
     sel.innerHTML = '<option value="__any">any language</option>' +
       order.map(([l, n]) => `<option value="${esc(l)}"${(want ? l === want : l === 'English') ? ' selected' : ''}>${esc(l)} (${n})</option>`).join('');
@@ -106,7 +123,7 @@ const VoicePicker = (function () {
     const label = typeof cfg.primaryLabel === 'function' ? cfg.primaryLabel(v) : (cfg.primaryLabel || 'Use');
     const ageDisp = ageOf(v).replace(/_/g, ' ');
     return `<div class="vp-row ${taken ? 'taken' : ''}" style="${bg}">
-      <div><div class="vn">${esc(v.name || '?')}${srcTag}
+      <div><div class="vn">${esc(v.name || '?')}${newBadge(v)}${srcTag}
         ${v.gender ? `<span class="vp-tag">${esc(v.gender)}</span>` : ''}${ageDisp ? `<span class="vp-tag">${esc(ageDisp)}</span>` : ''}${v.accent ? `<span class="vp-tag">${esc(v.accent)}</span>` : ''}
         ${isPick ? '<span class="vp-tag" style="color:var(--good)">current pick</span>' : ''}
         ${taken ? `<span class="vp-tag" style="color:var(--bad)">cast as ${esc(taken)}</span>` : ''}</div>

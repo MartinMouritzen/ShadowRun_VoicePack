@@ -22,6 +22,12 @@ def main():
     cat = [v for v in cat if (v.get("lang") or "English") == "English"]
     chars = json.load(open(os.path.join(ROOT, f"app/data/{game}/characters.json")))
     src = json.load(open(os.path.join(ROOT, f"tools/char_notes_src/{game}.json")))
+    screen_path = os.path.join(ROOT, f"tools/screen_speakers_{game}.json")
+    screen_people = {}
+    if os.path.exists(screen_path):
+        screen_hand = json.load(open(screen_path))
+        screen_people = {p["id"]: p for p in (screen_hand.get("people") or {}).values()
+                         if p.get("id")}
 
     # The game's own stage directions are better evidence of a character's gender than their
     # portrait filename, which is what generic_for() has to guess from. "Leung" carries a male
@@ -75,7 +81,7 @@ def main():
             if len(out) == n: break
         return out
 
-    notes, from_src, from_generic = {}, 0, []
+    notes, from_src, from_screen, from_generic = {}, 0, 0, []
     todo = [{"id": "narrator", "name": "Narrator (GM)", "portrait": None}] + chars["characters"]
     for c in todo:
         cid = c["id"]
@@ -89,6 +95,15 @@ def main():
         if e:
             bio, direction, kws, gender, age = e["bio"], e["direction"], e.get("kw", []), e.get("gender"), e.get("age")
             from_src += 1
+        elif (screen_people.get(cid) or {}).get("note"):
+            e = screen_people[cid]
+            _bio, _direction, _kws, _gender, _age = generic_for(c["name"], c.get("portrait"))
+            bio = e["note"]
+            direction = e.get("direction") or _direction
+            kws = e.get("kw") or _kws
+            gender = e.get("gender") or narrated_gender(c) or _gender
+            age = e.get("age") or _age
+            from_screen += 1
         else:
             bio, direction, kws, gender, age = generic_for(c["name"], c.get("portrait"))
             gender = narrated_gender(c) or gender
@@ -98,7 +113,8 @@ def main():
 
     out_path = os.path.join(ROOT, f"app/data/{game}/char_notes.json")
     json.dump(notes, open(out_path, "w"), ensure_ascii=False, indent=1)
-    print(f"{game}: {len(notes)} notes ({from_src} authored, {len(from_generic)} generic fallback)")
+    print(f"{game}: {len(notes)} notes ({from_src} authored, {from_screen} screen-speaker, "
+          f"{len(from_generic)} generic fallback)")
     if from_generic:
         print("generic fallback for:", ", ".join(from_generic))
     empty = [c for c, v in notes.items() if not v["suggestions"]]

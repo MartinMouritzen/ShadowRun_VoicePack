@@ -36,7 +36,33 @@ ch = json.load(open(CH_PATH))
 merges_map = json.load(open(os.path.join(ROOT, "app", "data", GAME, "merges.json"))) \
     if os.path.exists(os.path.join(ROOT, "app", "data", GAME, "merges.json")) else {}
 by_id = {c["id"]: c for c in ch["characters"]}
+# Narrator is a real ownership bucket even though it is stored separately from the cast. Reviewed
+# attribution fixes occasionally need to move a whole, untagged prose node there (as opposed to
+# apply_narration_fixes.py, which handles a prose span embedded inside a character's dialogue).
+by_id["narrator"] = ch["narrator"]
 takes = json.load(open(TAKES_PATH)) if os.path.exists(TAKES_PATH) else {}
+
+# Later rules may deliberately refine a broad earlier move (conversation owner -> actual speaker
+# on a handful of nodes). On an idempotent rerun the broad source can be gone while those refined
+# nodes quite correctly live under the later destination. Record the ordered final destination so
+# the earlier rule accepts that settled state instead of demanding the nodes be moved backwards.
+final_destination = {}
+for _rule in rules:
+    try:
+        _dst = line_moves.resolve_merge_target(_rule["to"], merges_map)
+    except ValueError as exc:
+        sys.exit(f"ERROR: {exc}")
+    for _node in _rule.get("nodes") or []:
+        final_destination[(_rule["convo"], _node)] = _dst
+# Screen-author splitting runs later in a clean rebuild, but partial/idempotent maintenance may
+# replay this tool after those lines have already left their reviewed intermediate owner. Treat the
+# generated screen plan as the final stage of the same ownership graph so an old broad rule does
+# not demand that Wallace Koo's mail be moved back to Qiu merely because Pirate -> Qiu came first.
+_screen_path = os.path.join(os.path.dirname(__file__), f"screen_splits_{GAME}.json")
+if os.path.exists(_screen_path):
+    for _rule in json.load(open(_screen_path)).get("moves") or []:
+        for _node in _rule.get("nodes") or []:
+            final_destination[(_rule["convo"], _node)] = _rule["to"]
 
 def move_takes(src, dst, convo, nodes, clear_selected=False):
     """Carry every take for these nodes from bucket src to bucket dst; returns keys moved."""
@@ -90,15 +116,26 @@ for rule in rules:
         sys.exit(f"ERROR: target char '{dst}' not found (convo {convo})")
     if src not in by_id:
         # A previous run emptied the source and dropped it. That is only OK if the lines really
-        # did land on the target; anything else means the file is not what this rule expects.
+        # did land on the target OR on a later rule's reviewed refinement; anything else means the
+        # file is not what this rule expects.
         existing = [ln for ln in by_id[dst]["lines"]
                     if ln.get("c") == convo and ln.get("n") in nodes]
         here = len(existing)
-        if here == len(nodes):
+        settled = set()
+        for node in nodes:
+            expected = final_destination.get((convo, node), dst)
+            acceptable = {dst, expected}
+            if any(any(ln.get("c") == convo and ln.get("n") == node
+                       for ln in (by_id.get(owner_id) or {}).get("lines", []))
+                   for owner_id in acceptable):
+                settled.add(node)
+        if len(settled) == len(nodes):
             for ln in existing:
                 stamp_attribution(ln, rule)
+            refined = len(nodes) - here
             print(f"  {rule.get('convo_name', convo)}: already applied ({src} gone, "
-                  f"{here}/{len(nodes)} nodes under {dst})")
+                  f"{here}/{len(nodes)} nodes under {dst}"
+                  + (f", {refined} at later reviewed destinations" if refined else "") + ")")
             continue
         sys.exit(f"ERROR: source char '{src}' not found and only {here}/{len(nodes)} of its nodes "
                  f"are under '{dst}' (convo {convo})")

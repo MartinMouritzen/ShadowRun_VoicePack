@@ -19,9 +19,9 @@ plugin would never load.
 
 ## Before publishing: add a logo
 
-Each extension references `gameart.jpg`. Drop the game's cover/header image (a roughly square JPG or
-PNG, ~256px) into each folder as `gameart.jpg`. The Steam library capsule works well. The extension
-loads without it, but Vortex shows a blank tile.
+Each extension needs a 640×360 `gameart.png`, under 1 MB, with no text. The Steam library hero art
+works well. The extension loads without it, but Vortex shows a blank tile and the package will not
+pass the current extension-review checklist.
 
 ## Test locally (do this first — these are untested in a live Vortex)
 
@@ -36,14 +36,20 @@ loads without it, but Vortex shows a blank tile.
 
 ## Publish
 
-Two options per extension:
+1. Zip `info.json`, `index.js`, and `gameart.png` at the archive root.
+2. Upload that ZIP as the only **Main File** on a new mod page under
+   `nexusmods.com/site/mods`, category **Vortex > Extensions**. The Nexus file version must exactly
+   match `info.json`.
+3. Test that build locally: game discovery, archive installation, deployment to the game root,
+   removal, and launch.
+4. Submit a **Game Extension Review** issue in `Nexus-Mods/Vortex`, linking the extension page and
+   `https://www.nexusmods.com/games/<domain>`.
+5. After review, Nexus adds the extension to Vortex's manifest and enables the Vortex button for the
+   game domain. Users can then use **Mod Manager Download** without manually installing the
+   extension.
 
-- **Community extension (fastest):** zip the folder's contents and upload to
-  `nexusmods.com/site/mods` under the Vortex "Game (unofficial)" category. Vortex then offers to
-  install it when a user opens the game or clicks a Mod Manager Download for that domain.
-- **Bundle into Vortex (best reach):** PR the extension to
-  [`Nexus-Mods/vortex-games`](https://github.com/Nexus-Mods/vortex-games). Once merged it ships with
-  Vortex for everyone, no manual extension install.
+`Nexus-Mods/vortex-games` is archived and no longer accepts pull requests; the website upload plus
+Vortex review issue is the current publication route.
 
 ## Shadowrun Returns — the conflict note
 

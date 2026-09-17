@@ -31,7 +31,7 @@ function main(context) {
     mergeMods: true,
     queryPath: findGame,
     queryModPath: () => '.',            // deploy to the game root
-    logo: 'gameart.jpg',
+    logo: 'gameart.png',
     executable: () => EXEC,
     requiredFiles: [EXEC],
     setup: prepareForModding,

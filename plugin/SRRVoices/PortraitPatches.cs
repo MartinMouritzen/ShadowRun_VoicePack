@@ -28,13 +28,19 @@ namespace SRRVoices
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);   // srrv_x -> file
         static readonly Dictionary<string, string> ByConv =
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);   // convGuid -> srrv_ name
+        static readonly Dictionary<string, string> ByNode =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        static readonly Dictionary<string, string> ByActorId =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        static readonly HashSet<string> NodePortraitNames = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         static string root;
+        static readonly Dictionary<Player, string> OriginalPortraits = new Dictionary<Player, string>();
 
-        public static int Count { get { return ByActor.Count; } }
+        public static int Count { get { return new HashSet<string>(ByPortraitName.Values, StringComparer.OrdinalIgnoreCase).Count; } }
 
         // True only when a portrait pack actually loaded. Used to hide the in-game AI-portraits
         // toggle in builds that ship no pack, so there's no dead switch.
-        public static bool Available { get { return ByActor.Count > 0 || ByConv.Count > 0; } }
+        public static bool Available { get { return ByActor.Count > 0 || ByConv.Count > 0 || ByNode.Count > 0 || ByActorId.Count > 0; } }
 
         public static string Norm(string s)
         {
@@ -48,6 +54,8 @@ namespace SRRVoices
         public static void Load(string dir)
         {
             root = dir;
+            RestoreScene();
+            ByActor.Clear(); ByConv.Clear(); ByNode.Clear(); ByActorId.Clear(); ByPortraitName.Clear(); NodePortraitNames.Clear();
             string idx = Path.Combine(dir, "portraits.index");
             if (!File.Exists(idx))
             {
@@ -60,7 +68,16 @@ namespace SRRVoices
                 string[] p = raw.Split('\t');
                 if (p.Length < 2) continue;
                 string col0 = p[0].Trim(), file = p[1].Trim();
-                if (col0.StartsWith("conv:"))
+                if (col0.StartsWith("node:") || col0.StartsWith("actor:"))
+                {
+                    bool isNode = col0.StartsWith("node:");
+                    string key = col0.Substring(isNode ? 5 : 6);
+                    string pname = PREFIX + (isNode ? "n" : "a") + key;
+                    if (isNode) { ByNode[key] = pname; NodePortraitNames.Add(pname); }
+                    else ByActorId[key] = pname;
+                    ByPortraitName[pname] = file;
+                }
+                else if (col0.StartsWith("conv:"))
                 {
                     // conv:<guid> -> a portrait NAME we own; the file is served by name below.
                     string guid = col0.Substring(5);
@@ -76,12 +93,13 @@ namespace SRRVoices
             }
             if (Plugin.Log != null)
                 Plugin.Log.LogInfo("AI portraits: " + ByActor.Count + " characters, "
-                    + ByConv.Count + " conversation keys mapped.");
+                    + ByConv.Count + " conversation keys, " + ByNode.Count + " node keys, "
+                    + ByActorId.Count + " actor IDs mapped.");
         }
 
         public static void Apply(Harmony harmony)
         {
-            if (ByActor.Count == 0 && ByConv.Count == 0) return;
+            if (!Available) return;
             var asm = typeof(ConversationManager).Assembly;
 
             // 1) answer texture loads for the portrait names we own
@@ -132,7 +150,7 @@ namespace SRRVoices
                 try
                 {
                     harmony.CreateProcessor(m)
-                           .AddPrefix(new HarmonyMethod(typeof(PortraitPatches).GetMethod("NodePrefix")))
+                           .AddPrefix(new HarmonyMethod(typeof(PortraitPatches).GetMethod("NodeHookPrefix")))
                            .Patch();
                 }
                 catch (Exception e)
@@ -143,7 +161,7 @@ namespace SRRVoices
 
             // 3b) fallback path for anything not resolved above (barks, response rows): fill in
             //     by scene actorName. Only touches speakers the game leaves blank.
-            foreach (string name in new string[] { "ShowNodeText", "ShowResponse" })
+            foreach (string name in new string[] { "ShowResponse" })
             {
                 foreach (var m in typeof(ConversationManager).GetMethods(AccessTools.all))
                 {
@@ -170,11 +188,128 @@ namespace SRRVoices
 
         static System.Reflection.FieldInfo _convoField;
 
+        // The installed HarmonyX exposes __args as a snapshot. Replacing an entry
+        // does not replace the original method argument; explicitly write node by ref.
+        public static void NodeHookPrefix(ref ConversationNode node, object[] __args, ConversationManager __instance)
+        {
+            NodeArgumentsPrefix(__args, __instance);
+            node = __args[0] as ConversationNode;
+        }
+
+        // Hong Kong passes a cached conversation-owner speaker as a third argument.
+        // ShowNodeText prefers that record over Player.portraitName even when the node
+        // has no explicit override. Feed it through the same invocation-local clone
+        // path as explicit remote speakers; never mutate the cached owner record.
+        // __args also supports Returns' older, two-argument ShowNodeText signature.
+        public static void NodeArgumentsPrefix(object[] __args, ConversationManager __instance)
+        {
+            if (Plugin.CfgPortraits == null || !Plugin.CfgPortraits.Value || !Available) return;
+            var node = __args[0] as ConversationNode;
+            if (node == null) return;
+            try
+            {
+                if (__args.Length > 2 && __args[2] != null
+                    && node.sourceInSceneRef == null && string.IsNullOrEmpty(node.sourceWithTagInScene)
+                    && string.IsNullOrEmpty(ReadOptional(node, "speaker_override_id") as string)
+                    && ReadOptional(node, "override_speaker") == null)
+                {
+                    node = (ConversationNode)CloneObject.Invoke(node, null);
+                    WriteKnown(node, "override_speaker", __args[2]);
+                    var convo = _convoField == null ? null : _convoField.GetValue(__instance) as Conversation;
+                    if (convo == null) convo = Patch_StartConversation.LastConvo;
+                    var owner = __args[1] as Player;
+                    string actorId = owner == null || owner.getIdRef() == null ? null : owner.getIdRef().id;
+                    ApplyOverridePortrait(ref node, __instance, convo, actorId);
+                    __args[0] = node;
+                    return;
+                }
+                NodePrefix(ref node, __args[1] as Player, __instance);
+                __args[0] = node;
+            }
+            catch (Exception e)
+            {
+                if (Plugin.Log != null) Plugin.Log.LogWarning("portrait argument prefix: " + e.Message);
+            }
+        }
+
+        static readonly System.Reflection.MethodInfo CloneObject =
+            typeof(object).GetMethod("MemberwiseClone", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+
+        // The shared plugin compiles against Returns, whose DTO predates remote speakers.
+        static object ReadOptional(object obj, string name)
+        {
+            var type = obj.GetType();
+            var field = type.GetField(name, AccessTools.all);
+            if (field != null) return field.GetValue(obj);
+            var property = type.GetProperty(name, AccessTools.all);
+            return property == null ? null : property.GetValue(obj, null);
+        }
+
+        static void WriteKnown(object obj, string name, object value)
+        {
+            var type = obj.GetType();
+            var field = type.GetField(name, AccessTools.all);
+            if (field != null) field.SetValue(obj, value);
+            else type.GetProperty(name, AccessTools.all).SetValue(obj, value, null);
+        }
+
+        // Remote callers use a ConversationSpeaker, not the scene owner's Player portrait.
+        // Clone only this invocation's node and resolved speaker; registry records and source
+        // nodes can be reused elsewhere and must never retain a previous caller's artwork.
+        static bool ApplyOverridePortrait(ref ConversationNode node, ConversationManager manager, Conversation convo, string inheritedActorId)
+        {
+            if (node.sourceInSceneRef != null || !string.IsNullOrEmpty(node.sourceWithTagInScene)) return false;
+            string uid = ReadOptional(node, "speaker_override_id") as string;
+            object speaker = ReadOptional(node, "override_speaker");
+            bool registry = !string.IsNullOrEmpty(uid);
+            if (!registry && speaker == null) return false;
+            if (registry)
+            {
+                var resolve = typeof(ConversationManager).GetMethod("GetConversationSpeakerFromID", AccessTools.all);
+                speaker = resolve == null || manager == null ? null : resolve.Invoke(manager, new object[] { uid });
+            }
+            string portrait = null;
+            if (speaker == null || !Replaceable(ReadOptional(speaker, "speaker_portrait") as string)
+                || convo == null || convo.idRef == null) return true;
+            string key = convo.idRef.id + "_" + node.index;
+            ByNode.TryGetValue(key, out portrait);
+            string qualified;
+            if (!string.IsNullOrEmpty(inheritedActorId)
+                && ByNode.TryGetValue(key + "@" + inheritedActorId, out qualified)
+                && Serveable(qualified)) portrait = qualified;
+            if (!Serveable(portrait)) return true;
+            object localSpeaker = CloneObject.Invoke(speaker, null);
+            WriteKnown(localSpeaker, "speaker_portrait", portrait);
+            ConversationNode localNode = (ConversationNode)CloneObject.Invoke(node, null);
+            if (registry) WriteKnown(localNode, "speaker_override_id", "");
+            WriteKnown(localNode, "override_speaker", localSpeaker);
+            node = localNode;
+            if (Plugin.Log != null && Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value)
+                Plugin.Log.LogInfo("portrait(record): '" + (ReadOptional(speaker, "speaker_name") as string)
+                    + "' <- " + portrait + " node=" + key);
+            return true;
+        }
+
         static bool Replaceable(string portraitName)
         {
             return string.IsNullOrEmpty(portraitName)
                 || portraitName == RunManager.FALLBACK_PORTRAIT_NAME
                 || portraitName.StartsWith(PREFIX);
+        }
+
+        static void Assign(Player speaker, string portrait)
+        {
+            if (!OriginalPortraits.ContainsKey(speaker))
+                OriginalPortraits[speaker] = speaker.portraitName;
+            speaker.portraitName = portrait;
+        }
+
+        public static void RestoreScene()
+        {
+            foreach (var pair in OriginalPortraits)
+                if (pair.Key != null && Replaceable(pair.Key.portraitName))
+                    pair.Key.portraitName = pair.Value;
+            OriginalPortraits.Clear();
         }
 
         // Precise assignment, placed on the exact Player that ShowNodeText will resolve as the
@@ -184,14 +319,15 @@ namespace SRRVoices
         //
         // This is the ONLY path that decides a speaking actor's portrait. FixupScene still runs,
         // but it can no longer change the outcome for whoever is talking -- see below.
-        public static void NodePrefix(ConversationNode node, Player thisSpeaker, ConversationManager __instance)
+        public static void NodePrefix(ref ConversationNode node, Player thisSpeaker, ConversationManager __instance)
         {
             if (Plugin.CfgPortraits == null || !Plugin.CfgPortraits.Value) return;
-            if (node == null || (ByConv.Count == 0 && ByActor.Count == 0)) return;
+            if (node == null || !Available) return;
             try
             {
                 Conversation convo = (_convoField != null) ? _convoField.GetValue(__instance) as Conversation : null;
                 if (convo == null) convo = Patch_StartConversation.LastConvo;
+                if (ApplyOverridePortrait(ref node, __instance, convo, null)) return;
                 string pname = null;
                 if (convo != null && convo.idRef != null)
                 {
@@ -220,7 +356,16 @@ namespace SRRVoices
                         }
                     }
                 }
-                if (speaker == null || !Replaceable(speaker.portraitName)) return;
+                if (speaker == null) return;
+                // A terminal or reused conversation owner may have displayed a remote
+                // caller on the preceding node. Restore its baseline before resolving
+                // this node so that a caller's face never leaks onto unrelated text.
+                string original;
+                if (!string.IsNullOrEmpty(speaker.portraitName)
+                    && NodePortraitNames.Contains(speaker.portraitName)
+                    && OriginalPortraits.TryGetValue(speaker, out original))
+                    speaker.portraitName = original;
+                if (!Replaceable(speaker.portraitName)) return;
 
                 // The game's own actorName is ground truth for WHO this is; the conversation key is
                 // a lab-side guess, derived from a conversation FILE NAME that is often descriptive
@@ -235,9 +380,20 @@ namespace SRRVoices
                 string akey = Norm(speaker.actorName);
                 bool byName = ByActor.ContainsKey(akey) && Serveable(PREFIX + akey);
                 if (byName) pname = PREFIX + akey;
+                // Reviewed designs can distinguish actors with the same display label. The
+                // exact dialogue node also keeps two speakers in one conversation separate.
+                string exact;
+                if (speaker.getIdRef() != null && ByActorId.TryGetValue(speaker.getIdRef().id, out exact)
+                    && Serveable(exact)) pname = exact;
+                if (convo != null && convo.idRef != null
+                    && ByNode.TryGetValue(convo.idRef.id + "_" + node.index, out exact)
+                    && Serveable(exact)) pname = exact;
+                if (convo != null && convo.idRef != null && speaker.getIdRef() != null
+                    && ByNode.TryGetValue(convo.idRef.id + "_" + node.index + "@" + speaker.getIdRef().id, out exact)
+                    && Serveable(exact)) pname = exact;
                 if (pname == null) return;
                 if (speaker.portraitName == pname) return;
-                speaker.portraitName = pname;
+                Assign(speaker, pname);
                 if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value && Plugin.Log != null)
                     Plugin.Log.LogInfo("portrait(" + (byName ? "name" : "conv") + "): '"
                         + speaker.actorName + "' <- " + pname);
@@ -273,21 +429,31 @@ namespace SRRVoices
             {
                 var players = UnityEngine.Object.FindObjectsOfType(typeof(Player)) as Player[];
                 if (players == null) return;
+                var dead = new List<Player>();
+                foreach (Player saved in OriginalPortraits.Keys) if (saved == null) dead.Add(saved);
+                foreach (Player saved in dead) OriginalPortraits.Remove(saved);
                 int n = 0;
                 foreach (Player p in players)
                 {
                     if (p == null) continue;
                     string cur = p.portraitName;
+                    // Response rendering must not replace the exact current-node design
+                    // with this actor's general portrait. NodePrefix clears it next time.
+                    if (!string.IsNullOrEmpty(cur) && NodePortraitNames.Contains(cur)) continue;
                     // never replace a portrait the game already provides
                     if (!string.IsNullOrEmpty(cur)
                         && cur != RunManager.FALLBACK_PORTRAIT_NAME
                         && !cur.StartsWith(PREFIX)) continue;
                     string key = Norm(p.actorName);
                     string file;
-                    if (!ByActor.TryGetValue(key, out file)) continue;
-                    if (cur == PREFIX + key) continue;
-                    if (!Serveable(PREFIX + key)) continue;   // same rule as the conversation path
-                    p.portraitName = PREFIX + key;
+                    string pname;
+                    if (p.getIdRef() != null && ByActorId.TryGetValue(p.getIdRef().id, out pname))
+                        ByPortraitName.TryGetValue(pname, out file);
+                    else if (ByActor.TryGetValue(key, out file)) pname = PREFIX + key;
+                    else continue;
+                    if (cur == pname) continue;
+                    if (!Serveable(pname)) continue;
+                    Assign(p, pname);
                     n++;
                     if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value && Plugin.Log != null)
                         Plugin.Log.LogInfo("portrait: '" + p.actorName + "' -> " + file);

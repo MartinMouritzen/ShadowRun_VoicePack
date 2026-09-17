@@ -100,6 +100,22 @@
    ]
   },
   {
+   "from": "name_gobbet",
+   "to": "name_ansonchungsun",
+   "to_name": "Anson Chung-Sun",
+   "kind": "new",
+   "convo": "55440e133234317419003c72",
+   "cn": "a2_GobbetTrust_s1-MidDeck_Terminal",
+   "nodes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_archaeopteryx",
    "to_name": "Archaeopteryx",
@@ -274,6 +290,30 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_captainlokang",
+   "to_name": "Captain Lo-Kang",
+   "kind": "new",
+   "convo": "55a46e58303031641b0033aa",
+   "cn": "a3_TsangTower_s1-MagicLab_SecureDataStore",
+   "nodes": [
+    6,
+    7
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_captainlokang",
+   "to_name": "Captain Lo-Kang",
+   "kind": "new",
+   "convo": "55cd842b643661e81700138c",
+   "cn": "a3_TsangTower_s1-MagicLab_SecureDataStore_ReInteract",
+   "nodes": [
+    2,
+    3
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_captainscone",
    "to_name": "CaptainScone",
@@ -320,6 +360,7 @@
     380,
     381,
     382,
+    434,
     435,
     436,
     438
@@ -405,6 +446,22 @@
    "cn": "MC_Hub_Global-MissionComputer",
    "nodes": [
     178
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_davidyu",
+   "to_name": "David Yu",
+   "kind": "new",
+   "convo": "5595deaf30303184110076c7",
+   "cn": "a3_TsangTower_s1-CoreSystem_SpecialProjectsCommunicationArchive",
+   "nodes": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9
    ]
   },
   {
@@ -632,7 +689,6 @@
    "convo": "54d501c5306364544f000196",
    "cn": "a2_Whistleblower_s1-TestDataComp",
    "nodes": [
-    0,
     1,
     2,
     3,
@@ -1276,6 +1332,19 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_josephinetsang",
+   "to_name": "Josephine Tsang",
+   "kind": "new",
+   "convo": "5595deaf30303184110076c7",
+   "cn": "a3_TsangTower_s1-CoreSystem_SpecialProjectsCommunicationArchive",
+   "nodes": [
+    1,
+    5,
+    8
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_k0ngming",
    "to_name": "K0ngMing",
@@ -1391,6 +1460,20 @@
    ]
   },
   {
+   "from": "name_qiu",
+   "to": "name_krait",
+   "to_name": "Krait",
+   "kind": "existing",
+   "convo": "565f3a6b62663208210043e7",
+   "cn": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    25,
+    26,
+    82,
+    83
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_lam",
    "to_name": "Senior Inspector Lam",
@@ -1402,6 +1485,22 @@
     39,
     40,
     42
+   ]
+  },
+  {
+   "from": "name_qiu",
+   "to": "name_lam",
+   "to_name": "Senior Inspector Lam",
+   "kind": "existing",
+   "convo": "565f3a6b62663208210043e7",
+   "cn": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    33,
+    35,
+    36,
+    38,
+    47,
+    48
    ]
   },
   {
@@ -1590,6 +1689,34 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_meilinjiao",
+   "to_name": "Mei Lin-Jiao",
+   "kind": "new",
+   "convo": "5583852530303198170031ca",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore",
+   "nodes": [
+    8,
+    9,
+    12,
+    13
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_meilinjiao",
+   "to_name": "Mei Lin-Jiao",
+   "kind": "new",
+   "convo": "55ce278b643661e81700140a",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore_ReInteract",
+   "nodes": [
+    4,
+    5,
+    8,
+    9
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_melissasung",
    "to_name": "Melissa Sung",
@@ -1600,6 +1727,17 @@
     11,
     12,
     13
+   ]
+  },
+  {
+   "from": "name_is0bel",
+   "to": "name_millionshuang",
+   "to_name": "Millions Huang",
+   "kind": "new",
+   "convo": "556d00e43234312c01003a3c",
+   "cn": "a2_Is0belTrust_s1-AlarmPanel",
+   "nodes": [
+    6
    ]
   },
   {
@@ -1662,8 +1800,6 @@
     4,
     5,
     6,
-    8,
-    9,
     11,
     12
    ]
@@ -1683,8 +1819,6 @@
     271,
     272,
     273,
-    308,
-    309,
     396,
     397,
     398,
@@ -2118,6 +2252,34 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_shanlee",
+   "to_name": "Shan Lee",
+   "kind": "new",
+   "convo": "5583852530303198170031ca",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore",
+   "nodes": [
+    6,
+    7,
+    10,
+    11
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_shanlee",
+   "to_name": "Shan Lee",
+   "kind": "new",
+   "convo": "55ce278b643661e81700140a",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore_ReInteract",
+   "nodes": [
+    2,
+    3,
+    6,
+    7
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_shenzhenjoe",
    "to_name": "ShenzhenJoe",
@@ -2286,7 +2448,21 @@
     218,
     219,
     220,
-    222
+    222,
+    308,
+    309
+   ]
+  },
+  {
+   "from": "name_newscaster",
+   "to": "name_sunnycheung",
+   "to_name": "Sunny Cheung",
+   "kind": "new",
+   "convo": "54dcfec1303031bc0a006c6f",
+   "cn": "HK_Hub-Global_MissionComputer",
+   "nodes": [
+    308,
+    309
    ]
   },
   {
@@ -2437,6 +2613,54 @@
    ]
   },
   {
+   "from": "name_talker",
+   "to": "name_tsangmaintenance",
+   "to_name": "Tsang Maintenance",
+   "kind": "new",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
+   "nodes": [
+    6,
+    8
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_tsangmaintenance",
+   "to_name": "Tsang Maintenance",
+   "kind": "new",
+   "convo": "55ce2801643661e81700148c",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore_ReInteract",
+   "nodes": [
+    2,
+    4
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_tsangsecurity",
+   "to_name": "Tsang Security",
+   "kind": "new",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
+   "nodes": [
+    7,
+    9
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_tsangsecurity",
+   "to_name": "Tsang Security",
+   "kind": "new",
+   "convo": "55ce2801643661e81700148c",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore_ReInteract",
+   "nodes": [
+    3,
+    5
+   ]
+  },
+  {
    "from": "name_computer",
    "to": "name_tungsten",
    "to_name": "Tungsten",
@@ -2477,9 +2701,23 @@
    "convo": "5578c5833234318018008611",
    "cn": "a2_Is0belTrust_s1-AdminComputer",
    "nodes": [
+    8,
+    9,
     14,
     15,
     16
+   ]
+  },
+  {
+   "from": "name_nancyhopang",
+   "to": "name_tziwing",
+   "to_name": "Tzi Wing",
+   "kind": "new",
+   "convo": "5578c5833234318018008611",
+   "cn": "a2_Is0belTrust_s1-AdminComputer",
+   "nodes": [
+    8,
+    9
    ]
   },
   {
@@ -2536,6 +2774,46 @@
    "cn": "MC_a2_Plaguebearer_s1-Lab1Computer2",
    "nodes": [
     9
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_vincentsecurityengineer",
+   "to_name": "Vincent, Security Engineer",
+   "kind": "new",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
+   "nodes": [
+    10,
+    11
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "name_vincentsecurityengineer",
+   "to_name": "Vincent, Security Engineer",
+   "kind": "new",
+   "convo": "55ce2801643661e81700148c",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore_ReInteract",
+   "nodes": [
+    6,
+    7
+   ]
+  },
+  {
+   "from": "name_qiu",
+   "to": "name_wallacekoo",
+   "to_name": "Wallace Koo",
+   "kind": "existing",
+   "convo": "565f3a6b62663208210043e7",
+   "cn": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    17,
+    20,
+    73,
+    74,
+    75,
+    77
    ]
   },
   {
@@ -2671,60 +2949,61 @@
    ]
   },
   {
-   "from": "name_computer",
+   "from": "name_talker",
    "to": "narrator",
    "to_name": "Narrator",
    "kind": "narrator",
-   "convo": "55847bc2303031201800016e",
-   "cn": "a3_TsangTower_s1-SB_FirstAidRoomKeypad",
+   "convo": "5583852530303198170031ca",
+   "cn": "a3_TsangTower_s1-Office_SecureDataStore",
    "nodes": [
-    0
-   ]
-  },
-  {
-   "from": "name_computer",
-   "to": "narrator",
-   "to_name": "Narrator",
-   "kind": "narrator",
-   "convo": "559b0021303031281d001b57",
-   "cn": "a3_TsangTower_s1-MagicLab_SecurityStationKeypad",
-   "nodes": [
-    0
-   ]
-  },
-  {
-   "from": "name_computer",
-   "to": "narrator",
-   "to_name": "Narrator",
-   "kind": "narrator",
-   "convo": "559efc5a303031d41c00654d",
-   "cn": "a3_TsangTower_s1-MagicLab_MiniLabKeypad",
-   "nodes": [
-    0
-   ]
-  },
-  {
-   "from": "name_computer",
-   "to": "narrator",
-   "to_name": "Narrator",
-   "kind": "narrator",
-   "convo": "55a83fa1303031401e006bb0",
-   "cn": "a3_TsangTower_s1-ContainmentLabTerminalWithFormula",
-   "nodes": [
+    0,
     1,
     2,
-    3,
-    4
+    3
    ]
   },
   {
-   "from": "name_computer",
+   "from": "name_talker",
    "to": "narrator",
    "to_name": "Narrator",
    "kind": "narrator",
-   "convo": "564397ba643661780e006f09",
-   "cn": "MC_a2_StationRun_s1-PanelForSecondFloorElevator",
+   "convo": "558854693030316418005590",
+   "cn": "a3_TsangTower_s1-SB_SecureDataStore",
    "nodes": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "narrator",
+   "to_name": "Narrator",
+   "kind": "narrator",
+   "convo": "5595ddb430303184110076b4",
+   "cn": "a3_TsangTower_s1-CoreSystem_TsangBusinessRecords",
+   "nodes": [
+    4,
+    5,
+    12,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "from": "name_talker",
+   "to": "narrator",
+   "to_name": "Narrator",
+   "kind": "narrator",
+   "convo": "55a46e58303031641b0033aa",
+   "cn": "a3_TsangTower_s1-MagicLab_SecureDataStore",
+   "nodes": [
+    0,
+    1,
+    2,
     3
    ]
   }

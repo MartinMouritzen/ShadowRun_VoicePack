@@ -277,10 +277,48 @@
    "who": "char"
   }
  ],
- "54b99b13306364e41b000280_8": [
+ "54b99f9a306364e41b0002be_0": [
   {
-   "t": "The guard looks at you expectantly.",
+   "t": "Still invitation only.",
+   "who": "char"
+  },
+  {
+   "t": "He peers at you critically over the rim of his glasses.",
    "who": "gm"
+  },
+  {
+   "t": "And if you're one of the desperates who've conveniently \"left their invitation in the car,\" don't expect to make it any farther than where you're standing.",
+   "who": "char"
+  }
+ ],
+ "54b99f9a306364e41b0002be_1": [
+  {
+   "t": "The security guard pauses. He leans forward and scans your face, his expression uncertain. After a moment, he steps back.",
+   "who": "gm"
+  },
+  {
+   "t": "Yeah... Yeah, I remember you. Talking to Kevin Chiu. Terribly sorry. Won't happen again.",
+   "who": "char"
+  }
+ ],
+ "54b99f9a306364e41b0002be_2": [
+  {
+   "t": "He takes the invitation and scrutinizes it. He then looks at you, reluctance plain on his face.",
+   "who": "gm"
+  },
+  {
+   "t": "Enjoy the party.",
+   "who": "char"
+  }
+ ],
+ "54b99f9a306364e41b0002be_3": [
+  {
+   "t": "He points behind you.",
+   "who": "gm"
+  },
+  {
+   "t": "Door's over there. Show yourself out.",
+   "who": "char"
   }
  ],
  "54bd54a5306364641300167d_0": [
@@ -727,12 +765,6 @@
   {
    "t": "Kinda, yeah. The old man hired us to take you all on an excursion.",
    "who": "char"
-  }
- ],
- "54bd886b323437742d0012df_2": [
-  {
-   "t": "Wu stands up tall, takes that amused tone he gets whenever he's standing toe-to-toe with someone bigger. Someone who doesn't know they're about to go down.",
-   "who": "gm"
   }
  ],
  "54bd886b323437742d0012df_20": [
@@ -1823,6 +1855,16 @@
    "who": "gm"
   }
  ],
+ "54c02d75306364f416001cec_0": [
+  {
+   "t": "The IC node flashes red.",
+   "who": "gm"
+  },
+  {
+   "t": "CLEARANCE REQUIRED PAST THIS POINT. NO UNAUTHORIZED ACCESS.",
+   "who": "char"
+  }
+ ],
  "54c13428306364501200800c_6": [
   {
    "t": "ACCESSING EXPANSION PLANS.",
@@ -1879,12 +1921,6 @@
   {
    "t": "Let's have a look.",
    "who": "char"
-  }
- ],
- "54c2c193323437f024003921_10": [
-  {
-   "t": "Wu starts to choke up. He struggles against it, fighting to maintain control, but he needs a minute to recover. He finally manages to pull it together, but he's raw. When he speaks again, his voice is seething and hoarse.",
-   "who": "gm"
   }
  ],
  "54c2c193323437f024003921_12": [
@@ -2037,12 +2073,6 @@
   {
    "t": "Nightjar was a good guy. Always had our backs - Is0bel's and mine.",
    "who": "char"
-  }
- ],
- "54c2c193323437f024003921_32": [
-  {
-   "t": "Is0bel isn't listening. She is staring open-mouthed at her own PDA, its bluish glow illuminating her horrified expression.",
-   "who": "gm"
   }
  ],
  "54c2c193323437f024003921_33": [
@@ -2251,12 +2281,6 @@
   {
    "t": "We're just as screwed as you are. Me and Izz, we were listed as your accomplices. And we can't afford for you to get caught. You'll lead 'em to us, one way or another. DNA samples, things we've told you, astral residue, I don't know... cop stuff.",
    "who": "char"
-  }
- ],
- "54c2c193323437f024003921_58": [
-  {
-   "t": "The little decker looks from you to Wu, eyes narrowed, sizing you up. You can see her make a silent decision before she speaks. Her voice is flat, resigned.",
-   "who": "gm"
   }
  ],
  "54c2c193323437f024003921_60": [
@@ -2789,12 +2813,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_108": [
-  {
-   "t": "She stares at you for a long moment, chin still on hand, thinking. Taps her ash on the floor without taking her eyes off of you.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_109": [
   {
    "t": "A low, reluctant growl rumbles somewhere deep in her throat.",
@@ -3045,12 +3063,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_137": [
-  {
-   "t": "Wu exhales heavily. His eyes remain focused straight ahead, but his shoulders sag.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_138": [
   {
    "t": "Yeah. I guess so. But *I'm* not.",
@@ -3180,12 +3192,6 @@
   },
   {
    "t": "Wu puts his hand over his mouth, trying to process the information. He sways, and for a moment, it looks as if he's going to pass out.",
-   "who": "gm"
-  }
- ],
- "54c696f3303031301d005190_156": [
-  {
-   "t": "Is0bel reaches out to touch Wu, thinks better of it and pulls back her hand.",
    "who": "gm"
   }
  ],
@@ -3365,12 +3371,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_18": [
-  {
-   "t": "The look of gratitude from the young rat shaman is deeply sincere and exceedingly brief.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_181": [
   {
    "t": "Kindly Cheng smiles and her black button eyes flash cold.",
@@ -3501,12 +3501,6 @@
   {
    "t": "Can you do that for me?",
    "who": "char"
-  }
- ],
- "54c696f3303031301d005190_201": [
-  {
-   "t": "Kindly Cheng stares at you a moment, reviewing your tone.",
-   "who": "gm"
   }
  ],
  "54c696f3303031301d005190_202": [
@@ -3733,12 +3727,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_247": [
-  {
-   "t": "Kindly Cheng smiles at that and pours herself a shot.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_25": [
   {
    "t": "She smiles with her mouth. Her eyes remain glassy cold.",
@@ -3917,12 +3905,6 @@
   {
    "t": "Yes, my darling, I don't like Josephine Tsang. And I'm going to fuck her up. I'm going to fuck her up *bad.*",
    "who": "char"
-  }
- ],
- "54c696f3303031301d005190_27": [
-  {
-   "t": "Wu's jaw tightens at the word \"client.\"",
-   "who": "gm"
   }
  ],
  "54c696f3303031301d005190_271": [
@@ -4487,12 +4469,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_336": [
-  {
-   "t": "Her eyes remain narrow and she examines you closely for a moment.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_337": [
   {
    "t": "Kindly Cheng folds her hands and her face becomes perfectly still. Ten seconds go by. When she speaks again, her voice is calm.",
@@ -4919,12 +4895,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_41": [
-  {
-   "t": "Kindly Cheng whips her head towards Wu, a nasty retort already on her lips. But then she stops. Sticks out her lower lip as she sizes him up. She turns to her lieutenant standing behind her, nodding her approval.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_410": [
   {
    "t": "We're not exactly flush with time here.",
@@ -5091,12 +5061,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_57": [
-  {
-   "t": "Kindly Cheng rests her eyes on you for a long time. You can feel the room filling with uncertainty and anticipation.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_58": [
   {
    "t": "Gobbet tries to get the triad boss's attention off of you.",
@@ -5215,12 +5179,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_74": [
-  {
-   "t": "She stares at you for a moment, chin still on hand, thinking. Taps her ash on the floor without taking her eyes off of you.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_75": [
   {
    "t": "Cheng rests her chin on her hand again and smiles at you.",
@@ -5231,12 +5189,6 @@
    "who": "char"
   }
  ],
- "54c696f3303031301d005190_76": [
-  {
-   "t": "She stares at you for a moment, chin still on hand, thinking. Taps her ash on the floor without taking her eyes off of you.",
-   "who": "gm"
-  }
- ],
  "54c696f3303031301d005190_77": [
   {
    "t": "Cheng rests her chin on her hand again and smiles at you.",
@@ -5245,12 +5197,6 @@
   {
    "t": "Are you, my darling? If you're dead, things appear to be much less complicated. If you're alive...",
    "who": "char"
-  }
- ],
- "54c696f3303031301d005190_78": [
-  {
-   "t": "She stares at you for a long moment, chin still on hand, thinking. Taps her ash on the floor without taking her eyes off of you.",
-   "who": "gm"
   }
  ],
  "54c696f3303031301d005190_79": [
@@ -5295,12 +5241,6 @@
   {
    "t": "They collect taxes for the corporations. Extort protection money from shop keepers. Run drugs, guns, people. They hurt people.",
    "who": "char"
-  }
- ],
- "54c696f3303031301d005190_86": [
-  {
-   "t": "Is0bel clams up tight.",
-   "who": "gm"
   }
  ],
  "54c696f3303031301d005190_87": [
@@ -6583,12 +6523,6 @@
    "who": "gm"
   }
  ],
- "54d3e906323437f05700370f_0": [
-  {
-   "t": "A large man in his fifties stands waiting, his heavily tattooed arms held in a fighter's stance. His bone structure is heavy. Corded muscle stands out on his arms and chest. In his youth, he must have been enormous.",
-   "who": "gm"
-  }
- ],
  "54d3e906323437f05700370f_1": [
   {
    "t": "He doesn't talk so much as emit. A low rumble.",
@@ -6677,12 +6611,6 @@
    "who": "char"
   }
  ],
- "54d3e906323437f05700370f_26": [
-  {
-   "t": "Strangler Bao reaches for his PDA. Taps a button on the side. Only a second later, you hear the sound of a door opening and footsteps running towards your position.",
-   "who": "gm"
-  }
- ],
  "54d3e906323437f05700370f_27": [
   {
    "t": "Strangler Bao grins a sharklike grin.",
@@ -6733,12 +6661,6 @@
   {
    "t": "You speak Cantonese so well. But before I hear it, I have a little message for her, too.",
    "who": "char"
-  }
- ],
- "54d3e906323437f05700370f_4": [
-  {
-   "t": "A large man in his fifties stands waiting, his heavily tattooed arms held in a fighter's stance. His bone structure is heavy. Corded muscle stands out on his arms and chest. In his youth, he must have been enormous.",
-   "who": "gm"
   }
  ],
  "54d3e906323437f05700370f_5": [
@@ -7455,12 +7377,6 @@
    "who": "gm"
   }
  ],
- "54d5426a323437e81a005d05_24": [
-  {
-   "t": "His expression changes. Moves from lost to found.",
-   "who": "gm"
-  }
- ],
  "54d5426a323437e81a005d05_25": [
   {
    "t": "...Still...?",
@@ -7615,18 +7531,6 @@
   {
    "t": "You're interested, huh? Okay, check this out... I'll be back.",
    "who": "char"
-  }
- ],
- "54d545e23030312c0c00300c_116": [
-  {
-   "t": "Ambrose goes limp. A half-dozen robotic arms suddenly pulse in a balletic surge of activity, working on the leg... bristling with needles, scalpels, forceps, microsolderers, glue, and various other tools. For several minutes, there's no sound but quiet clicking, and the hum of machinery. When the work is complete, the slender robotic arms draw back.",
-   "who": "gm"
-  }
- ],
- "54d545e23030312c0c00300c_117": [
-  {
-   "t": "They hover near the ceiling, around the operating area... like giant, attentive stick bugs.",
-   "who": "gm"
   }
  ],
  "54d545e23030312c0c00300c_118": [
@@ -8099,12 +8003,6 @@
   {
    "t": "The walls crushed in on me. There was a flash of light, then darkness... stabbing, everywhere. Pressure like a mountain falling on me. Feeling crushed to pulp... then I blacked out.",
    "who": "char"
-  }
- ],
- "54d545e23030312c0c00300c_205": [
-  {
-   "t": "Ambrose falls silent. He seems to be somewhere far away, in his mind. The seconds tick by.",
-   "who": "gm"
   }
  ],
  "54d545e23030312c0c00300c_21": [
@@ -8593,12 +8491,6 @@
    "who": "gm"
   }
  ],
- "54d545e23030312c0c00300c_309": [
-  {
-   "t": "Ambrose looks around in silence, then his gaze settles on you, lonely.",
-   "who": "gm"
-  }
- ],
  "54d545e23030312c0c00300c_312": [
   {
    "t": "Ambrose sighs, and clutches his shot glass against his chest - like a religious talisman. He looks thoughtfully at you.",
@@ -8645,12 +8537,6 @@
   {
    "t": "But I didn't hear nuthin'. Far as I know, you sweep floors and wash dishes.",
    "who": "char"
-  }
- ],
- "54d545e23030312c0c00300c_321": [
-  {
-   "t": "Ambrose silently bows his head as you recite a string of words in Sanskrit and Latin, invoking Karen to rejoin the Trans-Catholic concept of universal oneness: the Atma Brahma of the Holy Ghost.",
-   "who": "gm"
   }
  ],
  "54d545e23030312c0c00300c_322": [
@@ -9235,12 +9121,6 @@
   {
    "t": "They call me \"Ten-Arms.\" Welcome to the Kong, fellow UCAS-ian!",
    "who": "char"
-  }
- ],
- "54d545e23030312c0c00300c_46": [
-  {
-   "t": "He chuckles, his chest shaking with mirth. A waldo arm springs to life and swings over to him. Its menacing metal pincer momentarily sets a cigarette between his lips - just long enough for him to inhale from it.",
-   "who": "gm"
   }
  ],
  "54d545e23030312c0c00300c_49": [
@@ -10571,12 +10451,6 @@
    "who": "char"
   }
  ],
- "54d56f243030316013003007_1": [
-  {
-   "t": "Matthew seems folded in on himself. He has a shell-shocked look. His head hangs forward, and he doesn't appear to see anyone, including you... despite the brilliant, toothy smile plastered across his face.",
-   "who": "gm"
-  }
- ],
  "54d56f243030316013003007_100": [
   {
    "t": "Fifty? Really? No, I can't...",
@@ -10603,12 +10477,6 @@
   {
    "t": "This is all I've got until I make another sale.",
    "who": "char"
-  }
- ],
- "54d56f243030316013003007_102": [
-  {
-   "t": "He looks like he's about to cry, but he gives you the handful of money and the credstick.",
-   "who": "gm"
   }
  ],
  "54d56f243030316013003007_104": [
@@ -10666,16 +10534,6 @@
   },
   {
    "t": "Science!",
-   "who": "char"
-  }
- ],
- "54d56f243030316013003007_110": [
-  {
-   "t": "Reliable Matthew won't look up. He stares at his feet, a look of angry sorrow on his face.",
-   "who": "gm"
-  },
-  {
-   "t": "Just get your stuff and leave.",
    "who": "char"
   }
  ],
@@ -11585,12 +11443,6 @@
    "who": "char"
   }
  ],
- "54d56f243030316013003007_29": [
-  {
-   "t": "The salesman smiles indulgently at you: a tall, lanky human of clear Cantonese ancestry. He's wearing a cheap suit, and limply clutching a smelly cigarillo. He adjusts his tie with exaggerated nonchalance... Languid. Ostentatious. Like an American casino promoter.",
-   "who": "gm"
-  }
- ],
  "54d56f243030316013003007_3": [
   {
    "t": "Sure... sure... I brought over the security ones. In case Ambrose needs to pilot them.",
@@ -11637,12 +11489,6 @@
   {
    "t": "I, uh... well, hey, beautiful, I didn't, uh... expect such formality, especially from a newcomer to our lovely shores. You've got some class, friend.",
    "who": "char"
-  }
- ],
- "54d56f243030316013003007_39": [
-  {
-   "t": "Reliable Matthew looks over his shoulder at the security drones, some heavily cannibalized, in the corner of the yard. He turns back to you, with a nervous smile.",
-   "who": "gm"
   }
  ],
  "54d56f243030316013003007_43": [
@@ -11741,24 +11587,6 @@
    "who": "gm"
   }
  ],
- "54d56f243030316013003007_60": [
-  {
-   "t": "He rolls his shoulders ostentatiously, and sticks his cigarillo casually between his teeth. His eyes have a strained, bloodshot look.",
-   "who": "gm"
-  }
- ],
- "54d56f243030316013003007_63": [
-  {
-   "t": "Matthew's cigarillo is dead, drenched by rain. He stands with his signature nonchalance, but the edges of his face are twitching. His eyes are wide with fear. You could listen in, but you've already got the gist: Matthew is being chewed out.",
-   "who": "gm"
-  }
- ],
- "54d56f243030316013003007_65": [
-  {
-   "t": "Matthew shakes himself off. His cheery demeanor surges back, with striking resilience. He turns towards you, a little wild-eyed but otherwise restored to his usual self.",
-   "who": "gm"
-  }
- ],
  "54d56f243030316013003007_67": [
   {
    "t": "A sharp voice emits from the hover drone, interspersed with static crackles.",
@@ -11809,12 +11637,6 @@
    "who": "char"
   }
  ],
- "54d56f243030316013003007_77": [
-  {
-   "t": "Reliable Matthew stands quietly in his drone lot, arms hanging limply at his sides. He stares silently at the ground. This isn't the soft-spoken style of many Hongkongers. He looks sad.",
-   "who": "gm"
-  }
- ],
  "54d56f243030316013003007_78": [
   {
    "t": "He looks up briefly as you approach, but quickly looks back at the ground.",
@@ -11826,12 +11648,6 @@
   },
   {
    "t": "He mumbles his words, softly.",
-   "who": "gm"
-  }
- ],
- "54d56f243030316013003007_8": [
-  {
-   "t": "Reliable Matthew stands in the middle of his drone barge. The downpour has scoured the barge, but otherwise everything appears surprisingly intact. Most of his drones are still present, and even his balloons still float... sluggishly.",
    "who": "gm"
   }
  ],
@@ -11883,18 +11699,6 @@
   {
    "t": "Good morning, beautiful. Welcome back to robot paradise!",
    "who": "char"
-  }
- ],
- "54d56f243030316013003007_92": [
-  {
-   "t": "Matthew hastily takes the cylinder from you. His hands shake as he dispenses a single chip from it. He pulls back his hair, and slots the chip into a hidden datajack.",
-   "who": "gm"
-  }
- ],
- "54d56f243030316013003007_93": [
-  {
-   "t": "He stands stock-still, eyes closed.",
-   "who": "gm"
   }
  ],
  "54d56f243030316013003007_94": [
@@ -12057,12 +11861,6 @@
    "who": "char"
   }
  ],
- "54d5743c3030314013003009_120": [
-  {
-   "t": "He swallows hard. Sweat runs in streams down his face, from under his VR goggles. He breathes heavily.",
-   "who": "gm"
-  }
- ],
  "54d5743c3030314013003009_123": [
   {
    "t": "Yeah... I can.",
@@ -12107,18 +11905,6 @@
    "who": "gm"
   }
  ],
- "54d5743c3030314013003009_132": [
-  {
-   "t": "You toggle the deck's illegal antitamper system. The internal capacitors electrify the cable with a split-second pulse of alternating current. Law stiffens for moment, muscles spasming.",
-   "who": "gm"
-  }
- ],
- "54d5743c3030314013003009_133": [
-  {
-   "t": "He goes down like a rock, crashing loudly onto the deck. His heart will now be fibrillating. A few moments' wait, and he's still lying unconscious on the deck, which indicates he doesn't have an automated defibrillator in his heart. Death is assured.",
-   "who": "gm"
-  }
- ],
  "54d5743c3030314013003009_14": [
   {
    "t": "Thanks. Man, this is... okay, this is serious.",
@@ -12131,12 +11917,6 @@
   {
    "t": "All right, I'm good. Anything I can help you out on?",
    "who": "char"
-  }
- ],
- "54d5743c3030314013003009_145": [
-  {
-   "t": "With a punch of your fingers, you break his windpipe. Law gasps. Clutching his neck, he seems to lose all sense of the outside world.",
-   "who": "gm"
   }
  ],
  "54d5743c3030314013003009_15": [
@@ -12855,12 +12635,6 @@
    "who": "char"
   }
  ],
- "54d5743c3030314013003009_243": [
-  {
-   "t": "Law erupts into a torrent of livid, awkward profanity, cursing furiously in some sort of pidgin of Cantonese and tech-speak.",
-   "who": "gm"
-  }
- ],
  "54d5743c3030314013003009_244": [
   {
    "t": "Eventually, he slows down, and his swearing slackens.",
@@ -13007,12 +12781,6 @@
    "who": "char"
   }
  ],
- "54d5743c3030314013003009_282": [
-  {
-   "t": "He listens in prolonged silence as you lay it all out. When you're done, he shakes himself, as if awaking from a bad dream.",
-   "who": "gm"
-  }
- ],
  "54d5743c3030314013003009_287": [
   {
    "t": "What? That's how it is? Yo, see if I care then. Whatever. Don't come crying to me when you suddenly see the merits of open source.",
@@ -13039,12 +12807,6 @@
   {
    "t": "I can't believe Magpie is gone...",
    "who": "char"
-  }
- ],
- "54d5743c3030314013003009_29": [
-  {
-   "t": "He stares forlornly around the half-ruined shop... then suddenly breaks into a huge, giddy grin.",
-   "who": "gm"
   }
  ],
  "54d5743c3030314013003009_293": [
@@ -13173,12 +12935,6 @@
    "who": "char"
   }
  ],
- "54d5743c3030314013003009_42": [
-  {
-   "t": "Law's shrill voice slowly blends into the sounds of the docks: the patter of rain falling on the tarpaulins, the sizzle of cooking, the creak of old wood, and the rapid music of metahuman voices.",
-   "who": "gm"
-  }
- ],
  "54d5743c3030314013003009_45": [
   {
    "t": "What? Are you crazy? First of all, Scarabs are built by Fuchi and the PCMA series is by Renraku, so they're not even the same ecosystem. Secondly...",
@@ -13211,12 +12967,6 @@
   {
    "t": "I'm not going anywhere. This is my boat, and my barge, and my techno-palace! I'm staying!",
    "who": "char"
-  }
- ],
- "54d5743c3030314013003009_53": [
-  {
-   "t": "A short human in his late twenties stands in the middle, hands on his hips, talking loudly into the air. Bulky virtual reality goggles cover his eyes. A datajack cable runs from his temple, down his stained T-shirt, to a beltload of clearly home-built computer hardware.",
-   "who": "gm"
   }
  ],
  "54d5743c3030314013003009_54": [
@@ -13309,12 +13059,6 @@
   {
    "t": "It's what we do.",
    "who": "char"
-  }
- ],
- "54d5743c3030314013003009_66": [
-  {
-   "t": "Maximum Law surveys the docks from beneath his meticulously patched tarpaulin: goggled and belted with electronics, his arms folded, his expression stern... a sweat-drenched little king. His boat rocks gently. As you approach, he looks sharply your way, and breaks into an awkward smile.",
-   "who": "gm"
   }
  ],
  "54d5743c3030314013003009_68": [
@@ -13473,12 +13217,6 @@
   {
    "t": "'Cause I got nothing but fixing hair curlers and debugging old ladies' PDAs. I swear I'm gonna die of boredom.",
    "who": "char"
-  }
- ],
- "54d5743c3030314013003009_87": [
-  {
-   "t": "Law raises his VR goggles as you approach. His eyes are deep brown, surrounded by premature wrinkles. He squints in the light, blinking. He seems at a loss for words.",
-   "who": "gm"
   }
  ],
  "54d5743c3030314013003009_88": [
@@ -15601,12 +15339,6 @@
    "who": "gm"
   }
  ],
- "54d96ae73030316814006f45_176": [
-  {
-   "t": "Wu watches you, waiting for you to say something.",
-   "who": "gm"
-  }
- ],
  "54d96ae73030316814006f45_178": [
   {
    "t": "With cyber?",
@@ -15927,12 +15659,6 @@
    "who": "char"
   }
  ],
- "54d96ae73030316814006f45_24": [
-  {
-   "t": "Raymond takes your hand and shakes it. The hand feels frail, like it's made of pigeon bones.",
-   "who": "gm"
-  }
- ],
  "54d96ae73030316814006f45_241": [
   {
    "t": "You can say that again.",
@@ -16197,12 +15923,6 @@
   {
    "t": "This... is where you l-live?",
    "who": "char"
-  }
- ],
- "54d96ae73030316814006f45_30": [
-  {
-   "t": "The old man says nothing. He simply takes you in - your clothing, your equipment. A sadness slowly appears on his face.",
-   "who": "gm"
   }
  ],
  "54d96ae73030316814006f45_300": [
@@ -25539,12 +25259,6 @@
    "who": "char"
   }
  ],
- "54d96c983030316814006fac_159": [
-  {
-   "t": "Koschei scuttles forward, allowing the rigger to rest his hand on the sloping metal of its chassis. Racter stares at his own deformed reflection in the metal of the drone's body, a sad smile on his face.",
-   "who": "gm"
-  }
- ],
  "54d96c983030316814006fac_160": [
   {
    "t": "I remember huddling under a mountain of cheap blankets that my mother had piled up on my bed. They did little to protect me from the cold, but they were something that I could hang onto. Something tangible that I associated with warmth, and comfort, and home. There, as my body trembled and I watched my breath frost over, a horrible truth descended upon me. *We* had caused this.",
@@ -25633,12 +25347,6 @@
   {
    "t": "It was, to a point. They were disorganized, to be sure, but perfectly capable. We enjoyed a certain level of camaraderie while we ran together. Sadly, we are no longer on the best of terms.",
    "who": "char"
-  }
- ],
- "54d96c983030316814006fac_187": [
-  {
-   "t": "He looks away, a wistful expression on his face. Koschei scrapes the ground with its forelegs, its sensors fixed firmly on you.",
-   "who": "gm"
   }
  ],
  "54d96c983030316814006fac_189": [
@@ -25779,12 +25487,6 @@
   {
    "t": "And with that, my friend, I should really get back to my machines. Our task in the Walled City may be over, but my work for the evening has only just begun.",
    "who": "char"
-  }
- ],
- "54d96c983030316814006fac_216": [
-  {
-   "t": "There is a squeal of tortured metal as Koschei drags its claws over the iron grating that covers the floor. Racter glances down at the drone and it goes calm. He takes a deep breath and continues.",
-   "who": "gm"
   }
  ],
  "54d96c983030316814006fac_218": [
@@ -26253,12 +25955,6 @@
    "who": "char"
   }
  ],
- "54d96c983030316814006fac_304": [
-  {
-   "t": "Koschei raises itself up on its legs, stretching so that Racter can caress its chassis. The motion is alarmingly fluid, more like a living thing than a machine. Racter traces his fingertips over the drone's shell, his eyes focused on an imaginary point on the horizon.",
-   "who": "gm"
-  }
- ],
  "54d96c983030316814006fac_307": [
   {
    "t": "Very true, but the pool of possible traits that biological reproduction can select for is small. If I wanted to produce offspring with gill slits instead of lungs, I'd be out of luck. In a posthuman future, I would face no such limitations - nor would anybody. We would no longer be slaves to the selective processes that have dictated our development since time immemorial.",
@@ -26315,12 +26011,6 @@
   {
    "t": "No, my friend, I am not taking it on faith. My beliefs are rooted in my own observations and experiences. For the time being, let us leave the matter at that.",
    "who": "char"
-  }
- ],
- "54d96c983030316814006fac_321": [
-  {
-   "t": "As if on cue, the drone scuttles forward, the hardened tips of its claws screeching across the metal floor of the shop. It comes up short just in front of you, a strange mechanical chitter rising from deep within its chassis.",
-   "who": "gm"
   }
  ],
  "54d96c983030316814006fac_323": [
@@ -26431,12 +26121,6 @@
    "who": "char"
   }
  ],
- "54d96c983030316814006fac_336": [
-  {
-   "t": "Koschei scuttles forward, mechanical pedipalps weaving. Its motions are as alien and charged with menace as they've ever been. Racter glances at the machine, and it takes a step back.",
-   "who": "gm"
-  }
- ],
  "54d96c983030316814006fac_337": [
   {
    "t": "He returns his attention to you with a smile.",
@@ -26489,12 +26173,6 @@
   {
    "t": "Yes, a good observation. Koschei's behavior could be described as animalistic, and for good reason.",
    "who": "char"
-  }
- ],
- "54d96c983030316814006fac_347": [
-  {
-   "t": "The drone lowers itself, its killing legs splayed. Racter looks to the drone, his head cocked. Then he returns his gaze to you.",
-   "who": "gm"
   }
  ],
  "54d96c983030316814006fac_35": [
@@ -26687,12 +26365,6 @@
    "who": "char"
   }
  ],
- "54d96c983030316814006fac_398": [
-  {
-   "t": "Koschei scuttles forward, mechanical pedipalps weaving. Its motions are as alien and charged with menace as they've ever been. Racter glances at the machine, and it takes a step back.",
-   "who": "gm"
-  }
- ],
  "54d96c983030316814006fac_399": [
   {
    "t": "He claps his hands together and rubs them briskly.",
@@ -26817,12 +26489,6 @@
   {
    "t": "Now. What would you say if I told you that after my accident - and subsequent cybersurgery - I felt no different at all? That even in the beginning, I was completely unchanged?",
    "who": "char"
-  }
- ],
- "54d96c983030316814006fac_434": [
-  {
-   "t": "Koschei scuttles forward, brushing up against Racter's leg. Metal on metal, separated by a thin layer of cloth. The drone's many eyes focus on you, irising wide open and bathing you in a dull red glare.",
-   "who": "gm"
   }
  ],
  "54d96c983030316814006fac_435": [
@@ -27251,12 +26917,6 @@
    "who": "gm"
   }
  ],
- "54d96c983030316814006fac_541": [
-  {
-   "t": "Racter bends down and runs his fingers over Koschei's chassis. The drone stands motionless, the lenses of its many optical sensors focused on you.",
-   "who": "gm"
-  }
- ],
  "54d96c983030316814006fac_547": [
   {
    "t": "He pauses, reflecting.",
@@ -27265,12 +26925,6 @@
   {
    "t": "...I suppose that my mother had her reasons to be afraid. But she was a tiresome bore, all the same. I did very little to arouse such intense suspicion.",
    "who": "char"
-  }
- ],
- "54d96c983030316814006fac_551": [
-  {
-   "t": "Silently, Koschei studies you, its articulated pedipalps weaving hypnotically.",
-   "who": "gm"
   }
  ],
  "54d96c983030316814006fac_555": [
@@ -27565,12 +27219,6 @@
    "who": "char"
   }
  ],
- "54d96c983030316814006fac_62": [
-  {
-   "t": "With alarming speed, a sinister-looking drone scuttles out from under the work table. Its movements are surprisingly agile and fluid. The machine rears back menacingly, spreading its forelegs in a clear sign of aggression.",
-   "who": "gm"
-  }
- ],
  "54d96c983030316814006fac_63": [
   {
    "t": "The man's smile tilts, and his tone goes apologetic.",
@@ -27813,6 +27461,16 @@
    "who": "char"
   }
  ],
+ "54da5dae306364a88e0035e1_1": [
+  {
+   "t": "The Malaysian Ork's face springs to life on your commlink, his tusky maw spread in a grin.",
+   "who": "gm"
+  },
+  {
+   "t": "Jomo is listening! You ready for a pickup, my friend? We're standing by and have eyes on the ship.",
+   "who": "char"
+  }
+ ],
  "54da5dae306364a88e0035e1_13": [
   {
    "t": "I don't like the sound of this. I'd rather not get mixed up in something that's none of our concern.",
@@ -27835,6 +27493,16 @@
   {
    "t": "Ugh, what a crock of shit. Are we really gonna help this guy out? This isn't our problem.",
    "who": "char"
+  }
+ ],
+ "54da5dae306364a88e0035e1_2": [
+  {
+   "t": "Easy, lah. We'll be there in a few minutes. Be ready right where we dropped you off, friend.",
+   "who": "char"
+  },
+  {
+   "t": "With that, Jomo disconnects the call. In a few minutes, the only thing between you and Hong Kong will be the open ocean.",
+   "who": "gm"
   }
  ],
  "54da5dae306364a88e0035e1_22": [
@@ -29723,12 +29391,6 @@
    "who": "gm"
   }
  ],
- "54dbe9e13030316c15006ca2_56": [
-  {
-   "t": "He looks to be in his early thirties, but it's difficult to tell. The skin on his face is smooth and supple, with only the suggestions of creases at the eye, mouth, and forehead. But small gestures - a blink, a flare of his nostrils - briefly reveal the lines of his face. The man's eyes rise from the Go board and study the elders. He nods.",
-   "who": "gm"
-  }
- ],
  "54dbe9e13030316c15006ca2_58": [
   {
    "t": "The three men exchange looks. Shyu turns to you.",
@@ -30437,22 +30099,6 @@
    "who": "char"
   }
  ],
- "54dcfec1303031bc0a006c6f_235": [
-  {
-   "t": "The dossier lists Gobbet's real name as Yuchun Gwei, and her place of birth as Xi'an, Shaanxi. According to the contents, she is 23 years old, and served with the Baihu corporate military until conviction for insubordination lead to her dishonorable discharge. While you can't be certain Gobbet doesn't speak Mandarin, the idea of her being in the military - any military - is downright laughable.",
-   "who": "gm"
-  }
- ],
- "54dcfec1303031bc0a006c6f_236": [
-  {
-   "t": "Is0bel, in turn, is listed as Fatima Abukar. Apparently, Is0bel was educated at an early age in terrorism and piracy by the revolutionaries of the Ethiomalian Territories, and is wanted in connection with the bombing 2052 bomb attack on the French embassy in Johannesburg.",
-   "who": "gm"
-  },
-  {
-   "t": "Given that you know that Is0bel grew up here in Hong Kong, this information appears to be as laughably inaccurate as your own 'dossier'.",
-   "who": "gm"
-  }
- ],
  "54dcfec1303031bc0a006c6f_24": [
   {
    "t": "Recently, a rich investor by the name of Liu Hua decided to expand his manor house on the outskirts of Tai Po. Too much money, not enough space for fancy parties. He hit a snag with local government officials, however - they suspected the land his estate was built on may have premodern archaeological artifacts buried beneath it, all of them dating from the Song Dynasty.",
@@ -31073,12 +30719,6 @@
    "who": "gm"
   }
  ],
- "54e26a883063641415004409_0": [
-  {
-   "t": "The man gives you only the slightest nod of his head as your approach. He's draped in all manner of cutting-edge wireless technology: signal amplifiers, EM noise cancellers, and a dozen tiny screens dot his jacket. His expression is one of indifference, but there is a casual cruelty that hangs around him like a foul odor.",
-   "who": "gm"
-  }
- ],
  "54e26a883063641415004409_1": [
   {
    "t": "I'm glad you decided to honor our arrangement. That speaks well of you.",
@@ -31571,12 +31211,6 @@
   {
    "t": "This is serious. If the HKPF knows Rooster's missing, then so will the Talon. He may try to stop us. We need to stay focused, and get to the boat as soon as possible.",
    "who": "char"
-  }
- ],
- "54e393aa3063640c0c0027dc_0": [
-  {
-   "t": "Tigath fidgets nervously as you approach him. His entire body is tense, and his eyes flick rapidly around the market, as if searching for unseen threats. As he notices you, he relaxes somewhat - but only a small amount.",
-   "who": "gm"
   }
  ],
  "54e393aa3063640c0c0027dc_1": [
@@ -32371,7 +32005,15 @@
  ],
  "54e3b9f43063640c0c00288f_7": [
   {
-   "t": "Tigath's eyes narrow, and he grits his teeth. No. No, I think not. There is a sudden sound of running - boots on concrete. In the split second you glance over the elf's shoulder, he's in motion.",
+   "t": "Tigath's eyes narrow, and he grits his teeth.",
+   "who": "gm"
+  },
+  {
+   "t": "No. No, I think not.",
+   "who": "char"
+  },
+  {
+   "t": "There is a sudden sound of running - boots on concrete. In the split second you glance over the elf's shoulder, he's in motion.",
    "who": "gm"
   }
  ],
@@ -33613,6 +33255,20 @@
    "who": "gm"
   }
  ],
+ "54f4d9223430612012004418_1": [
+  {
+   "t": "The Talon's face flushes in anger - or perhaps as a side effect of his allergy - and he raises a knobby finger to the room.",
+   "who": "gm"
+  },
+  {
+   "t": "What is *wrong* with this place?",
+   "who": "char"
+  },
+  {
+   "t": "His swollen lips spit more saliva than sounds.",
+   "who": "gm"
+  }
+ ],
  "54f4d9223430612012004418_10": [
   {
    "t": "Gobbet lets out a small whistle.",
@@ -33662,6 +33318,26 @@
   },
   {
    "t": "If he's down here, that means a certain someone is unguarded upstairs.",
+   "who": "char"
+  }
+ ],
+ "54f4d9223430612012004418_3": [
+  {
+   "t": "He rounds on the chef, shoulders raised in disbelief.",
+   "who": "gm"
+  },
+  {
+   "t": "I've got a *concern* alright. A concern regarding this shit house you call a restaurant.",
+   "who": "char"
+  }
+ ],
+ "54f4d9223430612012004418_4": [
+  {
+   "t": "His voice booms.",
+   "who": "gm"
+  },
+  {
+   "t": "This is the third time you slopheads have fucked up my order. If I'm regularly forced to choke down your garbage, I expect, at the *least,* some substitutions to be followed. NO. SHELLFISH. Get it right, or next time someone's going to end up a whole lot worse than maimed.",
    "who": "char"
   }
  ],
@@ -34324,12 +34000,6 @@
  "54fa23f8343061c016004e45_16": [
   {
    "t": "It takes Charles a moment to realize that you're serious. An array of emotions flashes across his face, from humor all the way to fear. He starts to panic and steps back, eyes searching the locker room for help. His mouth opens and closes, wordless. He looks something like a fish caught on land.",
-   "who": "gm"
-  }
- ],
- "54fa23f8343061c016004e45_18": [
-  {
-   "t": "Charles gives you a small nod and gingerly relinquishes his Wuxing ID.",
    "who": "gm"
   }
  ],
@@ -36263,18 +35933,6 @@
    "who": "char"
   }
  ],
- "5508afcf343061b0160031d5_4": [
-  {
-   "t": "You can feel the energy surging through this office.",
-   "who": "gm"
-  }
- ],
- "5508afcf343061b0160031d5_5": [
-  {
-   "t": "It's within this room that all the building's qi coalesces before flowing back out into the rest of the structure.",
-   "who": "gm"
-  }
- ],
  "5509d41f343061b40e000751_2": [
   {
    "t": "The suspicious display doesn't go unnoticed, and a security guard stirs.",
@@ -36292,12 +35950,6 @@
   },
   {
    "t": "Charles yelps in panic as the guard raises his weapon.",
-   "who": "gm"
-  }
- ],
- "550a053a306364fc1b000156_0": [
-  {
-   "t": "As you move through the MTR station, several figures move to interrupt your advance. The leader is obvious: a hulking brute of a troll. He cradles a heavy assault rifle in the crook of his cyberarm, and reeks of stale cigarettes and casual brutality. The name \"Steeltooth\" is stenciled across the flak vest beneath his jacket. His eyes narrow as you approach.",
    "who": "gm"
   }
  ],
@@ -36604,6 +36256,16 @@
   },
   {
    "t": "Pity we can't raze the place. We'll have to save that for the temple. I suggest we search this office for every opportunity it has to disrupt Wuxing's qi. Should be easy enough.",
+   "who": "char"
+  }
+ ],
+ "550a1e62343061b40e00089b_19": [
+  {
+   "t": "Racter turns to you with an impish grin.",
+   "who": "gm"
+  },
+  {
+   "t": "Shall we?",
    "who": "char"
   }
  ],
@@ -37605,6 +37267,16 @@
    "who": "char"
   }
  ],
+ "552454603234376c45004dfa_1": [
+  {
+   "t": "Your commlink clicks in your ear, connecting a call.",
+   "who": "gm"
+  },
+  {
+   "t": "Good. Now, I'll be appraising what you see as you go through this floor. Grab the best stuff and my alarm suppression should keep you afloat. Just don't get too ballsy. If the books haven't been cataloged yet, they'll still be in the basement - the tomb. I'll be in touch.",
+   "who": "char"
+  }
+ ],
  "552454603234376c45004dfa_11": [
   {
    "t": "I'm torn. I hate when guards try to murder us, but at least that means there's somebody for you to eat. Unlike now, where it's just you... and us.",
@@ -38099,12 +37771,6 @@
    "who": "char"
   }
  ],
- "5525b2c6306364441500207f_0": [
-  {
-   "t": "The man in front of this stall is rooting through a box of music chips with the swift fingers of someone who knows what they're looking for. Behind him, a music player pumps out a constant stream of distorted, atonal music. The stall's proprietor is nowhere to be seen.",
-   "who": "gm"
-  }
- ],
  "5525b2c6306364441500207f_12": [
   {
    "t": "We're a collection of freaks, geeks, nerds, and tech junkies. This place may look like a third-world bazaar, but believe me: we have stuff here that's cutting edge in almost every field.",
@@ -38415,12 +38081,6 @@
    "who": "char"
   }
  ],
- "5525b4a530636400170026bd_0": [
-  {
-   "t": "This woman sports brilliantly-hued hair that shifts colors, scintillating with every passing moment. She is powerfully built - a natural athlete, or someone who works out a great deal. Notably, a large shotgun rests on an arcade cabinet next to her. She affords you a short glance as you approach. When she speaks, you note a peculiarly lyrical accent to her voice.",
-   "who": "gm"
-  }
- ],
  "5525b4a530636400170026bd_15": [
   {
    "t": "Bang on! And I don't look a day over twenty five, do I?",
@@ -38553,12 +38213,6 @@
   {
    "t": "Welcome to Minh Vuong Matrix Materials, aka MVMM. What can I get you?",
    "who": "char"
-  }
- ],
- "5525b55b30636400170026dc_0": [
-  {
-   "t": "This ork woman is festooned with small circuits, tiny trid screens, and speakers. The trid screens display snippets of trid broadcasts from every corner of the world. The tiny speakers play counterpoint with a sussurus of voices speaking Sperethiel, Punjabi, Kazakh, and other languages. Her expression is haggard, and she fidgets with her fingers as you approach.",
-   "who": "gm"
   }
  ],
  "5525b55b30636400170026dc_1": [
@@ -39463,6 +39117,66 @@
    "who": "char"
   }
  ],
+ "55282e1e3234377c3100123a_0": [
+  {
+   "t": "Your commlink crackles.",
+   "who": "gm"
+  },
+  {
+   "t": "You've got the books. Great. Next you need to head upstairs so I can wipe the security data. Then you're home free.",
+   "who": "char"
+  }
+ ],
+ "55282e1e3234377c3100123a_1": [
+  {
+   "t": "Security room's at the top of the stairs leading back into the museum floor.",
+   "who": "char"
+  },
+  {
+   "t": "A click in your commlink, and he's gone again.",
+   "who": "gm"
+  }
+ ],
+ "55282e1e3234377c3100123a_2": [
+  {
+   "t": "It *will* be. I wrote a custom program to doctor the logs. Now, time's wasting. Security room's at the top of the stairs leading back into the museum floor.",
+   "who": "char"
+  },
+  {
+   "t": "A click in your commlink, and he's gone again.",
+   "who": "gm"
+  }
+ ],
+ "55282e1e3234377c3100123a_4": [
+  {
+   "t": "They also killed all the researchers, preventing these books from being cataloged. Finding them would have been a *lot* harder had these creatures not come along. Now, time's wasting. Security room's at the top of the stairs leading back into the museum floor.",
+   "who": "char"
+  },
+  {
+   "t": "A click in your commlink, and he's gone again.",
+   "who": "gm"
+  }
+ ],
+ "55282e1e3234377c3100123a_5": [
+  {
+   "t": "You do that. Now, time's wasting. Security room's at the top of the stairs leading back into the museum floor.",
+   "who": "char"
+  },
+  {
+   "t": "A click in your commlink, and he's gone again.",
+   "who": "gm"
+  }
+ ],
+ "55282e1e3234377c3100123a_6": [
+  {
+   "t": "It's a tomb. Things are bound to pop up, which, in your line of work, you should be prepared to handle. Now, time's wasting. Security room's at the top of the stairs leading back into the museum floor.",
+   "who": "char"
+  },
+  {
+   "t": "A click in your commlink, and he's gone again.",
+   "who": "gm"
+  }
+ ],
  "552845bc323437943b0066bc_3": [
   {
    "t": "It's executing now.",
@@ -39474,6 +39188,16 @@
   },
   {
    "t": "And... done. Get out of there.",
+   "who": "char"
+  }
+ ],
+ "552bdfc2323437cc180066bd_0": [
+  {
+   "t": "A familiar voice pipes up in your communicator.",
+   "who": "gm"
+  },
+  {
+   "t": "Change of plans. Search those bodies for a key fob. You'll need it to access the side door.",
    "who": "char"
   }
  ],
@@ -41407,12 +41131,6 @@
    "who": "gm"
   }
  ],
- "55367aab3234377c22007a88_0": [
-  {
-   "t": "The dwarf is the queen of her little hive - a nattering swarm of snitches, stoolies, and spies. Avarice gleams in her eyes. They dart around you, taking in morsels of information so quickly they appear to vibrate. She mumbles little mnemonic rhymes to herself as she tags and labels you all.",
-   "who": "gm"
-  }
- ],
  "55367aab3234377c22007a88_1": [
   {
    "t": "Ah yes, the new-on-the-scene runner! Nnn-nnn...",
@@ -41795,12 +41513,6 @@
    "who": "char"
   }
  ],
- "55369fa7323437682800451d_118": [
-  {
-   "t": "And then he is asleep.",
-   "who": "gm"
-  }
- ],
  "55369fa7323437682800451d_119": [
   {
    "t": "The woman moves closer to the camera.",
@@ -42107,12 +41819,6 @@
    "who": "char"
   }
  ],
- "55369fa7323437682800451d_23": [
-  {
-   "t": "Lee's finger breaks with a loud snap. His face remains rigid and expressionless, though his body tenses and his breathing hitches for a moment. Beyond that, he makes no sound.",
-   "who": "gm"
-  }
- ],
  "55369fa7323437682800451d_25": [
   {
    "t": "The Plastic-Faced Man's voice remains calm, removed.",
@@ -42309,12 +42015,6 @@
    "who": "char"
   }
  ],
- "55369fa7323437682800451d_57": [
-  {
-   "t": "Is0bel pulls away on instinct and looks at you.",
-   "who": "gm"
-  }
- ],
  "55369fa7323437682800451d_59": [
   {
    "t": "I can respect that. We'll go hands-free. It'll take a little longer but I believe in show-don't-tell.",
@@ -42339,12 +42039,6 @@
    "who": "char"
   }
  ],
- "55369fa7323437682800451d_60": [
-  {
-   "t": "The Plastic-Faced Man takes the PDA from Is0bel and stares down at the screen. His eyes become unfocused and he stands like a statue.",
-   "who": "gm"
-  }
- ],
  "55369fa7323437682800451d_62": [
   {
    "t": "This is from when I first brought the asset... your father... to Prosperity Tower.",
@@ -42357,12 +42051,6 @@
   {
    "t": "After I took him from the teahouse on the docks.",
    "who": "char"
-  }
- ],
- "55369fa7323437682800451d_64": [
-  {
-   "t": "She is clearly advanced in years but access to a nourishing diet and cutting-edge pharmaceuticals afford her the vitality of someone much younger. She speaks directly to the camera. Her tone is hard.",
-   "who": "gm"
   }
  ],
  "55369fa7323437682800451d_65": [
@@ -42499,12 +42187,6 @@
   {
    "t": "No, Momma, wait. I've figured out what to do...",
    "who": "char"
-  }
- ],
- "55369fa7323437682800451d_79": [
-  {
-   "t": "And then he is asleep.",
-   "who": "gm"
   }
  ],
  "55369fa7323437682800451d_80": [
@@ -42647,18 +42329,6 @@
   {
    "t": "Here. Give me that, PDA. I'll show you something.",
    "who": "char"
-  }
- ],
- "55369fa7323437682800451d_98": [
-  {
-   "t": "Is0bel pulls away on instinct and looks at you.",
-   "who": "gm"
-  }
- ],
- "5536c5c5323431e810007d45_1": [
-  {
-   "t": "The dwarf's milky eyes track you as you approach. A wave of recognition washes over his face, but his movements remain lethargic. Eventually, he manages to slur out a few words.",
-   "who": "gm"
   }
  ],
  "5536c5c5323431e810007d45_10": [
@@ -43663,12 +43333,6 @@
    "who": "char"
   }
  ],
- "553be52362366664310001a8_6": [
-  {
-   "t": "He turns to you with a smile starting on his face. Then he thinks better of it. Turns back to the smugglers.",
-   "who": "gm"
-  }
- ],
  "553be52362366664310001a8_7": [
   {
    "t": "Their spokesman laughs, looks at his crew.",
@@ -43699,6 +43363,16 @@
    "who": "char"
   }
  ],
+ "553fd7533063642c19005772_0": [
+  {
+   "t": "Safe Status: LOCKED",
+   "who": "char"
+  },
+  {
+   "t": "There is a small keycard slot on the side of the safe. A red light glows softly next to it, indicating the safe is still locked.",
+   "who": "gm"
+  }
+ ],
  "553fde68323437a42300787b_12": [
   {
    "t": "She looks around. Shudders.",
@@ -43726,6 +43400,20 @@
   },
   {
    "t": "We're lucky that we were able to stop that spirit before it killed Bao. I don't think Cheng would have appreciated losing one of her best enforcers right after losing some of her best runners.",
+   "who": "char"
+  }
+ ],
+ "553fde68323437a42300787b_2": [
+  {
+   "t": "After us, I don't think he wanted any more.",
+   "who": "char"
+  },
+  {
+   "t": "He rubs his head in confusion.",
+   "who": "gm"
+  },
+  {
+   "t": "Seriously, why did Raymond want to come anywhere near this place? It makes you feel like your life has no value. Like there's just no point to *anything.*",
    "who": "char"
   }
  ],
@@ -43783,6 +43471,16 @@
    "who": "char"
   }
  ],
+ "553fde68323437a42300787b_3": [
+  {
+   "t": "He sighs and looks at your companion.",
+   "who": "gm"
+  },
+  {
+   "t": "Great life you have here, runner.",
+   "who": "char"
+  }
+ ],
  "553fde68323437a42300787b_30": [
   {
    "t": "Gobbet ignores the barb. She breathes a sigh of relief.",
@@ -43803,6 +43501,34 @@
    "who": "char"
   }
  ],
+ "553fde68323437a42300787b_33": [
+  {
+   "t": "This place makes you feel like your life has no value. Like there's just no point to *anything.*",
+   "who": "char"
+  },
+  {
+   "t": "He sighs and looks at your companion.",
+   "who": "gm"
+  },
+  {
+   "t": "Great life you have here, runner.",
+   "who": "char"
+  }
+ ],
+ "553fde68323437a42300787b_34": [
+  {
+   "t": "But why? This place makes you feel like your life has no value. Like there's just no point to *anything.*",
+   "who": "char"
+  },
+  {
+   "t": "He sighs and looks at your companion.",
+   "who": "gm"
+  },
+  {
+   "t": "Great life you have here.",
+   "who": "char"
+  }
+ ],
  "553fde68323437a42300787b_5": [
   {
    "t": "Is0bel ignores the barb. She exhales in relief.",
@@ -43810,6 +43536,20 @@
   },
   {
    "t": "We're lucky that we were able to stop that spirit before it killed Bao. I don't think Cheng would have appreciated losing one of her best enforcers right after losing some of her best runners.",
+   "who": "char"
+  }
+ ],
+ "553fde68323437a42300787b_8": [
+  {
+   "t": "Gun Show? Seriously?",
+   "who": "char"
+  },
+  {
+   "t": "Wu's goggles point down at Is0bel.",
+   "who": "gm"
+  },
+  {
+   "t": "That's not gonna stick, is it?",
    "who": "char"
   }
  ],
@@ -44553,6 +44293,20 @@
    "who": "char"
   }
  ],
+ "554158bb3234370819002cee_25": [
+  {
+   "t": "Goodbye, my friend.",
+   "who": "char"
+  },
+  {
+   "t": "He smiles sadly.",
+   "who": "gm"
+  },
+  {
+   "t": "Thank you for coming to Hong Kong. Thank you for coming when I called.",
+   "who": "char"
+  }
+ ],
  "554158bb3234370819002cee_27": [
   {
    "t": "Yes.",
@@ -44645,7 +44399,7 @@
    "who": "char"
   },
   {
-   "t": "Helpless tears stream down her cheeks, clinging to her skin like beads of dew on a leaf.",
+   "t": "Helpless tears stream down their cheeks, clinging to their skin like beads of dew on a leaf.",
    "who": "gm"
   },
   {
@@ -44715,12 +44469,6 @@
   {
    "t": "Yeah, yeah, I know. But I figured that this one was on me, and I didn't want to wait another minute. Besides, I had a plan.",
    "who": "char"
-  }
- ],
- "5543c201323431601600390f_3": [
-  {
-   "t": "Gobbet struggles up to her knees. The fall seems to have knocked the wind out of her, but she manages to croak out a few words.",
-   "who": "gm"
   }
  ],
  "5543c201323431601600390f_32": [
@@ -45531,18 +45279,6 @@
    "who": "char"
   }
  ],
- "55455138656333641b003bab_0": [
-  {
-   "t": "Strangler Bao stands like a granite pillar in the smoky mahjong parlor, muscular arms folded across his chest. As you approach, his eyes light up with hatred. He stares at you, breathing heavily. Then he masters himself. His shoulders relax, and he settles into glowering coldness.",
-   "who": "gm"
-  }
- ],
- "55455138656333641b003bab_1": [
-  {
-   "t": "Strangler Bao stands impassively, muscular arms folded across his chest. The low noise and stale smell of the mahjong parlor seem to glance off him, like rain off a granite statue. He acknowledges you with a nod. A quarter of an inch.",
-   "who": "gm"
-  }
- ],
  "55455138656333641b003bab_10": [
   {
    "t": "Bao's gaze doesn't flicker.",
@@ -46319,12 +46055,6 @@
    "who": "char"
   }
  ],
- "55469435393936841900773d_12": [
-  {
-   "t": "The young troll bouncer manning the door is in the midst of patting down a prospective patron with enough force to dislocate a shoulder or hip, while other shady-looking patrons walk idly past him, into the club.",
-   "who": "gm"
-  }
- ],
  "55469435393936841900773d_13": [
   {
    "t": "He waves the shaken man inside, propelling him forward with a final pat on the back.",
@@ -46899,12 +46629,6 @@
    "who": "char"
   }
  ],
- "55495f8a303031a814005481_31": [
-  {
-   "t": "Wu is silent for a moment. All you get is a blank expression.",
-   "who": "gm"
-  }
- ],
  "55495f8a303031a814005481_32": [
   {
    "t": "You're thinking of becoming a shadowrunner.",
@@ -46912,12 +46636,6 @@
   },
   {
    "t": "He says it without judgment - just a statement of fact.",
-   "who": "gm"
-  }
- ],
- "55495f8a303031a814005481_33": [
-  {
-   "t": "He crosses his arms, considering.",
    "who": "gm"
   }
  ],
@@ -47015,12 +46733,6 @@
   {
    "t": "Raymond liked to talk in bumper stickers.",
    "who": "char"
-  }
- ],
- "55495f8a303031a814005481_43": [
-  {
-   "t": "Wu drifts off for a moment, the curl of a smile surrounding his tusks. Then his head dips a bit and the smile fades. He draws a ragged breath.",
-   "who": "gm"
   }
  ],
  "55495f8a303031a814005481_44": [
@@ -47289,12 +47001,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_107": [
-  {
-   "t": "Kindly Cheng makes eye contact with you and holds it. She keeps it steady for a long time.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_108": [
   {
    "t": "Wu doesn't notice.",
@@ -47303,12 +47009,6 @@
   {
    "t": "Don't worry. I'll be cool.",
    "who": "char"
-  }
- ],
- "55496bb3303031a8140055ca_109": [
-  {
-   "t": "Kindly Cheng makes eye contact with you and holds it. She keeps it steady for a long time. Wu doesn't notice.",
-   "who": "gm"
   }
  ],
  "55496bb3303031a8140055ca_11": [
@@ -47405,18 +47105,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_14": [
-  {
-   "t": "Bao inclines his head. One quarter of an inch.",
-   "who": "gm"
-  }
- ],
- "55496bb3303031a8140055ca_15": [
-  {
-   "t": "Bao doesn't move but his jaw tightens and nostrils flare.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_16": [
   {
    "t": "Cheng's stiff eyebrows go up a little.",
@@ -47425,18 +47113,6 @@
   {
    "t": "That's better.",
    "who": "char"
-  }
- ],
- "55496bb3303031a8140055ca_17": [
-  {
-   "t": "Bao inclines his head. One quarter of an inch.",
-   "who": "gm"
-  }
- ],
- "55496bb3303031a8140055ca_18": [
-  {
-   "t": "The muscles in Strangler Bao's thick neck ripple and his eyes go \"I will kill you\" wide. He takes a half step forward before regaining control of himself.",
-   "who": "gm"
   }
  ],
  "55496bb3303031a8140055ca_19": [
@@ -47469,12 +47145,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_21": [
-  {
-   "t": "Strangler Bao's eyes widen until they're more white than color. They glisten with raw hatred.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_22": [
   {
    "t": "Cheng's demeanor changes in a heartbeat. Her amused expression drops like acid rain.",
@@ -47493,12 +47163,6 @@
   {
    "t": "A disposable outsider.",
    "who": "char"
-  }
- ],
- "55496bb3303031a8140055ca_24": [
-  {
-   "t": "Kindly Chen slowly surveys the room. Makes eye contact with every triad soldier, one by one.",
-   "who": "gm"
   }
  ],
  "55496bb3303031a8140055ca_25": [
@@ -47537,12 +47201,6 @@
   {
    "t": "How high?",
    "who": "char"
-  }
- ],
- "55496bb3303031a8140055ca_28": [
-  {
-   "t": "The cop looks up at her. Looks around at the room filled with triad soldiers. One of them opens his coat and shows the cop something inside. He closes it slowly and winks.",
-   "who": "gm"
   }
  ],
  "55496bb3303031a8140055ca_29": [
@@ -47631,12 +47289,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_4": [
-  {
-   "t": "Bao inclines his head. One quarter of an inch.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_40": [
   {
    "t": "Kindly Cheng steps back from the cop and lights one of her thin black cigars.",
@@ -47719,12 +47371,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_5": [
-  {
-   "t": "Strangler Bao's eyes widen until they're more white than color. There's raw hatred written there.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_50": [
   {
    "t": "Cheng takes a drag on her cigar.",
@@ -47797,12 +47443,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_60": [
-  {
-   "t": "Wu grunts. His jaw tightens but he stays quiet.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_61": [
   {
    "t": "In exchange, I will keep you safe from pests like this one.",
@@ -47871,12 +47511,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_73": [
-  {
-   "t": "He grips the back of his neck. Squeezes hard. Rips his hand away.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_74": [
   {
    "t": "Ah, fuck it. I'm not a cop anymore. That guy's dead.",
@@ -47901,12 +47535,6 @@
    "who": "char"
   }
  ],
- "55496bb3303031a8140055ca_76": [
-  {
-   "t": "He grips the back of his neck. Squeezes hard. Rips his hand away.",
-   "who": "gm"
-  }
- ],
  "55496bb3303031a8140055ca_77": [
   {
    "t": "Ah, fuck it. I'm not a cop anymore. That guy's dead.",
@@ -47929,12 +47557,6 @@
   {
    "t": "Yeah, you might wanna ask yourself why some day.",
    "who": "char"
-  }
- ],
- "55496bb3303031a8140055ca_8": [
-  {
-   "t": "Bao doesn't move. Says nothing. But out of the corner of your eye, you can see him eyeballing you.",
-   "who": "gm"
   }
  ],
  "55496bb3303031a8140055ca_81": [
@@ -48659,12 +48281,6 @@
    "who": "char"
   }
  ],
- "554d6bf5323431f81800017e_1": [
-  {
-   "t": "Malvina opens her mouth to speak, but you'll never know what she was going to say. The only sound that escapes from her throat is a long, ragged scream. With a dawning horror, you come to realize what you're looking at. The devil rats that surround Malvina are turning inward.",
-   "who": "gm"
-  }
- ],
  "554d6bf5323431f81800017e_10": [
   {
    "t": "She shakes her head.",
@@ -48803,12 +48419,6 @@
   {
    "t": "Um, Gobbet... I don't know how to break this to you, but...",
    "who": "char"
-  }
- ],
- "554d6bf5323431f81800017e_3": [
-  {
-   "t": "Gobbet stares, dead-eyed, at her former friend as the swarm that is bound to her rips her body apart. Black blood pours in rivers to the aluminum-lined floor.",
-   "who": "gm"
   }
  ],
  "554d6bf5323431f81800017e_32": [
@@ -49201,18 +48811,6 @@
    "who": "char"
   }
  ],
- "555a5164323437080f00276b_105": [
-  {
-   "t": "Is0bel's brow furrows. She looks surprised - and uneasy. Her grip on her mini-launcher tightens.",
-   "who": "gm"
-  }
- ],
- "555a5164323437080f00276b_107": [
-  {
-   "t": "Racter raises an eyebrow. He looks intrigued.",
-   "who": "gm"
-  }
- ],
  "555a5164323437080f00276b_113": [
   {
    "t": "Duncan shoulders his rifle.",
@@ -49275,12 +48873,6 @@
   {
    "t": "No way. You aren't doing this. I won't let you make life here even worse than it already is. I'll shoot you if I have to.",
    "who": "char"
-  }
- ],
- "555a5164323437080f00276b_129": [
-  {
-   "t": "You can see the pain glittering in his eyes, but the old man says nothing. He shifts his gaze to the ground.",
-   "who": "gm"
   }
  ],
  "555a5164323437080f00276b_13": [
@@ -49443,12 +49035,6 @@
   {
    "t": "It has returned to us. The tunnel-builder. The architect of my ascendancy.",
    "who": "char"
-  }
- ],
- "555a5164323437080f00276b_35": [
-  {
-   "t": "Duncan's brow furrows. He looks surprised - and uneasy. His grip tightens on his rifle.",
-   "who": "gm"
   }
  ],
  "555a5164323437080f00276b_36": [
@@ -49659,12 +49245,6 @@
   {
    "t": "The terms of your deal are accepted, meat. We will withdraw to the tunnel with our servants.",
    "who": "char"
-  }
- ],
- "555a5164323437080f00276b_8": [
-  {
-   "t": "The Queen with a Thousand Teeth leans forward, her movements full of alien grace. The gaping crescent of her mouth parts into a ghastly smile, and you can see row upon row of fangs. They run down her throat in overlapping layers, a bristling forest of glistening, sharpened enamel.",
-   "who": "gm"
   }
  ],
  "555a5164323437080f00276b_89": [
@@ -50741,6 +50321,20 @@
    "who": "char"
   }
  ],
+ "555e6174323431b40a00673b_4": [
+  {
+   "t": "The hooded figure turns to face the approaching guard.",
+   "who": "gm"
+  },
+  {
+   "t": "My apologies. I got... a bit lost. I'm not really familiar with this area.",
+   "who": "char"
+  },
+  {
+   "t": "Her tone is silky-smooth and perfectly even. Almost hypnotic.",
+   "who": "gm"
+  }
+ ],
  "555e6174323431b40a00673b_42": [
   {
    "t": "She shrugs.",
@@ -50762,6 +50356,36 @@
   },
   {
    "t": "No, I don't think that I will.",
+   "who": "char"
+  }
+ ],
+ "555e6174323431b40a00673b_44": [
+  {
+   "t": "She pauses, considering.",
+   "who": "gm"
+  },
+  {
+   "t": "I like that you're showing me courtesy. That's good - it shows a level of humility that I hadn't thought possible from you. And I *would* like to see the being at the heart of this city destroyed. To drink the ichor of such a being... the thought sends shivers down my spine.",
+   "who": "char"
+  }
+ ],
+ "555e6174323431b40a00673b_45": [
+  {
+   "t": "She sighs theatrically.",
+   "who": "gm"
+  },
+  {
+   "t": "I don't need your help to stay alive. I've learned a lot since our meeting at the Repulse Bay....But, maybe you do need mine. And I must admit, I find the reversal of fortunes here delightful.",
+   "who": "char"
+  }
+ ],
+ "555e6174323431b40a00673b_46": [
+  {
+   "t": "She claps her hands together, smiling.",
+   "who": "gm"
+  },
+  {
+   "t": "All right, shadowrunner. I will help you... for a time. Lead the way.",
    "who": "char"
   }
  ],
@@ -50805,18 +50429,6 @@
   {
    "t": "Don't you try that on me. You make *one* more sound and I'm gonna--",
    "who": "char"
-  }
- ],
- "555e6174323431b40a00673b_50": [
-  {
-   "t": "FREEZE! Stay where you are, and DON'T MOVE! I've got backup on the way!",
-   "who": "gm"
-  }
- ],
- "555e6174323431b40a00673b_7": [
-  {
-   "t": "The hooded figure lets the Tsang security officer's body crumple to the floor. She sweeps back her hood and dabs at her lips with her handkerchief.",
-   "who": "gm"
   }
  ],
  "555e6174323431b40a00673b_8": [
@@ -51017,12 +50629,6 @@
    "who": "char"
   }
  ],
- "5564c9c5323431a81f00212a_0": [
-  {
-   "t": "A tall, well-groomed man with jet black hair leans casually against his fruit stand. His hard features suggest that he hasn't smiled in a long time, but his demeanor isn't cold - only cautious. He appears less interested in watching his wares, and more interested in watching people.",
-   "who": "gm"
-  }
- ],
  "5564c9c5323431a81f00212a_1": [
   {
    "t": "The man sees you approach and speaks, his inflection smooth and careful not at all like a fruit vendor's.",
@@ -51099,12 +50705,6 @@
   {
    "t": "Name's Yang. But people 'round here call me \"Steel Drake.\"",
    "who": "char"
-  }
- ],
- "5564c9c5323431a81f00212a_7": [
-  {
-   "t": "He turns to his stand and, with a click, hits a hidden switch. What originally appeared to be a bin of apples now slowly slides up from the counter, revealing, just beneath the counter, a handful of guns, explosives, and other wicked gadgets.",
-   "who": "gm"
   }
  ],
  "5564c9c5323431a81f00212a_8": [
@@ -51733,12 +51333,6 @@
    "who": "char"
   }
  ],
- "556d09653234312c01003b35_1": [
-  {
-   "t": "The floor manager notices you, and his eyes narrow. He stalks toward you, practically frothing at the mouth. You can't help but notice the embroidered corporate logo on his lapel: \"Pastry Magic & More! Fine Catering.\" The image is completed by a stylized rendering of what appears to be a frolicking kitten standing astride a pair of shooting stars.",
-   "who": "gm"
-  }
- ],
  "556d09653234312c01003b35_10": [
   {
    "t": "One of our uniforms? Yes, of course! Take as many as you need!",
@@ -52153,12 +51747,6 @@
    "who": "char"
   }
  ],
- "556deefc3234314008001ad5_1": [
-  {
-   "t": "He turns to face you at your approach, and you see the high steel collar and the spiky hair that the dwarf in the kitchen described. This is the guy who tripped her. The one whom she wants you to knock out.",
-   "who": "gm"
-  }
- ],
  "556deefc3234314008001ad5_14": [
   {
    "t": "Whoa, whoa - are you threatening me?",
@@ -52389,12 +51977,6 @@
   {
    "t": "Hey, you want something from me? What's up?",
    "who": "char"
-  }
- ],
- "556deefc3234314008001ad5_45": [
-  {
-   "t": "He turns to face you at your approach. His features are mostly hidden, but you see that he's sporting a high steel collar and spiky hair. His cheeks are high boned and hollow.",
-   "who": "gm"
   }
  ],
  "556deefc3234314008001ad5_7": [
@@ -54477,12 +54059,6 @@
    "who": "char"
   }
  ],
- "557109403234316c1c0044d9_71": [
-  {
-   "t": "She nods mutely.",
-   "who": "gm"
-  }
- ],
  "557109403234316c1c0044d9_78": [
   {
    "t": "Is0bel blinks up at you.",
@@ -54533,12 +54109,6 @@
    "who": "char"
   }
  ],
- "557109403234316c1c0044d9_85": [
-  {
-   "t": "Rhombus swallows. Hard. He opens his mouth to speak, but no words come out.",
-   "who": "gm"
-  }
- ],
  "557109403234316c1c0044d9_87": [
   {
    "t": "Is0bel blinks up at you.",
@@ -54547,18 +54117,6 @@
   {
    "t": "But I *want* you to hurt him. I mean, I don't want to see him get his limbs torn off, or anything--",
    "who": "char"
-  }
- ],
- "557109403234316c1c0044d9_88": [
-  {
-   "t": "Racter purses his lips. Koschei scuttles back to his side.",
-   "who": "gm"
-  }
- ],
- "557109403234316c1c0044d9_90": [
-  {
-   "t": "Gaichu lets out a small sigh.",
-   "who": "gm"
   }
  ],
  "557109403234316c1c0044d9_92": [
@@ -54593,12 +54151,6 @@
   {
    "t": "A good thought, though! You have a firm grasp of the situation.",
    "who": "char"
-  }
- ],
- "557109403234316c1c0044d9_95": [
-  {
-   "t": "Rhombus swallows. Hard. He opens his mouth to speak, but no words come out. His eyes are locked on the drone that's slowly scuttling toward him.",
-   "who": "gm"
   }
  ],
  "557109403234316c1c0044d9_96": [
@@ -54847,18 +54399,6 @@
    "who": "char"
   }
  ],
- "55733502623666ac220067aa_19": [
-  {
-   "t": "Racter chuckles softly to himself.",
-   "who": "gm"
-  }
- ],
- "55733502623666ac220067aa_2": [
-  {
-   "t": "The dwarf paces up and back, trying to decide how to begin.",
-   "who": "gm"
-  }
- ],
  "55733502623666ac220067aa_28": [
   {
    "t": "In 2021, Josephine Tsang proposed a vision for a new type of low-income housing project - the Prosperity Project - a self-contained, low-cost walking neighborhood for the poor, but on a grand scale.",
@@ -54996,12 +54536,6 @@
   },
   {
    "t": "Is0bel lifts her PDA to her face and consults her notes.",
-   "who": "gm"
-  }
- ],
- "55733502623666ac220067aa_70": [
-  {
-   "t": "Racter chuckles softly to himself.",
    "who": "gm"
   }
  ],
@@ -56755,16 +56289,6 @@
    "who": "gm"
   }
  ],
- "5583852530303198170031ca_0": [
-  {
-   "t": "INTERNAL ANNOUNCEMENT: Tsang Security Increase The Tsang company has increased its security measures in a company-wide movement to protect its investments. Tsang's actions on this matter are to remain company knowledge only. Any mention or leak of this information will not be tolerated.",
-   "who": "char"
-  },
-  {
-   "t": "Employees found guilty of divulging said security movement to outside parties will be blacklisted and purged from Tsang Mechanical Services.",
-   "who": "char"
-  }
- ],
  "5583852530303198170031ca_10": [
   {
    "t": "RE:RE: Datastore Passcodes Request *Lee, Shan* to: Magical Research",
@@ -56919,12 +56443,6 @@
    "who": "char"
   }
  ],
- "5584b096303031601e00042f_0": [
-  {
-   "t": "A live video window is open in the middle of the terminal's screen. You see the face of the ever-tense maintenance manager glaring back at you.",
-   "who": "gm"
-  }
- ],
  "5584b096303031601e00042f_10": [
   {
    "t": "A thunderous grating noise rumbles inside the machinery, followed by a loud explosion as a sheet of flame erupts from its top.",
@@ -57073,12 +56591,6 @@
   {
    "t": "...Horrible. Still, I kept working on the problem, night and day.",
    "who": "char"
-  }
- ],
- "5584c4ef623666c42b0054df_116": [
-  {
-   "t": "Wu mumbles something but all you can make out is the word \"coward.\"",
-   "who": "gm"
   }
  ],
  "5584c4ef623666c42b0054df_117": [
@@ -57479,16 +56991,20 @@
  ],
  "5584c4ef623666c42b0054df_37": [
   {
-   "t": "Oh yes, $(l.honorific) $(l.lastname). I've been p-plagued by ni-ni-ni-nightmares a l-long time.",
+   "t": "Oh yes, my friend. I've been p-plagued by ni-ni-ni-nightmares a l-long time.",
    "who": "char"
   },
   {
-   "t": "His lips start to tremble.{{/GM} They began... a f-f-few years ago... sporadically at first. Vague dreams wrapped tight with guilt. Blanketed in dread. Raymond's eyes roll back in his head and he closes them tight.",
+   "t": "His lips start to tremble.",
    "who": "gm"
   },
   {
-   "t": "}",
+   "t": "They began... a f-f-few years ago... sporadically at first. Vague dreams wrapped tight with guilt. Blanketed in dread.",
    "who": "char"
+  },
+  {
+   "t": "Raymond's eyes roll back in his head and he closes them tight.",
+   "who": "gm"
   }
  ],
  "5584c4ef623666c42b0054df_38": [
@@ -57563,7 +57079,7 @@
    "who": "gm"
   },
   {
-   "t": "I understand the f-f-feeling... It was only... recently... that I f-figured out what was... going on, $(l.honorific) $(l.lastname).",
+   "t": "I understand the f-f-feeling... It was only... recently... that I f-figured out what was... going on, my friend.",
    "who": "char"
   }
  ],
@@ -57583,7 +57099,7 @@
    "who": "gm"
   },
   {
-   "t": "I don't just have... s-something to do with it... $(l.honorific) $(l.lastname). This is my fault.",
+   "t": "I don't just have... s-something to do with it... my friend. This is my fault.",
    "who": "char"
   }
  ],
@@ -58323,16 +57839,6 @@
    "who": "char"
   }
  ],
- "558854693030316418005590_0": [
-  {
-   "t": "INTERNAL ANNOUNCEMENT: Tsang Security Increase The Tsang company has increased its security measures in a company-wide movement to protect its investments. Tsang's actions on this matter are to remain company knowledge only. Any mention or leak of this information will not be tolerated.",
-   "who": "char"
-  },
-  {
-   "t": "Employees found guilty of divulging said security movement to outside parties will be black-listed and purged from Tsang Mechanical Services.",
-   "who": "char"
-  }
- ],
  "558898d6623666a012005538_12": [
   {
    "t": "Raymond stares at the Walled City, taking it in for the first time. The breath hitches in his chest, but the old man grits his teeth in grim determination.",
@@ -58359,12 +57865,6 @@
   {
    "t": "She said us that if we saw you heading in there we should go with you. We'd have a better chance of staying alive.",
    "who": "char"
-  }
- ],
- "558898d6623666a012005538_21": [
-  {
-   "t": "Raymond closes his eyes and lowers his head, solemn and resolved.",
-   "who": "gm"
   }
  ],
  "558898d6623666a012005538_23": [
@@ -58397,12 +57897,6 @@
   {
    "t": "This is the end of Prosperity.",
    "who": "char"
-  }
- ],
- "558898d6623666a012005538_25": [
-  {
-   "t": "You can feel Raymond's eyes follow you as you go.",
-   "who": "gm"
   }
  ],
  "558898d6623666a012005538_27": [
@@ -59403,12 +58897,6 @@
   {
    "t": "You realize you can't fix it, right *Edward?* You can't erase twenty years of misery and suffering. The best you can hope for is to remove the *unnatural* part of it - allow that horrible slum to be horrible without toxic qi, or whatever you said. You're not gonna push the \"make-it-all-better-button.\"",
    "who": "char"
-  }
- ],
- "5589c2fc623666fc370055a8_50": [
-  {
-   "t": "Raymond cringes at that. He screws his eyes shut, trying to ward it off. But then he's still for a moment and his jaw sets. And when he opens them again, his eyes are defiant. Authoritative.",
-   "who": "gm"
   }
  ],
  "5589c2fc623666fc370055a8_52": [
@@ -62765,88 +62253,6 @@
    "who": "char"
   }
  ],
- "5595ddb430303184110076b4_12": [
-  {
-   "t": "This is an enormous scrolling list of Walled City construction expenses. Next to each is a single word.",
-   "who": "gm"
-  },
-  {
-   "t": "REDACTED",
-   "who": "char"
-  }
- ],
- "5595ddb430303184110076b4_14": [
-  {
-   "t": "An organizational hierarchy forms beside the system chart, listing upper management of the utilities component. At the top, you see a familiar name.",
-   "who": "gm"
-  },
-  {
-   "t": "Edward Tsang, Vice President of Special Projects.",
-   "who": "char"
-  }
- ],
- "5595ddb430303184110076b4_15": [
-  {
-   "t": "Directly beneath him are two subordinates.",
-   "who": "gm"
-  },
-  {
-   "t": "Cameron Yu, Construction Engineer, Excavation and Utilities.",
-   "who": "char"
-  },
-  {
-   "t": "Under Cameron Yu, a full organizational chart fans out dozens of names and positions.",
-   "who": "gm"
-  }
- ],
- "5595ddb430303184110076b4_16": [
-  {
-   "t": "The name of the second subordinate is missing. In its place is a single word.",
-   "who": "gm"
-  },
-  {
-   "t": "REDACTED",
-   "who": "char"
-  },
-  {
-   "t": "Under the second subordinate, a much larger organizational chart appears, with hundreds of nodes. In this second chart, however, the same word accompanies every node.",
-   "who": "gm"
-  },
-  {
-   "t": "REDACTED",
-   "who": "char"
-  }
- ],
- "5595ddb430303184110076b4_17": [
-  {
-   "t": "Thin threads of yellow light spring from numerous nodes in the huge system chart and begin flowing through others. The yellow threads snake down below, bouncing through a series of nodes and changing colors, until they converge into a single brilliant point. An incandescent white word appears beside it.",
-   "who": "gm"
-  },
-  {
-   "t": "PROSPERITY",
-   "who": "char"
-  }
- ],
- "5595ddb430303184110076b4_4": [
-  {
-   "t": "Most is a dense description of cost targets, metrics, financial analysis, and accounting methods. However, a short section of the final paragraph stands out.",
-   "who": "gm"
-  },
-  {
-   "t": "...achieved 35% diversion of funds, while maintaining workmanship at generally acceptable levels. Severe downward cost pressures, large finance risk, and information control presented major challenges in executing a financial strategy for the WCLIHP.",
-   "who": "char"
-  }
- ],
- "5595ddb430303184110076b4_5": [
-  {
-   "t": "The co-construction of two concurrent initiatives (WCLIHP, PROSPERITY) presented a major financial as well as operational challenge. Such large funding diversions are difficult to adequately obfuscate. The author again wishes to note that the WCLIHP official records, in their current form, still may not withstand scrutiny during the post-project audit by the Executive Council.",
-   "who": "char"
-  },
-  {
-   "t": "Deep revision ex post facto is advised.",
-   "who": "char"
-  }
- ],
  "559c3db0623666e8210026e8_10": [
   {
    "t": "Yeah, well grandma's an amazing woman - her high-tech brain surgery, her ownership of the cops, her execution of my partner and those runners.",
@@ -62905,12 +62311,6 @@
    "who": "char"
   }
  ],
- "559c3db0623666e8210026e8_16": [
-  {
-   "t": "The old man leans back on the wall of the subway car and gathers his thoughts. He seems to swoon for a moment but then inhales deeply, swallows hard, and pulls himself erect.",
-   "who": "gm"
-  }
- ],
  "559c3db0623666e8210026e8_18": [
   {
    "t": "Raymond frowns, as if the taste of the words are bitter in his mouth.",
@@ -62919,12 +62319,6 @@
   {
    "t": "My division was shut down... disbanded. One of my projects... failed.",
    "who": "char"
-  }
- ],
- "559c3db0623666e8210026e8_2": [
-  {
-   "t": "Wu drags his goggles off his head, bending his knees to get a better look at his foster father. A tangled knot of relief, compassion, resentment, and hurt churns across the younger man's face as he wrestles with his confused emotions.",
-   "who": "gm"
   }
  ],
  "559c3db0623666e8210026e8_20": [
@@ -62949,12 +62343,6 @@
   {
    "t": "I needed to forget about what happened.",
    "who": "char"
-  }
- ],
- "559c3db0623666e8210026e8_22": [
-  {
-   "t": "Something you've never seen before washes over the tired old man's face. Shame.",
-   "who": "gm"
   }
  ],
  "559c3db0623666e8210026e8_24": [
@@ -63023,12 +62411,6 @@
   {
    "t": "Prosperity... was something I built... at the *center* of the Walled City.",
    "who": "char"
-  }
- ],
- "559c3db0623666e8210026e8_33": [
-  {
-   "t": "Then his hand drops, his eyes roll back in his head, and his face goes slack.",
-   "who": "gm"
   }
  ],
  "559c3db0623666e8210026e8_37": [
@@ -63255,12 +62637,6 @@
   {
    "t": "And then the... the... nightmares began... horrible. Still, I kept working on the problem, night and day.",
    "who": "char"
-  }
- ],
- "559ec0526236669809002374_102": [
-  {
-   "t": "Wu mumbles something but all you can make out is the word \"coward.\"",
-   "who": "gm"
   }
  ],
  "559ec0526236669809002374_103": [
@@ -63819,12 +63195,6 @@
    "who": "char"
   }
  ],
- "559ec0526236669809002374_37": [
-  {
-   "t": "Raymond turns his head towards you, trying to focus.",
-   "who": "gm"
-  }
- ],
  "559ec0526236669809002374_38": [
   {
    "t": "This is all b-because of me... and m-my mother. Something we did... a long time ago.",
@@ -64053,12 +63423,6 @@
    "who": "char"
   }
  ],
- "559ec0526236669809002374_66": [
-  {
-   "t": "Raymond rises slowly, pulling himself from his crumpled heap. His tone turns instructive - the old Raymond. But this time, his explanation is halting and weary.",
-   "who": "gm"
-  }
- ],
  "559ec0526236669809002374_67": [
   {
    "t": "Think of the Fortune Engine as a sort of... p-propeller blade moving through... through... Astral Space... circulating qi... keeping it...",
@@ -64121,12 +63485,6 @@
    "who": "char"
   }
  ],
- "559ec0526236669809002374_74": [
-  {
-   "t": "The old man bows his head. Doesn't answer.",
-   "who": "gm"
-  }
- ],
  "559ec0526236669809002374_75": [
   {
    "t": "It got... stuck.",
@@ -64149,12 +63507,6 @@
   {
    "t": "Stuck on *what,* Raymond?",
    "who": "char"
-  }
- ],
- "559ec0526236669809002374_77": [
-  {
-   "t": "The old man gets a confused look on his face. His lips move soundlessly for several moments.",
-   "who": "gm"
   }
  ],
  "559ec0526236669809002374_78": [
@@ -64487,12 +63839,6 @@
    "who": "char"
   }
  ],
- "559f06bd626632c036007020_7": [
-  {
-   "t": "The badge hanging from his lanyard is a cheap day pass, only good until the show floor closes tonight. The name field says \"GAMEGE\" in block letters.",
-   "who": "gm"
-  }
- ],
  "559f06bd626632c036007020_8": [
   {
    "t": "His demeanor changes. Goes from tired to suspicious.",
@@ -64677,12 +64023,6 @@
   {
    "t": "Yeah. You, too.",
    "who": "char"
-  }
- ],
- "559f0785626632c036007049_3": [
-  {
-   "t": "It's a standard three-day pass hanging on a lanyard embroidered with the Shiawase logo. The name on the badge is \"GRIMSON.\"",
-   "who": "gm"
   }
  ],
  "559f0785626632c036007049_4": [
@@ -65442,16 +64782,6 @@
   },
   {
    "t": "It started as a whisper... a rumor. The Yama Kings are coming to feast. Coming to feast *on us.* The Walled City.",
-   "who": "char"
-  }
- ],
- "55a46e58303031641b0033aa_0": [
-  {
-   "t": "INTERNAL ANNOUNCEMENT: Tsang Security Increase The Tsang company has increased its security measures in a company-wide movement to protect its investments. Tsang's actions on this matter are to remain company knowledge only. Any mention or leak of this information will not be tolerated.",
-   "who": "char"
-  },
-  {
-   "t": "Employees found guilty of divulging said security movement to outside parties will be blacklisted and purged from Tsang Mechanical Services.",
    "who": "char"
   }
  ],
@@ -68777,12 +68107,6 @@
    "who": "gm"
   }
  ],
- "55b3d7776236668819001370_136": [
-  {
-   "t": "Bao stares at you over the rim of his glass as he drinks.",
-   "who": "gm"
-  }
- ],
  "55b3d7776236668819001370_137": [
   {
    "t": "At a cost, my sweet. At a cost.",
@@ -68897,12 +68221,6 @@
    "who": "char"
   }
  ],
- "55b3d7776236668819001370_151": [
-  {
-   "t": "Kindly Cheng watches you drink, smiling her serpentine smile. Then she downs her glass in one swallow and licks the rim.",
-   "who": "gm"
-  }
- ],
  "55b3d7776236668819001370_152": [
   {
    "t": "Kindly Cheng smiles her serpentine smile.",
@@ -68939,12 +68257,6 @@
   {
    "t": "If the demon-summoning was accidental, what was his machine suppose to do in the first place?",
    "who": "char"
-  }
- ],
- "55b3d7776236668819001370_156": [
-  {
-   "t": "Kindly's eyes narrow but then her mouth curls into a smile. She moves on with a shrug.",
-   "who": "gm"
   }
  ],
  "55b3d7776236668819001370_157": [
@@ -69705,12 +69017,6 @@
    "who": "gm"
   }
  ],
- "55b3d7776236668819001370_52": [
-  {
-   "t": "Bao stares at you over the rim of his glass as he drinks.",
-   "who": "gm"
-  }
- ],
  "55b3d7776236668819001370_57": [
   {
    "t": "I'll tap my network - find out if I can.",
@@ -69799,12 +69105,6 @@
   {
    "t": "To my new number one shadowrunner. May our partnership continue to bear fruit.",
    "who": "char"
-  }
- ],
- "55b3d7776236668819001370_65": [
-  {
-   "t": "Kindly Cheng watches you drink, smiling her serpentine smile. Then she downs her glass in one swallow and licks the rim.",
-   "who": "gm"
   }
  ],
  "55b3d7776236668819001370_66": [
@@ -70569,12 +69869,6 @@
   {
    "t": "Attached are the passcodes for my department's core system terminal. You will access the system only under my direct supervision.",
    "who": "char"
-  }
- ],
- "55e8b58a643661a812007a17_1": [
-  {
-   "t": "From the chest up, the darkness swallows him. You can't see his face.",
-   "who": "gm"
   }
  ],
  "55e8b58a643661a812007a17_100": [
@@ -72270,10 +71564,6 @@
   }
  ],
  "5600327e626632e01500440a_36": [
-  {
-   "t": "(",
-   "who": "char"
-  },
   {
    "t": "He puffs out his chest indignantly.",
    "who": "gm"
@@ -74461,12 +73751,6 @@
    "who": "char"
   }
  ],
- "56003fe5626632e015004496_52": [
-  {
-   "t": "Koschei scurries forward, and Racter rests his hand on the drone's chassis. The drone rubs up against his leg like a dog, light glinting off of the smooth contours of its hardened body.",
-   "who": "gm"
-  }
- ],
  "56003fe5626632e015004496_54": [
   {
    "t": "I sincerely doubt it. Koschei is my masterpiece, and I will continue to refine him until I die.",
@@ -74671,12 +73955,6 @@
   {
    "t": "When Koschei rips men to shreds on the job, I feel nothing save for the warm satisfaction of a job well done. I can't imagine that silencing Lily Lai would have felt any different.",
    "who": "char"
-  }
- ],
- "56003fe5626632e015004496_92": [
-  {
-   "t": "The drone stands statue-still, motionless save for the ceaseless weaving of its pedipalps. The red glow from its visual sensors pulses as it focuses on you.",
-   "who": "gm"
   }
  ],
  "56004007626632e015004516_1": [
@@ -77425,6 +76703,30 @@
    "who": "char"
   }
  ],
+ "5601d1fa3063640011003e09_1": [
+  {
+   "t": "It's difficult to make out the woman's features behind both the telecom screen and her hazmat mask, but her eyebrows are knit together in an angry line. She taps on the receiver.",
+   "who": "gm"
+  },
+  {
+   "t": "Hello? Can you hear me?",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_10": [
+  {
+   "t": "The doctor blinks, as if trying to confirm what she's seeing, and turns to look at something behind her. When she turns back to the screen, her expression is stern.",
+   "who": "gm"
+  },
+  {
+   "t": "I don't know what you're doing here, but you... you'd better stay where you are!",
+   "who": "char"
+  },
+  {
+   "t": "The sincerity of her words is undercut by the tremor in her voice.",
+   "who": "gm"
+  }
+ ],
  "5601d1fa3063640011003e09_12": [
   {
    "t": "Gobbet raises one hand to her mouth and makes a crackling noise akin to radio static. Between breaths, she speaks loud, muffled words into her hand.",
@@ -77433,6 +76735,16 @@
   {
    "t": "Sorry, you're cutting out. *Chhhk.* Must be something wrong with the connection! *Chhhk.* Can't hear you. *Chhhkkkk.*",
    "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_14": [
+  {
+   "t": "I'm warning you... Things will get ugly *fast* if you try to leave the sector you're in.",
+   "who": "char"
+  },
+  {
+   "t": "You see her hand tremble as she slaps the receiver. The telecom screen crackles and goes black.",
+   "who": "gm"
   }
  ],
  "5601d1fa3063640011003e09_15": [
@@ -77534,6 +76846,88 @@
   },
   {
    "t": "And how do you propose to keep us here? We're certainly not going to wait for you to come and round us up.",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_26": [
+  {
+   "t": "Who am *I*? Who are *YOU*?",
+   "who": "char"
+  },
+  {
+   "t": "You hear a beeping sound on her end, barely audible over the sirens. Tang looks toward the noise and leans back in surprise.",
+   "who": "gm"
+  },
+  {
+   "t": "My HUD is running in circles just trying to find you in the Shiawase database.",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_27": [
+  {
+   "t": "The doctor's eyes widen. She looks at you.",
+   "who": "gm"
+  },
+  {
+   "t": "You're... You're not even from Shiawase! That means...",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_28": [
+  {
+   "t": "The doctor's face noticeably pales. She points a shaky finger at the screen.",
+   "who": "gm"
+  },
+  {
+   "t": "Y-you stay away from my lab! You have no idea what we've got stored in here! If you come in here all guns blazing, you could release enough deadly pathogens to kill everyone in this lab several times over!",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_29": [
+  {
+   "t": "The doctor stares at you in stunned silence. She leans in to examine your face before she finally manages a response.",
+   "who": "gm"
+  },
+  {
+   "t": "Wha-what? You're not Security!",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_4": [
+  {
+   "t": "Her voice gets louder. Angrier.",
+   "who": "gm"
+  },
+  {
+   "t": "I swear, if this is another impromptu drill... Do you know how much progress I've made on HN-539? Do you? Almost none. I'm barely a quarter of the way into this thing, if that, and I've got a deadline to meet!",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_5": [
+  {
+   "t": "I swear, if those meatheads at Base Eleven ever want this antimicrobial finished, I'm gonna need--",
+   "who": "char"
+  },
+  {
+   "t": "She recoils with a start, then leans in, blinking.",
+   "who": "gm"
+  },
+  {
+   "t": "...Hey! You're not Security!",
+   "who": "char"
+  }
+ ],
+ "5601d1fa3063640011003e09_7": [
+  {
+   "t": "I'm not an idiot! Kendrick's in logistics, not security. *You,* however...",
+   "who": "char"
+  },
+  {
+   "t": "The doctor's eyes widen and she leans back.",
+   "who": "gm"
+  },
+  {
+   "t": "I-I don't know you.",
    "who": "char"
   }
  ],
@@ -78481,6 +77875,16 @@
    "who": "char"
   }
  ],
+ "5604464e3063648823004d0d_20": [
+  {
+   "t": "A siren blares over the intercoms as the lab's monitors replace Commander Garra's hard features with a countdown timer. Moments later, a computer-generated voice activates.",
+   "who": "gm"
+  },
+  {
+   "t": "Matrix System Wipe: initiated. Sterilization system on standby. All personnel report to sector nine.",
+   "who": "char"
+  }
+ ],
  "5604464e3063648823004d0d_29": [
   {
    "t": "I suppose that we have no choice but to leave, and quickly. Their Sector Commanders will no doubt have localized overrides for the trams. We'll need to eliminate them to escape.",
@@ -78609,12 +78013,6 @@
   {
    "t": "How may I serve you today?",
    "who": "char"
-  }
- ],
- "56049c1c643661740e00133d_12": [
-  {
-   "t": "The camera focuses in on a figure behind police lines. Her features are instantly familiar. Chief Inspector Krait. She looks straight into the camera. Then she reaches her hand to an ear and speaks into her commlink. Her voice is loud and clear enough that you can hear it over the PDA's tinny speakers.",
-   "who": "gm"
   }
  ],
  "56049c1c643661740e00133d_17": [
@@ -79517,12 +78915,6 @@
   {
    "t": "Enough with the pleasantries, Lam. None of us is here because we want to be. Now, I've got a real bastard of a migraine, so I'd appreciate it if we could get down to business.",
    "who": "char"
-  }
- ],
- "56097ecf643661801100391d_9": [
-  {
-   "t": "From the device's tiny screen, a familiar face leers back at you. Lam holds it to your face for a few seconds, then pulls the device away.",
-   "who": "gm"
   }
  ],
  "56098865643661c8160012df_100": [
@@ -81043,6 +80435,26 @@
    "who": "char"
   }
  ],
+ "5612e234643661d812004e92_0": [
+  {
+   "t": "The survivor blinks up at you, clearly in shock.",
+   "who": "gm"
+  },
+  {
+   "t": "I... I'm alive. I'm... but, oh God, they killed--",
+   "who": "char"
+  }
+ ],
+ "5612e234643661d812004e92_2": [
+  {
+   "t": "The civilians blink up at you, their faces ashen. The man still hugs his stolen loaf of bread; in his terror, he's crushed it into an hourglass shape.",
+   "who": "gm"
+  },
+  {
+   "t": "We're alive. Oh, thank God, we're still alive. We've seen the police do brutal things here before, but nothing like this. They were going to kill us - *kill* us - over three nuyen's worth of bread!",
+   "who": "char"
+  }
+ ],
  "561304f56436613816004e54_3": [
   {
    "t": "Hide? That's your advice? Look at these streets! Look at all of the windows!",
@@ -81297,12 +80709,6 @@
   {
    "t": "We're here on business.",
    "who": "char"
-  }
- ],
- "561444d664366150150022f8_6": [
-  {
-   "t": "Racter's murderous drone scuttled forward with alarming speed, its chassis all hard edges and gleaming metal. It reared back, splaying its killing legs wide.",
-   "who": "gm"
   }
  ],
  "561444d664366150150022f8_62": [
@@ -86849,12 +86255,6 @@
    "who": "char"
   }
  ],
- "563fdb626436610c0a002c0e_8": [
-  {
-   "t": "Lam's screams intensify, growing in volume and pitch. Blood streams from his nostrils, and he begins beating his head against the ground.",
-   "who": "gm"
-  }
- ],
  "563fe3b7306364f02200541b_1": [
   {
    "t": "Uh oh.",
@@ -88705,6 +88105,16 @@
    "who": "char"
   }
  ],
+ "565515606436615412006c37_0": [
+  {
+   "t": "The terminal's screen glows cheerfully as you take your place at the keyboard.",
+   "who": "gm"
+  },
+  {
+   "t": "ELEVATOR_ACCESS Enter keycode to continue.",
+   "who": "char"
+  }
+ ],
  "565cb934306364080c006147_1": [
   {
    "t": "Lily surveys the street and its attendant carnage.",
@@ -89295,12 +88705,6 @@
   {
    "t": "Yeah... sounds that way.",
    "who": "char"
-  }
- ],
- "565f3a6b62663208210043e7_46": [
-  {
-   "t": "She nods mutely, her expression blank. Her eyes are fixed on the screen.",
-   "who": "gm"
   }
  ],
  "565f3a6b62663208210043e7_49": [
@@ -90521,12 +89925,6 @@
    "who": "char"
   }
  ],
- "5668ba94643661cc120023e7_23": [
-  {
-   "t": "Her mouth falls open, but the sound that comes out is unintelligible - something between a moan and a whimper. Tears begin to well in the corners of her eyes.",
-   "who": "gm"
-  }
- ],
  "5668ba94643661cc120023e7_25": [
   {
    "t": "Hello, shadowrunner. Hello, Senior Inspector Qiu. Welcome to the future site of the Toho Harbor Complex.",
@@ -90601,12 +89999,6 @@
   {
    "t": "Fuck that, I can't even *stand!* I'm useless to you like this! You're going to have to kill her yourself. Just remember what you stand to gain when this is through.",
    "who": "char"
-  }
- ],
- "5668ba94643661cc120023e7_38": [
-  {
-   "t": "Qiu's mouth falls open, but the sound that comes out is unintelligible - something between a moan and a whimper. Tears begin to well in the corners of her eyes.",
-   "who": "gm"
   }
  ],
  "5668ba94643661cc120023e7_4": [
@@ -91761,6 +91153,20 @@
    "who": "char"
   }
  ],
+ "56787587626632bc06006fa0_16": [
+  {
+   "t": "I'm doing well. I'm still getting settled back in here... trying to make the place feel like home.",
+   "who": "char"
+  },
+  {
+   "t": "His voice is stronger than it was the last time you saw him. More composed.",
+   "who": "gm"
+  },
+  {
+   "t": "There's space here for both of you, if you want to stay with me.",
+   "who": "char"
+  }
+ ],
  "56787587626632bc06006fa0_25": [
   {
    "t": "He nods his head again.",
@@ -91782,6 +91188,30 @@
   },
   {
    "t": "Very good.",
+   "who": "char"
+  }
+ ],
+ "56787587626632bc06006fa0_31": [
+  {
+   "t": "Raymond lets out a chuckle.",
+   "who": "gm"
+  },
+  {
+   "t": "I'm alive, and I'm home. That's the best sweepstakes that I could hope to win.",
+   "who": "char"
+  }
+ ],
+ "56787587626632bc06006fa0_32": [
+  {
+   "t": "I'm still getting settled back in here... Trying to make the place feel like home.",
+   "who": "char"
+  },
+  {
+   "t": "His voice is stronger than it was the last time you saw him. More composed.",
+   "who": "gm"
+  },
+  {
+   "t": "There's space here for both of you, if you want to stay with me.",
    "who": "char"
   }
  ],
@@ -93057,12 +92487,6 @@
    "who": "char"
   }
  ],
- "56ad342b626632980d007eb8_74": [
-  {
-   "t": "Duncan stares up at the fire, his expression unreadable.",
-   "who": "gm"
-  }
- ],
  "56ad342b626632980d007eb8_75": [
   {
    "t": "No. Can't say that I am.",
@@ -93112,6 +92536,102 @@
   },
   {
    "t": "Can't imagine we'll be seeing each other again after today.",
+   "who": "char"
+  }
+ ],
+ "5612e234643661d812004e92_0@560eef5e643661880e0039c5": [
+  {
+   "t": "The survivor blinks up at you, clearly in shock.",
+   "who": "gm"
+  },
+  {
+   "t": "I... I'm alive. I'm... but, oh God, they killed--",
+   "who": "char"
+  }
+ ],
+ "5612e234643661d812004e92_2@560eef5e643661880e0039c5": [
+  {
+   "t": "The civilians blink up at you, their faces ashen. The man still hugs his stolen loaf of bread; in his terror, he's crushed it into an hourglass shape.",
+   "who": "gm"
+  },
+  {
+   "t": "We're alive. Oh, thank God, we're still alive. We've seen the police do brutal things here before, but nothing like this. They were going to kill us - *kill* us - over three nuyen's worth of bread!",
+   "who": "char"
+  }
+ ],
+ "5612e234643661d812004e92_0@560eef5c643661880e0039c4": [
+  {
+   "t": "The survivor blinks up at you, clearly in shock.",
+   "who": "gm"
+  },
+  {
+   "t": "I... I'm alive. I'm... but, oh God, they killed--",
+   "who": "char"
+  }
+ ],
+ "5612e234643661d812004e92_2@560eef5c643661880e0039c4": [
+  {
+   "t": "The civilians blink up at you, their faces ashen. The man still hugs his stolen loaf of bread; in his terror, he's crushed it into an hourglass shape.",
+   "who": "gm"
+  },
+  {
+   "t": "We're alive. Oh, thank God, we're still alive. We've seen the police do brutal things here before, but nothing like this. They were going to kill us - *kill* us - over three nuyen's worth of bread!",
+   "who": "char"
+  }
+ ],
+ "5543c201323431601600390f_11@552ee52a323431d017007182": [
+  {
+   "t": "I-I’m sorry... we didn’t want to do it! We didn't have a choice!",
+   "who": "char"
+  },
+  {
+   "t": "The words come spilling out in a frantic babble.",
+   "who": "gm"
+  },
+  {
+   "t": "She… it… it ordered us to!",
+   "who": "char"
+  }
+ ],
+ "5543c201323431601600390f_12@552ee52a323431d017007182": [
+  {
+   "t": "I... I don't know *what* it is! It talks with Malvina's voice, but it ISN'T HER!",
+   "who": "char"
+  },
+  {
+   "t": "Helpless tears stream down their cheeks, clinging to their skin like beads of dew on a leaf.",
+   "who": "gm"
+  },
+  {
+   "t": "If you want to live, you have to do what it says!",
+   "who": "char"
+  }
+ ],
+ "5543c201323431601600390f_11@552ee5c9323431d017007184": [
+  {
+   "t": "I-I’m sorry... we didn’t want to do it! We didn't have a choice!",
+   "who": "char"
+  },
+  {
+   "t": "The words come spilling out in a frantic babble.",
+   "who": "gm"
+  },
+  {
+   "t": "She… it… it ordered us to!",
+   "who": "char"
+  }
+ ],
+ "5543c201323431601600390f_12@552ee5c9323431d017007184": [
+  {
+   "t": "I... I don't know *what* it is! It talks with Malvina's voice, but it ISN'T HER!",
+   "who": "char"
+  },
+  {
+   "t": "Helpless tears stream down their cheeks, clinging to their skin like beads of dew on a leaf.",
+   "who": "gm"
+  },
+  {
+   "t": "If you want to live, you have to do what it says!",
    "who": "char"
   }
  ]

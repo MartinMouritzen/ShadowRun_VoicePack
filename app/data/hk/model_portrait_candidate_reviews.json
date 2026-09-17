@@ -1,0 +1,177 @@
+{
+ "name_armsdealer:painted-v2-refine": {
+  "characterId": "name_armsdealer",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "a955f635cbe1e6b2304b9e4247bb7a0338a809de9b7aa72a3b0c239c530d7af7",
+  "updatedAt": 1788872396.5498245
+ },
+ "name_boatdriver:painted-v2": {
+  "characterId": "name_boatdriver",
+  "verdict": "needs-changes",
+  "note": "we can't have the ears sticking out of the hood",
+  "candidateSha256": "8058a252bd0e3311fdc41871fa09f14533c2e4a6ab80d6758f3ac2b7b72eaf73",
+  "updatedAt": 1788872401.714775
+ },
+ "name_cherryignacio:painted-v2": {
+  "characterId": "name_cherryignacio",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "0b49d0674d670a1b70f8ca9264505cd8e9cc131245b9c4b538cbe227ce33d66d",
+  "updatedAt": 1788872404.0600915
+ },
+ "name_drunkheoismuggler:painted-v2": {
+  "characterId": "name_drunkheoismuggler",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "4d38cde8ac2a0629eb92c675f1a38fb4d343206b93da5680051e89f3921aee87",
+  "updatedAt": 1788872409.0089285
+ },
+ "name_henry:painted-v2": {
+  "characterId": "name_henry",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "609cbddf7c0842506a833c95c7ac1259bcae92d4c5d1415875336dead6e36aa8",
+  "updatedAt": 1788872426.7596793
+ },
+ "name_irateresident:painted-v2": {
+  "characterId": "name_irateresident",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "ff50db1d610d33263367df4bdbaa71970d1ada341729d9e584c1813c4fa207a5",
+  "updatedAt": 1788872435.5509968
+ },
+ "name_keita:painted-v2": {
+  "characterId": "name_keita",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "2c01caf72b7eb9d8416ad36a31c20199db8208833f4adeb3298fbd4902daf103",
+  "updatedAt": 1788872443.2380779
+ },
+ "name_maintenanceemployee:painted-v2": {
+  "characterId": "name_maintenanceemployee",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "d7a6efa55cf724282222151f0a63c3cbcb89865285bbafcaf5ab5fbe7bcf1722",
+  "updatedAt": 1788872454.0798101
+ },
+ "name_merchant2:painted-v2-detail": {
+  "characterId": "name_merchant2",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "3b268106c357a5d3504e273414b58652642c016a8c0a50e521cb6538a013d8bb",
+  "updatedAt": 1788872474.9884818
+ },
+ "name_middeckcroaker:painted-v2": {
+  "characterId": "name_middeckcroaker",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "d2595d425ea051e7e84777580dd91fef4f40ec5b2bd08312296caa426b41305f",
+  "updatedAt": 1788872484.0732272
+ },
+ "name_middeckgrinner:painted-v2": {
+  "characterId": "name_middeckgrinner",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "72531e52450f267fc67759b88e63800b44b5f495f010cfb4747b09659af4a015",
+  "updatedAt": 1788872489.5096586
+ },
+ "name_middeckguard:painted-v2-local": {
+  "characterId": "name_middeckguard",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "0b4e736be9603cf51820a0349125dc0664f06dffd0f3e19fb6c1cb08904c1efb",
+  "updatedAt": 1788872493.3443036
+ },
+ "name_middecksickwoman:painted-v2": {
+  "characterId": "name_middecksickwoman",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "36c93a316f6f6d029b145b3fd4313def0022e1fb4603240dced33d2ee2faf213",
+  "updatedAt": 1788872497.6995275
+ },
+ "name_minhvuong:painted-v2": {
+  "characterId": "name_minhvuong",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "c227b2a5ae27cbfd208aceac519b51f99e39dd90c26fb98d68e165edc44fa8b0",
+  "updatedAt": 1788872503.9360452
+ },
+ "name_oldshipinhabitant:painted-v2": {
+  "characterId": "name_oldshipinhabitant",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "f8ef5e9c21e899307208dea1d2deeec2e3c94717eca1f60447bd9fb14a6371a2",
+  "updatedAt": 1788872510.5811958
+ },
+ "name_producer:painted-v2": {
+  "characterId": "name_producer",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "2c4d860e65192a2a18cd6ab6fbaf1b862814bd7a4b946d71bdd5be2d00dfa081",
+  "updatedAt": 1788872515.7804122
+ },
+ "name_smuggler:painted-v2-local": {
+  "characterId": "name_smuggler",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "67fcc2a3820505c33d48c5b1d915ecc8744ee0b2322938d5c4ded23858f72cc9",
+  "updatedAt": 1788872518.5432203
+ },
+ "name_stallvendor:painted-v2": {
+  "characterId": "name_stallvendor",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "37350506aa5a2db175de4ade316a5985ec25db90dfcc82be3c54cc5c2a9be4fc",
+  "updatedAt": 1788872529.783333
+ },
+ "name_steeltooth:painted-v2": {
+  "characterId": "name_steeltooth",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "6dff14fc8277b7b398adae54d3315dc8a7b4425411e15c24924020e8e7e6a983",
+  "updatedAt": 1788872536.2186694
+ },
+ "name_streetdoc:painted-v2": {
+  "characterId": "name_streetdoc",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "1958b558493cea5f0122a49a621d00cc821ddf68c52125fbe516d36b08148091",
+  "updatedAt": 1788872537.5901375
+ },
+ "name_thrillganger:painted-v2-detail": {
+  "characterId": "name_thrillganger",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "040dbe08ec8c4158fd7c3d0a8aff8aacd2022637d89398cec3b605523737b5d6",
+  "updatedAt": 1788872542.1922572
+ },
+ "name_trolldecker:painted-v2-local": {
+  "characterId": "name_trolldecker",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "3317c31d07236819e1c71b9a53b5528360be506f724d950818f6cf0f5fb61d93",
+  "updatedAt": 1788872546.1805658
+ },
+ "name_wuxingemployee:painted-v2": {
+  "characterId": "name_wuxingemployee",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "7117265f10a8afc4d681f4668e7739c92cef5fab12be03b709ae79dc29913a0d",
+  "updatedAt": 1788872550.5990078
+ },
+ "name_youngshipinhabitant:painted-v2": {
+  "characterId": "name_youngshipinhabitant",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "0be98bc20503caeeaeafa9a5390183cf351438ffbf4420fbf367cfb1632852d1",
+  "updatedAt": 1788872555.1552498
+ },
+ "name_boatdriver:user-review-hood-v2": {
+  "characterId": "name_boatdriver",
+  "verdict": "approve-new",
+  "note": "",
+  "candidateSha256": "0ce4d4ba3161a41debed88a52f0f51cd639ba70d97a1aa6fa18126a355eb4631",
+  "updatedAt": 1788874818.3500898
+ }
+}

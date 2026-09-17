@@ -1,0 +1,119 @@
+{
+ "tut_3a6255d80c6a8600": {
+  "text": "Welcome to Shadowrun: Hong Kong - Extended Edition! There are two important parts of the EE update you should know about: 1. Shadows of Hong Kong bonus campaign - Accessed through the \"New Game\" selection on the title screen, the bonus campaign is intended to be played AFTER completing the main Hong Kong campaign. You will need a final save from the main campaign to import into the bonus campaign - it will not automatically begin after the main campaign is completed. Select \"New Game\" from the title screen, select the bonus campaign, and import your main campaign save file to continue your adventures in Hong Kong! 2. Developer audio commentary - Hear from the the HBS Shadowrun: Hong Kong team as they pull back the curtain and tell stories from development of the game. You'll find activation icons throughout the main campaign in relevant areas being discussed. By default, this feature is off, but you can turn it on at any time by going to the \"Options\" menu and checking the appropriate box. Clicking the icon next to the checkbox will give you introductions to the commentary team. We hope you enjoy your extended stay in Shadowrun: Hong Kong! With Love and Gratitude, Harebrained Schemes",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "MainMenuScene.ShowHKEEPopup"
+  ]
+ },
+ "tut_868265640b8093df": {
+  "text": "Cyberware causes Essence loss. This affects the Magic rating of your character, as Magic is equal to Essence rounded down. Magic is very important for spellcasters - the base number of spell slots available to the caster is equal to half of their Magic, rounded down. Therefore, losing Essence can cause spell slots to be permanently lost. In addition, each point of Magic lost increases all spell cooldowns by +1. Casting a spell again while it is cooling causes drain damage to the caster. You cannot have less than 1 essence.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "CyberwareScreen.OnPopupClosed"
+  ]
+ },
+ "tut_70e62ee644c963f8": {
+  "text": "You are now in turn-based combat mode. Each character on your team has an Action Pool - spend these Actions on movement, attacks, or using spells and items. Once your team's turn is complete, the enemy team will move and attack. Additional tutorial information is available from the Reference Guide, which can be accessed in the upper-right corner of your PDA menu.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "HelpScreenPopup.CreateHelpScreenPopup"
+  ]
+ },
+ "tut_251fe3f49e050cea": {
+  "text": "You can either attempt to Hack the IC, or Force your way past it at the cost of additional System Trace. For more detail on Hacking Blocker IC, see the \"Hacking\" help slide.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "HelpScreenPopup.CreateBlockerICHelpPopup"
+  ]
+ },
+ "tut_f757b071705a444d": {
+  "text": "The \"Matrix\" help slide will give you a rundown on some of the features you'll encounter navigating through cyberspace, including System Trace, Matrix combat, and Watcher IC.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "HelpScreenPopup.CreatMatrixHelpPopup"
+  ]
+ },
+ "tut_d08ff9b2cadc25d9": {
+  "text": "WARNING: You can still hire more runners. Do you want to continue anyways?",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "HiringScreen.OnClickMessage"
+  ]
+ },
+ "tut_98e448463e42814c": {
+  "text": "It is time for you to pick a spirit totem. The choice is permanent, so choose wisely.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "KarmaScreen2.OpenPopupTotem"
+  ]
+ },
+ "tut_446f86e6485c9c0a": {
+  "text": "Etiquette is about knowing how to behave in various social situations. The right etiquette can give you an edge in certain conversations. Choose an Etiquette from the list below. Choosing an Etiquette does not cost karma, and each Etiquette can only be chosen once.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "KarmaScreen2.OpenPopupEtiquette"
+  ]
+ },
+ "tut_6556480114015584": {
+  "text": "Mage Aura allows you to see into the veil, eventually allowing you to see directly into the Essence of a being.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "KarmaScreen2.OpenPopupMageVision"
+  ]
+ },
+ "tut_51d80195e39a5fdc": {
+  "text": "Karma represents the experience characters earn while running the shadows and achieving goals. Karma is used to improve Attributes and Skills. An Attribute or Skill rating can be increased by spending Karma equal to the next increment of that rating. Thus, improving your Body from 4 to 5 requires you to spend 5 Karma points. You have some karma available now to customize your character.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "KarmaScreen2.OpenPopupIntro"
+  ]
+ },
+ "tut_60e1571cdcb689f1": {
+  "text": "You have unspent Karma. Are you sure you want to finish character creation and start the game? You may spend Karma later at any time by accessing the character screen.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "KarmaScreen2.OnClickMessage"
+  ]
+ },
+ "tut_aa158b5edcdb79ad": {
+  "text": "You cannot spend karma while in conversation. Try again when out of conversation.",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "PDAAnchor.OpenPopupSpend"
+  ]
+ },
+ "tut_d2a819bbbd797488": {
+  "text": "You have Karma available to improve your character's Attributes and Skills. Open the Karma screen?",
+  "speaker": "Tutorial",
+  "kind": "helpscreen",
+  "nonverbal": false,
+  "sources": [
+   "UnspentKarmaListener.CreateUnspentKarmaPopup"
+  ]
+ }
+}

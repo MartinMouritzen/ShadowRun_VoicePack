@@ -7,8 +7,8 @@ player heard a line that carefully never said "ork". This module enumerates the 
 can actually take, so the same line can be generated once per value and the plugin can play the one
 that matches the playthrough.
 
-Only CLOSED variables are expandable. $(l.name) is the player's typed name and $(scene.numUnread-
-Messages) is a counter - those stay generic forever, and callers get an empty list for them.
+This module expands closed variables. The player's typed name remains open-ended.
+build_unread_message_variants handles the computer counter separately: 0 through 6 and 7+.
 
 The value sets are not guessed. Gender and metatype come from the game's own word lists; the scene
 strings (badfantasy, CafeSpecial, str_RedOrGreen) are read out of the shipped scene blobs by

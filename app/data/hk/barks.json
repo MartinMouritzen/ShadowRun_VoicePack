@@ -133,25 +133,36 @@
  },
  "bark_cdddf88a0b06af5d": {
   "text": "Step back, or you'll regret it.",
-  "speaker": "Yellow Lotus Guard",
+  "speaker": "Yellow Lotus Guard 1",
   "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Yellow Lotus Guard",
+  "characterId": "bark:Yellow Lotus Guard__1"
  },
  "bark_005c1979d3d0a336": {
   "text": "They're here! Put 'em down!",
-  "speaker": "Unknown",
+  "speaker": "Yellow Lotus Guard 2",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a1_walledcity_s1"
+  ],
+  "characterId": "bark:Yellow Lotus Guard__2",
+  "nonvoiceable": false,
+  "sourceSpeaker": "Yellow Lotus Guard"
  },
  "bark_eb7dfe756ef0a525": {
   "text": "Go on through.",
@@ -177,47 +188,72 @@
  },
  "bark_50abc0095d4f9ea4": {
   "text": "This one's mine. Step off.",
-  "speaker": "New Civilian",
+  "speaker": "New Civilian 1",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Civilian",
+  "characterId": "bark:New Civilian__1"
  },
  "bark_2d89f3d31ceccd03": {
   "text": "We should't be here when they come running.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_7165181612e89703": {
   "text": "Signalling to the Employee, he heads for the checkpoint.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "point"
+  "kind": "point",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_134157531837b9b7": {
   "text": "Signalling to the Employee, he heads for the elevator.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "point"
+  "kind": "point",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_2a60cc7e53afe1e6": {
   "text": "Guns at the ready! We're going up.",
@@ -254,58 +290,94 @@
  },
  "bark_8b10bad775369887": {
   "text": "Qi Point Found",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 11,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_bd452c22d5791272": {
   "text": "Light and dark balance is key to maintain good Qi.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Both occurrences select the nearest magic_user. Global_MageCheck_Specific1/2/3 adds that tag to Gaichu OR Gobbet. Global_MageCheck_Specific0 also tags Player 0 after an ActorAttributes[7] check. Gaichu is eligible, but is not the sole speaker.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_aa7d5fbd1998dc9f": {
   "text": "That doesn't sound good.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_052babe4058294dd": {
   "text": "Yeah, that sounds like company.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 2, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_ade40288949efff4": {
   "text": "Well, they look happy to see us...",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_badqi_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_e35aebc104f1785a": {
   "text": "The qi is becoming more and more turbulent. It has reached a point where this churning energy has a physical manifestation visible in the atrium. The disruptions are working.",
@@ -331,124 +403,156 @@
  },
  "bark_e0dfd02880ab38e1": {
   "text": "Why is it so cold in here?",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_exitstageleft_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_a09954fee0b93336": {
   "text": "I can see my breath.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 2, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_exitstageleft_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_fba649cd7a2231ef": {
   "text": "I'm sure you'll get the part. Your audition was excellent!",
-  "speaker": "New Actor",
+  "speaker": "New Actor 1",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__1"
  },
  "bark_c3568952df156263": {
   "text": "That's wonderful! When will you get a call back?",
-  "speaker": "New Actor",
+  "speaker": "New Actor 2",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__2"
  },
  "bark_5e0160061acdb066": {
   "text": "Did you hear he's half-Russian? It's no wonder he gets those overseas jobs.",
-  "speaker": "New Actor",
+  "speaker": "New Actor 3",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__3"
  },
  "bark_17e17add819d2498": {
   "text": "I'm gonna have to make it for three million less than my original budget.",
-  "speaker": "New Actor",
+  "speaker": "New Actor 4",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__4"
  },
  "bark_5e47cf2be0bd8af1": {
   "text": "That party looks like it's really fancy. Who's throwing it?",
-  "speaker": "New Actor",
+  "speaker": "New Actor 5",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__5"
  },
  "bark_7fe578a947ab8b72": {
   "text": "I don't know, but I could swear I saw Penelope Wong in there.",
-  "speaker": "New Actor",
+  "speaker": "New Actor 6",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__6"
  },
  "bark_b2d0ed677401eef2": {
   "text": "Oh man. I'd love to meet her. She's so glamorous!",
-  "speaker": "New Actor",
+  "speaker": "New Actor 7",
   "sheetId": "Auto_Lv1_Drone",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__7"
  },
  "bark_391b8f09e4009c0f": {
   "text": "Yeah, ten orders! I'm having a party!",
-  "speaker": "New Civilian",
+  "speaker": "New Civilian 2",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Civilian",
+  "characterId": "bark:New Civilian__2"
  },
  "bark_3e694f229d592b0c": {
   "text": "Sure, I can wait.",
-  "speaker": "New Civilian",
+  "speaker": "New Civilian 2",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Civilian",
+  "characterId": "bark:New Civilian__2"
  },
  "bark_fbb7a4885b4cfba3": {
   "text": "The Emporium",
@@ -485,25 +589,29 @@
  },
  "bark_f64b55a145e9d5b9": {
   "text": "The boss is in the back. Go on through.",
-  "speaker": "Triad Blue Lantern",
+  "speaker": "Triad Blue Lantern 1",
   "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Triad Blue Lantern",
+  "characterId": "bark:Triad Blue Lantern__1"
  },
  "bark_64a9225f90cf2f67": {
   "text": "Buzz off.",
-  "speaker": "Triad Blue Lantern",
+  "speaker": "Triad Blue Lantern 2",
   "sheetId": "Errant_Lv1_Human_Mage",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Triad Blue Lantern",
+  "characterId": "bark:Triad Blue Lantern__2"
  },
  "bark_54bcdb307b9c7017": {
   "text": "Secure Mr. Lee!",
@@ -540,25 +648,29 @@
  },
  "bark_6d5e24b0929678bb": {
   "text": "Hey, there's a line!",
-  "speaker": "New Civilian",
+  "speaker": "New Civilian 3",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Civilian",
+  "characterId": "bark:New Civilian__3"
  },
  "bark_dd66ee20b282cdd7": {
   "text": "Please, wait your turn.",
-  "speaker": "New Civilian",
+  "speaker": "New Civilian 4",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Civilian",
+  "characterId": "bark:New Civilian__4"
  },
  "bark_b259d9edcd9162f5": {
   "text": "Get down! I'll radio HKPF.",
@@ -573,91 +685,157 @@
  },
  "bark_a97e6ebebcf8bed1": {
   "text": "HKPF is inbound.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor must be a Shadowrunner other than Player 0 and cannot be a controlled spirit/drone; any speaking companion can own this line.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_extraction_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_5b74b4ccf39621ea": {
   "text": "Activate a drone to send into the vent.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 6,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_extraction_s1",
+   "a2_falseflag_s1",
+   "a2_gaichutrust_s1",
+   "a2_is0beltrust_s1",
+   "mc_a2_kidnapping_s1",
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_c595cdacdcc57e7c": {
   "text": "I've picked my teeth with tougher bastards than you!",
-  "speaker": "Unknown",
+  "speaker": "Bull",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_falseflag_s1"
+  ],
+  "characterId": "name_bull",
+  "nonvoiceable": false
  },
  "bark_c645ea646ead8246": {
   "text": "Raven sends his regards, asshole!",
-  "speaker": "Unknown",
+  "speaker": "Opti",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_falseflag_s1"
+  ],
+  "characterId": "name_opti",
+  "nonvoiceable": false
  },
  "bark_d8d50e7580c85f8d": {
   "text": "Guns are no match for my fists!",
-  "speaker": "Unknown",
+  "speaker": "Dizzy",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_falseflag_s1"
+  ],
+  "characterId": "name_dizzy",
+  "nonvoiceable": false
  },
  "bark_4039cf5f6310e960": {
   "text": "Target neutralized!",
-  "speaker": "Unknown",
+  "speaker": "The Jarl",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_falseflag_s1"
+  ],
+  "characterId": "name_thejarl",
+  "nonvoiceable": false
  },
  "bark_6b7acb280d88c7c5": {
   "text": "There they are!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor must carry Amb1. Three scene actors have this tag: the Knight-Errant enforcer, captain and conjurer. The nearest/first spotter varies.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_falseflag_s2"
+  ],
+  "nonvoiceable": false
  },
  "bark_2d104d7e3403088a": {
   "text": "Hostiles spotted.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_gaichutrust_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_f40cab816f33123c": {
   "text": "What the hell?",
@@ -705,14 +883,22 @@
  },
  "bark_16b6fd4a9b185204": {
   "text": "Devil rats! Don't let them bite you!",
-  "speaker": "Unknown",
+  "speaker": "Is0bel",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_gobbettrust_s1"
+  ],
+  "characterId": "name_is0bel",
+  "nonvoiceable": false
  },
  "bark_32f03a3dfbe49536": {
   "text": "Another swarm! Kill it!",
@@ -771,36 +957,60 @@
  },
  "bark_8a9aa0e492c32d7a": {
   "text": "Nothing here.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 5,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_gobbettrust_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_307f0749b18d90e7": {
   "text": "As you sift through the pile, you hear a rustling sound. Two beady eyes lock with yours.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 5,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_gobbettrust_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_292be986ce683a71": {
   "text": "Incoming!",
-  "speaker": "Unknown",
+  "speaker": "Is0bel",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_gobbettrust_s1"
+  ],
+  "characterId": "name_is0bel",
+  "nonvoiceable": false
  },
  "bark_57475e6ace008ee4": {
   "text": "Let's keep going!",
@@ -837,14 +1047,22 @@
  },
  "bark_9a71021f1f1d2733": {
   "text": "They're still coming!",
-  "speaker": "Unknown",
+  "speaker": "Gobbet",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isGobbet. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_gobbettrust_s1"
+  ],
+  "characterId": "name_gobbet",
+  "nonvoiceable": false
  },
  "bark_1f8e02ec0fed8bfb": {
   "text": "<WE ARE IMMORTAL... UNENDING... LEGION...>",
@@ -881,14 +1099,22 @@
  },
  "bark_b03a8723a21f4ad4": {
   "text": "Energy courses through Gobbet's body. She flexes and the Rat King's servitors move in response.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "point"
+  "kind": "point",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_gobbettrust_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_6667471dc0969741": {
   "text": "Hey, Malvina! I've got something of yours.",
@@ -980,47 +1206,79 @@
  },
  "bark_f2971f63868c2b5a": {
   "text": "You better find someplace indoors to sleep, Yan. The streets are dangerous lately.",
-  "speaker": "Unknown",
+  "speaker": "Grendel resident by the fire barrel",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_grendel_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Grendel resident by the fire barrel"
  },
  "bark_c9a7d8c112597644": {
   "text": "The Elders don't want anyone to go inside without their permission. It must be pretty bad in there.",
-  "speaker": "Unknown",
+  "speaker": "Grendel resident in the large crowd",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_grendel_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Grendel resident in the large crowd"
  },
  "bark_6662c91c7d22aaae": {
   "text": "I don't know. I just don't feel safe here any more!",
-  "speaker": "Unknown",
+  "speaker": "Grendel resident in the second small crowd",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_grendel_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Grendel resident in the second small crowd"
  },
  "bark_e9bf538ccda510f0": {
   "text": "I heard he's not just dead, he's been all cut up...",
-  "speaker": "Unknown",
+  "speaker": "Grendel resident in the first small crowd",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Ambient street dialogue is anchored to a distinct invisible crowd-talk prop. No actor ID, name or conversation connects this voice to a known character. Keep this resident separate; the line addressing Yan does not identify its speaker as Yan. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_grendel_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Grendel resident in the first small crowd"
  },
  "bark_af32d6d4a1a0394e": {
   "text": "What the hell did I tell you?! Waste this idiot!",
@@ -1068,102 +1326,126 @@
  },
  "bark_7c3a94457d1fa5d0": {
   "text": "That's got it, this way to the suites!",
-  "speaker": "Unknown",
+  "speaker": "Is0bel",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_is0beltrust_s1"
+  ],
+  "characterId": "name_is0bel",
+  "nonvoiceable": false
  },
  "bark_39de327e8362016b": {
   "text": "...Of course, this year's model will feature our new \"Lightningwire\" jack interface technology!",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 1",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__2"
  },
  "bark_955219f9feceb4e4": {
   "text": "Does that mean that it won't be compatible with older jack interfaces?",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 2",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__3"
  },
  "bark_1ca460214af610d5": {
   "text": "Unfortunately, we couldn't bring you the ultimate in datajack uplink speeds without redesigning the interface.",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 1",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__2"
  },
  "bark_7a41fb130f045ace": {
   "text": "You *will* have to update your datajack to take advantage of these exciting new features. But I have these vouchers to help you with that...",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 1",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__2"
  },
  "bark_3da9380ed81a2b3c": {
   "text": "Excuse me! A presentation is underway, please walk around.",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 1",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__2"
  },
  "bark_9effc39d1ad14b2e": {
   "text": "The food here is always drek. Why do we keep buying it?",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 3",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__4"
  },
  "bark_20b969707530501c": {
   "text": "Because eating this is better than waiting in line to get back into the Con.",
-  "speaker": "Convention Goer 3",
+  "speaker": "Convention Attendee 4",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Convention Goer 3",
+  "characterId": "name_conventiongoer3__5"
  },
  "bark_97d110131dad5e13": {
   "text": "Let's go, clear out of the server room.",
-  "speaker": "Hotel Security Guard",
+  "speaker": "Hotel Security Guard 1",
   "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Hotel Security Guard",
+  "characterId": "name_hotelsecurityguard__1"
  },
  "bark_46b30e6ddb70de37": {
   "text": "Hey! I said no entry. I need back up on the bottom floor!",
@@ -1200,14 +1482,16 @@
  },
  "bark_0db0acdf9ddef6e1": {
   "text": "We're in position and we've secured the target.",
-  "speaker": "HKPF Captain",
+  "speaker": "HKPF Captain 1",
   "sheetId": "Errant_Lv1_Captain",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "HKPF Captain",
+  "characterId": "name_hkpfcaptain__1"
  },
  "bark_e8bb8fd6dc6f10a2": {
   "text": "Ancient Vase: ¥$(scene.Museum_Value_VaseA)",
@@ -1354,135 +1638,225 @@
  },
  "bark_559b3394af1c1f92": {
   "text": "Oh boy.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_60ac90e9261a83d4": {
   "text": "Interesting.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_cbaafdb41303212e": {
   "text": "What the hell was that?",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_93a1e5edf254ec29": {
   "text": "Watch out!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_a74fce5388301926": {
   "text": "...Where did they go?",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The triggering/nearest eligible companion owns the bubble. Museum isRunner and isNotGrabbed tags are attached to Player 1–3 spawners, not a fixed character.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_a08aed7f9c816a69": {
   "text": "Buckle up.",
-  "speaker": "Unknown",
+  "speaker": "Duncan",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 3,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isDuncan. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "characterId": "name_duncan",
+  "nonvoiceable": false
  },
  "bark_ceaed999ffdd6931": {
   "text": "I thought we were through the worst of it.",
-  "speaker": "Unknown",
+  "speaker": "Gobbet",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isGobbet. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "characterId": "name_gobbet",
+  "nonvoiceable": false
  },
  "bark_3e2f2069baca0bb0": {
   "text": "Only a minor annoyance.",
-  "speaker": "Unknown",
+  "speaker": "Gaichû",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isGaichu. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "characterId": "name_gaichu",
+  "nonvoiceable": false
  },
  "bark_85a18cfbbbb51823": {
   "text": "Another roadblock. Of course.",
-  "speaker": "Unknown",
+  "speaker": "Racter",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isRacter. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "characterId": "name_racter",
+  "nonvoiceable": false
  },
  "bark_9fbd1ced6be9b26b": {
   "text": "Here we go again.",
-  "speaker": "Unknown",
+  "speaker": "Is0bel",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "characterId": "name_is0bel",
+  "nonvoiceable": false
  },
  "bark_2a095c04b89c99a7": {
   "text": "More hostiles.",
-  "speaker": "Unknown",
+  "speaker": "Gobbet",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isGobbet. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "characterId": "name_gobbet",
+  "nonvoiceable": false
  },
  "bark_b454c6226ce9168a": {
   "text": "Do you see that?",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_museum_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_654245a80dc28440": {
   "text": "Chatty customers always killing my tips.",
@@ -1530,223 +1904,359 @@
  },
  "bark_4e2974eac256bbd8": {
   "text": "It's open! Let's go!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The gantry conversation 54e3cf8e653937dc01000fd2 sets scene_crewMemberOnDoor to isDuncan, isGobbet, isGaichu, isRacter, isIs0bel, isRooster, or isPlayer. The assigned door worker speaks.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_shangrila_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_f9c844017c889cc0": {
   "text": "Hey! Jackpoint over here!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_shangrila_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_1c7b593f60102caf": {
   "text": "I can't believe they are late again.",
-  "speaker": "Unknown",
+  "speaker": "Shangri-La waiting woman",
   "sheetId": null,
   "archetype": null,
-  "gender": "?",
+  "gender": "female",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble anchor is the invisible prop LonelyLady. This identifies an unnamed female patron, but not a known named character. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_shangrila_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Shangri-La waiting woman",
+  "genderEvidence": "The source bubble anchor is labeled LonelyLady."
  },
  "bark_de5df95a8e40013e": {
   "text": "That crab was truly amazing. I just wish I didn't have to wait an hour to get it.",
-  "speaker": "New Civilian",
+  "speaker": "New Civilian 5",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Civilian",
+  "characterId": "bark:New Civilian__5"
  },
  "bark_b8a1b4ba58364b4e": {
   "text": "We're under attack, I said!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Topdeck_Group1AlerterFunction selects the nearest Topdeck_Guards1 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_cca9d455fd2c394f": {
   "text": "Alarm raised!",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 3,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_c14776ff7297deeb": {
   "text": "Control, we're under attack!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Topdeck_Group1AlerterFunction selects the nearest Topdeck_Guards1 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_120ca8de9009d189": {
   "text": "Say again? I didn't copy that.",
-  "speaker": "Unknown",
+  "speaker": "Whistleblower radio control",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Reply from ship radio control, displayed over AlertPylon1/2/3 after a guard calls control. No source actor identifies the controller as the Security Captain or another known NPC. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Whistleblower radio control"
  },
  "bark_10ebbb97db411af2": {
   "text": "I said there are intruders aboard!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Topdeck_Group2AlerterFunction selects the nearest Topdeck_Guards2 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_354f052dfb33748c": {
   "text": "We've got intruders aboard!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Topdeck_Group2AlerterFunction selects the nearest Topdeck_Guards2 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_9c8c140a2a68f918": {
   "text": "Please repeat, we didn't copy that.",
-  "speaker": "Unknown",
+  "speaker": "Whistleblower radio control",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Reply from ship radio control, displayed over AlertPylon1/2/3 after a guard calls control. No source actor identifies the controller as the Security Captain or another known NPC. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Whistleblower radio control"
  },
  "bark_9307ed946a6b7dfb": {
   "text": "I said we're under attack!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Topdeck_Group3AlerterFunction selects the nearest Topdeck_Guards3 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_0e4bd8765b46a4cd": {
   "text": "Raise the alarm, we're under attack!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Topdeck_Group3AlerterFunction selects the nearest Topdeck_Guards3 actor to the matching alert pylon, gives them Alerter, then AlertArrest. That selected guard makes this call; it is not a companion or the radio controller.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_e2038c45b1abbaf4": {
   "text": "Say again, patrol 3? We couldn't hear you.",
-  "speaker": "Unknown",
+  "speaker": "Whistleblower radio control",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Reply from ship radio control, displayed over AlertPylon1/2/3 after a guard calls control. No source actor identifies the controller as the Security Captain or another known NPC. This is a distinct unnamed speaking role for manual casting; it is not merged into an existing named character.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Whistleblower radio control"
  },
  "bark_798ec61ec2f7dcff": {
   "text": "Stop them before they raise the alarm!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_ce26725af1db0515": {
   "text": "We're gonna have company soon.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_7b4d31b2ef3210bc": {
   "text": "There's an emergency on C Deck!",
-  "speaker": "Security Enforcer",
+  "speaker": "Security Enforcer 2",
   "sheetId": "Errant_Lv1_Ork_Shotgun",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Security Enforcer",
+  "characterId": "bark:Security Enforcer__2"
  },
  "bark_7f3ed02865435bbe": {
   "text": "Here they are! I've found the intruders!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor must carry Belowdecks and have spotted the Shadowrunners. The tagged security guards/enforcers/captain/mage/rigger are all possible speakers.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_9200e18861a6c731": {
   "text": "We've got intruders aboard! Call for backup!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor must carry Belowdecks and have spotted the Shadowrunners. The tagged security guards/enforcers/captain/mage/rigger are all possible speakers.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_051550d0201a6a3b": {
   "text": "I think that's the last of them...",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a2_whistleblower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_2cf95b76b23d814f": {
   "text": "The commotion from the streets of Heoi bleeds into Kindly Cheng's mahjong parlor. Triad soldiers bustle to keep up with their boss's orders. Couriers come in regularly, whispering to her lieutenant before listening intently and running off again.",
@@ -1816,14 +2326,22 @@
  },
  "bark_b5fd8b32d5540927": {
   "text": "STUNNED!",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Tutorial status notification displayed when a CrazedCivilian is taken down with a knockout grenade. Display Text over Actor anchors the message to the affected actor; it does not make the actor its speaker. Preserve this visible status message as voiceable UI narration.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a3_showdown_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Tutorial"
  },
  "bark_b0b8f26b21ecb77a": {
   "text": "Uhhh--- *groans*",
@@ -1926,14 +2444,21 @@
  },
  "bark_ec38928a7d7f78bc": {
   "text": "Got to be some way to get this door open.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a3_showdown_s2"
+  ],
+  "nonvoiceable": false
  },
  "bark_d367b51b321a5cac": {
   "text": "Welcome to our domain, meat.",
@@ -1948,69 +2473,110 @@
  },
  "bark_6cd6b42837f7c4b5": {
   "text": "You're insane.",
-  "speaker": "Unknown",
+  "speaker": "Duncan",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isDuncan. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a3_showdown_s2"
+  ],
+  "characterId": "name_duncan",
+  "nonvoiceable": false
  },
  "bark_0915c8b7b077374b": {
   "text": "Stop this, now!",
-  "speaker": "Unknown",
+  "speaker": "Is0bel",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target or an equality condition explicitly selects the character tag isIs0bel. Every occurrence of this text has the same owner.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a3_showdown_s2"
+  ],
+  "characterId": "name_is0bel",
+  "nonvoiceable": false
  },
  "bark_6d63da263de6d791": {
   "text": "Bad move.",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Two distinct source occurrences: TeamBetrayal_Speech_Gobbet in a3_showdown_s2 explicitly compares to isGobbet; Office_GuardAttacksAfterWarning in a3_tsangtower_s1 targets Tsang Guard 558882d830303188070026d9. Both require actor-qualified audio; a text-only take would conflate them.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a3_showdown_s2",
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_2240732e9011ae8a": {
   "text": "Select a Decker to Jack In.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Tutorial instruction asking the player to select a decker for a jackpoint; the player reports seeing it in game. The extracted Tsang Tower occurrence is in a legacy trigger guarded by false IS NOT false, so that occurrence alone does not establish the live display path. Preserve and voice the exact instruction as Tutorial; do not infer global absence from this disabled occurrence.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": false,
+  "characterId": "bark:Tutorial"
  },
  "bark_e940aafbc217ecac": {
   "text": "We are going to have company!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The bubble targets Player 1, a runtime party slot. The mission/theme does not identify its occupant; use the actual companion name at playback.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_6324000b8830c19c": {
   "text": "Got them here! Send back up!",
-  "speaker": "Tsang Enforcer",
+  "speaker": "Tsang Enforcer 1",
   "sheetId": "Errant_Lv1_Ork_Shotgun",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Tsang Enforcer",
+  "characterId": "name_tsangenforcer__1"
  },
  "bark_8c62b486da2e05da": {
   "text": "You gots the uniforms on now, placeholder.",
@@ -2021,7 +2587,14 @@
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Explicit developer placeholder text targeted at Player 0. No final dialogue or named companion attribution is supported; requires source/reachability review before voicing.",
+  "attributionStatus": "unresolved",
+  "scenes": [
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_15ba5a3bf2793640": {
   "text": "Just drop it off in the back room and clear out.",
@@ -2047,69 +2620,96 @@
  },
  "bark_119658e6d99b7e40": {
   "text": "What the hell! Drop 'em!",
-  "speaker": "Unknown",
+  "speaker": null,
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isSubBasementGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+  "attributionStatus": "nonvoiceable",
+  "scenes": [
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": true
  },
  "bark_c320365cf95dff3f": {
   "text": "It's them! SECURITY!",
-  "speaker": "Receptionist",
+  "speaker": "Receptionist 2",
   "sheetId": "Adept_Lv1_HtH",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Receptionist",
+  "characterId": "name_receptionist__2"
  },
  "bark_5cedec612e6df2a8": {
   "text": "Intruders!",
-  "speaker": "Unknown",
+  "speaker": null,
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isOfficeGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+  "attributionStatus": "nonvoiceable",
+  "scenes": [
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": true
  },
  "bark_3267c445a68dfc85": {
   "text": "Intruders spotted, open fire!",
-  "speaker": "Tsang Enforcer",
+  "speaker": "Tsang Enforcer 2",
   "sheetId": "Errant_Lv1_Ork_Shotgun",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Tsang Enforcer",
+  "characterId": "name_tsangenforcer__2"
  },
  "bark_5d4f21bd572dc24a": {
   "text": "Call for back up!",
-  "speaker": "Unknown",
+  "speaker": null,
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isMagicLabGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting.",
+  "attributionStatus": "nonvoiceable",
+  "scenes": [
+   "a3_tsangtower_s1"
+  ],
+  "nonvoiceable": true
  },
  "bark_1cdee6759f30552e": {
   "text": "Oh Shit.",
-  "speaker": "Tsang Guard",
+  "speaker": "Tsang Guard 2",
   "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Tsang Guard",
+  "characterId": "name_tsangguard__2"
  },
  "bark_7365e28e211a79fb": {
   "text": "What the hell?!?! SECURITY!",
@@ -2135,25 +2735,29 @@
  },
  "bark_4e53a59a36cf67f3": {
   "text": "Engage hostiles!",
-  "speaker": "Tsang Guard",
+  "speaker": "Tsang Guard 2",
   "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Tsang Guard",
+  "characterId": "name_tsangguard__2"
  },
  "bark_7c049413ba5ee969": {
   "text": "That was a mistake.",
-  "speaker": "Tsang Guard",
+  "speaker": "Tsang Guard 3",
   "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Tsang Guard",
+  "characterId": "name_tsangguard__3"
  },
  "bark_2d126f50d000dc35": {
   "text": "Regrettable. SECURITY!",
@@ -2168,14 +2772,21 @@
  },
  "bark_638cad19f8f23403": {
   "text": "Tell the second squad to fall back!",
-  "speaker": "Unknown",
+  "speaker": "Runtime speaker",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "The target is the nearest surviving actor tagged isRefSquad. The tag includes rapid-response captains, grenadiers, mages, conjurers and enforcers; the wording does not prove a captain speaks.",
+  "attributionStatus": "dynamic",
+  "scenes": [
+   "a3_tsangtower_s2"
+  ],
+  "nonvoiceable": false
  },
  "bark_caaf095ae6ec16c1": {
   "text": "HEOI. A makeshift boat-city latched onto the Kai Tak riverfront like a parasite. Behind you, a massive snarl of dark and derelict high-rises dominates the horizon. The Walled City.",
@@ -2252,62 +2863,85 @@
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Trigger compares to actor ID 560daac9643661e016004ea5, which has no actor definition in the shipped scene/maps. Context suggests an HKPF patrol, but cannot establish the exact officer.",
+  "attributionStatus": "unresolved",
+  "scenes": [
+   "mc_a1_intro_s1"
+  ],
+  "nonvoiceable": false
  },
  "bark_16b1ba7a83dabb3e": {
   "text": "Stay where you are!",
-  "speaker": "Unknown",
+  "speaker": "HKPF Mage",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Triggering Actor is explicitly compared to the named scene actor; this is a fixed speaker, not a party slot.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a1_intro_s1"
+  ],
+  "characterId": "bark:HKPF Mage",
+  "nonvoiceable": false
  },
  "bark_61acc4191c616a30": {
   "text": "(We will be safer here.)",
-  "speaker": "Resident",
+  "speaker": "Resident 1",
   "sheetId": "Adept_Lv1_HtH",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Resident",
+  "characterId": "name_resident__1"
  },
  "bark_957eefc1c277dbdd": {
   "text": "(We can hide in the MTR tunnels!)",
-  "speaker": "New Actor",
+  "speaker": "New Actor 8",
   "sheetId": "Adept_Lv1_HtH",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__8"
  },
  "bark_70d80bdf41d8fbed": {
   "text": "(Lets just hop a barricade.)",
-  "speaker": "New Actor",
+  "speaker": "New Actor 9",
   "sheetId": "Adept_Lv1_HtH",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__9"
  },
  "bark_31f2bb1bd571f8f0": {
   "text": "(They can't be everywhere.)",
-  "speaker": "New Actor",
+  "speaker": "New Actor 10",
   "sheetId": "Adept_Lv1_HtH",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "New Actor",
+  "characterId": "bark:New Actor__10"
  },
  "bark_922fbaf00b2e8b34": {
   "text": "SUNNY!",
@@ -2322,14 +2956,16 @@
  },
  "bark_11afbfd953bc3082": {
   "text": "Those must be the hostiles!",
-  "speaker": "HKPF Captain",
+  "speaker": "HKPF Captain 2",
   "sheetId": "Errant_Lv7_Captain",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "HKPF Captain",
+  "characterId": "name_hkpfcaptain__2"
  },
  "bark_66ebe260c220d129": {
   "text": "Take 'em out!",
@@ -2366,25 +3002,29 @@
  },
  "bark_c655d125bae84a91": {
   "text": "I can't believe this. Trapped in my own apartment building!",
-  "speaker": "Resident",
+  "speaker": "Resident 3",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Resident",
+  "characterId": "name_resident__3"
  },
  "bark_127c5fcd760a58fa": {
   "text": "They won't even tell us why the building's on lockdown!",
-  "speaker": "Resident",
+  "speaker": "Resident 4",
   "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": "",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "Resident",
+  "characterId": "name_resident__4"
  },
  "bark_c6cb31bb38d6854c": {
   "text": "RATS! RATS EVERWHERE!",
@@ -2410,25 +3050,41 @@
  },
  "bark_738f2aa1870a3ec4": {
   "text": "You hear a telecom begin to ring, near the cryotanks.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_plaguebearer_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_263a7181a1cdfda3": {
   "text": "You disengage the locks on the hot lab safe.",
-  "speaker": "Unknown",
+  "speaker": "Narrator",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Source is descriptive floating text anchored to a point or prop; it narrates an action/perception and has no speaking actor.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_plaguebearer_s1"
+  ],
+  "characterId": "narrator",
+  "nonvoiceable": false
  },
  "bark_f8e1d30f8f457b33": {
   "text": "Thanks, come by in person I have something for you.",
@@ -2443,69 +3099,117 @@
  },
  "bark_2b13b674402d56a2": {
   "text": "First floor cameras hacked.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_49229cbac57638a9": {
   "text": "Clearance Upgraded",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_46dc69de210f9b65": {
   "text": "Secure floor cameras hacked.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_000b7278c87f8f53": {
   "text": "Armory access panel set to maintenance mode.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_a4e3924f2589a8ba": {
   "text": "Medical access panel set to maintenance mode.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_303c579459a1d079": {
   "text": "Already accessible at panel with PDA.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 2,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a2_stationrun_s1"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_f75f77dbd768222e": {
   "text": "We have company!",
@@ -2516,7 +3220,14 @@
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker.",
+  "attributionStatus": "unresolved",
+  "scenes": [
+   "mc_a2_stationrun_s2"
+  ],
+  "nonvoiceable": false
  },
  "bark_fe13741ffaf90a43": {
   "text": "We got company!",
@@ -2527,62 +3238,85 @@
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker.",
+  "attributionStatus": "unresolved",
+  "scenes": [
+   "mc_a2_stationrun_s2"
+  ],
+  "nonvoiceable": false
  },
  "bark_369d1aa3d0e652ec": {
   "text": "Data already downloaded.",
-  "speaker": "Unknown",
+  "speaker": "Tutorial",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "prop"
+  "kind": "prop",
+  "attribution": "manual-bark-review",
+  "attributionReason": "This is an interface/interaction notification or instruction, not character speech. Preserve it as voiceable UI narration; the bubble anchor does not make the prop or selected actor its speaker.",
+  "attributionStatus": "fixed",
+  "scenes": [
+   "mc_a3_taipo"
+  ],
+  "characterId": "bark:Tutorial",
+  "nonvoiceable": false
  },
  "bark_2c895fe47fe53550": {
   "text": "Perimeter secure sir.",
-  "speaker": "SDU Mage",
+  "speaker": "SDU Mage 2",
   "sheetId": "Errant_Lv7_Human_Mage",
   "archetype": "Guard - Seek And Destroy",
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Mage",
+  "characterId": "name_sdumage__2"
  },
  "bark_2fa4ec0f9e5f098d": {
   "text": "Very good.",
-  "speaker": "SDU Captain",
+  "speaker": "SDU Captain 2",
   "sheetId": "Errant_Lv7_Captain_Stunner",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Captain",
+  "characterId": "name_sducaptain__2"
  },
  "bark_3f6b770f1b6c25b0": {
   "text": "Damn rain.",
-  "speaker": "SDU Shock Trooper",
+  "speaker": "SDU Shock Trooper 1",
   "sheetId": "Errant_Lv7_Melee_Stunner",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Shock Trooper",
+  "characterId": "bark:SDU Shock Trooper__1"
  },
  "bark_5ccc6e05dcdbd9bf": {
   "text": "Wait, is someone there?",
-  "speaker": "SDU Shock Trooper",
+  "speaker": "SDU Shock Trooper 2",
   "sheetId": "Errant_Lv7_Melee_Stunner",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Shock Trooper",
+  "characterId": "bark:SDU Shock Trooper__2"
  },
  "bark_9386f6df32e36c5e": {
   "text": "Look, we will be here unitil Krait says otherwise!",
@@ -2597,25 +3331,29 @@
  },
  "bark_e1989269afbc7dd5": {
   "text": "Ok sorry, jeez.",
-  "speaker": "SDU Captain",
+  "speaker": "SDU Captain 3",
   "sheetId": "Errant_Lv7_Captain_Stunner",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Captain",
+  "characterId": "name_sducaptain__3"
  },
  "bark_41c0832d2d3d5623": {
   "text": "Ng? Is that you?",
-  "speaker": "SDU Captain",
+  "speaker": "SDU Captain 4",
   "sheetId": "Errant_Lv7_Captain_Stunner",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Captain",
+  "characterId": "name_sducaptain__4"
  },
  "bark_e46edc8540cd823b": {
   "text": "...scorpyrine? I thought that was your wife!",
@@ -2652,14 +3390,16 @@
  },
  "bark_743bbca7d2aed56e": {
   "text": "Anyone got a light?",
-  "speaker": "SDU Captain",
+  "speaker": "SDU Captain 5",
   "sheetId": "Errant_Lv7_Captain_Stunner",
   "archetype": null,
   "gender": "?",
   "portrait": "\n\u0000",
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "sourceSpeaker": "SDU Captain",
+  "characterId": "name_sducaptain__5"
  },
  "bark_d141a78ed66b3109": {
   "text": "Careful now.",
@@ -2719,7 +3459,7 @@
  },
  "bark_7e85a094aa581ea8": {
   "text": "*ZAPPED*",
-  "speaker": "Unknown",
+  "speaker": null,
   "sheetId": null,
   "archetype": null,
   "gender": "?",
@@ -2727,7 +3467,12 @@
   "nonverbal": false,
   "count": 1,
   "kind": "actor",
-  "source": "convo"
+  "source": "convo",
+  "attribution": "manual-bark-review",
+  "attributionReason": "Electrical sound-effect caption, not dialogue or a player instruction. Conversation node 14 inflicts electric damage, plays HongKong:decker / Matrix_DumpShock, and displays *ZAPPED* in style 2 over the affected actor. The same node narrates the electrical injury and pain; that narration is handled by Narrator. Keep the caption as source evidence without inventing a speaking character.",
+  "attributionStatus": "nonvoiceable",
+  "scenes": [],
+  "nonvoiceable": true
  },
  "bark_c34f585d2814c5a4": {
   "text": "Raymond Black. The old man gave you a home once. Took you and Duncan off the gang-ridden streets of the Barrens - sheltered, educated, slapped sense into you both, until you almost resembled productive members of society.\n\nAnd then you took off. Left it all behind. Landed behind bars for a time, tried to start a new life after that. It's been eight years since you've heard Raymond's voice. Until out of the blue, you got this cryptic message, a plea for help: \"Meet me in Hong Kong, right away.\" And, wired to your account, enough nuyen to pay for the flight and then some.\n\nThe descent is rough. A squall comes out of nowhere, sending a solid sheet of rain punching into the suborbital transport. With a ragged shudder, the plane finally skids to a halt at the edge of the Chek Lap Kok tarmac. An hour and an interminable number of emotionless security checkpoints later, you hail a water taxi to Victoria Harbour. Hong Kong looms ahead, pulsing with energy.",

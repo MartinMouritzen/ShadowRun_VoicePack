@@ -15,6 +15,7 @@ ordering is encoded as list order; the plugin just plays the list. Deterministic
 (hash-named clips, no timestamps).
 """
 import json, os, re, sys, hashlib, subprocess, shutil
+from bark_attribution import bark_key_issue
 
 # Which game's pack to build (isolated per game). Usage: build_voicepack.py [dms|dragonfall|hk]
 GAME = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else "dms"
@@ -51,6 +52,35 @@ def seg_keys(char_id, base_key, SEGS):
             out.append((char_id, k))
     return out
 
+
+def collect_dynamic_dialogue(doc, segments, variants, selected, exists):
+    """Resolve selected runtime-speaker takes to their exact voicepack keys.
+
+    ``selected(character_id, qualified_key)`` and ``exists(relative_audio_path)`` are injected so
+    the key contract can be tested without touching the live take store or rebuilding a pack.
+    """
+    lines, reachable, partial = {}, set(), []
+    missing_files = 0
+    for base_key, info in sorted((doc or {}).items()):
+        if base_key in segments or any(k == base_key or k.startswith(base_key + "~")
+                                       for k in variants):
+            raise ValueError(f"dynamic dialogue {base_key} gained segments/variants")
+        for candidate in info.get("candidates") or []:
+            cid, runtime = candidate.get("characterId"), candidate.get("runtimeKey")
+            if not cid or not runtime:
+                continue
+            qkey = f"{base_key}@{runtime}"
+            reachable.add((cid, qkey))
+            take = selected(cid, qkey)
+            if not take:
+                partial.append(f"{qkey} (runtime speaker {candidate.get('actorName')})")
+            elif not exists(take):
+                missing_files += 1
+                partial.append(f"{qkey} (selected file missing)")
+            else:
+                lines[qkey] = [take]
+    return lines, reachable, partial, missing_files
+
 def main():
     if not shutil.which("ffmpeg"):
         print("ERROR: ffmpeg not found on PATH", file=sys.stderr); sys.exit(1)
@@ -65,6 +95,18 @@ def main():
     chars = jload("characters.json")
     SEGS = jload_opt("line_segments.json", {})   # DMS-only manual multi-char segmentation
     takes = jload_opt("takes.json", {})          # empty until a game has generated takes
+    cfg_path = os.path.normpath(os.path.join(ROOT, "..", f"srr-{GAME}", "game.json"))
+    cfg = json.load(open(cfg_path)) if os.path.exists(cfg_path) else {}
+    banned = {str(x.get("voiceId") if isinstance(x, dict) else x)
+              for x in (cfg.get("bannedVoices") or [])}
+    for bucket, entries in takes.items():
+        for key, entry in (entries or {}).items():
+            selected_file = (entry or {}).get("selected")
+            selected_take = next((t for t in ((entry or {}).get("takes") or [])
+                                  if t.get("file") == selected_file), None)
+            if selected_take and str(selected_take.get("voiceId")) in banned:
+                sys.exit(f"REFUSING: selected take {bucket}/{key} uses production-banned voice "
+                         f"{selected_take.get('voiceName') or selected_take.get('voiceId')}")
 
     def selected(bucket, seg_key):
         e = takes.get(bucket, {}).get(seg_key)
@@ -117,11 +159,13 @@ def main():
     partial_dialogue = []
 
     # Template-variable variants. A line that says $(l.race) is shipped once per metatype under
-    # "<key>#<variantId>"; the plugin resolves the playthrough's values, tries the matching key and
-    # falls back to the plain key when that variant was never generated. Empty when the game has no
-    # variants.json, which keeps this repo standalone.
+    # "<key>#<variantId>". Variable-bearing segments NEVER ship a plain-key fallback: every
+    # declared runtime variant must have its own keeper. Empty when the game has no variants.json,
+    # which keeps this repo standalone.
     VARIANTS = jload_opt("variants.json", {}).get("segments") or {}
+    DYNAMIC_DIALOGUE = jload_opt("dialogue_speakers.json", {}).get("lines") or {}
     stats["variant_clips"] = 0
+    dynamic_reachable = set()
 
     def process(char_id, line_list):
         for l in line_list:
@@ -130,45 +174,49 @@ def main():
             if l.get("nonvoiceable"):
                 continue
             base_key = f'{l["c"]}_{l["n"]}'
+            if l.get("runtimeActorId"):
+                base_key += "@" + l["runtimeActorId"]
             stats["lines_total"] += 1
-            ordered = []
             keys = seg_keys(char_id, base_key, SEGS)
-            complete = True
             vids = set()
             for _, seg_key in keys:
                 vids |= set((VARIANTS.get(seg_key) or {}).get("v") or {})
-            for bucket, seg_key in keys:
-                b = char_id if bucket == "char_or_narr" else bucket
-                sel = pick(b, seg_key, bucket == "char_or_narr")
-                if sel:
-                    if os.path.exists(os.path.join(AUDIO, *sel.split("/"))):
-                        ordered.append(sel); stats["segments_voiced"] += 1
+            # A non-variable line ships under its plain node key. For a variable line this entire
+            # generic sequence is deliberately omitted; only the explicit variant sequences below
+            # are valid runtime assets.
+            if not vids:
+                ordered, complete = [], True
+                for bucket, seg_key in keys:
+                    b = char_id if bucket == "char_or_narr" else bucket
+                    sel = pick(b, seg_key, bucket == "char_or_narr")
+                    if sel:
+                        if os.path.exists(os.path.join(AUDIO, *sel.split("/"))):
+                            ordered.append(sel); stats["segments_voiced"] += 1
+                        else:
+                            stats["missing_files"] += 1
+                            complete = False
                     else:
-                        stats["missing_files"] += 1
                         complete = False
-                else:
-                    complete = False
-            # Never ship half of an interleaved narrator/character line. After a speaker fix the
-            # old owner's keeper is deliberately cleared, and emitting only the surviving narrator
-            # beats would sound like the dialogue stopped mid-node. Keep the node silent until all
-            # corrected segments have valid keepers.
-            if ordered and not complete:
-                partial_dialogue.append(f"{base_key} ({len(ordered)}/{len(keys)} segments)")
-            if ordered and complete:
-                lines[base_key] = ordered
-                stats["lines_voiced"] += 1
+                # Never ship half of an interleaved narrator/character line. After a speaker fix
+                # the old owner's keeper is deliberately cleared, and emitting only the surviving
+                # beats would sound like the dialogue stopped mid-node.
+                if ordered and not complete:
+                    partial_dialogue.append(f"{base_key} ({len(ordered)}/{len(keys)} segments)")
+                if ordered and complete:
+                    lines[base_key] = ordered
+                    stats["lines_voiced"] += 1
+            completed_variants = 0
             for vid in sorted(vids):
-                # Segments that do not vary reuse the generic clip, so a variant line is only as
-                # long as the words that actually change.
+                # Segments that do not vary are shared by every explicit sequence. A segment that
+                # does vary must use its own #variant take; its plain key is never consulted.
                 seq, whole = [], True
                 for bucket, seg_key in keys:
                     b = char_id if bucket == "char_or_narr" else bucket
                     if vid in ((VARIANTS.get(seg_key) or {}).get("v") or {}):
                         # A repeated line is generated once, so a node that is a copy has no
-                        # variant takes of its own — it inherits the canonical node's, exactly as
-                        # it already inherits the generic clip. Dedup groups now carry the variant
-                        # texts in their identity, so the canonical is guaranteed to say the same
-                        # words in every variant.
+                        # variant takes of its own — it inherits the canonical node's explicit
+                        # variant. Dedup groups carry the variant texts in their identity, so the
+                        # canonical is guaranteed to say the same words for this runtime value.
                         canon = (aliases.get(b) or {}).get(seg_key)
                         if canon is None and bucket == "char_or_narr":
                             canon = (aliases.get("narrator") or {}).get(seg_key)
@@ -181,13 +229,39 @@ def main():
                         seq.append(sel)
                     else:
                         whole = False; break
-                if whole and seq and seq != ordered:
+                if whole and seq:
                     lines[f"{base_key}#{vid}"] = seq
                     stats["variant_clips"] += 1
+                    stats["segments_voiced"] += len(seq)
+                    completed_variants += 1
+            if vids:
+                if completed_variants:
+                    stats["lines_voiced"] += 1
+                if completed_variants != len(vids):
+                    partial_dialogue.append(
+                        f"{base_key} ({completed_variants}/{len(vids)} explicit variants)")
 
     for ch in chars["characters"]:
         process(ch["id"], ch.get("lines", []))
     process("narrator", chars.get("narrator", {}).get("lines", []))
+    # Numbered party spawners resolve to a real actor only at runtime. Every candidate owns a
+    # separate take under <node>@<actor>; no generic fallback is built, because one voice cannot be
+    # correct for every valid party composition. These reviewed lines currently contain no GM
+    # interleaves or template axes; fail closed if future data introduces either so it cannot ship
+    # through this intentionally small path by accident.
+    try:
+        dynamic_lines, dynamic_reachable, dynamic_partial, dynamic_missing = collect_dynamic_dialogue(
+            DYNAMIC_DIALOGUE, SEGS, VARIANTS,
+            lambda cid, key: pick(cid, key, False),
+            lambda rel: os.path.exists(os.path.join(AUDIO, *rel.split("/"))))
+    except ValueError as exc:
+        sys.exit(f"REFUSING: {exc}; teach the qualified pack path how to preserve them before building")
+    lines.update(dynamic_lines)
+    partial_dialogue.extend(dynamic_partial)
+    stats["lines_total"] += len(dynamic_reachable)
+    stats["lines_voiced"] += len(dynamic_lines)
+    stats["segments_voiced"] += len(dynamic_lines)
+    stats["missing_files"] += dynamic_missing
     if partial_dialogue:
         print(f"  NOTE: {len(partial_dialogue)} dialogue node(s) are only PARTLY voiced and were "
               "SKIPPED (voice the remaining segments in the lab):", file=sys.stderr)
@@ -200,7 +274,8 @@ def main():
     if os.path.exists(inspect_path):
         for key in json.load(open(inspect_path)):
             stats["lines_total"] += 1
-            sel = selected("narrator", key)
+            ent = VARIANTS.get(key) or {}
+            sel = selected("narrator", key) if not (ent.get("v") or {}) else None
             if sel and os.path.exists(os.path.join(AUDIO, *sel.split("/"))):
                 lines[key] = [sel]
                 stats["lines_voiced"] += 1; stats["segments_voiced"] += 1
@@ -208,7 +283,6 @@ def main():
             # clip per value, keyed by the md5 of the RESOLVED sentence. The plugin expands the raw
             # text through the game's own substitution and hashes the result, so it needs to know
             # nothing about which variable this was or what its values are.
-            ent = VARIANTS.get(key) or {}
             if ent.get("hashed"):
                 voiced_any = False
                 for vid, vtext in (ent.get("v") or {}).items():
@@ -251,6 +325,8 @@ def main():
     # have) is written by the private Voice Lab; without it the order is still recovered from the
     # take keys themselves, so this repo stays standalone, exactly like dupes.json.
     bark_doc = jload_opt("bark_segments.json", {})
+    bark_sources = jload_opt("barks.json", {})
+    bark_speakers = jload_opt("bark_speakers.json", {}).get("barks", {})
     bark_beats = bark_doc.get("beats") or {}
     bark_stale = [n for n, fp in (bark_doc.get("_fingerprint") or {}).items()
                   if fp != content_hash(n)]
@@ -279,7 +355,12 @@ def main():
 
     def bark_clip(seg_key):
         """This key's keeper, else the keeper of the key it says the same words as."""
-        return on_disk(selected("_barks", seg_key)) or on_disk(selected("_barks", bark_alias.get(seg_key)))
+        if bark_key_issue(seg_key, bark_sources, bark_speakers):
+            return None
+        alias = bark_alias.get(seg_key)
+        if alias and bark_key_issue(alias, bark_sources, bark_speakers):
+            alias = None
+        return on_disk(selected("_barks", seg_key)) or on_disk(selected("_barks", alias))
 
     beat_takes = {}          # base bark key -> highest beat index that has a take
     for k in takes.get("_barks", {}):
@@ -291,7 +372,12 @@ def main():
     # Every bark that could have a clip: one with takes of its own, one the lab split into beats,
     # and one that inherits another's words.
     keys = set(beat_takes) | set(bark_beats) | {k.split("~")[0] for k in bark_alias}
+    # Include every declared runtime variant in coverage, even before its first take exists.
+    keys |= {base + "@" + c["runtimeKey"] for base, info in bark_speakers.items()
+             if info.get("classification") == "dynamic" for c in info.get("candidates", [])}
     for key in sorted(keys):
+        if bark_key_issue(key, bark_sources, bark_speakers):
+            continue
         stats["lines_total"] += 1
         expected = len(bark_beats.get(key) or ())
         nbeats = expected if expected > 1 else beat_takes.get(key, 0)
@@ -327,6 +413,8 @@ def main():
             if l.get("nonvoiceable"):
                 continue
             bk = f'{l["c"]}_{l["n"]}'
+            if l.get("runtimeActorId"):
+                bk += "@" + l["runtimeActorId"]
             for bucket, sk in seg_keys(ch["id"], bk, SEGS):
                 b = ch["id"] if bucket == "char_or_narr" else bucket
                 reachable.add((b, sk))
@@ -337,7 +425,12 @@ def main():
                     reachable.add((b, f"{sk}#{vid}"))
                     reachable.add(("narrator", f"{sk}#{vid}"))
     for l in chars.get("narrator", {}).get("lines", []):
-        reachable.add(("narrator", f'{l["c"]}_{l["n"]}'))
+        key = f'{l["c"]}_{l["n"]}'
+        for _, sk in seg_keys("narrator", key, SEGS):
+            reachable.add(("narrator", sk))
+            for vid in (VARIANTS.get(sk) or {}).get("v") or {}:
+                reachable.add(("narrator", f"{sk}#{vid}"))
+    reachable |= dynamic_reachable
     for k in takes.get("_barks", {}):
         reachable.add(("_barks", k))                       # bark takes are intentionally reachable
     if os.path.exists(inspect_path):                       # inspect takes live under narrator, keyed insp_<md5>
@@ -346,8 +439,12 @@ def main():
             for vid in (VARIANTS.get(k) or {}).get("v") or {}:
                 reachable.add(("narrator", f"{k}#{vid}"))
     reachable |= reachable_extra
-    orphans = [(b, k) for b, lns in takes.items() for k, v in lns.items()
-               if v.get("selected") and (b, k) not in reachable]
+    archived = {r['source'] for r in jload_opt('identity_splits_applied.json', {}).get('profiles', {}).values()}
+    historical_nodes = {f"{l['c']}_{l['n']}" for c in chars['characters']
+                        for l in c.get('lines', []) if l.get('runtimeActorId')}
+    orphans = [(b, k) for b, lns in takes.items() if b not in archived for k, v in lns.items()
+               if v.get("selected") and (b, k) not in reachable
+               and not (b == 'narrator' and k.split('~')[0].split('#')[0] in historical_nodes)]
 
     # Two very different things end up in that list, and lumping them together made the message
     # actively misleading: it said "regenerate these lines" about 55 lines that were already voiced

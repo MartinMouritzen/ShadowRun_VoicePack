@@ -5,7 +5,7 @@ focus: alt-tab, a click on a second monitor, a notification stealing focus. The 
 game **windowed at desktop resolution with the window chrome stripped** (`WS_POPUP`) so it looks
 fullscreen but behaves like an ordinary window.
 
-## Dead Man's Switch and Dragonfall: nothing to do
+## Dead Man's Switch, Dragonfall and Hong Kong: nothing to do
 
 The voicepack plugin does it, and it is **on by default**. It waits for the player to settle, takes
 the game out of exclusive fullscreen, strips the title bar and covers the monitor the window is on.
@@ -15,9 +15,10 @@ the game out of exclusive fullscreen, strips the title bar and covers the monito
 - Or edit `BepInEx/config/com.mmo.srrvoices.cfg`, `[Display] BorderlessFullscreen`.
 - The BepInEx log records what happened (`borderless: settled, window 3440x1440 at 0,0 ...`).
 
-## Hong Kong: two Steam settings
+## Fallback without the plugin: two Steam settings
 
-Hong Kong has no voicepack plugin yet, so use the Unity player's own borderless support:
+The voicepack plugin now supports all three games. If it is not installed, or its borderless
+watchdog cannot keep the window settled, use the Unity player's own borderless support:
 
 1. Steam, right-click **Shadowrun: Hong Kong** -> Properties -> Launch Options: `-popupwindow`
 2. In the game: Options -> Graphics -> **Fullscreen OFF**, resolution = your desktop resolution.

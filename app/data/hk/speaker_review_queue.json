@@ -1,0 +1,2498 @@
+{
+  "version": 1,
+  "title": "Speaker corrections",
+  "summary": {
+    "auditDate": "2026-09-07",
+    "conversations": 614,
+    "nodes": 20776,
+    "characterDialogueNodes": 16976,
+    "activeSpeakerOverrides": 808,
+    "confirmedOwnershipCorrections": 15,
+    "additionalOwnershipErrorsFound": 0,
+    "identityProfilesChecked": 88,
+    "explicitIdentityNodeMembershipsChecked": 226,
+    "earlierOwnershipCorrectionsRechecked": 171,
+    "earlierVoiceableReviewRows": 161,
+    "visualOnlyEarlierRows": 10,
+    "narrationFlagsReviewed": 17,
+    "selfIdentificationFlagsReviewed": 6,
+    "newlyRegeneratedWrongVoiceSegments": 8,
+    "newlyGeneratedProvisionalSegments": 1,
+    "restoredBarkDirections": 3,
+    "matchingKeeperSelections": 2,
+    "unresolvedSourceBarks": 4,
+    "recentReviewRows": 24,
+    "unconfiguredPlayerBarks": 2
+  },
+  "rows": [
+    {
+      "id": "b169254100a6fca27201",
+      "characterId": "name_gobbet",
+      "key": "54bd886b323437742d0012df_31",
+      "reason": "The game's active speaker record identifies Young Ork. Its override was previously ignored, leaving this line under Husky Troll. The recording now uses Gobbet's voice.",
+      "group": "recent",
+      "fromName": "Husky Troll",
+      "sourceSpeaker": {
+        "name": "Young Ork",
+        "portrait": "npc_orkFemale_Gobbet",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "So, yeah... you were right. Your buddy Raymond *was* associating with a bunch of hardened criminals."
+    },
+    {
+      "id": "7b4eafb6df98e864ea6f",
+      "characterId": "name_huskytroll",
+      "key": "54bd886b323437742d0012df_43",
+      "reason": "The game's active speaker record identifies Husky Troll. Its override was previously ignored, leaving this line under Gobbet. The recording now uses Husky Troll's voice.",
+      "group": "recent",
+      "fromName": "Gobbet",
+      "sourceSpeaker": {
+        "name": "Husky Troll",
+        "portrait": "NPC_TrollMale_Docks_Nightjar",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "Under ordinary circumstances, I never would've accepted the gig. The Walled City's the last place I wanna go. But the old man rolled up a truckload of nuyen, and ya gotta eat, right?"
+    },
+    {
+      "id": "f82d343eefb0ed1e149a",
+      "characterId": "name_is0bel",
+      "key": "54c2c193323437f024003921_67",
+      "reason": "The game's active speaker record identifies Is0bel. Its override was previously ignored, leaving this line under Gobbet. The recording now uses Is0bel's voice.",
+      "group": "recent",
+      "fromName": "Gobbet",
+      "sourceSpeaker": {
+        "name": "Is0bel",
+        "portrait": "npc_dwarfFemale_Is0bel",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "No. Kindly's no decker. "
+    },
+    {
+      "id": "acd8962aace4a276bdf6",
+      "characterId": "name_is0bel",
+      "key": "54c2c193323437f024003921_72",
+      "reason": "The game's active speaker record identifies Is0bel. Its override was previously ignored, leaving this line under Gobbet. The recording now uses Is0bel's voice.",
+      "group": "recent",
+      "fromName": "Gobbet",
+      "sourceSpeaker": {
+        "name": "Is0bel",
+        "portrait": "npc_dwarfFemale_Is0bel",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "What did we just tell you? She's got her fingers in everything, including brokering shadowruns for the corps.\n\nKindly Cheng is our Fixer."
+    },
+    {
+      "id": "180243785ad155d35d87",
+      "characterId": "name_is0bel",
+      "key": "54c2c193323437f024003921_74",
+      "reason": "The game's active speaker record identifies Is0bel. Its override was previously ignored, leaving this line under Gobbet. The recording now uses Is0bel's voice.",
+      "group": "recent",
+      "fromName": "Gobbet",
+      "sourceSpeaker": {
+        "name": "Is0bel",
+        "portrait": "npc_dwarfFemale_Is0bel",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "We've only met once or twice. Nightjar was the one who worked with her. Like I said, she's got her fingers in everything, including brokering shadowruns for the corps.\n\nKindly Cheng is our Fixer."
+    },
+    {
+      "id": "8e0928e5bccf17053f9a",
+      "characterId": "name_yanglawyer",
+      "key": "54d55f873030311411003a6c_42",
+      "reason": "Spider Shen calls this male elf Yang and explicitly identifies him as his lawyer in nodes 43 and 46. He is a separate person from Spider Shen and from the troll interrogator Mr. Yang. Provisional voice: Fletcher Ravenscroft. Casting remains unlocked; change it through Character / voice if needed.",
+      "group": "recent",
+      "fromName": "Spider Shen",
+      "sourceSpeaker": {
+        "name": "Handsome Elf",
+        "portrait": "",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "{{GM}}The elf nods, tilting his head back with a mischevious grin.{{/GM}}\n\nLeave it to me. I have some friends in the customs house, and between that and their shoddy record-keeping, I'm certain I can get your snakes out of quarantine. It'll take a day, maybe two. If it takes longer than that, it's because someone specifically doesn't like you."
+    },
+    {
+      "id": "883669c695cfc316c6da",
+      "characterId": "name_krait",
+      "key": "54dcfec1303031bc0a006c6f_558",
+      "reason": "The game's active speaker record identifies Chief Inspector Krait. Its override was previously ignored, leaving this line under Newscaster. The recording now uses Krait's voice.",
+      "group": "recent",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Chief Inspector Krait",
+        "portrait": "NPC_HumanFemale_Hub_Krait",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "The HKPF and the Security Subcommittee of the Executive Council advise all residents to shelter in place and stay connected to Matrix hardlines."
+    },
+    {
+      "id": "c71441b7dca1169201eb",
+      "characterId": "name_krait",
+      "key": "54dcfec1303031bc0a006c6f_559",
+      "reason": "The game's active speaker record identifies Chief Inspector Krait. Its override was previously ignored, leaving this line under Newscaster. The recording now uses Krait's voice.",
+      "group": "recent",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Chief Inspector Krait",
+        "portrait": "NPC_HumanFemale_Hub_Krait",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "A curfew is in-effect beginning at 1600 hours (4:00 pm). Strong electromagnetic interference is expected, shutting down wireless communications."
+    },
+    {
+      "id": "601a03dd22383f40eeed",
+      "characterId": "name_krait",
+      "key": "54dcfec1303031bc0a006c6f_560",
+      "reason": "The game's active speaker record identifies Chief Inspector Krait. Its override was previously ignored, leaving this line under Newscaster. The recording now uses Krait's voice.",
+      "group": "recent",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Chief Inspector Krait",
+        "portrait": "NPC_HumanFemale_Hub_Krait",
+        "note": "",
+        "pack": "HongKong"
+      },
+      "text": "Hong Kong will experience moderate winds and extremely heavy precipitation. Landslides and minor runoff flooding are expected.\n\nCitizens are advised to avoid hillside roads, and under *no circumstances* to enter drainage troughs, even to recover lost belongings, or to attempt rescues. Call emergency personnel, who are specially trained and equipped to save lives."
+    },
+    {
+      "id": "433964e3164a0464987c",
+      "characterId": "name_youngshipinhabitant",
+      "key": "5530352a323431c41a003ddb_1",
+      "reason": "Young Squatter is the hostile opening label in the same trash-can crew conversation. It belongs with the young local, not the explicitly decrepit older man; no evidence of another named identity.",
+      "group": "recent",
+      "fromName": "Old Ship Inhabitant",
+      "sourceSpeaker": {
+        "name": "Young Squatter",
+        "portrait": "",
+        "note": "Gobbet Trust",
+        "pack": "HongKong"
+      },
+      "text": "Get out of here, outsider. You're not helping anyone by shooting the place up."
+    },
+    {
+      "id": "6b5198e89d23addea61f",
+      "characterId": "name_oldshipinhabitant",
+      "key": "5530352a323431c41a003ddb_6",
+      "reason": "Decrepit Local is the old man in the trash-can crew; nodes 8, 19, 24 and 31 identify his age and protective relationship explicitly.",
+      "group": "recent",
+      "fromName": "Young Ship Inhabitant",
+      "sourceSpeaker": {
+        "name": "Decrepit Local",
+        "portrait": "",
+        "note": "Gobbet Trust",
+        "pack": "HongKong"
+      },
+      "text": "Maybe. Could be a new fuse anywhere up here... we tend not to throw things like that away.\n\n{{GM}}He shugs.{{/GM}}\n\nCheck the piles. That's where bits and bobs usually wind up."
+    },
+    {
+      "id": "9e62af51f936f9c10b36",
+      "characterId": "name_oldshipinhabitant",
+      "key": "5530352a323431c41a003ddb_26",
+      "reason": "Decrepit Local is the old man in the trash-can crew; nodes 8, 19, 24 and 31 identify his age and protective relationship explicitly.",
+      "group": "recent",
+      "fromName": "Young Ship Inhabitant",
+      "sourceSpeaker": {
+        "name": "Decrepit Local",
+        "portrait": "",
+        "note": "Gobbet Trust",
+        "pack": "HongKong"
+      },
+      "text": "You can thank us by keeping what you heard to yourself.\n\nI don't know where your friend is now. All I know is that she went down below."
+    },
+    {
+      "id": "603ea40a533e3829d425",
+      "characterId": "name_youngshipinhabitant",
+      "key": "5530352a323431c41a003ddb_33",
+      "reason": "Young Raft-Dweller is the younger trash-can crew member; nodes 11, 12 and 18 establish his age, five years on the raft, and relationship to the old local.",
+      "group": "recent",
+      "fromName": "Old Ship Inhabitant",
+      "sourceSpeaker": {
+        "name": "Young Raft-Dweller",
+        "portrait": "",
+        "note": "Gobbet Trust",
+        "pack": "HongKong"
+      },
+      "text": "If you're smart, you won't stop until you hit dry land."
+    },
+    {
+      "id": "7083fbbb6821c063487f",
+      "characterId": "name_youngshipinhabitant",
+      "key": "5530352a323431c41a003ddb_35",
+      "reason": "Young Raft-Dweller is the younger trash-can crew member; nodes 11, 12 and 18 establish his age, five years on the raft, and relationship to the old local.",
+      "group": "recent",
+      "fromName": "Old Ship Inhabitant",
+      "sourceSpeaker": {
+        "name": "Young Raft-Dweller",
+        "portrait": "",
+        "note": "Gobbet Trust",
+        "pack": "HongKong"
+      },
+      "text": "You again? What do you want?"
+    },
+    {
+      "id": "004d71591d23b9553c2b",
+      "characterId": "name_is0bel",
+      "key": "557109403234316c1c0044d9_25",
+      "reason": "The game's active speaker record identifies Is0bel. Its override was previously ignored, leaving this line under Rhombus. The recording now uses Is0bel's voice.",
+      "group": "recent",
+      "fromName": "Rhombus",
+      "sourceSpeaker": {
+        "name": "Is0bel",
+        "portrait": "npc_dwarfFemale_Is0bel_03",
+        "note": "Is0bel in Catering Uni",
+        "pack": "HongKong"
+      },
+      "text": "Right. Good of you to remember."
+    },
+    {
+      "id": "8125b3edd5ab87b5ffa6",
+      "characterId": "name_compelledlocal1",
+      "key": "5543c201323431601600390f_11@552ee52a323431d017007182",
+      "reason": "This actor-specific line was already assigned to Kara Leung, but its two dialogue segments still used the old shared voice. Both were regenerated with the currently locked voice. The narrator and original takes are preserved.",
+      "group": "recent",
+      "label": "Inherited voice corrected"
+    },
+    {
+      "id": "28084fe8e5d2b7dbd548",
+      "characterId": "name_compelledlocal1",
+      "key": "5543c201323431601600390f_12@552ee52a323431d017007182",
+      "reason": "This actor-specific line was already assigned to Kara Leung, but its two dialogue segments still used the old shared voice. Both were regenerated with the currently locked voice. The narrator and original takes are preserved.",
+      "group": "recent",
+      "label": "Inherited voice corrected"
+    },
+    {
+      "id": "57fe5931163293107daf",
+      "characterId": "name_compelledlocal2",
+      "key": "5543c201323431601600390f_11@552ee5c9323431d017007184",
+      "reason": "This actor-specific line was already assigned to Patrick Lo, but its two dialogue segments still used the old shared voice. Both were regenerated with the currently locked voice. The narrator and original takes are preserved.",
+      "group": "recent",
+      "label": "Inherited voice corrected"
+    },
+    {
+      "id": "779b752c924edcfc9c6d",
+      "characterId": "name_compelledlocal2",
+      "key": "5543c201323431601600390f_12@552ee5c9323431d017007184",
+      "reason": "This actor-specific line was already assigned to Patrick Lo, but its two dialogue segments still used the old shared voice. Both were regenerated with the currently locked voice. The narrator and original takes are preserved.",
+      "group": "recent",
+      "label": "Inherited voice corrected"
+    },
+    {
+      "id": "ca7673f544c927d48703",
+      "characterId": "bark:Rapid Response Tsang Enforcer__1",
+      "key": "bark_638cad19f8f23403@558c75bf3030319409006a42",
+      "reason": "Splitting the actors copied this recording but lost its saved '[yell, quickly]' direction. The original direction is restored, and the existing recording already matches this character's current voice and script.",
+      "group": "recent",
+      "label": "Saved bark direction restored"
+    },
+    {
+      "id": "d6293bceabac55c88a50",
+      "characterId": "bark:Rapid Response Tsang Enforcer__2",
+      "key": "bark_638cad19f8f23403@558c75c13030319409006a43",
+      "reason": "Splitting the actors copied this recording but lost its saved '[yell, quickly]' direction. The original direction is restored, and the existing recording already matches this character's current voice and script.",
+      "group": "recent",
+      "label": "Saved bark direction restored"
+    },
+    {
+      "id": "60a71e8f0a00b2647ae0",
+      "characterId": "bark:Rapid Response Tsang Enforcer__3",
+      "key": "bark_638cad19f8f23403@55dbba2a643661fc12003cd6",
+      "reason": "Splitting the actors copied this recording but lost its saved '[yell, quickly]' direction. The original direction is restored, and the existing recording already matches this character's current voice and script.",
+      "group": "recent",
+      "label": "Saved bark direction restored"
+    },
+    {
+      "id": "e1e9cc66bbc45300aff7",
+      "characterId": "name_duncan",
+      "key": "553570a7623666f4120001e5_4",
+      "reason": "The selected take lacked the saved grin direction. Selected the existing take that matches the current voice and full directed script.",
+      "group": "recent",
+      "label": "Matching take selected"
+    },
+    {
+      "id": "1e145add98735b85e68d",
+      "characterId": "name_carter",
+      "key": "553570a7623666f4120001e5_52",
+      "reason": "The second dialogue segment had an older selection. Selected the existing take that matches the current voice and saved grin/amused direction.",
+      "group": "recent",
+      "label": "Matching take selected"
+    },
+    {
+      "id": "ef053a81d024309ba216",
+      "characterId": "bark:Unknown",
+      "key": "bark_8c62b486da2e05da",
+      "reason": "The wider audit still cannot establish a source-supported speaker for this bark. It has not been regenerated with a guessed voice.",
+      "group": "blocked",
+      "name": "Unresolved source bark",
+      "label": "Speaker unresolved",
+      "text": "You gots the uniforms on now, placeholder.",
+      "blockedReason": "Speaker attribution requires review: Explicit developer placeholder text targeted at Player 0. No final dialogue or named companion attribution is supported; requires source/reachability review before voicing."
+    },
+    {
+      "id": "6c161ee1511f63c0944c",
+      "characterId": "bark:Unknown",
+      "key": "bark_4c1e9077724c18b8",
+      "reason": "The wider audit still cannot establish a source-supported speaker for this bark. It has not been regenerated with a guessed voice.",
+      "group": "blocked",
+      "name": "Unresolved source bark",
+      "label": "Speaker unresolved",
+      "text": "Freeze!",
+      "blockedReason": "Speaker attribution requires review: Trigger compares to actor ID 560daac9643661e016004ea5, which has no actor definition in the shipped scene/maps. Context suggests an HKPF patrol, but cannot establish the exact officer."
+    },
+    {
+      "id": "42afcc69a3bb5f8a5e9d",
+      "characterId": "bark:Unknown",
+      "key": "bark_f75f77dbd768222e",
+      "reason": "The wider audit still cannot establish a source-supported speaker for this bark. It has not been regenerated with a guessed voice.",
+      "group": "blocked",
+      "name": "Unresolved source bark",
+      "label": "Speaker unresolved",
+      "text": "We have company!",
+      "blockedReason": "Speaker attribution requires review: Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+    },
+    {
+      "id": "523ebb1844c450ccf3e2",
+      "characterId": "bark:Unknown",
+      "key": "bark_fe13741ffaf90a43",
+      "reason": "The wider audit still cannot establish a source-supported speaker for this bark. It has not been regenerated with a guessed voice.",
+      "group": "blocked",
+      "name": "Unresolved source bark",
+      "label": "Speaker unresolved",
+      "text": "We got company!",
+      "blockedReason": "Speaker attribution requires review: Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+    },
+    {
+      "id": "02b030db5bb602778e7b",
+      "characterId": "name_gobbet",
+      "key": "555a5164323437080f00276b_91",
+      "reason": "The stage direction explicitly names Gobbet at node 91, and node 126 is her branch-specific threat using her established nickname variable and matching her surrounding opposition dialogue.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Gobbet grinds her teeth - it's got her, too. Her eyes flash daggers at you.{{/GM}}\n\nWhy the hell would we want to do*that?*"
+    },
+    {
+      "id": "89795b580da7aec985a3",
+      "characterId": "name_gobbet",
+      "key": "555a5164323437080f00276b_126",
+      "reason": "The stage direction explicitly names Gobbet at node 91, and node 126 is her branch-specific threat using her established nickname variable and matching her surrounding opposition dialogue.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "I'm with Izz, $(story.Global_Gobbet_Nickname). This is fucking stupid, and if you can't see that, you deserve a bullet in the head.\n\nI don't wanna shoot you. Please don't force me to."
+    },
+    {
+      "id": "267a7efc21572b34a71c",
+      "characterId": "name_gobbet",
+      "key": "559ec0526236669809002374_31",
+      "reason": "The action beat explicitly says Gobbet interposes herself, and the speech uses the player's Gobbet nickname while defending Raymond.",
+      "group": "earlier",
+      "fromName": "Duncan",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Gobbet interposes herself between you and Raymond.{{/GM}}\n\nHey, take it easy,  $(story.Global_Gobbet_Nickname). Can't you see he's sick?"
+    },
+    {
+      "id": "bd79b2a316aa042e752e",
+      "characterId": "name_gobbet",
+      "key": "56156cc0306364981c00349a_14",
+      "reason": "This party response discusses Fizz in the third person and uses Gobbet's colloquial register; it is not Fizz describing her own implant. Its companion source tag was omitted in the game data, so it inherited Fizz.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "Don't blame Fizz here. I'm betting that she's been given a neuroimplant. From what I've heard, they rewire the brain to react positively to stressful situations.\n\nPeople with this implant don't break under torture or run away from a fight - they enjoy it too much."
+    },
+    {
+      "id": "ec6bbf22473e1e8d9e1a",
+      "characterId": "name_duncan",
+      "key": "555a5164323437080f00276b_102",
+      "reason": "The stage direction explicitly names Duncan and the line is his branch-specific reaction.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Duncan grinds his teeth.{{/GM}}\n\nSeriously, $(l.firstname)? *Money?* You expected that to work?!"
+    },
+    {
+      "id": "2453d961f6600eaee2ea",
+      "characterId": "name_duncan",
+      "key": "54beba923063641c1f0019a1_32",
+      "reason": "This is an exact duplicate of Duncan's tagged node 19 in the same companion-variant exchange; the Waiter is the conversation trigger, not the speaker.",
+      "group": "earlier",
+      "fromName": "Waiter",
+      "sourceSpeaker": null,
+      "text": "Yeah? What kind of a guy is he?"
+    },
+    {
+      "id": "3172d7010c74bc8707db",
+      "characterId": "name_is0bel",
+      "key": "555a5164323437080f00276b_103",
+      "reason": "The stage direction explicitly names Is0bel and the line is her branch-specific reaction.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Is0bel's eyes narrow.{{/GM}}\n\nSeriously, $(l.name)? *Money?* You expected that to work?!"
+    },
+    {
+      "id": "f210fd12e6ab7cc7d9da",
+      "characterId": "name_is0bel",
+      "key": "5585d3103234310001000138_14",
+      "reason": "The action beat explicitly says Is0bel speaks, and the first-person intelligence about Zhou Si continues her surrounding companion dialogue.",
+      "group": "earlier",
+      "fromName": "Kowloon Local",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Is0bel jabs you with an elbow.{{/GM}}\n\nI've heard of this guy. Zhou Si is a human trafficker - people sell themselves to him to help their families.\n\nHe's basically a glorified slave trader."
+    },
+    {
+      "id": "d9ad167f4227c296e38a",
+      "characterId": "name_is0bel",
+      "key": "558f20f53234311c0f00323e_5",
+      "reason": "This is the companion's response to the turret controls. The branch, surrounding dialogue and action beats identify Is0bel; the conversation filename describes the device.",
+      "group": "earlier",
+      "fromName": "Turret",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She manipulates the electrical panel in front of her and some lights flicker and fade from the display.{{/GM}}\n\nDone."
+    },
+    {
+      "id": "6aafb38169e967fca29b",
+      "characterId": "name_gaichu",
+      "key": "5570e6b6323431541e005e1d_88",
+      "reason": "Gaichu draws his katana and says that there is work to be done. This party-variant node was filed under Is0bel despite its explicitly male action beat and Gaichu's distinctive formal delivery.",
+      "group": "earlier",
+      "fromName": "Is0bel",
+      "sourceSpeaker": null,
+      "text": "It is about time.\n\n{{GM}}The blade of his katana makes a whispering sound as he draws it from its sheath.{{/GM}}\n\nNo more foolishness. There is work to be done."
+    },
+    {
+      "id": "ec2f1dfe5048b4ebe696",
+      "characterId": "name_racter",
+      "key": "54ff5820306364a01b004921_129",
+      "reason": "The action beat explicitly says Racter speaks quietly, and the clinical argument about Knight-Errant torture matches his party response.",
+      "group": "earlier",
+      "fromName": "Gaichû",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Racter speaks quietly, so that other runner team can't hear.{{/GM}}\n\nAs loathe as I am to slow us down with outside 'help,' letting these runners in is the right thing to do. If we don't, we'll be consigning them to a slow death at the hands of Knight-Errant's torturers. It would be better if we gave them a way out."
+    },
+    {
+      "id": "9137bd6bf8a98d3f0abb",
+      "characterId": "name_racter",
+      "key": "555a969132343180080015d2_14",
+      "reason": "Racter addresses the player as 'my friend' and smiles at the female drug peddler; this is the male companion response alongside the explicitly attributed Duncan, Gobbet, Gaichu and Is0bel alternatives.",
+      "group": "earlier",
+      "fromName": "Medical Vendor",
+      "sourceSpeaker": null,
+      "text": "There's no sense in arguing with such people, my friend. Let her stay - we need to be on our way.\n\n{{GM}}He smiles at the drug peddler. Turns on the charm.{{/GM}}\n\nBesides, you'll be fine here, won't you?"
+    },
+    {
+      "id": "ea93c70530c2ed01a6b9",
+      "characterId": "name_racter",
+      "key": "558f20f53234311c0f00323e_6",
+      "reason": "This is the companion's response to the turret controls. The branch, surrounding dialogue and action beats identify Racter; the conversation filename describes the device.",
+      "group": "earlier",
+      "fromName": "Turret",
+      "sourceSpeaker": null,
+      "text": "It is rudimentary. Poorly secured.\n\n{{GM}}His voice takes on a scolding tone.{{/GM}}\n\nShoddy handiwork, all around. To be fair, this shouldn't come as a surprise, given how quickly Tsang's people must have thrown this up.\n\nNow, if they were really smart, they would have interla--"
+    },
+    {
+      "id": "4a0c028fad5012437a8c",
+      "characterId": "name_racter",
+      "key": "558f20f53234311c0f00323e_7",
+      "reason": "This is the companion's response to the turret controls. The branch, surrounding dialogue and action beats identify Racter; the conversation filename describes the device.",
+      "group": "earlier",
+      "fromName": "Turret",
+      "sourceSpeaker": null,
+      "text": "Yes, yes, of course. Rewiring it to unleash hell on the Tsang security forces would be a trivial matter - wouldn't take me five minutes.\n\n{{GM}}He raises an eyebrow with a smile.{{/GM}}\n\nWould you like me to do that?"
+    },
+    {
+      "id": "fbf95aedecc7165e4247",
+      "characterId": "name_qiu",
+      "key": "5668ba94643661cc120023e7_64",
+      "reason": "Conversation owner is 'Inspector Qiu'; the convo name matched 'Krait' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Krait",
+      "sourceSpeaker": null,
+      "text": "In a way, I think that's what they're doing. Look at the insignias on those vehicles, $(l.name).\n\n{{GM}}She points at the nearest vehicle, a military APC covered with Ares and HKPF iconography.{{/GM}}\n\nKnight Errant-branded police vehicles... Ares regalia on HKPF materiel, and enough firepower to take out half the buildings in Victoria Harbour. Hell, you do the math."
+    },
+    {
+      "id": "3166ca29e6d4dade73d2",
+      "characterId": "name_raymond",
+      "key": "555a5164323437080f00276b_71",
+      "reason": "Both lines are Raymond's actorless branch variants. Node 71 is the female-player counterpart to Raymond's tagged node 72 ('like a daughter' versus 'like a son') and its stage direction says 'He'; node 104 continues Raymond's stammered reply.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "$(l.firstname)... thank you for c-coming to Hong Kong... for helping me to see this through. You have always been... like a daughter to me... regardless of our d-difficulties.\n\n{{GM}}He looks you in the eye. You can see the tears welling there.{{/GM}}\n\nAnd for what it's worth... I'm sorry."
+    },
+    {
+      "id": "e31288c1ac3b27923a01",
+      "characterId": "name_raymond",
+      "key": "555a5164323437080f00276b_104",
+      "reason": "Both lines are Raymond's actorless branch variants. Node 71 is the female-player counterpart to Raymond's tagged node 72 ('like a daughter' versus 'like a son') and its stage direction says 'He'; node 104 continues Raymond's stammered reply.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "I... do not think... that she is... i-interested."
+    },
+    {
+      "id": "b98f5ec584590a0fe75b",
+      "characterId": "name_tigathwright",
+      "key": "54e3b9f43063640c0c00288f_7",
+      "reason": "Both are Tigath. Node 7 explicitly describes Tigath and contains his 'No. No, I think not' before he orders his troops in; its Hwang source actor and malformed GM close are source-data errors. Node 16 says the player hands the goods to Tigath, whose 'A wise decision' and promise to wire the agreed payment continue his side of the negotiation.",
+      "group": "earlier",
+      "fromName": "Hwang Jae-Min",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Tigath's eyes narrow, and he grits his teeth.{{/GM}}\n\nNo. No, I think not.\n\n{{GM}}There is a sudden sound of running - boots on concrete. In the split second you glance over the elf's shoulder, he's in motion.{{/GM}}"
+    },
+    {
+      "id": "c66249e48d39ea5c73cf",
+      "characterId": "name_compelledlocal1",
+      "key": "553548f0323431f0110041bc_20",
+      "reason": "Kara, the female compelled local, nods eagerly and answers 'Absolutely'. The actorless reply inherited Patrick's bucket.",
+      "group": "earlier",
+      "fromName": "Patrick Lo",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She nods eagerly.{{/GM}}\n\nAbsolutely! It's just this way."
+    },
+    {
+      "id": "ff480cf26ffd128a7fa1",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_33",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>From: Lam, Andy\n>>To: Koo, Wallace\n>>Subject: Okay, I'm in.\n\nAll right, Koo. I've reconsidered your proposal, and I want in.\n\nYou were right - Qiu is a lost cause. She's corporate to the bone, and trying to argue with her is like talking to a brick wall. She doesn't give a damn about what the HKPF is supposed to stand for. All that matters to her is the company's bottom line."
+    },
+    {
+      "id": "9ad30ca5808289d46955",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_35",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "It's funny. I used to be such an idealist... I joined the HKPF because I wanted to help people. But that isn't what this organization is about, whatever the recruiters say.\n\nGood cops don't have a place in Mitsuhama's police force. The corporate culture of the HKPF either changes them if they're weak, or chews them up if they're strong. Either way, they wind up broken, and I can't be a part of that machine any more."
+    },
+    {
+      "id": "a5b29cf9c514e7a9461e",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_36",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "The big change you're talking about... it's a chance to fix things. A real, honest-to-God chance. And so, as much as I hate your methods, I'm going to help you.\n\nI'm not doing it for the money. I'm doing it because I want the HKPF to be better, and this is a chance to make that happen. A remote chance, maybe, but it's better than nothing."
+    },
+    {
+      "id": "24853c092b2bd66f3112",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_38",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "Tell Krait I'm in. I can bring you Qiu, and I can help you to dismantle this task force. But you should know that if you've been bullshitting me - if things *don't* change for the better - I'm coming after you. You can count on that.\n\n-Lam"
+    },
+    {
+      "id": "08812e090a7c3237c719",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_47",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>From: Lam, Andy\n>>To: Tong, Irene\n>>Subject: Justice.\n\nIrene,\n\nI know that you have every reason to hate the police, but hear me out. What happened to your family was wrong. I'm gonna do everything I can to make it right."
+    },
+    {
+      "id": "bae230ff0638f5b95f2c",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_48",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "I can't bring your husband back, but I can help make sure that the constables who killed him pay for their crime. Big changes are coming - I promise.\n\nBetween then and now, please allow me to cover your mortgage payments. I've recently come into a large sum of money, and I want you to have it. Consider it a show of good faith until I can bring you the justice that you deserve.\n\n-Lam"
+    },
+    {
+      "id": "1ef587c3de90a0eeb2dc",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_57",
+      "reason": "These embedded HKPF message-log entries are signed Lam_Andy. The broad conversation-owner correction correctly assigns the live scene to Qiu, but the terminal transcript alternates between Qiu and Lam and must retain its explicit sender.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>>>>[Did you authorize a second mind probe of $(l.lastname) while $(l.he) was unconscious? I'm looking at the transcript of $(l.hisher) interview, and $(l.he) insists that two mages were screwing around with $(l.hisher) brain last night.]<<<<<\n\n- Lam_Andy"
+    },
+    {
+      "id": "bf4e45e973f2957f7ebc",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_59",
+      "reason": "These embedded HKPF message-log entries are signed Lam_Andy. The broad conversation-owner correction correctly assigns the live scene to Qiu, but the terminal transcript alternates between Qiu and Lam and must retain its explicit sender.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>>>>[I don't know. Maybe you wanted two sets of findings to check against one another. I know that you have trust issues where magic is concerned.]<<<<<\n\n- Lam_Andy"
+    },
+    {
+      "id": "ad3893227f5290490d78",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_61",
+      "reason": "These embedded HKPF message-log entries are signed Lam_Andy. The broad conversation-owner correction correctly assigns the live scene to Qiu, but the terminal transcript alternates between Qiu and Lam and must retain its explicit sender.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>>>>[So... what? You just want to dismiss this? You don't think it warrants further investigation?]<<<<<\n\n- Lam_Andy"
+    },
+    {
+      "id": "eda23e1b1a73f47746a6",
+      "characterId": "name_lam",
+      "key": "565f3a6b62663208210043e7_65",
+      "reason": "These embedded HKPF message-log entries are signed Lam_Andy. The broad conversation-owner correction correctly assigns the live scene to Qiu, but the terminal transcript alternates between Qiu and Lam and must retain its explicit sender.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_lam",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>>>>[All right, Fi. You win - for now. But this discussion isn't over.]<<<<<\n\n- Lam_Andy"
+    },
+    {
+      "id": "8667cc360e82eea48534",
+      "characterId": "name_krait",
+      "key": "565f3a6b62663208210043e7_25",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_krait",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>From: Krait\n>>To: Lam, Andy\n>>Subject: Standing Orders.\n\nMr. Lam,\n\nMuch as I appreciate your concern for the citizens of Hong Kong, it is not your place to question my tactics. The behavior of the SDU is none of your concern."
+    },
+    {
+      "id": "b94d72c4049c2fe1477d",
+      "characterId": "name_krait",
+      "key": "565f3a6b62663208210043e7_26",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_krait",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "The changes that you hope to see will never come about while Mitsuhama is viewed favorably by the Executive Council. Our client wants to see its reputation tarnished, and a certain amount of heavy-handedness on our part is necessary to make that happen.\n\nIt's all a part of the plan, Senior Inspector. You do your job, and let me do mine.\n\n-Krait"
+    },
+    {
+      "id": "f10bf4a427a0e18aaf39",
+      "characterId": "name_krait",
+      "key": "565f3a6b62663208210043e7_82",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_krait",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>From: Krait\n>>To: Lam, Andy\n>>Subject: Instructions/Next Steps.\n\nMr. Koo tells me that you've accepted our offer. Welcome aboard."
+    },
+    {
+      "id": "c5805b84f60331178704",
+      "characterId": "name_krait",
+      "key": "565f3a6b62663208210043e7_83",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_krait",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "Once you've delivered Qiu, report to me and we'll have you relocated to the Tai Po facility. You'll be safe there; we have the location under 24-hour guard, for obvious reasons.\n\nFrom there on out, all that you need to do is keep your head down and count your money. You keep up your end, and you're soon to be a very wealthy - and influential - man.\n\n-K"
+    },
+    {
+      "id": "7a6b4fc0480a1c487ff8",
+      "characterId": "name_opti",
+      "key": "54ff5820306364a01b004921_32",
+      "reason": "The action beat explicitly says Opti considers the offer and tosses the keycard; Bull has separate replies elsewhere in the scene.",
+      "group": "earlier",
+      "fromName": "Bull",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Opti considers this for a long moment, and then tosses you the keycard. You toss him a certified credstick in return.{{/GM}}\n\nSure. It's not doing us any good. Consider it a peace offering."
+    },
+    {
+      "id": "7359a994e4ab3499503e",
+      "characterId": "name_captainhoang",
+      "key": "564528e4306364e01b008184_8",
+      "reason": "Node 8 identifies the speaker as Captain Hoang; the remaining actorless nodes continue his side of the confrontation and explicitly name Hoang in their action beats.",
+      "group": "earlier",
+      "fromName": "Commander Vergara",
+      "sourceSpeaker": null,
+      "text": "That will be far enough.\n\n{{GM}}He gives you a shallow bow.{{/GM}}\n\nI am Captain Hoang. My men and I are here to retrieve what you've stolen from us."
+    },
+    {
+      "id": "bbcc3eb07fb9ee625589",
+      "characterId": "name_captainhoang",
+      "key": "564528e4306364e01b008184_14",
+      "reason": "Node 8 identifies the speaker as Captain Hoang; the remaining actorless nodes continue his side of the confrontation and explicitly name Hoang in their action beats.",
+      "group": "earlier",
+      "fromName": "Commander Vergara",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Hoang arches an eyebrow. The corner of his mouth curls up in amusement.{{/GM}}\n\nIt's common knowledge that Yamatetsu's position on the Executive Council is weaker than Fuchi's. We'll pay whatever fine we accrue - a small cost to keep you from kidnapping *her.*\n\n{{GM}}He nods toward Lily, whose tiny body is almost completely hidden behind Vergara's bulky frame.{{/GM}}"
+    },
+    {
+      "id": "8dd52836c456d28aaed4",
+      "characterId": "name_captainhoang",
+      "key": "564528e4306364e01b008184_21",
+      "reason": "Node 8 identifies the speaker as Captain Hoang; the remaining actorless nodes continue his side of the confrontation and explicitly name Hoang in their action beats.",
+      "group": "earlier",
+      "fromName": "Commander Vergara",
+      "sourceSpeaker": null,
+      "text": "Ahh, is that what you were told? Then I understand your confusion.\n\nYou see, Miss Lillian is not from Yamatetsu. Rather, she's under the employ of Fuchi. And a company executive, no less. Vice President of her division."
+    },
+    {
+      "id": "4225054a5b9903d6a828",
+      "characterId": "name_captainhoang",
+      "key": "564528e4306364e01b008184_61",
+      "reason": "Node 8 identifies the speaker as Captain Hoang; the remaining actorless nodes continue his side of the confrontation and explicitly name Hoang in their action beats.",
+      "group": "earlier",
+      "fromName": "Commander Vergara",
+      "sourceSpeaker": null,
+      "text": "As you wish.\n\nSecure the defector, men.\n\n{{GM}}Hoang snaps his fingers. The Fuchi soldiers leap to action.{{/GM}}"
+    },
+    {
+      "id": "01329db8c2595eda15e9",
+      "characterId": "name_captainhoang",
+      "key": "564528e4306364e01b008184_75",
+      "reason": "Node 8 identifies the speaker as Captain Hoang; the remaining actorless nodes continue his side of the confrontation and explicitly name Hoang in their action beats.",
+      "group": "earlier",
+      "fromName": "Commander Vergara",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Hoang's amused tone drops.{{/GM}}\n\nUnfortunately, I can't allow you to proceed with the abduction of a Fuchi executive. Miss Lillian is too important an asset."
+    },
+    {
+      "id": "09d6e548d386e17010b7",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_1",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "They sure didn't waste any time before spraying us with bullets.\n\n{{GM}}He raises a hand to his head and winces at the touch.{{/GM}}\n\nDamn ricochets."
+    },
+    {
+      "id": "dc8258595f9454f5423d",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_2",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "{{GM}}His eyes scan the hall around you.{{/GM}}\n\nCall me MFI. You know where the hell I am? I don't remember coming here.\n\nLast thing I recall, I was in Kowloon, about to cut a deal for some new ESPs... and then... nothing."
+    },
+    {
+      "id": "f080af2cb7a4829f6bbc",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_5",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "Damn it! Really got myself into a mess this time...\n\n{{GM}}He runs a hand through his hair.{{/GM}}\n\nSure explains explains all this new cyberware, though."
+    },
+    {
+      "id": "e0e3761de6e7a5260312",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_7",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "Why us? What'd we do to get singled out by Shiawase?\n\nI'm just a decker, man. Burned a few corp databases in my time, but nothing worthy of *this* kind of attention."
+    },
+    {
+      "id": "a569faf0ccfa14fb76e0",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_16",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "{{GM}}MFI looks at Fizz, a sad frown on his bloodied face.{{/GM}}\n\nWhat's eating at me is what a runner and a back-alley decker have in common. Why are *we* here?"
+    },
+    {
+      "id": "c8dcf04675fb5babdf7b",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_17",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "{{GM}}His eyes widen and his frown opens into a stunned gape. When he speaks again, his voice is slow and emphatic.{{/GM}}\n\nI think I get it... We're here because we don't have SINs. We're *easy prey.*"
+    },
+    {
+      "id": "4c886973061351e1e359",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_20",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "{{GM}}MFI clenches his fists in barely controlled anger. His words are curt.{{/GM}}\n\nMakes sense, I guess. Snatch us off the streets, and nobody's gonna come looking. We don't exist anyway.\n\nBastards."
+    },
+    {
+      "id": "8f2140ed24dcc1c792e8",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_24",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "That's fine. If this is an underwater base as you say, there's gotta be more subs around. I'll take anything - and I'll cut my way through Shiawase if I have to.\n\nAll I know is that I'm sure as hell not dying down here like some lab rat."
+    },
+    {
+      "id": "98d9ba3fe97f362425f5",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_25",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "All right, Fizz. Let's get out of here."
+    },
+    {
+      "id": "1da5bc46d0583feb253c",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_27",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "Good luck, stranger. Hope you get out of here in one piece."
+    },
+    {
+      "id": "c9370aecf9c64864cea4",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_32",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "They'll get what's coming to them. No way I'm staying trapped down here.\n\nSo, how do *you* plan on getting out?"
+    },
+    {
+      "id": "d1be1b45bd55d24a65d0",
+      "characterId": "name_mfi",
+      "key": "56156cc0306364981c00349a_48",
+      "reason": "Fizz and MFI co-own this conversation. Fizz's nodes carry her explicit actor reference; these actorless male replies identify him as MFI or describe his actions, but the extractor selected Fizz as the default co-owner.",
+      "group": "earlier",
+      "fromName": "Fizz",
+      "sourceSpeaker": null,
+      "text": "{{GM}}MFI clenches his fists in barely controlled anger. His words are curt.{{/GM}}\n\nMakes sense, I guess. Snatch us off the streets, and nobody's gonna come looking. We don't exist anyway.\n\nBastards."
+    },
+    {
+      "id": "0e285b9a2d01f1c3c068",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_65",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "I warned you to be gentle with him, Mr. Lee.\n\n{{GM}}She looks over at the old man with genuine concern.{{/GM}}\n\nHe looks as if someone tased him. "
+    },
+    {
+      "id": "341f6da52a3ec13dae23",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_68",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}She responds tenderly.{{/GM}}\n\nYes, of course Edward. I'll have someone bring you some ice chips."
+    },
+    {
+      "id": "de9ba1421bf59195c3d2",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_70",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Yes, well that won't be happening.\n\n{{GM}}The woman addresses her son, speaking a bit too loudly, as if he is hard of hearing.{{/GM}}\n\nWe won't be stopping Prosperity, Edward. I want you to get that out of your mind. Do you understand?"
+    },
+    {
+      "id": "3ae0c857bfa93e18c044",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_72",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The woman's frowns and shakes her head.{{/GM}}\n\nI know, Edward, I know. Those poor people. I've done a lot of good to make up for it since you left - shelters, hospitals, all sorts of good work.\n\nAnd now it's time to do something for *you.* Something I should have done a long time ago, perhaps."
+    },
+    {
+      "id": "90073bad40fb404097f2",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_75",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "I'm fixing you, Edward. \n\n{{GM}}She walks up close to the old man. Strokes his head tenderly. Leans forward to kiss it.{{/GM}}\n\nAll you can see is failure. You're incapable of seeing the good in what you've done."
+    },
+    {
+      "id": "d9ea358fdade9a62e3a9",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_77",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "I've been inspired by Mr. Lee here. \n\n{{GM}}The woman turns and looks at the camera.{{/GM}}\n\nWe're going to do some editing of your memories. To relieve you of your burden."
+    },
+    {
+      "id": "2acec86c18b21e3e8462",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_80",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The woman moves closer to the camera.{{/GM}}\n\nYour payment will be made according to our agreement.\n\n{{GM}}She turns away, her voice cold.{{/GM}}\n\nOnce the rest of them are dead."
+    },
+    {
+      "id": "ca9408a1a762a24aa6e0",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_107",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Yes, of course Edward. I'll have someone bring you some ice chips.\n\n{{GM}}There is genuine concern in her voice. She turns to the camera and her tone hardens.{{/GM}}\n\nI warned you to be gentle with him."
+    },
+    {
+      "id": "ab08b06d1579a321fdce",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_109",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Yes, well that won't be happening.\n\n{{GM}}The woman turns back to her son, who appears older than she. She speaks a bit too loudly, as if he is hard of hearing.{{/GM}}\n\nWe won't be stopping prosperity, Edward. I want you to get that out of your mind. Do you understand?"
+    },
+    {
+      "id": "35c20e87f9fd881a08cd",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_111",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The woman's frowns and shakes her head.{{/GM}}\n\nI know, Edward, I know. Those poor people. I've done a lot of good to make up for it since you left - shelters, hospitals, all sorts of good work.\n\nAnd now it's time to do something for *you.* Something I should have done a long time ago, perhaps."
+    },
+    {
+      "id": "c78ad12713e2b354f36f",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_114",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "I'm fixing you, Edward. \n\n{{GM}}She walks up close to the old man. Strokes his head tenderly. Leans forward to kiss it.{{/GM}}\n\nAll you can see is failure. You're incapable of seeing the good in what you've done."
+    },
+    {
+      "id": "6997ad7aa71c10239730",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_116",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "I've been inspired by Mr. Lee here. \n\n{{GM}}The woman turns and looks at the camera.{{/GM}}\n\nWe're going to do some editing of your memories. To relieve you of your burden."
+    },
+    {
+      "id": "ab7c07a07c4772c08085",
+      "characterId": "name_josephinetsang",
+      "key": "55369fa7323437682800451d_119",
+      "reason": "The interrogation conversation embeds a recording with three speakers. These nodes are Josephine Tsang: she addresses Edward as her son, he calls her Mother, and the stage directions identify her as the woman speaking. Actorless nodes inherited the Plastic-Faced Man conversation owner.",
+      "group": "earlier",
+      "fromName": "Plastic-Faced Man",
+      "sourceSpeaker": {
+        "name": "Josephine Tsang",
+        "portrait": "NPC_HumanFemale_01HK_Josephine",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ae5",
+        "characterId": "name_josephinetsang",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The woman moves closer to the camera.{{/GM}}\n\nYour payment will be made according to our agreement.\n\n{{GM}}She turns away, her voice cold.{{/GM}}\n\nOnce the rest of them are dead."
+    },
+    {
+      "id": "4e22ec5fabb425030efb",
+      "characterId": "name_sunnycheung",
+      "key": "54dcfec1303031bc0a006c6f_218",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity.",
+      "group": "earlier",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Newscaster",
+        "portrait": "NPC_HumanFemale_Docks_NewsAnchor",
+        "note": "Epilogue",
+        "pack": "HongKong",
+        "id": "55a5fc95623666b819004b3a",
+        "characterId": "name_sunnycheung",
+        "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+      },
+      "text": "{{GM}}A short trid clip begins playing.{{/GM}}\n\nThis is Sunny Cheung with Horizon News. On today's \"Sunny Side Up\" -  the Kowloon Walled City. A blight on the Free Enterprise Zone, or low-cost housing for the economically disadvantaged? We'll introduce you to some of the hard-working residents, how they live, and how they contribute to the growth and prosperity of our city."
+    },
+    {
+      "id": "34d166732550f07fa69d",
+      "characterId": "name_sunnycheung",
+      "key": "54dcfec1303031bc0a006c6f_219",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity.",
+      "group": "earlier",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Newscaster",
+        "portrait": "NPC_HumanFemale_Docks_NewsAnchor",
+        "note": "Epilogue",
+        "pack": "HongKong",
+        "id": "55a5fc95623666b819004b3a",
+        "characterId": "name_sunnycheung",
+        "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+      },
+      "text": "{{GM}}A montage sequence begins, showcasing the destitute poor of the Walled City going about their daily lives. The shots have been carefully chosen, showing only smiling and productive residents - a stark contrast to your own experience inside it.{{/GM}}\n\nMany residents of Hong Kong regard the Walled City as a place of no return. To outsiders, it's the last stop on a long road to homelessness. Rumors abound of feral ghouls, unsafe living conditions, and triad extortion. Yet when we went there, the reality was far different."
+    },
+    {
+      "id": "52910d5f6ccb99bef603",
+      "characterId": "name_sunnycheung",
+      "key": "54dcfec1303031bc0a006c6f_220",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity.",
+      "group": "earlier",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Newscaster",
+        "portrait": "NPC_HumanFemale_Docks_NewsAnchor",
+        "note": "Epilogue",
+        "pack": "HongKong",
+        "id": "55a5fc95623666b819004b3a",
+        "characterId": "name_sunnycheung",
+        "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+      },
+      "text": "What we saw will shock you. Citizens of Hong Kong, working and living just like the rest of us. Their apartments are smaller, and their shops more modest, but the people who live here wouldn't be out of place anywhere in the FEZ. Citizens like shoemaker Chow-sang Tsui.\n\n{{GM}}The scene cuts to an elderly man in a closet-sized stall filled with shoemaking equipment. He smiles broadly at the camera.{{/GM}}"
+    },
+    {
+      "id": "b02f64a276e8a5b30ae1",
+      "characterId": "name_sunnycheung",
+      "key": "54dcfec1303031bc0a006c6f_222",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity.",
+      "group": "earlier",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Newscaster",
+        "portrait": "NPC_HumanFemale_Docks_NewsAnchor",
+        "note": "Epilogue",
+        "pack": "HongKong",
+        "id": "55a5fc95623666b819004b3a",
+        "characterId": "name_sunnycheung",
+        "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+      },
+      "text": "{{GM}}The camera shifts back to Sunny Cheung, who now stands in front of one of the entrances to the Walled City.{{/GM}}\n\nContrary to popular opinion, the Walled City serves a vital function. The poor and downtrodden find a home in the Walled City - a community where they have a voice, can work, and even prosper. Far from being the eyesore that--\n\n{{GM}}The video suddenly stutters, freezes, and ends.{{/GM}}"
+    },
+    {
+      "id": "e36a823b76279e633d12",
+      "characterId": "name_sunnycheung",
+      "key": "54dcfec1303031bc0a006c6f_308",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity.",
+      "group": "earlier",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Newscaster",
+        "portrait": "NPC_HumanFemale_Docks_NewsAnchor",
+        "note": "Epilogue",
+        "pack": "HongKong",
+        "id": "55a5fc95623666b819004b3a",
+        "characterId": "name_sunnycheung",
+        "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+      },
+      "text": "{{GM}}A short clip of a trid news broadcast begins playing.{{/GM}}\n\n...And despite their efforts, no one has yet to come forward. The government of Henan has denied all connection with the terrorist fugitives, even going so far as to state that the White Star organization no longer exists. There has still been no word from the HKPF on the whereabouts of the fugitive terrorists."
+    },
+    {
+      "id": "e3d4a54f3aaac7d3ad44",
+      "characterId": "name_sunnycheung",
+      "key": "54dcfec1303031bc0a006c6f_309",
+      "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity.",
+      "group": "earlier",
+      "fromName": "Newscaster",
+      "sourceSpeaker": {
+        "name": "Newscaster",
+        "portrait": "NPC_HumanFemale_Docks_NewsAnchor",
+        "note": "Epilogue",
+        "pack": "HongKong",
+        "id": "55a5fc95623666b819004b3a",
+        "characterId": "name_sunnycheung",
+        "reason": "The spoken broadcast explicitly identifies Sunny Cheung; the generic Newscaster label and reused anchor portrait do not erase that named identity."
+      },
+      "text": "The mood on the streets is nervous. There is no telling when, or where, these terrorists will strike. For now, the Special Duties Unit of the HKPF remains on active alert, ready to respond at a moment's notice.\n\nThis is Sunny Cheung with Horizon News, signing off."
+    },
+    {
+      "id": "8c6ce778a5735ef72908",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_0",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}The guard watches you with suspicion as you approach.{{/GM}}\n\nYou seem confused, $(l.sir). Something I can help you with?"
+    },
+    {
+      "id": "602d05d66849f0c48616",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_1",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She glances at the terminal.{{/GM}}\n\nThank you for informing us. We'll file a maintenance request right away."
+    },
+    {
+      "id": "a526750dea487dd197e3",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_2",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She looks around nervously, then leans in.{{/GM}}\n\nYes... Yes, you're right. Let's lower our voice, hm? No need to drag the captain into this."
+    },
+    {
+      "id": "fd8b6de0d3853d53ec93",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_3",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "We can handle this quickly if you tell the maintenance worker. I'll let you in this once, but you can't tell anyone. Got it?\n\n{{GM}}She turns to the door.{{/GM}}\n\nNow hurry it up!"
+    },
+    {
+      "id": "966b18b7d3d9dfb63999",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_4",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}The guard watches you with suspicion as you approach.{{/GM}}\n\nYou seem confused, $(l.sir). Something I can help you with?"
+    },
+    {
+      "id": "1e3b26a5c252093f362d",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_5",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}Her eyes narrow.{{/GM}}\n\nAre you with maintenance?"
+    },
+    {
+      "id": "4bea698550c7a63dea9a",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_6",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "Show me your ID, please."
+    },
+    {
+      "id": "fe97dab59f11896dad10",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_7",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She examines the card.{{/GM}}\n\nThis doesn't give you access to our maintenance facilities. If you're with another Wuxing maintenance crew, your ID won't work here. Only in your jurisdiction.\n\nI can't let you through."
+    },
+    {
+      "id": "5703803f4053a70c8a3f",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_8",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She examines the card.{{/GM}}\n\nIt's odd that someone from research wants in, but it says you're cleared.\n\nHere, let me get the door for you."
+    },
+    {
+      "id": "566087cd6246dfea4fb1",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_9",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She nods.{{/GM}}\n\nTake your time. I'll be here."
+    },
+    {
+      "id": "475cd1d998f39b0d094d",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_10",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "Then you can't enter."
+    },
+    {
+      "id": "d2f06a98a62bd80ec532",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_11",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}The guard hastily scans your face.{{/GM}}\n\nI... I don't... please forgive me, $(l.sir). Just let me see your ID, and I'll let you through."
+    },
+    {
+      "id": "15bbe214847301167469",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_12",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She examines the card.{{/GM}}\n\nIt's odd that someone from research wants in, but it says you're cleared.\n\nHere, let me get the door for you."
+    },
+    {
+      "id": "1825be8d8e7b7904692e",
+      "characterId": "name_maintenanceguard",
+      "key": "54fe12ff343061c813005052_13",
+      "reason": "The generic Security Guard bucket merged several male guards with this distinct female Wuxing maintenance guard. Every stage direction in this conversation consistently identifies her as female.",
+      "group": "earlier",
+      "fromName": "securityguard",
+      "sourceSpeaker": null,
+      "text": "All right. Have a nice day."
+    },
+    {
+      "id": "748b876739b38ae0dbe3",
+      "characterId": "name_femaletsangreconcommando",
+      "key": "555e6174323431b40a00673b_3",
+      "reason": "This Ku Feng encounter uses a female Tsang commando, while the other conversation merged into the generic bucket consistently describes its commando as male.",
+      "group": "earlier",
+      "fromName": "Tsang Recon Commando",
+      "sourceSpeaker": null,
+      "text": "Hey! You there!\n\n{{GM}}She shouts at the hooded figure, her voice full of self-important pomp.{{/GM}}\n\nYou heard us - clear the area, and do it now! The inner blocks are *off limits* to non-Tsang personnel!"
+    },
+    {
+      "id": "7b5812068797bab6218c",
+      "characterId": "name_femaletsangreconcommando",
+      "key": "555e6174323431b40a00673b_5",
+      "reason": "This Ku Feng encounter uses a female Tsang commando, while the other conversation merged into the generic bucket consistently describes its commando as male.",
+      "group": "earlier",
+      "fromName": "Tsang Recon Commando",
+      "sourceSpeaker": null,
+      "text": "It's... that's okay, bu--\n\n{{GM}}She blinks. Shakes her head to clear it. Her jaw clenches, and you watch her eyes refocus. She shoulders her weapon.{{/GM}}\n\nDon't you try that on me. You make *one* more sound and I'm gonna--"
+    },
+    {
+      "id": "ef41ac775ee4047b06cc",
+      "characterId": "name_tsangsoldieryang",
+      "key": "5568f77f323431581b00491d_7",
+      "reason": "These are Yang's replies to Hu; the narration and stage directions consistently identify her as the female officer he attacks.",
+      "group": "earlier",
+      "fromName": "tsangsoldier",
+      "sourceSpeaker": null,
+      "text": "*What* is here? I don't know what you're talking about, damn it!"
+    },
+    {
+      "id": "0691066d05c358921838",
+      "characterId": "name_tsangsoldieryang",
+      "key": "5568f77f323431581b00491d_10",
+      "reason": "These are Yang's replies to Hu; the narration and stage directions consistently identify her as the female officer he attacks.",
+      "group": "earlier",
+      "fromName": "tsangsoldier",
+      "sourceSpeaker": null,
+      "text": "You're crazy, man. Keep away from me - I mean it!\n\n{{GM}}She backpedals, reaching for her weapon, and shouts at a third guard.{{/GM}}\n\nGet backup! Hu has gone insane!"
+    },
+    {
+      "id": "dd0386b575228b00ae3f",
+      "characterId": "name_tsangsoldierhu",
+      "key": "5568f77f323431581b00491d_9",
+      "reason": "These are the deranged male officer Hu's replies; Yang explicitly calls him Hu and the stage directions consistently use he/his.",
+      "group": "earlier",
+      "fromName": "tsangsoldier",
+      "sourceSpeaker": null,
+      "text": "I know how to keep us safe. I saw how to do it.\n\n{{GM}}He reaches for an object that's clipped to his belt.{{/GM}}\n\nOpen your mouth."
+    },
+    {
+      "id": "7e7390f4fb3645bd3e74",
+      "characterId": "name_tsangsoldierhu",
+      "key": "5568f77f323431581b00491d_12",
+      "reason": "These are the deranged male officer Hu's replies; Yang explicitly calls him Hu and the stage directions consistently use he/his.",
+      "group": "earlier",
+      "fromName": "tsangsoldier",
+      "sourceSpeaker": null,
+      "text": "This is for the best, Yang. Trust me. I'll do you first, and then I'll do me.\n\n{{GM}}Light shines on black iron. He holds a multi-tool clenched in his hand. You can see that he's configured it into a set of pliers.{{/GM}}\n\nBy the time I'm done, she won't be able to hurt us any more!"
+    },
+    {
+      "id": "06a5559ba61ec282dc08",
+      "characterId": "name_riotcontrolofficer",
+      "key": "560dba1d643661e016004ecf_1",
+      "reason": "These are the ordinary cop/constable's lines; the action beats distinguish him from the SDU officer he turns to. The SDU Captain's replies remain on nodes 3, 5, 7, 9 and 12.",
+      "group": "earlier",
+      "fromName": "sducaptain",
+      "sourceSpeaker": {
+        "name": "Riot Control Officer",
+        "portrait": "",
+        "note": "Intro - Cop with the SDU",
+        "pack": "hk_coda",
+        "id": "563156c3626632fc21006c26",
+        "characterId": "name_riotcontrolofficer",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}One of the cops cupped his hands to his mouth and barked out a command.{{/GM}}\n\nYou! Hey you, stop moving and put your hands in the air!\n\n{{GM}}Tough words, but he sounded nervous.{{/GM}}"
+    },
+    {
+      "id": "d4ba5e901e1a49859786",
+      "characterId": "name_riotcontrolofficer",
+      "key": "560dba1d643661e016004ecf_2",
+      "reason": "These are the ordinary cop/constable's lines; the action beats distinguish him from the SDU officer he turns to. The SDU Captain's replies remain on nodes 3, 5, 7, 9 and 12.",
+      "group": "earlier",
+      "fromName": "sducaptain",
+      "sourceSpeaker": {
+        "name": "Riot Control Officer",
+        "portrait": "",
+        "note": "Intro - Cop with the SDU",
+        "pack": "hk_coda",
+        "id": "563156c3626632fc21006c26",
+        "characterId": "name_riotcontrolofficer",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The cop blinked confusedly, then half-turned to the SDU officer at his side.{{/GM}}\n\nSir? Should we investigate th--"
+    },
+    {
+      "id": "e2e4ecf754331d8ce866",
+      "characterId": "name_riotcontrolofficer",
+      "key": "560dba1d643661e016004ecf_6",
+      "reason": "These are the ordinary cop/constable's lines; the action beats distinguish him from the SDU officer he turns to. The SDU Captain's replies remain on nodes 3, 5, 7, 9 and 12.",
+      "group": "earlier",
+      "fromName": "sducaptain",
+      "sourceSpeaker": {
+        "name": "Riot Control Officer",
+        "portrait": "",
+        "note": "Intro - Cop with the SDU",
+        "pack": "hk_coda",
+        "id": "563156c3626632fc21006c26",
+        "characterId": "name_riotcontrolofficer",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The cop blinked confusedly, then half-turned to the SDU officer at his side.{{/GM}}\n\nSir? Should we investigate th--"
+    },
+    {
+      "id": "7d2253c097c72ab83601",
+      "characterId": "name_riotcontrolofficer",
+      "key": "560dba1d643661e016004ecf_8",
+      "reason": "These are the ordinary cop/constable's lines; the action beats distinguish him from the SDU officer he turns to. The SDU Captain's replies remain on nodes 3, 5, 7, 9 and 12.",
+      "group": "earlier",
+      "fromName": "sducaptain",
+      "sourceSpeaker": {
+        "name": "Riot Control Officer",
+        "portrait": "",
+        "note": "Intro - Cop with the SDU",
+        "pack": "hk_coda",
+        "id": "563156c3626632fc21006c26",
+        "characterId": "name_riotcontrolofficer",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The cop blinked confusedly, then half-turned to the SDU officer at his side.{{/GM}}\n\nSir? Should we pursue th--"
+    },
+    {
+      "id": "417f29caee6e99d26ab1",
+      "characterId": "name_riotcontrolofficer",
+      "key": "560dba1d643661e016004ecf_10",
+      "reason": "These are the ordinary cop/constable's lines; the action beats distinguish him from the SDU officer he turns to. The SDU Captain's replies remain on nodes 3, 5, 7, 9 and 12.",
+      "group": "earlier",
+      "fromName": "sducaptain",
+      "sourceSpeaker": {
+        "name": "Riot Control Officer",
+        "portrait": "",
+        "note": "Intro - Cop with the SDU",
+        "pack": "hk_coda",
+        "id": "563156c3626632fc21006c26",
+        "characterId": "name_riotcontrolofficer",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The cop blinked confusedly, then half-turned to the SDU officer at his side.{{/GM}}\n\nAPB? I don't know anything about any--"
+    },
+    {
+      "id": "1e8bae39eaec8373b264",
+      "characterId": "name_riotcontrolofficer",
+      "key": "560dba1d643661e016004ecf_11",
+      "reason": "These are the ordinary cop/constable's lines; the action beats distinguish him from the SDU officer he turns to. The SDU Captain's replies remain on nodes 3, 5, 7, 9 and 12.",
+      "group": "earlier",
+      "fromName": "sducaptain",
+      "sourceSpeaker": {
+        "name": "Riot Control Officer",
+        "portrait": "",
+        "note": "Intro - Cop with the SDU",
+        "pack": "hk_coda",
+        "id": "563156c3626632fc21006c26",
+        "characterId": "name_riotcontrolofficer",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "This is your final warning! STAY WHERE YOU ARE and PUT YOUR HANDS--"
+    },
+    {
+      "id": "805d2270f608441fd7df",
+      "characterId": "name_needlenose",
+      "key": "560c5be2643661ac15004d4e_28",
+      "reason": "These replies belong to the troll working the panel; the human ganger explicitly addresses him as Needlenose.",
+      "group": "earlier",
+      "fromName": "Thrill Ganger",
+      "sourceSpeaker": {
+        "name": "Needlenose",
+        "portrait": "",
+        "note": "Intro Looter",
+        "pack": "hk_coda",
+        "id": "561c2102366437640c0027ee",
+        "characterId": "name_needlenose",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The troll at the door panel grunted in response.{{/GM}}\n\nDon't rush me! I think I've almost--"
+    },
+    {
+      "id": "be431a61dcb2786d71f1",
+      "characterId": "name_needlenose",
+      "key": "560c5be2643661ac15004d4e_32",
+      "reason": "These replies belong to the troll working the panel; the human ganger explicitly addresses him as Needlenose.",
+      "group": "earlier",
+      "fromName": "Thrill Ganger",
+      "sourceSpeaker": {
+        "name": "Needlenose",
+        "portrait": "",
+        "note": "Intro Looter",
+        "pack": "hk_coda",
+        "id": "561c2102366437640c0027ee",
+        "characterId": "name_needlenose",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Ow! Goddamned piece of shit panel!\n\n{{GM}}He rubbed his burnt and blackened fingertips, cursing like a sailor under his breath.{{/GM}}\n\nI told you not to rush me, man! Now my fingers are all burnt!"
+    },
+    {
+      "id": "05c12012d94746db06c4",
+      "characterId": "name_needlenose",
+      "key": "560c5be2643661ac15004d4e_51",
+      "reason": "These replies belong to the troll working the panel; the human ganger explicitly addresses him as Needlenose.",
+      "group": "earlier",
+      "fromName": "Thrill Ganger",
+      "sourceSpeaker": {
+        "name": "Needlenose",
+        "portrait": "",
+        "note": "Intro Looter",
+        "pack": "hk_coda",
+        "id": "561c2102366437640c0027ee",
+        "characterId": "name_needlenose",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Ow! Goddamned piece of shit panel!\n\n{{GM}}He rubbed his burnt and blackened fingertips, cursing like a sailor under his breath.{{/GM}}\n\nBe lucky if those cops around the corner didn't hear that--\n\n{{GM}}He broke his sentence off, biting his tongue, his cheeks turning red with embarrassment.{{/GM}}"
+    },
+    {
+      "id": "4e9e84d66f7cd0afd8f3",
+      "characterId": "name_needlenose",
+      "key": "560c5be2643661ac15004d4e_53",
+      "reason": "These replies belong to the troll working the panel; the human ganger explicitly addresses him as Needlenose.",
+      "group": "earlier",
+      "fromName": "Thrill Ganger",
+      "sourceSpeaker": {
+        "name": "Needlenose",
+        "portrait": "",
+        "note": "Intro Looter",
+        "pack": "hk_coda",
+        "id": "561c2102366437640c0027ee",
+        "characterId": "name_needlenose",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The troll looked hurt.{{/GM}}\n\nWhat? I only said that--"
+    },
+    {
+      "id": "b74b70f110165c3bf55a",
+      "characterId": "name_wallacekoo",
+      "key": "564d03236266328c12006ba2_1",
+      "reason": "The pockmarked mage is explicitly named Koo, sneers down at Qiu, and tells Lam that he recruited him. Actorless lines inherited Lam.",
+      "group": "earlier",
+      "fromName": "Lam",
+      "sourceSpeaker": {
+        "name": "Wallace Koo",
+        "portrait": "NPC_HumanMale_Shadows_WallaceKoo",
+        "note": "SDU Mage",
+        "pack": "hk_coda",
+        "id": "569edd1e626632ac28005473",
+        "characterId": "name_wallacekoo",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Of course it worked. It was my plan.\n\n{{GM}}He sneers down at Qiu.{{/GM}}\n\nAnd there she is, the company woman herself. Got anything to say for yourself, Qiu? Any more edicts from Mitsuhama to deliver?"
+    },
+    {
+      "id": "bfa13fa8fdda880e1bd1",
+      "characterId": "name_wallacekoo",
+      "key": "564d03236266328c12006ba2_3",
+      "reason": "The pockmarked mage is explicitly named Koo, sneers down at Qiu, and tells Lam that he recruited him. Actorless lines inherited Lam.",
+      "group": "earlier",
+      "fromName": "Lam",
+      "sourceSpeaker": {
+        "name": "Wallace Koo",
+        "portrait": "NPC_HumanMale_Shadows_WallaceKoo",
+        "note": "SDU Mage",
+        "pack": "hk_coda",
+        "id": "569edd1e626632ac28005473",
+        "characterId": "name_wallacekoo",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}His lips curl into a smug grin.{{/GM}}\n\nDidn't think so."
+    },
+    {
+      "id": "3cfd9b80f5e6ece8d137",
+      "characterId": "name_wallacekoo",
+      "key": "564d03236266328c12006ba2_5",
+      "reason": "The pockmarked mage is explicitly named Koo, sneers down at Qiu, and tells Lam that he recruited him. Actorless lines inherited Lam.",
+      "group": "earlier",
+      "fromName": "Lam",
+      "sourceSpeaker": {
+        "name": "Wallace Koo",
+        "portrait": "NPC_HumanMale_Shadows_WallaceKoo",
+        "note": "SDU Mage",
+        "pack": "hk_coda",
+        "id": "569edd1e626632ac28005473",
+        "characterId": "name_wallacekoo",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}He rolls his eyes.{{/GM}}\n\nOf course she did. We strip everything that Mitsuhama and the Executive Council's task force know about our operation from Qiu's mind via magical interrogation. Then she suffers an \"accident.\" \n\n{{GM}}He nods his head at you.{{/GM}}\n\nAnd your pet shadowrunner takes the fall for it."
+    },
+    {
+      "id": "37305bb3daebb7110670",
+      "characterId": "name_wallacekoo",
+      "key": "564d03236266328c12006ba2_7",
+      "reason": "The pockmarked mage is explicitly named Koo, sneers down at Qiu, and tells Lam that he recruited him. Actorless lines inherited Lam.",
+      "group": "earlier",
+      "fromName": "Lam",
+      "sourceSpeaker": {
+        "name": "Wallace Koo",
+        "portrait": "NPC_HumanMale_Shadows_WallaceKoo",
+        "note": "SDU Mage",
+        "pack": "hk_coda",
+        "id": "569edd1e626632ac28005473",
+        "characterId": "name_wallacekoo",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}The pockmarked mage butts in, cutting him off.{{/GM}}\n\nRemember who you're talking to, golden boy. I recruited you into this organization.\n\nI don't need instructions from you."
+    },
+    {
+      "id": "73ccded1ff9e7a9fee25",
+      "characterId": "name_wallacekoo",
+      "key": "564d03236266328c12006ba2_10",
+      "reason": "The pockmarked mage is explicitly named Koo, sneers down at Qiu, and tells Lam that he recruited him. Actorless lines inherited Lam.",
+      "group": "earlier",
+      "fromName": "Lam",
+      "sourceSpeaker": {
+        "name": "Wallace Koo",
+        "portrait": "NPC_HumanMale_Shadows_WallaceKoo",
+        "note": "SDU Mage",
+        "pack": "hk_coda",
+        "id": "569edd1e626632ac28005473",
+        "characterId": "name_wallacekoo",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}Koo jerks his head in your direction.{{/GM}}\n\nLook, the poor fool is trying to move.\n\nWe've ensnared your essence, asshole. You belong to us now."
+    },
+    {
+      "id": "e5896d07c894e2de71b3",
+      "characterId": "name_wallacekoo",
+      "key": "564d03236266328c12006ba2_14",
+      "reason": "The pockmarked mage is explicitly named Koo, sneers down at Qiu, and tells Lam that he recruited him. Actorless lines inherited Lam.",
+      "group": "earlier",
+      "fromName": "Lam",
+      "sourceSpeaker": {
+        "name": "Wallace Koo",
+        "portrait": "NPC_HumanMale_Shadows_WallaceKoo",
+        "note": "SDU Mage",
+        "pack": "hk_coda",
+        "id": "569edd1e626632ac28005473",
+        "characterId": "name_wallacekoo",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "Your partner. I can't read her aura at all.\n\n{{GM}}The frown deepens.{{/GM}}\n\nIt's... strange. It's like there's nothing there."
+    },
+    {
+      "id": "7a544efd3908cbcbd064",
+      "characterId": "name_wallacekoo",
+      "key": "565f3a6b62663208210043e7_17",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_wallacekoo",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>From: Koo, Wallace\n>>To: Lam, Andy\n>>Subject: Package Delivery.\n\nEverything is ready on our end. Now you need to hold up your end of the deal.\n\nThe package has to be delivered before the wildcard leaves the Evidence Room, or this whole thing is going to get messy."
+    },
+    {
+      "id": "3a445613bbc48b38a016",
+      "characterId": "name_wallacekoo",
+      "key": "565f3a6b62663208210043e7_20",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_wallacekoo",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "If things do get messy, it's your ass, Lam. Krait wants this to go by the numbers, and that means both the package and the wildcard caught in the same trap. We can't chance the package catching a bullet before we can question her, and a firefight in the hallway could raise questions.\n\nYou know your job. Do it well, and you'll get what you were promised.\n\n-Koo"
+    },
+    {
+      "id": "d7be2d4aeb5eb6a50d03",
+      "characterId": "name_wallacekoo",
+      "key": "565f3a6b62663208210043e7_73",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_wallacekoo",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>From: Koo, Wallace\n>>To: Lam, Andy\n>>Subject: Keep your mouth shut.\n\nDon't make me regret the fact that I brought you onto this team. Quit haranguing Krait with your high-minded bullshit - she's a busy woman, and she doesn't want to hear it."
+    },
+    {
+      "id": "749b40b720094c60a468",
+      "characterId": "name_wallacekoo",
+      "key": "565f3a6b62663208210043e7_74",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_wallacekoo",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "Krait is a businesswoman. She's isn't in this to change things, she just wants to get paid.\n\nIf you keep harping about what \"the people\" need, you're gonna piss her off, and then we'll both land on her shit list."
+    },
+    {
+      "id": "d1d4ea8b32aa4f1948b6",
+      "characterId": "name_wallacekoo",
+      "key": "565f3a6b62663208210043e7_75",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_wallacekoo",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "I get that you have ideals. I respect them. But repeat this to yourself until it sinks in: \"the people\" aren't paying us. *Ares* is.\n\nWe do what they say, and sometimes that means hurting people. Sack up and deal with it."
+    },
+    {
+      "id": "273c714c34980338a106",
+      "characterId": "name_wallacekoo",
+      "key": "565f3a6b62663208210043e7_77",
+      "reason": "Conversation owner is 'Qiu'; the convo name matched 'Pirate' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to.",
+      "group": "earlier",
+      "fromName": "Qiu",
+      "sourceSpeaker": {
+        "name": "Recovered PDA",
+        "portrait": "",
+        "note": "Pirate Barge - Lam's PDA",
+        "pack": "hk_coda",
+        "id": "5665d987626632682e001697",
+        "characterId": "name_wallacekoo",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": "Remember, Lam: ultimately, everything we're doing is for the greater good. Just wait until you see what's happening in Tai Po with your own eyes... the change that you're looking for is coming, and as long as everything goes according to plan, it'll be here before you know it.\n\nPlay it cool, and everything will be just fine.\n\n-Koo"
+    },
+    {
+      "id": "682e08a92806500b8a09",
+      "characterId": "name_chorusofservitors",
+      "key": "554151b23234370831001a80_15",
+      "reason": "The action beats explicitly say the servitors echo the Queen as a visually and verbally distinct chorus.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": {
+        "name": "Chorus of Servitors",
+        "portrait": "",
+        "note": "Showdown s2",
+        "pack": "HongKong",
+        "id": "558d98cf6266320c34006443",
+        "characterId": "name_chorusofservitors",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}In the corners of the room, servitor creatures echo their queen's words, the garbled sounds piping through gaps in their enamel-lined carapaces.{{/GM}}\n\n...coooome to usssss..."
+    },
+    {
+      "id": "97e1e05ab2ad7a545ac8",
+      "characterId": "name_chorusofservitors",
+      "key": "554151b23234370831001a80_18",
+      "reason": "The action beats explicitly say the servitors echo the Queen as a visually and verbally distinct chorus.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": {
+        "name": "Chorus of Servitors",
+        "portrait": "",
+        "note": "Showdown s2",
+        "pack": "HongKong",
+        "id": "558d98cf6266320c34006443",
+        "characterId": "name_chorusofservitors",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "...aaallll are wellllcome..."
+    },
+    {
+      "id": "d138b414c8b4ce4e90e0",
+      "characterId": "name_chorusofservitors",
+      "key": "554151b23234370831001a80_51",
+      "reason": "The action beats explicitly say the servitors echo the Queen as a visually and verbally distinct chorus.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": {
+        "name": "Chorus of Servitors",
+        "portrait": "",
+        "note": "Showdown s2",
+        "pack": "HongKong",
+        "id": "558d98cf6266320c34006443",
+        "characterId": "name_chorusofservitors",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "...slaaaave-thiiiing..."
+    },
+    {
+      "id": "a8238131a4fa52161b9a",
+      "characterId": "name_chorusofservitors",
+      "key": "555a5164323437080f00276b_4",
+      "reason": "The action beat explicitly identifies the servitors speaking together, distinct from Qian Ya.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": {
+        "name": "Chorus of Servitors",
+        "portrait": "",
+        "note": "Showdown s2",
+        "pack": "HongKong",
+        "id": "558d98cf6266320c34006443",
+        "characterId": "name_chorusofservitors",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "...asssssendency..."
+    },
+    {
+      "id": "7722a7c43c6992e69d11",
+      "characterId": "name_drunkheoismuggler",
+      "key": "5585e03e626632881500678d_7",
+      "reason": "Node 7 says the first smuggler's companion cuts in and reeks of alcohol; node 9 continues that drunken companion's reply.",
+      "group": "earlier",
+      "fromName": "Heoi Smuggler",
+      "sourceSpeaker": {
+        "name": "Drunk Heoi Smuggler",
+        "portrait": "",
+        "note": "Transient_DreamConvo",
+        "pack": "HongKong",
+        "id": "55c299336266321c2d001f88",
+        "characterId": "name_drunkheoismuggler",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "{{GM}}His companion cuts in. You catch a healthy whiff of alcohol on his breath.{{/GM}}\n\nThat isn't gonna happen to us. No way. Only the lowest of the low wind up in the Walled City.\n\nSo like he said, we're going further downstream. Soon as our things are packed, we're out of here."
+    },
+    {
+      "id": "6baed8d2b0a5c0b71880",
+      "characterId": "name_drunkheoismuggler",
+      "key": "5585e03e626632881500678d_9",
+      "reason": "Node 7 says the first smuggler's companion cuts in and reeks of alcohol; node 9 continues that drunken companion's reply.",
+      "group": "earlier",
+      "fromName": "Heoi Smuggler",
+      "sourceSpeaker": {
+        "name": "Drunk Heoi Smuggler",
+        "portrait": "",
+        "note": "Transient_DreamConvo",
+        "pack": "HongKong",
+        "id": "55c299336266321c2d001f88",
+        "characterId": "name_drunkheoismuggler",
+        "reason": "The game displays this registry speaker without requiring field 14."
+      },
+      "text": "We could say the same to you. You're staying here in Heoi, after all.\n\nOf the three of us, you're the one who's most likely to need it."
+    },
+    {
+      "id": "f8b1a6adfb7b842f9cbd",
+      "characterId": "name_tsunamicaptain",
+      "key": "54eb7d0b306364000a0084da_1",
+      "reason": "A consistent stale actor GUID marks the mercenary commander's side of the exchange. The surviving scene stand-in is named Tsunami Captain; he addresses Wright and speaks of 'my team,' while nodes 0, 2 and 4 remain Tigath.",
+      "group": "earlier",
+      "fromName": "Tigath Wright",
+      "sourceSpeaker": null,
+      "text": "Don't rush me. You hauled my team halfway across the world for this little adventure of yours, and we've just gotten off the plane. The contract says we'll be ready by 0300 hours, and we will.\n\nIn the meantime, get the hell off my back."
+    },
+    {
+      "id": "682fcc80c3d730b4fbe1",
+      "characterId": "name_tsunamicaptain",
+      "key": "54eb7d0b306364000a0084da_3",
+      "reason": "A consistent stale actor GUID marks the mercenary commander's side of the exchange. The surviving scene stand-in is named Tsunami Captain; he addresses Wright and speaks of 'my team,' while nodes 0, 2 and 4 remain Tigath.",
+      "group": "earlier",
+      "fromName": "Tigath Wright",
+      "sourceSpeaker": null,
+      "text": "{{GM}}The mercenary commander is utterly unimpressed by Tigath's impotent rage.{{/GM}}\n\nSpare me. That kind of line might work on rank and file troops, but this isn't my first day on the job. Without my troops, you'd be stuck hiring local scrubs with zip-guns. \n\nAs it is, I'm only here because my boss likes your brother."
+    },
+    {
+      "id": "3c50d8fc906004295893",
+      "characterId": "name_tsunamicaptain",
+      "key": "54eb7d0b306364000a0084da_5",
+      "reason": "A consistent stale actor GUID marks the mercenary commander's side of the exchange. The surviving scene stand-in is named Tsunami Captain; he addresses Wright and speaks of 'my team,' while nodes 0, 2 and 4 remain Tigath.",
+      "group": "earlier",
+      "fromName": "Tigath Wright",
+      "sourceSpeaker": null,
+      "text": "I'll do my job, Wright. That's what you're paying me for. You do yours. \n\nI want to get out of this forsaken pit and catch the next flight back home."
+    },
+    {
+      "id": "59a66d62841095276927",
+      "characterId": "name_ansonchungsun",
+      "key": "55440e133234317419003c72_2",
+      "reason": "These messages explicitly name Chung-Sun, Anson as their sender and use his ACS signature. Gobbet's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Gobbet",
+      "sourceSpeaker": null,
+      "text": ">>*Chung-Sun, Anson*\n>>to: Beasley, Malvina\n\nWe need to talk about these new regulations that you keep handing down. Look, I used to be a merchant marine - I get it, I know how important procedure is on a boat, and I know the mindset that you're working against. But some of these new regs are bordering on draconian, and they're getting in the way of our maintenance crews downstairs."
+    },
+    {
+      "id": "825c60598edf255abaa8",
+      "characterId": "name_ansonchungsun",
+      "key": "55440e133234317419003c72_3",
+      "reason": "These messages explicitly name Chung-Sun, Anson as their sender and use his ACS signature. Gobbet's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Gobbet",
+      "sourceSpeaker": null,
+      "text": "Order is a good thing. Micromanaging isn't. So let's talk about it, okay?\n\n-ACS"
+    },
+    {
+      "id": "088e908d9077b5edd911",
+      "characterId": "name_ansonchungsun",
+      "key": "55440e133234317419003c72_4",
+      "reason": "These messages explicitly name Chung-Sun, Anson as their sender and use his ACS signature. Gobbet's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Gobbet",
+      "sourceSpeaker": null,
+      "text": ">>*Chung-Sun, Anson*\n>>to: Huang, Cadmus\n\nWe've got a hell of an infestation going on in the lower levels, and we need to start doing something about it. Can I count on you and your boys to help me with this? I know that M. would frown on what I'm proposing, but she isn't doing anything to help. We have to take matters into our own hands before things get ugly.\n\n-ACS"
+    },
+    {
+      "id": "76a23e5acb9c1ec727ea",
+      "characterId": "name_ansonchungsun",
+      "key": "55440e133234317419003c72_5",
+      "reason": "These messages explicitly name Chung-Sun, Anson as their sender and use his ACS signature. Gobbet's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Gobbet",
+      "sourceSpeaker": null,
+      "text": ">>*Chung-Sun, Anson*\n>>to: Huang, Cadmus\n\nThis was exactly what I was afraid of, C. Those bloody rats have eaten us out of house and home, and now that their food supply is gone, they've decided to turn on us.\n\nIt's pretty clear that M. can't - or won't - use her magic to fix this. So it's on us to deal with the fallout."
+    },
+    {
+      "id": "8b43bb2f3aad676a1a00",
+      "characterId": "name_ansonchungsun",
+      "key": "55440e133234317419003c72_6",
+      "reason": "These messages explicitly name Chung-Sun, Anson as their sender and use his ACS signature. Gobbet's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Gobbet",
+      "sourceSpeaker": null,
+      "text": "I've had the upstairs maintenance crews set aside a couple of containers as a quarantine area/sickroom. It's inevitable that we're gonna start seeing people getting sick, and we need a place to shelve them.\n\nIf we don't do this, we're going to have a panic on our hands. VITAS deaths aren't pretty.\n\n-ACS"
+    },
+    {
+      "id": "e0460b38468da9ba691c",
+      "characterId": "name_ansonchungsun",
+      "key": "55440e133234317419003c72_7",
+      "reason": "These messages explicitly name Chung-Sun, Anson as their sender and use his ACS signature. Gobbet's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Gobbet",
+      "sourceSpeaker": null,
+      "text": ">>*Chung-Sun, Anson*\n>>to: Huang, Yasmin\n\nYas,\n\nTell your brother that I got his note, and that I'll be there. I don't know what all of this is about, but I have a guess, and if I'm right... well, I'm in. Things have to change around here, for all of our sakes.\n\n-ACS"
+    },
+    {
+      "id": "5c067fc3565933c3257a",
+      "characterId": "name_millionshuang",
+      "key": "556d00e43234312c01003a3c_6",
+      "reason": "The terminal entry explicitly names Huang, Millions as its author. Is0bel's name identifies the mission, not the author.",
+      "group": "earlier",
+      "fromName": "Is0bel",
+      "sourceSpeaker": {
+        "name": "Terminal",
+        "portrait": "",
+        "note": "",
+        "pack": "HongKong",
+        "id": "55897a5a613464581a001ad8",
+        "characterId": "name_millionshuang",
+        "reason": "This is a device/document display label. Keep reviewed narration, interface voice or named message author rather than treating the display surface as a new person."
+      },
+      "text": ">>*Huang, Millions*\n\nThe damned sprinklers went off again. The entire kitchen was flooded, and Chef Bun quit.\n\nWe're going to have to go with third-party caterers for the big event this weekend, because we sure as hell can't steam a few thousand clams without any kitchen staff."
+    },
+    {
+      "id": "89384cb6813ee5bb3095",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_1",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "{{GM}}The shorter of the transients slowly shifts his attention to you. His voice comes out hollow and empty.{{/GM}}\n\nYou're one of Cheng's.\n\n{{GM}}It isn't a question.{{/GM}}"
+    },
+    {
+      "id": "ee581bdad9996c208047",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_2",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Well hopefully, she'll let you leave. \n\n{{GM}}He nods his head toward the Heoi gates, and the open road beyond.{{/GM}}\n\nThat's what we're doing. Getting the hell out of here while we still can."
+    },
+    {
+      "id": "6517b797dab6273a15a7",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_3",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Fine. Stay quiet. We're getting the hell out of here while we still can."
+    },
+    {
+      "id": "56dec1f1769e9db9ec05",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_4",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Lucky you. Then you can leave.\n\n{{GM}}He nods his head toward the Heoi gates, and the open road beyond.{{/GM}}\n\nThat's what we're doing. Getting the hell out of here while we still can."
+    },
+    {
+      "id": "3367d0954ad26f8998d6",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_5",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "If you're smart, you'll follow us. Everyone with half a brain is getting out of this place."
+    },
+    {
+      "id": "9cd89b55f1c8670ecf3d",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_6",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Your funeral.\n\nNothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort."
+    },
+    {
+      "id": "4d2b99d24413475501c7",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_7",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Smart $(l.man). \n\nNothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort."
+    },
+    {
+      "id": "0a1035518b8fe3e1a8f7",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_8",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "You're either a fool, or you're crazy. \n\nNothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort."
+    },
+    {
+      "id": "c3a1fe6b1f22912d641b",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_10",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Just like when we were kids. And we heard the stories of the Yama Kings. \n\n{{GM}}The two exchange glances.{{/GM}}\n\nBut they weren't just dreams this time, they were signs. Warnings."
+    },
+    {
+      "id": "9b0f6c86a9275871be32",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_11",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "You don't know?\n\n{{GM}}He grunts.{{/GM}}\n\n...S'pose that you wouldn't. You're an outsider here. Didn't grow up in the Walled City, like we did."
+    },
+    {
+      "id": "46e7e386875d26c712d9",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_12",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "To answer your question, *they* are coming. The Yama Kings. Just like the ones in the old stories.\n\nBeen havin' dreams about them, just like I did as a kid. But they weren't just dreams this time, they were signs. Warnings."
+    },
+    {
+      "id": "52b3910816cd57af1df5",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_14",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "The kind that you don't ignore.\n\n{{GM}}He stoops to begin pulling his bags off of the sidewalk and out of the gutter.{{/GM}}\n\nC'mon, Shen. It's time to go."
+    },
+    {
+      "id": "6ef9c314d18aa254c75c",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_15",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Just what my grandfather told me - respect ghosts and gods but keep away from them.\n\n{{GM}}He stoops to begin pulling his bags off of the sidewalk and out of the gutter.{{/GM}}\n\nC'mon, Shen. It's time to go."
+    },
+    {
+      "id": "84f8484fd5a241dc109a",
+      "characterId": "name_departingtransient",
+      "key": "559d82ed62663268440067a6_16",
+      "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen.",
+      "group": "earlier",
+      "fromName": "Human Transient",
+      "sourceSpeaker": null,
+      "text": "Sure.\n\n{{GM}}He stoops to begin pulling his bags off of the sidewalk and out of the gutter.{{/GM}}\n\nC'mon, Shen. Let's get out of here."
+    },
+    {
+      "id": "9e06eff15d6085fe9d30",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_0",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "{{GM}}A bedraggled old woman looks up from her sewing at the sound of your approach.{{/GM}}\n\nClothing. Clothing! I have good-quality clothing for sale!"
+    },
+    {
+      "id": "d3c9bdfa364d49708336",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_2",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She locks eyes with you, nodding feverishly.{{/GM}}\n\nAnything else? Surely you want more, yes?"
+    },
+    {
+      "id": "8785e1511facb2aa0b41",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_3",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "Interesting? Here? No. Nothing changes here. Nothing changes.\n\n{{GM}}She settles her weight with an audible harrumph.{{/GM}}\n\nStrangler Bao is the big man now. He is verrrry important. Verrrry impatient. You know Bao?"
+    },
+    {
+      "id": "11b82cb2a8a57d334a3c",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_4",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "You tell your *friend* that he still owes me for that suit. I don't sew for nothing! You can't eat air! "
+    },
+    {
+      "id": "265062372d30aa4a566c",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_5",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "Well, he requested a suit, and it took only one day longer than expected. The bastard refused to accept it!\n\n{{GM}}She spits.{{/GM}}\n\nYou see your friend Bao, you tell him that he still owes me for my time. I don't sew for nothing! You can't eat air!"
+    },
+    {
+      "id": "70c8059d0c95fa81051e",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_7",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She nods sagely.{{/GM}}\n\nYou see that you do.\n\nNow. What else do you want?"
+    },
+    {
+      "id": "c2d3cc0d1d3973751a0a",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_8",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She nods vigorously.{{/GM}}\n\nMe too! You know, he requested a special suit from me, and when I got it to him one day late, he wouldn't pay for it! I don't sew for nothing! You can't eat air!"
+    },
+    {
+      "id": "8d1e8c643596b9a3d12c",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_10",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "I know! You see him, you tell him that he still owes me for my time. I didn't sew those hems for nothing!"
+    },
+    {
+      "id": "71e47a151736bdaddf2a",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_11",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "{{GM}}She cocks her head like a dog listening to a noise that it can't understand.{{/GM}}\n\nProsperity?\n\n{{GM}}She sounds it out to herself.{{/GM}}\n\nI don't know what that means."
+    },
+    {
+      "id": "47dcb80f48b73aa00f6f",
+      "characterId": "name_merchant2",
+      "key": "54da9323323437d884007add_12",
+      "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant.",
+      "group": "earlier",
+      "fromName": "Merchant 1",
+      "sourceSpeaker": null,
+      "text": "Welcome back! Need more clothes? Of course you do, everyone does!"
+    },
+    {
+      "id": "02be37160c328dd3fa29",
+      "characterId": "name_triadenforcer2",
+      "key": "54e4ced9343061c011000f9d_16",
+      "reason": "This combat rally is explicitly sourced to actor 54e273ce653937bc16000278, a human-pistol gantry guard. He is a different scene actor from Rooster's dining-room guard 54dd4299653937e813004237, who speaks the five cowardly lines in DiningRoomConvo.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "There's the traitor. It won't take nothin' for that coward to spill our secrets, so put a bullet in his brain.\n\n{{GM}}The guard motions to you.{{/GM}}\n\nMan who downs the runner gets a drink - on me. Now move!"
+    },
+    {
+      "id": "4f687a91fe2d667ab0fd",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_2",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "Nice try, but back off. You don't get in here. Nobody else does."
+    },
+    {
+      "id": "064bc37b01cd66c625b3",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_4",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "It isn't my decision. Auntie Cheng gave orders.\n\nBesides which, there're a hundred thousand other beggars behind her who'd just love to get in here. They've been banging at the gates all day. You think I should let them all through?"
+    },
+    {
+      "id": "01b5990a89c8c6b95935",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_6",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "I don't know your family, woman. You probably don't even have one.\n\n*I,* on the other hand, *do* have people in Heoi. And if I disobey Auntie Cheng, what happens to them won't be pretty."
+    },
+    {
+      "id": "df837010456bf3cd7a71",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_7",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "If they were content to pass through, she probably wouldn't. But that isn't what these people do. They get out, and they try to stay here."
+    },
+    {
+      "id": "fa15b5846992b2febdf4",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_8",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "With everything that's going down, the last thing that Kindly wants to have to worry about is the population of Heoi suddenly tripling. So we aren't taking anybody.\n\nPeriod."
+    },
+    {
+      "id": "18649e02566a3f514591",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_10",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "You be my guest, woman. Bring as many friends as you like.\n\n{{GM}}He pats a conspicuous bulge under his jacket.{{/GM}}\n\nI'll make sure to have a bullet for each of you."
+    },
+    {
+      "id": "e7627ad5fd438c1debc1",
+      "characterId": "name_triadenforcer3",
+      "key": "559d838062663268440067b9_11",
+      "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations.",
+      "group": "earlier",
+      "fromName": "Triad Enforcer 1",
+      "sourceSpeaker": null,
+      "text": "Exactly. With everything that's going down, the last thing that Kindly wants to have to worry about is the population of Heoi suddenly tripling. So we aren't taking anybody.\n\nPeriod."
+    },
+    {
+      "id": "8d32f3ca7367fc2fc1c4",
+      "characterId": "narrator",
+      "key": "555a5164323437080f00276b_106",
+      "reason": "This node is entirely untagged third-person action describing Gobbet; it contains no spoken dialogue and belongs to the narrator bucket.",
+      "group": "earlier",
+      "fromName": "Qian Ya",
+      "sourceSpeaker": null,
+      "text": "Gobbet's brow furrows. She looks surprised - and uneasy.\n\nShe crouches slightly, dropping into a ready stance."
+    },
+    {
+      "id": "f3214f42a255d7bf91c3",
+      "characterId": "player-character",
+      "name": "Player character",
+      "key": "bark_bd452c22d5791272@player",
+      "group": "blocked",
+      "label": "Player voice not configured",
+      "text": "Light and dark balance is key to maintain good Qi.",
+      "reason": "The game can choose the protagonist for this bark. Named companion versions are already voiced, but the player-character version has no configured voice mapping.",
+      "blockedReason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+    },
+    {
+      "id": "60fb519755b02c2ef3e5",
+      "characterId": "player-character",
+      "name": "Player character",
+      "key": "bark_4e2974eac256bbd8@player",
+      "group": "blocked",
+      "label": "Player voice not configured",
+      "text": "It's open! Let's go!",
+      "reason": "The game can choose the protagonist for this bark. Named companion versions are already voiced, but the player-character version has no configured voice mapping.",
+      "blockedReason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+    }
+  ]
+}

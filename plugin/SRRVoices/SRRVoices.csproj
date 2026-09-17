@@ -32,6 +32,7 @@
     <Compile Include="LightScriptFix.cs" />
     <Compile Include="VoicePack.cs" />
     <Compile Include="VoicePlayer.cs" />
+    <Compile Include="BarkDucking.cs" />
     <Compile Include="ConversationPatches.cs" />
     <Compile Include="BorderlessWindow.cs" />
     <Compile Include="InspectPatch.cs" />

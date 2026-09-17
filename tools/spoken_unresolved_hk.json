@@ -20,6 +20,11 @@
   "text": ">>SDU_TRAININGROOM_SOUTH\n\n>>TURRET STATUS:: $(scene.SouthTurretsStatus)\n>>LAUNCHER STATUS:: $(scene.SouthLauncherStatus)"
  },
  {
+  "key": "565f3a6b62663208210043e7_56",
+  "char": "Computer",
+  "text": ">>LIVECHAT\n\n[1] [CHAT] >>$++(L.NAME)."
+ },
+ {
   "key": "56098865643661c8160012df_37",
   "char": "Kindly Cheng",
   "text": "See that you do. I'll be waiting.\n\nOh, and $(l.name)... I'm sure that the police confiscated the cong that you procured from Eddie Tang. The one that I paid you to retrieve for me.\n\nGet it back."
@@ -55,9 +60,9 @@
   "text": "Ha ha, very funny. Listen $(L.guy), I don't know you. I don't like people I don't know.\n\nWhat are you doing here? Who sent you?"
  },
  {
-  "key": "565f3a6b62663208210043e7_56",
-  "char": "Qiu",
-  "text": ">>LIVECHAT\n\n[1] [CHAT] >>$++(L.NAME)."
+  "key": "56787587626632bc06006fa0_15",
+  "char": "Raymond",
+  "text": "Hello? $(l.firstname), is that you?"
  },
  {
   "key": "55834c0d30303120180000a8_2",
@@ -78,11 +83,6 @@
   "key": "54dcfec1303031bc0a006c6f_425",
   "char": "gimmesomenuyen888",
   "text": ">>>>>[Uh…]<<<<<\n \n- gimmesomenuyen888 <22:11:38/08-16-56>"
- },
- {
-  "key": "5601e315626632941e0014eb_173",
-  "char": "Gustoes",
-  "text": ">>>>>[Eww.]<<<<<\n\n- Gustoes <17:13:24/11-03-56>"
  },
  {
   "key": "54dcfec1303031bc0a006c6f_264",
@@ -118,5 +118,45 @@
   "key": "54dcfec1303031bc0a006c6f_343",
   "char": "TitaDarling",
   "text": ">>>>>[Kumusta!]<<<<<\n \n- TitaDarling <23:19:32/08-14-56>"
+ },
+ {
+  "key": "5583852530303198170031ca_8",
+  "char": "Mei Lin-Jiao",
+  "text": "{{GM}}>>RE: Datastore Passcodes Request\n>>*Magical Research*\n>>to: Shan Lee{{/GM}}\n\nNo."
+ },
+ {
+  "key": "5583852530303198170031ca_12",
+  "char": "Mei Lin-Jiao",
+  "text": "{{GM}}>>RE: Datastore Passcodes Request\n>>*Vice President of Magical Research*\n>>to: Shan Lee{{/GM}}\n\nAttached are the passcodes for my department's core system terminal. You will access the system only under my direct supervision."
+ },
+ {
+  "key": "55ce278b643661e81700140a_4",
+  "char": "Mei Lin-Jiao",
+  "text": "{{GM}}>>RE: Datastore Passcodes Request\n>>*Magical Research*\n>>to: Shan Lee{{/GM}}\n\nNo."
+ },
+ {
+  "key": "55ce278b643661e81700140a_8",
+  "char": "Mei Lin-Jiao",
+  "text": "{{GM}}>>RE: Datastore Passcodes Request\n>>*Vice President of Magical Research*\n>>to: Shan Lee{{/GM}}\n\nAttached are the passcodes for my department's core system terminal. You will access the system only under my direct supervision."
+ },
+ {
+  "key": "5583852530303198170031ca_6",
+  "char": "Shan Lee",
+  "text": "{{GM}}>>Datastore Passcodes Request\n>>*Lee, Shan*\n>>to: Magical Research{{/GM}}\n\nI was informed that you're the best person to contact regarding the passcodes for the magical research center."
+ },
+ {
+  "key": "5583852530303198170031ca_10",
+  "char": "Shan Lee",
+  "text": "{{GM}}>>RE:RE: Datastore Passcodes Request\n>>*Lee, Shan*\n>>to: Magical Research{{/GM}}\n\nDear Ms. Lin-Jiao,\n\nAllow me to rephrase my earlier request: you send me the passcodes, and I'll review the magical research center's finances."
+ },
+ {
+  "key": "55ce278b643661e81700140a_2",
+  "char": "Shan Lee",
+  "text": "{{GM}}>>Datastore Passcodes Request\n>>*Lee, Shan*\n>>to: Magical Research{{/GM}}\n\nI was informed that you're the best person to contact regarding the passcodes for the magical research center."
+ },
+ {
+  "key": "55ce278b643661e81700140a_6",
+  "char": "Shan Lee",
+  "text": "{{GM}}>>RE:RE: Datastore Passcodes Request\n>>*Lee, Shan*\n>>to: Magical Research{{/GM}}\n\nDear Ms. Lin-Jiao,\n\nAllow me to rephrase my earlier request: you send me the passcodes, and I'll review the magical research center's finances."
  }
 ]

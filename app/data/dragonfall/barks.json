@@ -78,25 +78,27 @@
  },
  "bark_7e3570bf7892b247": {
   "text": "Hey! Hey, sweetie, over here!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Party Girl",
+  "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_d78645e021ed98a2": {
   "text": "Come party with me!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Party Girl",
+  "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_543255f174020c9c": {
   "text": "Well, frag me. There IS a giant bug here.",
@@ -112,24 +114,26 @@
  "bark_df5e76ebb521edaa": {
   "text": "DEEEESSSSTRRROOOOYYYYY!",
   "speaker": "Enraged Troll",
-  "sheetId": null,
+  "sheetId": "Boss_Doms",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_a1790d35992302eb": {
   "text": "...let me guess. The nameless troll.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Eiger",
+  "sheetId": "Crew_Eiger_Lv1",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_548350485cb06b49": {
   "text": "Psst... over here, buddy.",
@@ -254,14 +258,15 @@
  },
  "bark_fddf9696d4f1ce2d": {
   "text": "TARGET ACQUIRED.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Automated Security Drone",
+  "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_599630e4aaf92d40": {
   "text": "Terminal active.",
@@ -848,36 +853,39 @@
  },
  "bark_63dd2c80d477b6f5": {
   "text": "That's them! Open fire!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Mercenary Captain",
+  "sheetId": "Errant_Lv1_Captain",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_79dba94c24310564": {
   "text": "That's $(scene.himher)! Open fire!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Mercenary Captain",
+  "sheetId": "Errant_Lv1_Captain",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_d1585d53dfb6f553": {
   "text": "Target acquired.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Mercenary Enforcer",
+  "sheetId": "Errant_Lv1_Ork_Shotgun",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_cc8c25b51589dd91": {
   "text": "I'm hit!",
@@ -892,14 +900,15 @@
  },
  "bark_f508b3fd66933a88": {
   "text": "Solid hit.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Mercenary",
+  "sheetId": "Errant_Lv1_Human_Pistol",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_a66593e14365e60b": {
   "text": "Got one.",
@@ -1596,47 +1605,51 @@
  },
  "bark_691cd8ae279877ba": {
   "text": "Keep the process going, Doctor! I'll kill them myself.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Audran",
+  "sheetId": "Boss_Audran",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_e7412e7ad05b47bf": {
   "text": "One of the runners is down!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Audran",
+  "sheetId": "Boss_Audran",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_d0469130dfaa6e4c": {
   "text": "I got another one. We're almost there!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Audran",
+  "sheetId": "Boss_Audran",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_b0fd1c2d73610ea6": {
   "text": "Got... to keep going!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Audran",
+  "sheetId": "Boss_Audran",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_012fb545570c60a7": {
   "text": "The process is almost complete!",
@@ -1651,14 +1664,15 @@
  },
  "bark_bebb3863db22ae4b": {
   "text": "I'll kill you myself!",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Audran",
+  "sheetId": "Boss_Audran",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_32bcac0d46c978bf": {
   "text": "Woof!",
@@ -1750,25 +1764,27 @@
  },
  "bark_e22ff14bd65b89fb": {
   "text": "Over here, boss!",
-  "speaker": "Unknown",
+  "speaker": "Dietrich",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_2bfb9b9bd0ee851c": {
   "text": "Took you long enough.",
-  "speaker": "Unknown",
+  "speaker": "Glory",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_0144841c3a39e255": {
   "text": "Defused!",
@@ -1838,36 +1854,39 @@
  },
  "bark_e87ca77cbc2658cc": {
   "text": "This place is a dump.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Hasenkamp",
+  "sheetId": "BlitzTrust_Bronn_Lv1",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_88ac7e2da5806635": {
   "text": "Watch your step.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Hasenkamp",
+  "sheetId": "BlitzTrust_Bronn_Lv1",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_5f27df9f19dd4704": {
   "text": "Look sharp, security... doesn't look like they see us.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Hasenkamp",
+  "sheetId": "BlitzTrust_Bronn_Lv1",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_8a6f214bedeff4f2": {
   "text": "Who the hell are you?",
@@ -1904,14 +1923,15 @@
  },
  "bark_05135e69aa7343f1": {
   "text": "We'll want to stand back a bit.",
-  "speaker": "Unknown",
+  "speaker": "Eiger",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_4bad4219f03da3fa": {
   "text": "Best not get too close to those guys...",
@@ -1948,14 +1968,15 @@
  },
  "bark_8011807c7b127eb8": {
   "text": "There's something in there I want to see.",
-  "speaker": "Unknown",
+  "speaker": "Glory",
   "sheetId": null,
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_64eb4b378036cfee": {
   "text": "Let's get inside.",
@@ -2036,36 +2057,39 @@
  },
  "bark_51f84d34f1292f59": {
   "text": "You lookin' for some magic, meine Freunde?",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Zaak Flash",
+  "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_5c97bab8db3c1c6e": {
   "text": "If you've got the cash, ol' Zaak's got the flash.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Zaak Flash",
+  "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_51448bf0e583536b": {
   "text": "I've got nothin' more to say to you, thief.",
-  "speaker": "Unknown",
-  "sheetId": null,
+  "speaker": "Schrotty",
+  "sheetId": "BaseCivilian",
   "archetype": null,
   "gender": "?",
   "portrait": null,
   "nonverbal": false,
   "count": 1,
-  "kind": "actor"
+  "kind": "actor",
+  "attribution": "trigger-condition"
  },
  "bark_cb21efd76e602264": {
   "text": "I'm counting on you, boss.",

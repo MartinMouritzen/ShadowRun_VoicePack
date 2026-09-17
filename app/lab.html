@@ -158,9 +158,10 @@ async function boot(){
     fetch('data/magnific_voices.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({voices:[]})),
     api('/api/voices').catch(()=>({voices:[]}))
   ]).then(([mag, el])=>{
-    MAG=mag.voices||[];
+    const banned=new Set((S.bannedVoices||[]).map(v=>String(v.voiceId||v)));
+    MAG=(mag.voices||[]).filter(v=>!banned.has(String(v.voice_id)));
     const mine=(el.voices||[]).filter(v=>v.source==='mine'||v.source==='library'||v.category==='premade');
-    VOICES=[...MAG, ...mine];
+    VOICES=[...MAG, ...mine.filter(v=>!banned.has(String(v.voice_id)))];
     if(cur) show(cur);
   });
   const want=decodeURIComponent((location.hash||'').slice(1));
@@ -210,7 +211,8 @@ function show(id){
     // generated (so you can still try other voices), and voices already cast elsewhere are skipped.
     if(!isFullyVoiced(id)){
       const takenIds=new Set(Object.entries(S.picks||{}).filter(([pid])=>pid!==id).map(([,p])=>p.voiceId));
-      const pills=note.suggestions.filter(s=>!takenIds.has(s.voice_id));
+      const pills=note.suggestions.filter(s=>!takenIds.has(s.voice_id)&&
+        VOICES.some(v=>v.voice_id===s.voice_id));
       if(pills.length) h+=`<div style="display:flex; gap:8px; flex-wrap:wrap; margin:0 0 4px">${pills.map(s=>{
         const v=VOICES.find(x=>x.voice_id===s.voice_id);
         const isPick=s.voice_id===(pick&&pick.voiceId);
@@ -451,11 +453,24 @@ function play(btn,file){
   if(curAudio){curAudio.pause();}
   curAudio=new Audio(gaud(file)); curAudio.play();
 }
+function takenVoiceLabels(picks, cast, excludeId){
+  const uses={};
+  for(const [pid,pick] of Object.entries(picks||{})){
+    if(pid===excludeId||!pick?.voiceId) continue;
+    const c=cast[pid];
+    (uses[pick.voiceId]||=[]).push({name:c?.name||pid, lines:c?.lines?.length||0});
+  }
+  const labels={};
+  for(const [voiceId,roles] of Object.entries(uses)){
+    roles.sort((a,b)=>b.lines-a.lines||a.name.localeCompare(b.name));
+    labels[voiceId]=roles[0].name+(roles.length>1?` +${roles.length-1}`:'');
+  }
+  return labels;
+}
 function openPicker(segKey){
   pickSeg=segKey||null;
   const c=chars()[cur], note=NOTES[cur]||{}, cs=chars();
-  const takenBy={};  // voiceId -> other character name
-  for(const [pid,p] of Object.entries(S.picks||{})){ if(pid!==cur && p.voiceId) takenBy[p.voiceId]=cs[pid]?cs[pid].name:pid; }
+  const takenBy=takenVoiceLabels(S.picks,cs,cur);
   VoicePicker.open({
     voices: VOICES,
     header: pickSeg

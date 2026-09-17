@@ -10,6 +10,7 @@ namespace SRRVoices
     public class VoicePack
     {
         readonly Dictionary<string, string[]> lines = new Dictionary<string, string[]>();
+        readonly HashSet<string> unreadMessageKeys = new HashSet<string>();
         // bark key -> the conversation id(s) that bark is allowed to follow. See voicepack.gates.
         readonly Dictionary<string, string[]> gates = new Dictionary<string, string[]>();
         public string Root;    // absolute dir containing voicepack.index and clips/
@@ -23,6 +24,11 @@ namespace SRRVoices
         public bool TryGet(string key, out string[] clips)
         {
             return lines.TryGetValue(key, out clips);
+        }
+
+        public bool HasUnreadMessageVariants(string key)
+        {
+            return unreadMessageKeys.Contains(key);
         }
 
         // Is this bark only meant to be heard after a particular conversation? Most are not, and
@@ -56,6 +62,13 @@ namespace SRRVoices
                 var clips = new string[parts.Length - 1];
                 Array.Copy(parts, 1, clips, 0, clips.Length);
                 vp.lines[key] = clips;
+                int variant = key.LastIndexOf("#unread", StringComparison.Ordinal);
+                if (variant >= 0)
+                {
+                    string suffix = key.Substring(variant + 7);
+                    if (suffix == "many" || (suffix.Length == 1 && suffix[0] >= '0' && suffix[0] <= '6'))
+                        vp.unreadMessageKeys.Add(key.Substring(0, variant));
+                }
             }
             if (bad > 0 && log != null) log.LogWarning("voicepack: skipped " + bad + " malformed rows");
 

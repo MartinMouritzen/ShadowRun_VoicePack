@@ -1,0 +1,35 @@
+{
+  "30": {
+    "sourceFieldsHex": "621a0a183534626438376162333233343337373432643030313264637a18353538393761356136313334363435383161303031616462",
+    "registryId": "55897a5a613464581a001adb",
+    "registry": {
+      "name": "Husky Troll",
+      "portrait": "NPC_TrollMale_Docks_Nightjar",
+      "note": "",
+      "pack": "HongKong"
+    },
+    "sceneActorRef": "54bd87ab323437742d0012dc"
+  },
+  "31": {
+    "sourceFieldsHex": "7a18353538393761356136313334363435383161303031616461",
+    "registryId": "55897a5a613464581a001ada",
+    "registry": {
+      "name": "Young Ork",
+      "portrait": "npc_orkFemale_Gobbet",
+      "note": "",
+      "pack": "HongKong"
+    },
+    "sceneActorRef": null
+  },
+  "32": {
+    "sourceFieldsHex": "7a18353538393761356136313334363435383161303031616462",
+    "registryId": "55897a5a613464581a001adb",
+    "registry": {
+      "name": "Husky Troll",
+      "portrait": "NPC_TrollMale_Docks_Nightjar",
+      "note": "",
+      "pack": "HongKong"
+    },
+    "sceneActorRef": null
+  }
+}

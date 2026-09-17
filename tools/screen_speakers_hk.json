@@ -3,8 +3,35 @@
  "containers": [
   "name_computer",
   "name_admincomputer",
-  "name_turret"
+ "name_turret"
  ],
+ "scoped_containers": {
+  "name_qiu": {
+   "565f3a6b62663208210043e7": [17, 20, 25, 26, 33, 35, 36, 38, 47, 48, 73, 74, 75, 77, 82, 83]
+  },
+  "name_gobbet": {
+   "55440e133234317419003c72": [2, 3, 4, 5, 6, 7]
+  },
+  "name_nancyhopang": {
+   "5578c5833234318018008611": [8, 9]
+  },
+  "name_newscaster": {
+   "54dcfec1303031bc0a006c6f": [308, 309]
+  },
+  "name_is0bel": {
+   "556d00e43234312c01003a3c": [6]
+  },
+  "name_talker": {
+   "5583852530303198170031ca": [0, 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13],
+   "558854693030316418005590": [0, 1, 2, 3, 6, 7, 8, 9, 10, 11],
+   "5595ddb430303184110076b4": [4, 5, 12, 14, 15, 16, 17],
+   "5595deaf30303184110076c7": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+   "55a46e58303031641b0033aa": [0, 1, 2, 3, 6, 7],
+   "55cd842b643661e81700138c": [2, 3],
+   "55ce278b643661e81700140a": [2, 3, 4, 5, 6, 7, 8, 9],
+   "55ce2801643661e81700148c": [2, 3, 4, 5, 6, 7]
+  }
+ },
  "conversations": {
   "54d55065306364bc730001da": {
    "cn": "a2_Whistleblower_s1-CrewComputer",
@@ -169,6 +196,95 @@
   }
  },
  "nodes": {
+  "565f3a6b62663208210043e7_17": {"speaker": "Wallace Koo", "kind": "mail"},
+  "565f3a6b62663208210043e7_20": {"speaker": "Wallace Koo", "kind": "mail"},
+  "565f3a6b62663208210043e7_25": {"speaker": "Krait", "kind": "mail"},
+  "565f3a6b62663208210043e7_26": {"speaker": "Krait", "kind": "mail"},
+  "565f3a6b62663208210043e7_33": {"speaker": "Senior Inspector Lam", "kind": "mail"},
+  "565f3a6b62663208210043e7_35": {"speaker": "Senior Inspector Lam", "kind": "mail"},
+  "565f3a6b62663208210043e7_36": {"speaker": "Senior Inspector Lam", "kind": "mail"},
+  "565f3a6b62663208210043e7_38": {"speaker": "Senior Inspector Lam", "kind": "mail"},
+  "565f3a6b62663208210043e7_47": {"speaker": "Senior Inspector Lam", "kind": "mail"},
+  "565f3a6b62663208210043e7_48": {"speaker": "Senior Inspector Lam", "kind": "mail"},
+  "565f3a6b62663208210043e7_73": {"speaker": "Wallace Koo", "kind": "mail"},
+  "565f3a6b62663208210043e7_74": {"speaker": "Wallace Koo", "kind": "mail"},
+  "565f3a6b62663208210043e7_75": {"speaker": "Wallace Koo", "kind": "mail"},
+  "565f3a6b62663208210043e7_77": {"speaker": "Wallace Koo", "kind": "mail"},
+  "565f3a6b62663208210043e7_82": {"speaker": "Krait", "kind": "mail"},
+  "565f3a6b62663208210043e7_83": {"speaker": "Krait", "kind": "mail"},
+  "55440e133234317419003c72_2": {"speaker": "Chung-Sun, Anson", "kind": "mail"},
+  "55440e133234317419003c72_3": {"speaker": "Chung-Sun, Anson", "kind": "mail"},
+  "55440e133234317419003c72_4": {"speaker": "Chung-Sun, Anson", "kind": "mail"},
+  "55440e133234317419003c72_5": {"speaker": "Chung-Sun, Anson", "kind": "mail"},
+  "55440e133234317419003c72_6": {"speaker": "Chung-Sun, Anson", "kind": "mail"},
+  "55440e133234317419003c72_7": {"speaker": "Chung-Sun, Anson", "kind": "mail"},
+  "5578c5833234318018008611_8": {"speaker": "(ADMIN) Wing, Tzi", "kind": "mail"},
+  "5578c5833234318018008611_9": {"speaker": "(ADMIN) Wing, Tzi", "kind": "mail"},
+  "556d00e43234312c01003a3c_6": {"speaker": "Huang, Millions", "kind": "mail"},
+  "5583852530303198170031ca_0": "narrator",
+  "5583852530303198170031ca_1": "narrator",
+  "5583852530303198170031ca_2": "narrator",
+  "5583852530303198170031ca_3": "narrator",
+  "5583852530303198170031ca_6": {"speaker": "Shan Lee", "kind": "mail"},
+  "5583852530303198170031ca_7": {"speaker": "Shan Lee", "kind": "mail"},
+  "5583852530303198170031ca_8": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "5583852530303198170031ca_9": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "5583852530303198170031ca_10": {"speaker": "Shan Lee", "kind": "mail"},
+  "5583852530303198170031ca_11": {"speaker": "Shan Lee", "kind": "mail"},
+  "5583852530303198170031ca_12": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "5583852530303198170031ca_13": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "558854693030316418005590_0": "narrator",
+  "558854693030316418005590_1": "narrator",
+  "558854693030316418005590_2": "narrator",
+  "558854693030316418005590_3": "narrator",
+  "558854693030316418005590_6": {"speaker": "Tsang Maintenance", "kind": "labeled"},
+  "558854693030316418005590_7": {"speaker": "Tsang Security", "kind": "labeled"},
+  "558854693030316418005590_8": {"speaker": "Tsang Maintenance", "kind": "labeled"},
+  "558854693030316418005590_9": {"speaker": "Tsang Security", "kind": "labeled"},
+  "558854693030316418005590_10": {"speaker": "Vincent", "kind": "mail"},
+  "558854693030316418005590_11": {"speaker": "Vincent", "kind": "mail"},
+  "5595ddb430303184110076b4_4": "narrator",
+  "5595ddb430303184110076b4_5": "narrator",
+  "5595ddb430303184110076b4_12": "narrator",
+  "5595ddb430303184110076b4_14": "narrator",
+  "5595ddb430303184110076b4_15": "narrator",
+  "5595ddb430303184110076b4_16": "narrator",
+  "5595ddb430303184110076b4_17": "narrator",
+  "55a46e58303031641b0033aa_0": "narrator",
+  "55a46e58303031641b0033aa_1": "narrator",
+  "55a46e58303031641b0033aa_2": "narrator",
+  "55a46e58303031641b0033aa_3": "narrator",
+  "55a46e58303031641b0033aa_6": {"speaker": "Captain Lo-Kang", "kind": "mail"},
+  "55a46e58303031641b0033aa_7": {"speaker": "Captain Lo-Kang", "kind": "mail"},
+  "55cd842b643661e81700138c_2": {"speaker": "Captain Lo-Kang", "kind": "mail"},
+  "55cd842b643661e81700138c_3": {"speaker": "Captain Lo-Kang", "kind": "mail"},
+  "55ce278b643661e81700140a_2": {"speaker": "Shan Lee", "kind": "mail"},
+  "55ce278b643661e81700140a_3": {"speaker": "Shan Lee", "kind": "mail"},
+  "55ce278b643661e81700140a_4": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "55ce278b643661e81700140a_5": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "55ce278b643661e81700140a_6": {"speaker": "Shan Lee", "kind": "mail"},
+  "55ce278b643661e81700140a_7": {"speaker": "Shan Lee", "kind": "mail"},
+  "55ce278b643661e81700140a_8": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "55ce278b643661e81700140a_9": {"speaker": "Mei Lin-Jiao", "kind": "mail"},
+  "55ce2801643661e81700148c_2": {"speaker": "Tsang Maintenance", "kind": "labeled"},
+  "55ce2801643661e81700148c_3": {"speaker": "Tsang Security", "kind": "labeled"},
+  "55ce2801643661e81700148c_4": {"speaker": "Tsang Maintenance", "kind": "labeled"},
+  "55ce2801643661e81700148c_5": {"speaker": "Tsang Security", "kind": "labeled"},
+  "55ce2801643661e81700148c_6": {"speaker": "Vincent", "kind": "mail"},
+  "55ce2801643661e81700148c_7": {"speaker": "Vincent", "kind": "mail"},
+  "565f3a6b62663208210043e7_14": "machine",
+  "565f3a6b62663208210043e7_15": "machine",
+  "565f3a6b62663208210043e7_31": "machine",
+  "565f3a6b62663208210043e7_56": "machine",
+  "565f3a6b62663208210043e7_71": "machine",
+  "565f3a6b62663208210043e7_79": "machine",
+  "55440e133234317419003c72_1": "machine",
+  "556757983234374437006423_0": "machine",
+  "5595ddb430303184110076b4_1": "machine",
+  "5595ddb430303184110076b4_11": "machine",
+  "5595ddb430303184110076b4_19": "machine",
+  "554151b23234370831001a80_4": "machine",
+  "54d501c5306364544f000196_0": "machine",
   "54dcfec1303031bc0a006c6f_44": "Kindly Cheng",
   "54dcfec1303031bc0a006c6f_46": "Gobbet",
   "54dcfec1303031bc0a006c6f_47": "Gobbet",
@@ -204,8 +320,8 @@
   "54dcfec1303031bc0a006c6f_271": "Newscaster",
   "54dcfec1303031bc0a006c6f_272": "Newscaster",
   "54dcfec1303031bc0a006c6f_273": "Newscaster",
-  "54dcfec1303031bc0a006c6f_308": "Newscaster",
-  "54dcfec1303031bc0a006c6f_309": "Newscaster",
+  "54dcfec1303031bc0a006c6f_308": "Sunny Cheung",
+  "54dcfec1303031bc0a006c6f_309": "Sunny Cheung",
   "54dcfec1303031bc0a006c6f_380": "Consolidated Press",
   "54dcfec1303031bc0a006c6f_381": "Consolidated Press",
   "54dcfec1303031bc0a006c6f_382": "Consolidated Press",
@@ -220,6 +336,7 @@
   "54dcfec1303031bc0a006c6f_406": "Josephine Tsang",
   "54dcfec1303031bc0a006c6f_407": "Josephine Tsang",
   "54dcfec1303031bc0a006c6f_408": "Josephine Tsang",
+  "54dcfec1303031bc0a006c6f_434": "Consolidated Press",
   "54dcfec1303031bc0a006c6f_435": "Consolidated Press",
   "54dcfec1303031bc0a006c6f_436": "Consolidated Press",
   "54dcfec1303031bc0a006c6f_437": "Dr. Au Mingxa",
@@ -299,6 +416,74 @@
  "keep": [],
  "transcripts": {},
  "people": {
+  "Wallace Koo": {
+   "id": "name_wallacekoo",
+   "name": "Wallace Koo",
+   "kind": "existing"
+  },
+  "Krait": {
+   "id": "name_krait",
+   "name": "Krait",
+   "kind": "existing"
+  },
+  "Chung-Sun, Anson": {
+   "id": "name_ansonchungsun",
+   "name": "Anson Chung-Sun",
+   "kind": "new",
+   "gender": "male",
+   "note": "merchant-marine veteran and lower-deck maintenance organizer; practical, direct, increasingly alarmed by the ship's collapse"
+  },
+  "Huang, Millions": {
+   "id": "name_millionshuang",
+   "name": "Millions Huang",
+   "kind": "new",
+   "note": "DeckCon hotel staff reporting a flooded kitchen and the loss of its chef"
+  },
+  "Shan Lee": {
+   "id": "name_shanlee",
+   "name": "Shan Lee",
+   "kind": "new",
+   "note": "Tsang accounting specialist who pressures Magical Research for datastore passcodes"
+  },
+  "Mei Lin-Jiao": {
+   "id": "name_meilinjiao",
+   "name": "Mei Lin-Jiao",
+   "kind": "new",
+   "gender": "female",
+   "note": "Tsang vice president of Magical Research; guarded, formal, then reluctantly cooperative"
+  },
+  "Tsang Maintenance": {
+   "id": "name_tsangmaintenance",
+   "name": "Tsang Maintenance",
+   "kind": "new",
+   "note": "maintenance employee in a terse datastore transcript with station security"
+  },
+  "Tsang Security": {
+   "id": "name_tsangsecurity",
+   "name": "Tsang Security",
+   "kind": "new",
+   "note": "security employee in a terse datastore transcript with maintenance"
+  },
+  "Vincent": {
+   "id": "name_vincentsecurityengineer",
+   "name": "Vincent, Security Engineer",
+   "kind": "new",
+   "gender": "male",
+   "note": "Tsang security engineer whose blunt notice supplies the first-aid-room code"
+  },
+  "David Yu": {
+   "id": "name_davidyu",
+   "name": "David Yu",
+   "kind": "new",
+   "gender": "male",
+   "note": "Tsang researcher reporting the risks of Josephine's accelerated ASIST memory project"
+  },
+  "Captain Lo-Kang": {
+   "id": "name_captainlokang",
+   "name": "Captain Lo-Kang",
+   "kind": "new",
+   "note": "Laboratory Twelve security chief posting an equipment-locker notice"
+  },
   "Kindly Cheng": {
    "id": "name_kindlycheng",
    "name": "Kindly Cheng",
@@ -388,8 +573,21 @@
    "id": "name_dreamland",
    "name": "Dreamland",
    "kind": "new",
-   "gender": "male",
-   "note": "a decker whose neural-inhibitor program the team took; dry, unbothered"
+   "gender": "female",
+   "age": "young",
+   "note": "Emilie's mail handle; the fugitive German decker whose neural-inhibitor program the team took. Keep as a separate screen identity but cast with Emilie's voice.",
+   "direction": "Soft German accent; jittery and worn thin by months of running, with flashes of dry sarcasm and tenderness toward Is0bel.",
+   "kw": [
+    "nervous",
+    "soft",
+    "fearful",
+    "breathy",
+    "fragile",
+    "young",
+    "german"
+   ],
+   "voiceId": "mag_645",
+   "voiceName": "Ramona Weiss"
   },
   "J. Ngai": {
    "id": "name_jngai",

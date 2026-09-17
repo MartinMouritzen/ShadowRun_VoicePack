@@ -19,6 +19,8 @@ import base64, hashlib, json, os, secrets, sys, time, threading, urllib.request,
 from http.server import HTTPServer, ThreadingHTTPServer, SimpleHTTPRequestHandler
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.normpath(os.path.join(ROOT, '..', '..', '..', 'lab')))
+from bark_casting import BarkCasting
 DATA = os.path.join(ROOT, "data")
 AUDIO = os.path.join(ROOT, "audio")
 KEYFILE = os.path.join(ROOT, "..", ".elevenlabs.key")
@@ -34,6 +36,26 @@ def game_of(val):
     g = (val or "dms").strip().lower()
     return g if g in GAMES else "dms"
 
+def game_config(game):
+    return jload(os.path.normpath(os.path.join(ROOT, "..", "..", f"srr-{game}", "game.json")), {})
+
+def banned_voices(game):
+    out = {}
+    for row in game_config(game).get("bannedVoices") or []:
+        if isinstance(row, str):
+            out[row] = {"voiceId": row}
+        elif isinstance(row, dict) and row.get("voiceId"):
+            out[str(row["voiceId"])] = row
+    return out
+
+def voice_ban_issue(game, voice_id):
+    row = banned_voices(game).get(str(voice_id or ""))
+    if not row:
+        return None
+    name = row.get("voiceName") or str(voice_id)
+    reason = (row.get("reason") or "This voice is not approved for this game.").strip()
+    return f"{name} is banned for {game_config(game).get('name') or game}: {reason}"
+
 def gpath(game, filename):
     """Resolve a data file: shared catalog files at data/, everything else at data/<game>/."""
     if filename in SHARED_FILES:
@@ -42,6 +64,13 @@ def gpath(game, filename):
 
 def gaudio(game):
     return os.path.join(AUDIO, game)
+
+def bark_casting(game):
+    return BarkCasting(jload(gpath(game, "characters.json"), {}),
+                       jload(gpath(game, "barks.json"), {}),
+                       jload(gpath(game, "bark_speakers.json"), {}).get("barks", {}),
+                       jload(gpath(game, "merges.json"), {}),
+                       jload(gpath(game, "picks.json"), {}))
 
 def safe_id(s):
     """A charId/lineKey used to build a file path — must not escape the game's audio dir."""
@@ -377,6 +406,7 @@ class Handler(SimpleHTTPRequestHandler):
                 queue = jload(gpath(game, "mcp_queue.json"), {})
             return self.send_json({"game": game, "characters": chars, "takes": takes, "picks": picks,
                                    "edits": edits, "queue": queue,
+                                   "bannedVoices": list(banned_voices(game).values()),
                                    "mcpConnected": bool(tokens())})
         if path == "/api/voices":
             c = jload(os.path.join(DATA, "el_voices.json"), None)
@@ -385,10 +415,16 @@ class Handler(SimpleHTTPRequestHandler):
                     c = {"fetched": int(time.time()), "voices": fetch_catalog()}
                 except Exception as e:
                     return self.send_json({"error": str(e)}, 502)
-            return self.send_json(c)
+            banned = set(banned_voices(game))
+            out = dict(c)
+            out["voices"] = [v for v in (c.get("voices") or [])
+                             if str(v.get("voice_id")) not in banned]
+            return self.send_json(out)
         if path == "/api/voices/refresh":
             try:
-                return self.send_json({"voices": fetch_catalog()})
+                banned = set(banned_voices(game))
+                return self.send_json({"voices": [v for v in fetch_catalog()
+                                                   if str(v.get("voice_id")) not in banned]})
             except Exception as e:
                 return self.send_json({"error": str(e)}, 502)
         if path == "/oauth/login":
@@ -454,6 +490,15 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json({"error": "charId, lineKey, text, voiceId required"}, 400)
             if not (safe_id(cid) and safe_id(key)):
                 return self.send_json({"error": "invalid charId/lineKey"}, 400)
+            if cid == "_barks" or str(key).startswith("bark_"):
+                casting = bark_casting(game)
+                issue = casting.generation_issue(key, vid)
+                if issue:
+                    return self.send_json({"error": issue}, 409)
+                body["voiceName"] = casting.voice(key).get("voiceName")
+            issue = voice_ban_issue(game, vid)
+            if issue:
+                return self.send_json({"error": issue}, 409)
             if str(vid).startswith("mag_"):
                 mag_id = int(str(vid)[4:])
                 # direct path ONLY — our own MCP client. No queue, no AI in the loop.
@@ -532,6 +577,9 @@ class Handler(SimpleHTTPRequestHandler):
             return self.run_sync(game)
 
         if self.path == "/api/pick":
+            issue = voice_ban_issue(game, body.get("voiceId"))
+            if issue:
+                return self.send_json({"error": issue}, 409)
             with STATE_LOCK:
                 picks = jload(gpath(game, "picks.json"), {})
                 picks[body["charId"]] = {"voiceId": body.get("voiceId"),
@@ -539,18 +587,17 @@ class Handler(SimpleHTTPRequestHandler):
                 jsave(gpath(game, "picks.json"), picks)
             return self.send_json({"ok": True})
 
-        if self.path == "/api/bark/pick":
-            # Assign a voice to a combat-bark SPEAKER (applies to all that speaker's barks).
-            with STATE_LOCK:
-                bp = jload(gpath(game, "bark_picks.json"), {})
-                bp[body["speaker"]] = {"voiceId": body.get("voiceId"),
-                                       "voiceName": body.get("voiceName")}
-                jsave(gpath(game, "bark_picks.json"), bp)
-            return self.send_json({"ok": True})
+        if self.path in ("/api/bark/pick", "/api/bark/setvoice"):
+            return self.send_json({"error": "Separate bark casting has been removed. Use the character voice picker."}, 410)
 
         if self.path == "/api/seg/setvoice":
+            if body.get("voiceId") and str(body.get("segKey", "")).startswith("bark_"):
+                return self.send_json({"error": "Barks use the character voice; line overrides are only for dialogue."}, 409)
             # Per-LINE voice override for a character segment (wins over the character's pick).
             # Lets a mis-bucketed bucket (e.g. "Player Character 1") voice different lines differently.
+            issue = voice_ban_issue(game, body.get("voiceId"))
+            if issue:
+                return self.send_json({"error": issue}, 409)
             with STATE_LOCK:
                 ov = jload(gpath(game, "seg_overrides.json"), {})
                 if body.get("voiceId"):
@@ -560,16 +607,6 @@ class Handler(SimpleHTTPRequestHandler):
                 jsave(gpath(game, "seg_overrides.json"), ov)
             return self.send_json({"ok": True})
 
-        if self.path == "/api/bark/setvoice":
-            # Per-bark voice override (wins over the speaker voice). Pass voiceId=null to clear.
-            with STATE_LOCK:
-                ov = jload(gpath(game, "bark_overrides.json"), {})
-                if body.get("voiceId"):
-                    ov[body["barkKey"]] = {"voiceId": body["voiceId"], "voiceName": body.get("voiceName")}
-                else:
-                    ov.pop(body["barkKey"], None)
-                jsave(gpath(game, "bark_overrides.json"), ov)
-            return self.send_json({"ok": True})
 
         if self.path == "/api/take/select":
             with STATE_LOCK:

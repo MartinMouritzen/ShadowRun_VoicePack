@@ -1,0 +1,33 @@
+{
+ "_comment": "Positive source review against the shipped Hong Kong Assembly-CSharp.dll. Only gameplay instruction popups and the Extended Edition introduction are included. Character creation hover descriptions, error messages, save confirmations and settings warnings are UI text rather than spoken tutorials. Method-scoped extraction preserves paragraph breaks before matching the runtime's whitespace-normalized hash.",
+ "methods": [
+  "MainMenuScene.ShowHKEEPopup",
+  "CyberwareScreen.OnPopupClosed",
+  "HelpScreenPopup.CreateHelpScreenPopup",
+  "HelpScreenPopup.CreateBlockerICHelpPopup",
+  "HelpScreenPopup.CreatMatrixHelpPopup",
+  "KarmaScreen2.OpenPopupTotem",
+  "KarmaScreen2.OpenPopupEtiquette",
+  "KarmaScreen2.OpenPopupMageVision",
+  "KarmaScreen2.OpenPopupIntro",
+  "KarmaScreen2.OnClickMessage",
+  "PDAAnchor.OpenPopupSpend",
+  "UnspentKarmaListener.CreateUnspentKarmaPopup",
+  "HiringScreen.OnClickMessage"
+ ],
+ "keep": [
+  "Welcome to Shadowrun: Hong Kong - Extended Edition!",
+  "Cyberware causes Essence loss.",
+  "You are now in turn-based combat mode.",
+  "You can either attempt to Hack the IC, or Force your way past it",
+  "The \"Matrix\" help slide will give you a rundown",
+  "It is time for you to pick a spirit totem.",
+  "Etiquette is about knowing how to behave",
+  "Mage Aura allows you to see into the veil",
+  "Karma represents the experience characters earn",
+  "You have unspent Karma. Are you sure",
+  "You cannot spend karma while in conversation.",
+  "You have Karma available to improve your character",
+  "WARNING: You can still hire more runners."
+ ]
+}

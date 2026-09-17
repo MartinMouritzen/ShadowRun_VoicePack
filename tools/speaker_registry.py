@@ -1,12 +1,9 @@
 """Resolve conversation-node speaker records from ``speakers.cvsl.bytes``.
 
-Hong Kong stores an additional speaker UID on conversation node field 15.  The UID refers to an
-entry in ``data/misc/speakers.cvsl.bytes`` (top-level repeated field 1; entry display name field 2,
-portrait field 3, UID field 10).  This is especially important for actorless nodes in conversations
-that deliberately switch among several people.  Crucially, field 15 is only active when node field
-14 (``override_speaker`` in ShadowrunDTO) is true.  The editor leaves many stale field-15 values on
-nodes whose flag is false, so using the UID without the flag silently changes the wrong speakers.
-All field-15 values in the currently shipped Hong Kong packs are dormant in this way.
+Hong Kong uses node field 15 (speaker_override_id) whenever neither an explicit scene reference
+nor a source tag is present. Field 14 is an embedded ConversationSpeaker message, NOT a boolean.
+The game prefers the registry ID over that embedded record. Verified against Hong Kong's
+ConversationManager.ShowNodeText and ShadowrunDTO.ConversationNode on 2026-09-07.
 
 The registry is conservative: a speaker record is used only when its normalized display name or
 portrait identifies exactly one already-indexed scene actor.  Device/document records that have no
@@ -39,14 +36,34 @@ def load_speaker_registry(content_packs, packs, fields, decode_string):
     return result
 
 
-def resolve_registry_actor(speaker_uid, registry, actors, normalize):
-    """Resolve a field-15 UID to one unambiguous existing actor, else ``None``.
+def decode_speaker(message, fields, decode_string):
+    values = {f: decode_string(v) for f, wt, v in fields(message) if wt == 2}
+    return {"name": values.get(2), "portrait": values.get(3), "note": values.get(1), "id": values.get(10)}
 
-    Name is preferred because two intentionally distinct actors may reuse portrait art.  Portrait
-    is the identity bridge for aliases such as ``Young Ork`` -> Gobbet and ``Downstairs Tenant`` ->
-    Racter.  Ambiguous matches are deliberately rejected.
-    """
-    speaker = registry.get(speaker_uid)
+
+def decode_node_source(node, fields, decode_string):
+    """Decode DTO fields 12–15, retaining the presence of an empty scene IDRef."""
+    ref = tag = embedded = uid = None
+    for number, wire, value in fields(node):
+        if wire != 2:
+            continue
+        if number == 12:
+            ref = next((decode_string(v) for f, w, v in fields(value) if f == 1 and w == 2), '')
+        elif number == 13:
+            tag = decode_string(value)
+        elif number == 14:
+            embedded = decode_speaker(value, fields, decode_string)
+        elif number == 15:
+            uid = decode_string(value)
+    return ref, tag, embedded, uid
+
+
+def resolve_registry_actor(speaker_uid, registry, actors, normalize):
+    return resolve_speaker_actor(registry.get(speaker_uid), actors, normalize)
+
+
+def resolve_speaker_actor(speaker, actors, normalize):
+    """Resolve a displayed identity without assuming that reused art proves two people identical."""
     if not speaker:
         return None
 
@@ -72,20 +89,18 @@ def resolve_registry_actor(speaker_uid, registry, actors, normalize):
 
 def resolve_node_actor(src_ref, src_tag, override_speaker, speaker_uid, actors, tag_lookup,
                        registry, normalize):
-    """Apply the mechanical speaker priority for a non-GM, non-input conversation node.
+    """Mirror the runtime's scene reference -> tag -> registry ID -> embedded speaker order.
 
-    Explicit scene references and tags remain authoritative.  Field 15 fills only the actorless
-    gap; unresolved registry records return ``(None, None)`` so the caller can use its established
-    conversation-name/owner fallback.
+    A present but unresolved scene reference/tag still shadows registry metadata, as in the game.
+    ``override_speaker`` is a decoded embedded record or None, never an enable flag.
     """
-    if src_ref and src_ref in actors:
-        return src_ref, "source-ref"
+    if src_ref is not None:
+        return (src_ref, "source-ref") if src_ref in actors else (None, "unresolved-source-ref")
     if src_tag:
         aid = tag_lookup(src_tag)
-        if aid:
-            return aid, "source-tag"
+        return (aid, "source-tag") if aid else (None, "unresolved-source-tag")
+    if speaker_uid:
+        return resolve_registry_actor(speaker_uid, registry, actors, normalize), "speaker-registry"
     if override_speaker:
-        aid = resolve_registry_actor(speaker_uid, registry, actors, normalize)
-        if aid:
-            return aid, "active-speaker-override"
+        return resolve_speaker_actor(override_speaker, actors, normalize), "embedded-speaker"
     return None, None

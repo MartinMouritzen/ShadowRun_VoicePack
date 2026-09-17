@@ -23,7 +23,12 @@
    "name_janitor.png",
    "name_janitor_v2.png",
    "name_janitor_v3.png",
-   "name_janitor_v4.png"
+   "name_janitor_v4.png",
+   "name_janitor_3df8edc2.png",
+   "name_janitor_3df90470.png",
+   "name_janitor_3df96892.png",
+   "name_janitor_3dfc863f.png",
+   "name_janitor_3dfcae13.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -65,7 +70,9 @@
    "name_aztechnologyguard.png",
    "name_aztechnologyguard_v2.png",
    "name_aztechnologyguard_v3.png",
-   "name_aztechnologyguard_v4.png"
+   "name_aztechnologyguard_v4.png",
+   "name_aztechnologyguard_42cd1012.png",
+   "name_aztechnologyguard_42ce1be2.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -95,27 +102,6 @@
    ],
    [
     "generic_machine.png"
-   ]
-  ]
- },
- "name_aztechnologycaptain": {
-  "files": [
-   "name_aztechnologycaptain.png",
-   "name_aztechnologycaptain_v2.png",
-   "name_aztechnologycaptain_v3.png",
-   "name_aztechnologycaptain_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_humanfemale_feuerschwinge.png",
-    "npc_humanfemale_muller.png",
-    "npc_dwarffemale_maliit.png"
-   ],
-   [
-    "npc_orkfemale_silke.png",
-    "npc_humanfemale_simmy.png",
-    "npc_trollfemale_eiger.png"
    ]
   ]
  },
@@ -182,7 +168,12 @@
    "name_guard.png",
    "name_guard_v2.png",
    "name_guard_v3.png",
-   "name_guard_v4.png"
+   "name_guard_v4.png",
+   "name_guard_300d6f6a.png",
+   "name_guard_300da6f5.png",
+   "name_guard_300decec.png",
+   "name_guard_300edec6.png",
+   "name_guard_300f05ce.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -203,7 +194,10 @@
    "name_karl.png",
    "name_karl_v2.png",
    "name_karl_v3.png",
-   "name_karl_v4.png"
+   "name_karl_44aed298.png",
+   "name_karl_44af3b0c.png",
+   "name_karl_44b05946.png",
+   "name_karl_44b13947.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -241,7 +235,15 @@
    "name_janet.png",
    "name_janet_v2.png",
    "name_janet_v3.png",
-   "name_janet_v4.png"
+   "name_janet_v4.png",
+   "name_janet_44b7933a.png",
+   "name_janet_44b7a7fe.png",
+   "name_janet_44b7aebd.png",
+   "name_janet_44b8ac5b.png",
+   "name_janet_44b92aaf.png",
+   "name_janet_44ba843e.png",
+   "name_janet_44bb83d5.png",
+   "name_janet_44bbbe5a.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -261,8 +263,18 @@
   "files": [
    "name_communionist.png",
    "name_communionist_v2.png",
-   "name_communionist_v3.png",
-   "name_communionist_v4.png"
+   "name_communionist_v4.png",
+   "name_communionist_47339b84.png",
+   "name_communionist_47344a86.png",
+   "name_communionist_473466c5.png",
+   "name_communionist_47361c0a.png",
+   "name_communionist_47361eb0.png",
+   "name_communionist_47362b1a.png",
+   "name_communionist_47369b54.png",
+   "name_communionist_473dd407.png",
+   "name_communionist_474737b0.png",
+   "name_communionist_4749bae4.png",
+   "name_communionist_474ae686.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -318,29 +330,15 @@
    ]
   ]
  },
- "name_streetmagicquarterlyashadowfrontpublication": {
-  "files": [
-   "name_streetmagicquarterlyashadowfrontpublication.png",
-   "name_streetmagicquarterlyashadowfrontpublication_v2.png",
-   "name_streetmagicquarterlyashadowfrontpublication_v3.png",
-   "name_streetmagicquarterlyashadowfrontpublication_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
-   ]
-  ]
- },
  "name_kiezgatekeeper": {
   "files": [
    "name_kiezgatekeeper.png",
    "name_kiezgatekeeper_v2.png",
    "name_kiezgatekeeper_v3.png",
-   "name_kiezgatekeeper_v4.png"
+   "name_kiezgatekeeper_v4.png",
+   "name_kiezgatekeeper_2986bd06.png",
+   "name_kiezgatekeeper_29872f94.png",
+   "name_kiezgatekeeper_29880aaa.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -382,7 +380,10 @@
    "name_femaleinitiate.png",
    "name_femaleinitiate_v2.png",
    "name_femaleinitiate_v3.png",
-   "name_femaleinitiate_v4.png"
+   "name_femaleinitiate_v4.png",
+   "name_femaleinitiate_2e85bebd.png",
+   "name_femaleinitiate_2e899353.png",
+   "name_femaleinitiate_2e8a26f8.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -403,7 +404,9 @@
    "name_foodcartvendor.png",
    "name_foodcartvendor_v2.png",
    "name_foodcartvendor_v3.png",
-   "name_foodcartvendor_v4.png"
+   "name_foodcartvendor_v4.png",
+   "name_foodcartvendor_2975c79a.png",
+   "name_foodcartvendor_2975f531.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -446,7 +449,8 @@
    "name_lady.png",
    "name_lady_v2.png",
    "name_lady_v3.png",
-   "name_lady_v4.png"
+   "name_lady_v4.png",
+   "name_lady_3f69e655.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -490,7 +494,13 @@
    "name_ltgworker.png",
    "name_ltgworker_v2.png",
    "name_ltgworker_v3.png",
-   "name_ltgworker_v4.png"
+   "name_ltgworker_v4.png",
+   "name_ltgworker_42b62a27.png",
+   "name_ltgworker_42b69ddb.png",
+   "name_ltgworker_42b73d12.png",
+   "name_ltgworker_42b8d983.png",
+   "name_ltgworker_42ba2523.png",
+   "name_ltgworker_42ba5ccb.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -528,7 +538,8 @@
    "name_serverroomguard.png",
    "name_serverroomguard_v2.png",
    "name_serverroomguard_v3.png",
-   "name_serverroomguard_v4.png"
+   "name_serverroomguard_v4.png",
+   "name_serverroomguard_3e015fce.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -593,7 +604,8 @@
    "name_humanispropaganda.png",
    "name_humanispropaganda_v2.png",
    "name_humanispropaganda_v3.png",
-   "name_humanispropaganda_v4.png"
+   "name_humanispropaganda_v4.png",
+   "name_humanispropaganda_2ac1115b.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -610,7 +622,10 @@
    "name_maleinitiate.png",
    "name_maleinitiate_v2.png",
    "name_maleinitiate_v3.png",
-   "name_maleinitiate_v4.png"
+   "name_maleinitiate_v4.png",
+   "name_maleinitiate_2f2d2b58.png",
+   "name_maleinitiate_2f2d33b2.png",
+   "name_maleinitiate_2f2e05eb.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -631,7 +646,9 @@
    "name_wageslave.png",
    "name_wageslave_v2.png",
    "name_wageslave_v3.png",
-   "name_wageslave_v4.png"
+   "name_wageslave_v4.png",
+   "name_wageslave_3df2b7a3.png",
+   "name_wageslave_3df3b457.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -668,32 +685,8 @@
    ]
   ]
  },
- "name_malevoice": {
-  "files": [
-   "name_malevoice.png",
-   "name_malevoice_v2.png",
-   "name_malevoice_v3.png",
-   "name_malevoice_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_humanmale_jan.png",
-    "npc_trollmale_laine.png",
-    "npc_humanmale_magicalsecurityexpert.png"
-   ],
-   [
-    "npc_humanmale_feralscientist.png",
-    "npc_humanmale_attacksurvivor.png",
-    "npc_orkmale_ulrike.png"
-   ]
-  ]
- },
  "name_newsanchor": {
   "files": [
-   "name_newsanchor.png",
-   "name_newsanchor_v2.png",
-   "name_newsanchor_v3.png",
    "name_newsanchor_v4.png"
   ],
   "usedRef": false,
@@ -740,7 +733,18 @@
    "name_maninsuit.png",
    "name_maninsuit_v2.png",
    "name_maninsuit_v3.png",
-   "name_maninsuit_v4.png"
+   "name_maninsuit_v4.png",
+   "name_maninsuit_3ccd4a52.png",
+   "name_maninsuit_3ccdc758.png",
+   "name_maninsuit_3cce26bc.png",
+   "name_maninsuit_3cce74e9.png",
+   "name_maninsuit_3cce81b5.png",
+   "name_maninsuit_3cd06877.png",
+   "name_maninsuit_3cd091ad.png",
+   "name_maninsuit_3ce7b3d3.png",
+   "name_maninsuit_3ce7f578.png",
+   "name_maninsuit_3ce9899c.png",
+   "name_maninsuit_3ce98dd0.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -761,7 +765,12 @@
    "name_aztechnologygrenadier.png",
    "name_aztechnologygrenadier_v2.png",
    "name_aztechnologygrenadier_v3.png",
-   "name_aztechnologygrenadier_v4.png"
+   "name_aztechnologygrenadier_v4.png",
+   "name_aztechnologygrenadier_43111cc1.png",
+   "name_aztechnologygrenadier_43124bad.png",
+   "name_aztechnologygrenadier_4312ca10.png",
+   "name_aztechnologygrenadier_43131ade.png",
+   "name_aztechnologygrenadier_43135cd3.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -774,23 +783,6 @@
     "npc_trollmale_meatgrinder.png",
     "npc_dwarfmale_badrigger.png",
     "npc_orkmale_ulrike.png"
-   ]
-  ]
- },
- "name_note": {
-  "files": [
-   "name_note.png",
-   "name_note_v2.png",
-   "name_note_v3.png",
-   "name_note_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
    ]
   ]
  },
@@ -833,7 +825,12 @@
    "name_aztechnologyexec.png",
    "name_aztechnologyexec_v2.png",
    "name_aztechnologyexec_v3.png",
-   "name_aztechnologyexec_v4.png"
+   "name_aztechnologyexec_v4.png",
+   "name_aztechnologyexec_42d0cca0.png",
+   "name_aztechnologyexec_42d0d15a.png",
+   "name_aztechnologyexec_42d3f47c.png",
+   "name_aztechnologyexec_42d4fb05.png",
+   "name_aztechnologyexec_42d5ca67.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -854,7 +851,10 @@
    "name_bartender.png",
    "name_bartender_v2.png",
    "name_bartender_v3.png",
-   "name_bartender_v4.png"
+   "name_bartender_v4.png",
+   "name_bartender_34e8eeb7.png",
+   "name_bartender_34e9ab42.png",
+   "name_bartender_34e9dffe.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -875,7 +875,10 @@
    "name_oddmerchant.png",
    "name_oddmerchant_v2.png",
    "name_oddmerchant_v3.png",
-   "name_oddmerchant_v4.png"
+   "name_oddmerchant_v4.png",
+   "name_oddmerchant_35567e7c.png",
+   "name_oddmerchant_35569982.png",
+   "name_oddmerchant_35584684.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -888,23 +891,6 @@
     "npc_humanfemale_militiacaptain.png",
     "npc_dwarffemale_mira.png",
     "backerpc_humanfemale_luckystrike.png"
-   ]
-  ]
- },
- "name_shadowfrontindependentnewssource": {
-  "files": [
-   "name_shadowfrontindependentnewssource.png",
-   "name_shadowfrontindependentnewssource_v2.png",
-   "name_shadowfrontindependentnewssource_v3.png",
-   "name_shadowfrontindependentnewssource_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
    ]
   ]
  },
@@ -1003,10 +989,7 @@
  },
  "name_explosivecontrolpanel": {
   "files": [
-   "name_explosivecontrolpanel.png",
-   "name_explosivecontrolpanel_v2.png",
-   "name_explosivecontrolpanel_v3.png",
-   "name_explosivecontrolpanel_v4.png"
+   "name_explosivecontrolpanel_v2.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1066,7 +1049,8 @@
    "name_orkguard.png",
    "name_orkguard_v2.png",
    "name_orkguard_v3.png",
-   "name_orkguard_v4.png"
+   "name_orkguard_v4.png",
+   "name_orkguard_30107a6e.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1120,27 +1104,6 @@
    ]
   ]
  },
- "name_researcher": {
-  "files": [
-   "name_researcher.png",
-   "name_researcher_v2.png",
-   "name_researcher_v3.png",
-   "name_researcher_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_orkmale_samuel.png",
-    "npc_humanmale_mulvihill.png",
-    "generic_humanmale_urbanpoor01.png"
-   ],
-   [
-    "npc_trollmale_laine.png",
-    "npc_trollmale_cyberzombie.png",
-    "npc_humanmale_winters.png"
-   ]
-  ]
- },
  "name_tailor": {
   "files": [
    "name_tailor.png",
@@ -1170,33 +1133,9 @@
    ]
   ]
  },
- "name_voiceonphone": {
-  "files": [
-   "name_voiceonphone.png",
-   "name_voiceonphone_v2.png",
-   "name_voiceonphone_v3.png",
-   "name_voiceonphone_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_dwarffemale_mira.png",
-    "npc_humanfemale_newsreporter2.png",
-    "npc_humanfemale_glory.png"
-   ],
-   [
-    "npc_humanfemale_simmy.png",
-    "npc_humanfemale_militiacaptain.png",
-    "npc_dwarffemale_mira.png"
-   ]
-  ]
- },
  "name_dronecontrolbox": {
   "files": [
-   "name_dronecontrolbox.png",
-   "name_dronecontrolbox_v2.png",
-   "name_dronecontrolbox_v3.png",
-   "name_dronecontrolbox_v4.png"
+   "name_dronecontrolbox_v3.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1309,23 +1248,6 @@
    ]
   ]
  },
- "name_corruptedfile": {
-  "files": [
-   "name_corruptedfile.png",
-   "name_corruptedfile_v2.png",
-   "name_corruptedfile_v3.png",
-   "name_corruptedfile_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
-   ]
-  ]
- },
  "name_humanisterminal": {
   "files": [
    "name_humanisterminal.png",
@@ -1401,7 +1323,10 @@
    "name_man.png",
    "name_man_v2.png",
    "name_man_v3.png",
-   "name_man_v4.png"
+   "name_man_v4.png",
+   "name_man_3f6438e1.png",
+   "name_man_3f64b3eb.png",
+   "name_man_3f64f60f.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1443,7 +1368,8 @@
    "name_deaddropmessage.png",
    "name_deaddropmessage_v2.png",
    "name_deaddropmessage_v3.png",
-   "name_deaddropmessage_v4.png"
+   "name_deaddropmessage_v4.png",
+   "name_computerterminal_v10.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1518,23 +1444,6 @@
    "name_emergencyfieldtraumaunit_v2.png",
    "name_emergencyfieldtraumaunit_v3.png",
    "name_emergencyfieldtraumaunit_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
-   ]
-  ]
- },
- "name_messages": {
-  "files": [
-   "name_messages.png",
-   "name_messages_v2.png",
-   "name_messages_v3.png",
-   "name_messages_v4.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1643,23 +1552,6 @@
    ]
   ]
  },
- "name_fromthedeskofwernerharding": {
-  "files": [
-   "name_fromthedeskofwernerharding.png",
-   "name_fromthedeskofwernerharding_v2.png",
-   "name_fromthedeskofwernerharding_v3.png",
-   "name_fromthedeskofwernerharding_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
-   ]
-  ]
- },
  "name_doorpanel": {
   "files": [
    "name_doorpanel.png",
@@ -1698,27 +1590,6 @@
    ]
   ]
  },
- "name_scaredmalevoice": {
-  "files": [
-   "name_scaredmalevoice.png",
-   "name_scaredmalevoice_v2.png",
-   "name_scaredmalevoice_v3.png",
-   "name_scaredmalevoice_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_humanmale_bloodmage.png",
-    "npc_humanmale_parsons.png",
-    "npc_orkmale_samuel.png"
-   ],
-   [
-    "npc_humanmale_hansbrackhaus.png",
-    "npc_humanmale_gunari.png",
-    "npc_elfmale_zakkflash.png"
-   ]
-  ]
- },
  "name_aleshire": {
   "files": [
    "name_aleshire.png",
@@ -1737,27 +1608,6 @@
     "npc_humanmale_harrow.png",
     "npc_humanmale_blitz.png",
     "npc_humanmale_calmscientist.png"
-   ]
-  ]
- },
- "name_femalevoice": {
-  "files": [
-   "name_femalevoice.png",
-   "name_femalevoice_v2.png",
-   "name_femalevoice_v3.png",
-   "name_femalevoice_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_humanfemale_monika.png",
-    "npc_humanfemale_militiacaptain.png",
-    "npc_dwarffemale_mira.png"
-   ],
-   [
-    "npc_humanfemale_feuerschwinge.png",
-    "npc_orkfemale_silke.png",
-    "npc_dwarffemale_electrician.png"
    ]
   ]
  },
@@ -1820,23 +1670,6 @@
    ]
   ]
  },
- "name_diary": {
-  "files": [
-   "name_diary.png",
-   "name_diary_v2.png",
-   "name_diary_v3.png",
-   "name_diary_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
-   ]
-  ]
- },
  "name_scientist": {
   "files": [
    "name_scientist.png",
@@ -1864,23 +1697,6 @@
    "name_doorconsole_v2.png",
    "name_doorconsole_v3.png",
    "name_doorconsole_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_machine.png"
-   ],
-   [
-    "generic_machine.png"
-   ]
-  ]
- },
- "name_messagefile": {
-  "files": [
-   "name_messagefile.png",
-   "name_messagefile_v2.png",
-   "name_messagefile_v3.png",
-   "name_messagefile_v4.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -1988,7 +1804,8 @@
    "name_alertsystem.png",
    "name_alertsystem_v2.png",
    "name_alertsystem_v3.png",
-   "name_alertsystem_v4.png"
+   "name_alertsystem_v4.png",
+   "name_generatorcontrolpanel_v3.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2065,7 +1882,10 @@
    "name_warninglabel.png",
    "name_warninglabel_v2.png",
    "name_warninglabel_v3.png",
-   "name_warninglabel_v4.png"
+   "name_warninglabel_v4.png",
+   "name_warninglabel_299e9802.png",
+   "name_warninglabel_299e9c32.png",
+   "name_warninglabel_299f840a.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2074,27 +1894,6 @@
    ],
    [
     "generic_machine.png"
-   ]
-  ]
- },
- "name_lieutenant": {
-  "files": [
-   "name_lieutenant.png",
-   "name_lieutenant_v2.png",
-   "name_lieutenant_v3.png",
-   "name_lieutenant_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "npc_humanmale_attacksurvivor.png",
-    "npc_humanmale_vauclair.png",
-    "npc_humanmale_amsel.png"
-   ],
-   [
-    "npc_humanmale_bloodmage.png",
-    "npc_humanmale_harrow.png",
-    "backer_elfmale_andygoolsby.png"
    ]
   ]
  },
@@ -2124,7 +1923,8 @@
    "name_mercenary.png",
    "name_mercenary_v2.png",
    "name_mercenary_v3.png",
-   "name_mercenary_v4.png"
+   "name_mercenary_v4.png",
+   "name_bodyguard.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2183,7 +1983,12 @@
    "name_brokenpda.png",
    "name_brokenpda_v2.png",
    "name_brokenpda_v3.png",
-   "name_brokenpda_v4.png"
+   "name_brokenpda_v4.png",
+   "name_brokenpda_49c2ff3c.png",
+   "name_brokenpda_49c33bb7.png",
+   "name_brokenpda_49c3d705.png",
+   "name_brokenpda_49c4a168.png",
+   "name_brokenpda_49c4bdfd.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2238,7 +2043,9 @@
    "name_vanguardmercenary.png",
    "name_vanguardmercenary_v2.png",
    "name_vanguardmercenary_v3.png",
-   "name_vanguardmercenary_v4.png"
+   "name_vanguardmercenary_v4.png",
+   "name_paramilitarysecurity_v2.png",
+   "name_paramilitarysecurity_v4.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2259,7 +2066,11 @@
    "name_disembodiedvoice.png",
    "name_disembodiedvoice_v2.png",
    "name_disembodiedvoice_v3.png",
-   "name_disembodiedvoice_v4.png"
+   "name_disembodiedvoice_v4.png",
+   "name_disembodiedvoice_2f48660e.png",
+   "name_disembodiedvoice_2f4894f0.png",
+   "name_disembodiedvoice_2f4a1a78.png",
+   "name_disembodiedvoice_2f4a4115.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2280,7 +2091,11 @@
    "name_militiaman.png",
    "name_militiaman_v2.png",
    "name_militiaman_v3.png",
-   "name_militiaman_v4.png"
+   "name_militiaman_v4.png",
+   "name_militiaman_35623c95.png",
+   "name_militiaman_35634eb9.png",
+   "name_militiaman_35639af5.png",
+   "name_militiaman_3564ab02.png"
   ],
   "usedRef": false,
   "sourceArt": [
@@ -2359,27 +2174,6 @@
    ]
   ]
  },
- "name_germanannouncer": {
-  "files": [
-   "name_germanannouncer.png",
-   "name_germanannouncer_v2.png",
-   "name_germanannouncer_v3.png",
-   "name_germanannouncer_v4.png"
-  ],
-  "usedRef": false,
-  "sourceArt": [
-   [
-    "generic_humanmale_knighterrant.png",
-    "npc_humanmale_parsons.png",
-    "npc_humanmale_calmscientist.png"
-   ],
-   [
-    "npc_trollmale_laine.png",
-    "npc_orkmale_audran.png",
-    "npc_orkmale_samuel.png"
-   ]
-  ]
- },
  "name_knighterrantmage": {
   "files": [
    "name_knighterrantmage.png",
@@ -2422,5 +2216,12 @@
     "npc_humanfemale_newsreporter2.png"
    ]
   ]
+ },
+ "name_lieutenant": {
+  "files": [
+   "name_lieutenant_439a94c0.png",
+   "name_lieutenant_439ac13c.png"
+  ],
+  "usedRef": false
  }
 }

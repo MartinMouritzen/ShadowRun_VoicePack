@@ -1923,6 +1923,41 @@
    "drop_source_when_empty": true
   },
   {
+   "convo": "565f3a6b62663208210043e7",
+   "convo_name": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    57,
+    59,
+    61,
+    65
+   ],
+   "from": "name_qiu",
+   "to": "name_lam",
+   "reason": "These embedded HKPF message-log entries are signed Lam_Andy. The broad conversation-owner correction correctly assigns the live scene to Qiu, but the terminal transcript alternates between Qiu and Lam and must retain its explicit sender."
+  },
+  {
+   "convo": "565f3a6b62663208210043e7",
+   "convo_name": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    63
+   ],
+   "from": "name_qiu",
+   "to": "name_lam",
+   "nonvoiceable": true,
+   "reason": "The Lam_Andy transcript entry contains only '[...]', a visual omission marker rather than speech."
+  },
+  {
+   "convo": "54dcfec1303031bc0a006c6f",
+   "convo_name": "HK_Hub-Global_MissionComputer",
+   "nodes": [
+    539
+   ],
+   "from": "name_computer",
+   "to": "name_hatch",
+   "nonvoiceable": true,
+   "reason": "The BBS body is only '[POST DELETED', a visual status marker rather than Hatch speaking."
+  },
+  {
    "convo": "556deefc3234314008001ad5",
    "convo_name": "a2_Is0belTrust_s1-DeckConGoerConvo",
    "nodes": [
@@ -2372,6 +2407,31 @@
    "drop_source_when_empty": true
   },
   {
+   "convo": "559d82ed62663268440067a6",
+   "convo_name": "HK_Hub-a3_Transients_Leaving",
+   "nodes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16
+   ],
+   "from": "name_humantransient",
+   "to": "name_departingtransient",
+   "to_name": "Departing Transient",
+   "to_portrait": "\n\u0000",
+   "reason": "This is a different man from the manic Human Transient in the earlier Aneurysm encounter. The narration identifies this speaker as the shorter of a pair of exhausted lifelong Walled City residents leaving Heoi, and he addresses his companion as Shen."
+  },
+  {
    "convo": "5585e03e626632881500678d",
    "convo_name": "HK_Hub-a2_Transients_DreamConvo",
    "nodes": [
@@ -2590,6 +2650,55 @@
    "reason": "Conversation owner is 'Kowloon Local'; the convo name matched 'Civilian' instead. Same defect as the DMS Acolyte split: a conversation FILE name describes a role, not the speaker the designer bound it to."
   },
   {
+   "convo": "550af5e63234375c2f0000a2",
+   "convo_name": "a1_Docks_s1-2ndDocksDoorBypass",
+   "nodes": [
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    24
+   ],
+   "from": "name_inspectorqiu",
+   "to": "name_duncan",
+   "clear_selected": true,
+   "reason": "Duncan speaks these lines: the stage directions are exclusively he/his, he says he and the player lived at Raymond's house, and node 9 in the same conversation is explicitly Duncan continuing the Cantonese exchange. The extractor used an unrelated mc_a3_taipo Assign Conversation trigger that points this old act-1 conversation id at Inspector Qiu; scene-scoped trigger resolution now rejects that cross-scene binding."
+  },
+  {
+   "convo": "563fdb626436610c0a002c0e",
+   "convo_name": "MC_a2_StationRun_s1-InspectorsAtTheTrap_3",
+   "nodes": [
+    3
+   ],
+   "from": "name_inspectorqiu",
+   "to": "name_lam",
+   "clear_selected": true,
+   "reason": "Lam answers '...How...?' after the narrator says Lam stares up at Qiu; this node's own stage direction says he croaks and his voice is weak. It is the lone Lam response inside Qiu's actor-owned conversation."
+  },
+  {
+   "convo": "566f0c4f643661780f0042a2",
+   "convo_name": "MC_a3_TaiPo_s1-FinalConvoWithQ",
+   "nodes": [
+    7,
+    8,
+    15,
+    19,
+    24,
+    26,
+    28
+   ],
+   "from": "name_inspectorqiu",
+   "to": "name_mitsuhamacorporate",
+   "to_name": "Mitsuhama Corporate Operator",
+   "to_portrait": null,
+   "clear_selected": true,
+   "reason": "The PDA call's other speaker explicitly answers 'Mitsuhama Corporate', talks about satellites and evac, and is described as the voice on the other end of the line. These are not Qiu's replies; actorless nodes inherited the conversation owner."
+  },
+  {
    "convo": "5613006f6436613816004e39",
    "convo_name": "MC_a1_Intro_s1-KraitBroadcast_2",
    "nodes": [
@@ -2645,7 +2754,9 @@
   {
    "convo": "5570e6b6323431541e005e1d",
    "convo_name": "a2_Is0belTrust_s1-CatererEncounter",
-   "nodes": [88],
+   "nodes": [
+    88
+   ],
    "from": "name_is0bel",
    "to": "name_gaichu",
    "clear_selected": true,
@@ -2654,7 +2765,34 @@
   {
    "convo": "557109403234316c1c0044d9",
    "convo_name": "a2_Is0belTrust_s1-RhombusConvo",
-   "nodes": [2, 4, 6, 8, 17, 19, 20, 22, 24, 29, 30, 32, 34, 36, 38, 39, 41, 51, 53, 55, 57, 60, 63, 65, 67, 69],
+   "nodes": [
+    2,
+    4,
+    6,
+    8,
+    17,
+    19,
+    20,
+    22,
+    24,
+    29,
+    30,
+    32,
+    34,
+    36,
+    38,
+    39,
+    41,
+    51,
+    53,
+    55,
+    57,
+    60,
+    63,
+    65,
+    67,
+    69
+   ],
    "from": "name_rhombus",
    "to": "name_is0bel",
    "clear_selected": true,
@@ -2663,7 +2801,26 @@
   {
    "convo": "55710bdc3234316c1c00455d",
    "convo_name": "a2_Is0belTrust_s1-VIPEncounter",
-   "nodes": [1, 5, 9, 11, 12, 14, 16, 18, 20, 21, 23, 25, 28, 30, 31, 33, 35, 36],
+   "nodes": [
+    1,
+    5,
+    9,
+    11,
+    12,
+    14,
+    16,
+    18,
+    20,
+    21,
+    23,
+    25,
+    28,
+    30,
+    31,
+    33,
+    35,
+    36
+   ],
    "from": "name_vipdecker",
    "to": "name_is0bel",
    "clear_selected": true,
@@ -2672,7 +2829,20 @@
   {
    "convo": "56156cc0306364981c00349a",
    "convo_name": "MC_a2_Plaguebearer_s1-PodSubjectsPostfight",
-   "nodes": [1, 2, 5, 7, 16, 17, 20, 24, 25, 27, 32, 48],
+   "nodes": [
+    1,
+    2,
+    5,
+    7,
+    16,
+    17,
+    20,
+    24,
+    25,
+    27,
+    32,
+    48
+   ],
    "from": "name_fizz",
    "to": "name_mfi",
    "clear_selected": true,
@@ -2681,7 +2851,9 @@
   {
    "convo": "56156cc0306364981c00349a",
    "convo_name": "MC_a2_Plaguebearer_s1-PodSubjectsPostfight",
-   "nodes": [14],
+   "nodes": [
+    14
+   ],
    "from": "name_fizz",
    "to": "name_gobbet",
    "clear_selected": true,
@@ -2690,7 +2862,18 @@
   {
    "convo": "54bd886b323437742d0012df",
    "convo_name": "a1_Docks_s1-RunnersMeeting",
-   "nodes": [37, 38, 39, 40, 43, 49, 50, 52, 56, 58],
+   "nodes": [
+    37,
+    38,
+    39,
+    40,
+    43,
+    49,
+    50,
+    52,
+    56,
+    58
+   ],
    "from": "name_huskytroll",
    "to": "name_gobbet",
    "clear_selected": true,
@@ -2699,7 +2882,20 @@
   {
    "convo": "5530352a323431c41a003ddb",
    "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
-   "nodes": [1, 4, 8, 9, 19, 24, 27, 30, 31, 32, 33, 34],
+   "nodes": [
+    1,
+    4,
+    8,
+    9,
+    19,
+    24,
+    27,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
    "from": "name_gobbet",
    "to": "name_oldshipinhabitant",
    "to_name": "Old Ship Inhabitant",
@@ -2709,7 +2905,21 @@
   {
    "convo": "5530352a323431c41a003ddb",
    "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
-   "nodes": [6, 7, 11, 12, 13, 15, 16, 18, 21, 22, 23, 26, 28],
+   "nodes": [
+    6,
+    7,
+    11,
+    12,
+    13,
+    15,
+    16,
+    18,
+    21,
+    22,
+    23,
+    26,
+    28
+   ],
    "from": "name_gobbet",
    "to": "name_youngshipinhabitant",
    "to_name": "Young Ship Inhabitant",
@@ -2719,7 +2929,9 @@
   {
    "convo": "5530352a323431c41a003ddb",
    "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
-   "nodes": [25],
+   "nodes": [
+    25
+   ],
    "from": "name_gobbet",
    "to": "name_is0bel",
    "clear_selected": true,
@@ -2728,7 +2940,9 @@
   {
    "convo": "553548f0323431f0110041bc",
    "convo_name": "a2_GobbetTrust_s1-MidDeck_EnterConvo",
-   "nodes": [20],
+   "nodes": [
+    20
+   ],
    "from": "name_compelledlocal2",
    "to": "name_compelledlocal1",
    "clear_selected": true,
@@ -2737,7 +2951,9 @@
   {
    "convo": "555a969132343180080015d2",
    "convo_name": "a3_Showdown_s1-MedicalVendor",
-   "nodes": [14],
+   "nodes": [
+    14
+   ],
    "from": "name_medicalvendor",
    "to": "name_racter",
    "clear_selected": true,
@@ -2746,7 +2962,22 @@
   {
    "convo": "54fe12ff343061c813005052",
    "convo_name": "a2_BadQi_s1-MaintenanceGuardConvo",
-   "nodes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+   "nodes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
    "from": "name_securityguard",
    "to": "name_maintenanceguard",
    "to_name": "Maintenance Guard",
@@ -2756,7 +2987,10 @@
   {
    "convo": "555e6174323431b40a00673b",
    "convo_name": "a3_Showdown_s1-TsangKuFengConvo",
-   "nodes": [3, 5],
+   "nodes": [
+    3,
+    5
+   ],
    "from": "name_tsangreconcommando",
    "to": "name_femaletsangreconcommando",
    "to_name": "Female Tsang Recon Commando",
@@ -2766,7 +3000,10 @@
   {
    "convo": "5568f77f323431581b00491d",
    "convo_name": "a3_Showdown_s1-CenterEnterConvo",
-   "nodes": [7, 10],
+   "nodes": [
+    7,
+    10
+   ],
    "from": "name_tsangsoldier",
    "to": "name_tsangsoldieryang",
    "to_name": "Tsang Soldier Yang",
@@ -2776,7 +3013,10 @@
   {
    "convo": "5568f77f323431581b00491d",
    "convo_name": "a3_Showdown_s1-CenterEnterConvo",
-   "nodes": [9, 12],
+   "nodes": [
+    9,
+    12
+   ],
    "from": "name_tsangsoldier",
    "to": "name_tsangsoldierhu",
    "to_name": "Tsang Soldier Hu",
@@ -2787,7 +3027,21 @@
   {
    "convo": "54c2c193323437f024003921",
    "convo_name": "a1_Docks_s1-SceneExit_Recap",
-   "nodes": [4, 25, 26, 27, 33, 49, 52, 54, 59, 61, 63, 70, 71],
+   "nodes": [
+    4,
+    25,
+    26,
+    27,
+    33,
+    49,
+    52,
+    54,
+    59,
+    61,
+    63,
+    70,
+    71
+   ],
    "from": "name_gobbet",
    "to": "name_is0bel",
    "reason": "Is0bel is explicitly named in these action beats, destroys and replaces the PDAs, works from her cyberdeck, addresses Gobbet by name, and delivers the flat warnings that continue across these actorless branches."
@@ -2795,7 +3049,10 @@
   {
    "convo": "54c2c193323437f024003921",
    "convo_name": "a1_Docks_s1-SceneExit_Recap",
-   "nodes": [42, 43],
+   "nodes": [
+    42,
+    43
+   ],
    "from": "name_gobbet",
    "to": "name_chiefinspectorkrait",
    "reason": "The embedded newscast explicitly names Krait and describes her delivery and camera address. Its actorless broadcast nodes incorrectly inherited Gobbet from the surrounding conversation."
@@ -2803,7 +3060,13 @@
   {
    "convo": "54c2c61f30636498210021b1",
    "convo_name": "HK_Hub-a2_DrShenyang",
-   "nodes": [47, 49, 50, 52, 53],
+   "nodes": [
+    47,
+    49,
+    50,
+    52,
+    53
+   ],
    "from": "name_drshenyang",
    "to": "name_nevillema",
    "reason": "Neville Ma calls Shenyang by name, debates him over Penelope Wong, and is explicitly shown hanging up. His half of the call inherited Dr. Shenyang as conversation owner."
@@ -2811,7 +3074,11 @@
   {
    "convo": "54c696f3303031301d005190",
    "convo_name": "HK_Hub-Global_Kindly",
-   "nodes": [149, 150, 151],
+   "nodes": [
+    149,
+    150,
+    151
+   ],
    "from": "name_kindlycheng",
    "to": "name_newscaster",
    "reason": "Kindly starts a recorded newscast and closes it after the reporter finishes. These three report sentences between those narration beats are the newscaster, not Kindly."
@@ -2819,7 +3086,14 @@
   {
    "convo": "54c696f3303031301d005190",
    "convo_name": "HK_Hub-Global_Kindly",
-   "nodes": [238, 240, 242, 245, 248, 250],
+   "nodes": [
+    238,
+    240,
+    242,
+    245,
+    248,
+    250
+   ],
    "from": "name_kindlycheng",
    "to": "name_chiefinspectorkrait",
    "reason": "Kindly explicitly introduces an intercepted call between Krait and the Plastic-Faced Man. These replies address the man as 'mister,' discuss running the SDU, and promise to tell Josephine, identifying Krait's side."
@@ -2827,7 +3101,13 @@
   {
    "convo": "54c696f3303031301d005190",
    "convo_name": "HK_Hub-Global_Kindly",
-   "nodes": [239, 241, 244, 246, 249],
+   "nodes": [
+    239,
+    241,
+    244,
+    246,
+    249
+   ],
    "from": "name_kindlycheng",
    "to": "name_plasticfacedman",
    "reason": "Kindly explicitly introduces an intercepted call between Krait and the Plastic-Faced Man. These replies address 'Inspector,' speak for Josephine as 'my client,' and alternate with Krait's side."
@@ -2835,7 +3115,9 @@
   {
    "convo": "54d501c5306364544f000196",
    "convo_name": "a2_Whistleblower_s1-TestDataComp",
-   "nodes": [0],
+   "nodes": [
+    0
+   ],
    "from": "name_easterntigerresearcher",
    "to": "name_computer",
    "reason": "The FileOS menu and command prompt are a computer interface, not the Eastern Tiger researcher whose diary can be opened from it."
@@ -2843,7 +3125,17 @@
   {
    "convo": "54dcfec1303031bc0a006c6f",
    "convo_name": "HK_Hub-Global_MissionComputer",
-   "nodes": [23, 24, 25, 26, 27, 28, 29, 30, 31],
+   "nodes": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
    "from": "name_kindlycheng",
    "to": "name_mrdrake",
    "reason": "Kindly says she attached Mr. Drake's video, the screen switches to a stern ork who greets 'madam Cheng,' and he delivers the briefing until the screen returns to Kindly at node 32."
@@ -2851,7 +3143,10 @@
   {
    "convo": "54dcfec1303031bc0a006c6f",
    "convo_name": "HK_Hub-Global_MissionComputer",
-   "nodes": [575, 576],
+   "nodes": [
+    575,
+    576
+   ],
    "from": "name_newscaster",
    "to": "name_chiefinspectorkrait",
    "reason": "The newscast hands the first advisory to the HKPF and later explicitly introduces Captain Krait; these are her official warning and response, not the news anchor's narration."
@@ -2859,7 +3154,10 @@
   {
    "convo": "54dcfec1303031bc0a006c6f",
    "convo_name": "HK_Hub-Global_MissionComputer",
-   "nodes": [591, 592],
+   "nodes": [
+    591,
+    592
+   ],
    "from": "name_newscaster",
    "to": "name_josephinetsang",
    "reason": "The preceding report says Josephine Tsang personally spoke at a press conference; these two first-person policy statements are her quoted address, not the anchor's narration."
@@ -2867,7 +3165,13 @@
   {
    "convo": "557109403234316c1c0044d9",
    "convo_name": "a2_Is0belTrust_s1-RhombusConvo",
-   "nodes": [73, 75, 78, 87, 89],
+   "nodes": [
+    73,
+    75,
+    78,
+    87,
+    89
+   ],
    "from": "name_rhombus",
    "to": "name_is0bel",
    "reason": "These later actorless branches are Is0bel's first-person replies about her memories and what she wants done to Rhombus; nodes 78 and 87 also name her in the action beat. The earlier correction ended at node 69."
@@ -2875,7 +3179,11 @@
   {
    "convo": "55710bdc3234316c1c00455d",
    "convo_name": "a2_Is0belTrust_s1-VIPEncounter",
-   "nodes": [38, 40, 41],
+   "nodes": [
+    38,
+    40,
+    41
+   ],
    "from": "name_vipdecker",
    "to": "name_is0bel",
    "reason": "After the VIP tells Is0bel to leave, she stalls to inspect something, calls him a spoilsport, and admits that she wants to see the object on his table. These later replies continue her infiltration branch."
@@ -2883,7 +3191,9 @@
   {
    "convo": "56049c1c643661740e00133d",
    "convo_name": "MC_Hub_PirateBarge-MrYang",
-   "nodes": [13],
+   "nodes": [
+    13
+   ],
    "from": "name_mryang",
    "to": "name_chiefinspectorkrait",
    "reason": "The preceding camera narration explicitly identifies Chief Inspector Krait and says she speaks into her commlink; this is her order to open fire, not Mr. Yang."
@@ -2891,7 +3201,10 @@
   {
    "convo": "552845bc323437943b0066bc",
    "convo_name": "a2_Museum_s1-SecurityOfficeTerminal",
-   "nodes": [2, 3],
+   "nodes": [
+    2,
+    3
+   ],
    "from": "name_computer",
    "to": "name_mrdrake",
    "reason": "Mr. Drake is speaking over the commlink while the player operates the terminal: he says to plug in 'my datachip' and the stage direction lets you hear him clicking his tongue. The terminal is only the object being operated."
@@ -2899,7 +3212,10 @@
   {
    "convo": "54e3b9f43063640c0c00288f",
    "convo_name": "a2_Whistleblower_s2-GarretAndHwang",
-   "nodes": [7, 16],
+   "nodes": [
+    7,
+    16
+   ],
    "from": "name_hwangjaemin",
    "to": "name_tigathwright",
    "reason": "Both are Tigath. Node 7 explicitly describes Tigath and contains his 'No. No, I think not' before he orders his troops in; its Hwang source actor and malformed GM close are source-data errors. Node 16 says the player hands the goods to Tigath, whose 'A wise decision' and promise to wire the agreed payment continue his side of the negotiation."
@@ -2907,7 +3223,9 @@
   {
    "convo": "559ec0526236669809002374",
    "convo_name": "HK_Hub-a3_PostRun_TeamConvoInSubwayCar_PART 2",
-   "nodes": [31],
+   "nodes": [
+    31
+   ],
    "from": "name_duncan",
    "to": "name_gobbet",
    "reason": "The action beat explicitly says Gobbet interposes herself, and the speech uses the player's Gobbet nickname while defending Raymond."
@@ -2915,7 +3233,9 @@
   {
    "convo": "54ff5820306364a01b004921",
    "convo_name": "a2_FalseFlag_s1-MeetRunnerTeam",
-   "nodes": [129],
+   "nodes": [
+    129
+   ],
    "from": "name_gaichu",
    "to": "name_racter",
    "reason": "The action beat explicitly says Racter speaks quietly, and the clinical argument about Knight-Errant torture matches his party response."
@@ -2923,7 +3243,9 @@
   {
    "convo": "54ff5820306364a01b004921",
    "convo_name": "a2_FalseFlag_s1-MeetRunnerTeam",
-   "nodes": [32],
+   "nodes": [
+    32
+   ],
    "from": "name_bull",
    "to": "name_opti",
    "reason": "The action beat explicitly says Opti considers the offer and tosses the keycard; Bull has separate replies elsewhere in the scene."
@@ -2931,7 +3253,14 @@
   {
    "convo": "560dba1d643661e016004ecf",
    "convo_name": "MC_a1_Intro_s1-FirstPatrol",
-   "nodes": [1, 2, 6, 8, 10, 11],
+   "nodes": [
+    1,
+    2,
+    6,
+    8,
+    10,
+    11
+   ],
    "from": "name_sducaptain",
    "to": "name_riotcontrolofficer",
    "to_name": "Riot Control Officer",
@@ -2940,7 +3269,12 @@
   {
    "convo": "560c5be2643661ac15004d4e",
    "convo_name": "MC_a1_Intro_s1-Thieves",
-   "nodes": [28, 32, 51, 53],
+   "nodes": [
+    28,
+    32,
+    51,
+    53
+   ],
    "from": "name_thrillganger",
    "to": "name_needlenose",
    "to_name": "Needlenose",
@@ -2949,7 +3283,13 @@
   {
    "convo": "54d56f243030316013003007",
    "convo_name": "HK_Hub-Global_ReliableMatthew",
-   "nodes": [67, 69, 71, 73, 75],
+   "nodes": [
+    67,
+    69,
+    71,
+    73,
+    75
+   ],
    "from": "name_reliablematthew",
    "to": "name_keungha",
    "to_name": "Keung Ha",
@@ -2958,7 +3298,15 @@
   {
    "convo": "5601e315626632941e0014eb",
    "convo_name": "MC_Hub-Global_MissionComputer",
-   "nodes": [17, 18, 19, 20, 21, 22, 23],
+   "nodes": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
    "from": "name_lee",
    "to": "name_mengkaiseow",
    "to_name": "Meng-kai Seow",
@@ -2967,7 +3315,14 @@
   {
    "convo": "564d03236266328c12006ba2",
    "convo_name": "MC_a2_StationRun_s1-InspectorsAtTheTrap_2b",
-   "nodes": [1, 3, 5, 7, 10, 14],
+   "nodes": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    14
+   ],
    "from": "name_lam",
    "to": "name_wallacekoo",
    "to_name": "Wallace Koo",
@@ -2976,7 +3331,11 @@
   {
    "convo": "554151b23234370831001a80",
    "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa",
-   "nodes": [15, 18, 51],
+   "nodes": [
+    15,
+    18,
+    51
+   ],
    "from": "name_qianya",
    "to": "name_chorusofservitors",
    "to_name": "Chorus of Servitors",
@@ -2985,7 +3344,9 @@
   {
    "convo": "555a5164323437080f00276b",
    "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa_2",
-   "nodes": [4],
+   "nodes": [
+    4
+   ],
    "from": "name_qianya",
    "to": "name_chorusofservitors",
    "to_name": "Chorus of Servitors",
@@ -2994,7 +3355,10 @@
   {
    "convo": "5585e03e626632881500678d",
    "convo_name": "HK_Hub-a2_Transients_DreamConvo",
-   "nodes": [7, 9],
+   "nodes": [
+    7,
+    9
+   ],
    "from": "name_heoismuggler",
    "to": "name_drunkheoismuggler",
    "to_name": "Drunk Heoi Smuggler",
@@ -3003,7 +3367,9 @@
   {
    "convo": "54dcfec1303031bc0a006c6f",
    "convo_name": "HK_Hub-Global_MissionComputer",
-   "nodes": [221],
+   "nodes": [
+    221
+   ],
    "from": "name_walledcityresident",
    "to": "name_chowsangtsui",
    "to_name": "Chow-sang Tsui",
@@ -3012,7 +3378,11 @@
   {
    "convo": "54eb7d0b306364000a0084da",
    "convo_name": "a2_Whistleblower_s2-GarrettVideoDate",
-   "nodes": [1, 3, 5],
+   "nodes": [
+    1,
+    3,
+    5
+   ],
    "from": "name_tigathwright",
    "to": "name_tsunamicaptain",
    "to_name": "Tsunami Captain",
@@ -3021,7 +3391,10 @@
   {
    "convo": "5543c201323431601600390f",
    "convo_name": "a2_GobbetTrust_s1-Gobbet_PostAmbush",
-   "nodes": [11, 12],
+   "nodes": [
+    11,
+    12
+   ],
    "from": "name_gobbet",
    "to": "name_ambushsurvivor",
    "to_name": "Ambush Survivor",
@@ -3030,7 +3403,9 @@
   {
    "convo": "5530352a323431c41a003ddb",
    "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
-   "nodes": [35],
+   "nodes": [
+    35
+   ],
    "from": "name_gobbet",
    "to": "name_oldshipinhabitant",
    "reason": "Gobbet is absent from this scene. 'You again? What do you want?' is the older local's repeat greeting after his node-34 greeting."
@@ -3038,11 +3413,380 @@
   {
    "convo": "554151b23234370831001a80",
    "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa",
-   "nodes": [4],
+   "nodes": [
+    4
+   ],
    "from": "name_qianya",
    "to": "name_computer",
    "nonvoiceable": true,
    "reason": "Is0bel explicitly identifies this node as corrupted text on the still-powered terminal, and the node is a menu headed 'Tsang Mechanical Services / Special Projects Division.' It is screen output, not Qian Ya speaking before she appears at node 10."
+  },
+  {
+   "convo": "555a5164323437080f00276b",
+   "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa_2",
+   "nodes": [
+    71,
+    104
+   ],
+   "from": "name_qianya",
+   "to": "name_raymond",
+   "reason": "Both lines are Raymond's actorless branch variants. Node 71 is the female-player counterpart to Raymond's tagged node 72 ('like a daughter' versus 'like a son') and its stage direction says 'He'; node 104 continues Raymond's stammered reply."
+  },
+  {
+   "convo": "555a5164323437080f00276b",
+   "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa_2",
+   "nodes": [
+    91,
+    126
+   ],
+   "from": "name_qianya",
+   "to": "name_gobbet",
+   "reason": "The stage direction explicitly names Gobbet at node 91, and node 126 is her branch-specific threat using her established nickname variable and matching her surrounding opposition dialogue."
+  },
+  {
+   "convo": "555a5164323437080f00276b",
+   "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa_2",
+   "nodes": [
+    102
+   ],
+   "from": "name_qianya",
+   "to": "name_duncan",
+   "reason": "The stage direction explicitly names Duncan and the line is his branch-specific reaction."
+  },
+  {
+   "convo": "555a5164323437080f00276b",
+   "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa_2",
+   "nodes": [
+    103
+   ],
+   "from": "name_qianya",
+   "to": "name_is0bel",
+   "reason": "The stage direction explicitly names Is0bel and the line is her branch-specific reaction."
+  },
+  {
+   "convo": "555a5164323437080f00276b",
+   "convo_name": "a3_Showdown_s2-Boss_SidedWithQianYa_2",
+   "nodes": [
+    106
+   ],
+   "from": "name_qianya",
+   "to": "narrator",
+   "reason": "This node is entirely untagged third-person action describing Gobbet; it contains no spoken dialogue and belongs to the narrator bucket."
+  },
+  {
+   "convo": "564528e4306364e01b008184",
+   "convo_name": "MC_a2_StationRun_s1-FuchiConfrontation",
+   "nodes": [
+    8,
+    14,
+    21,
+    61,
+    75
+   ],
+   "from": "name_commandervergara",
+   "to": "name_captainhoang",
+   "reason": "Node 8 identifies the speaker as Captain Hoang; the remaining actorless nodes continue his side of the confrontation and explicitly name Hoang in their action beats."
+  },
+  {
+   "convo": "5585d3103234310001000138",
+   "convo_name": "a3_Showdown_s1-KowloonLocal",
+   "nodes": [
+    14
+   ],
+   "from": "name_kowloonlocal",
+   "to": "name_is0bel",
+   "reason": "The action beat explicitly says Is0bel speaks, and the first-person intelligence about Zhou Si continues her surrounding companion dialogue."
+  },
+  {
+   "convo": "54beba923063641c1f0019a1",
+   "convo_name": "HK_Hub-Waiter",
+   "nodes": [
+    32
+   ],
+   "from": "name_waiter",
+   "to": "name_duncan",
+   "reason": "This is an exact duplicate of Duncan's tagged node 19 in the same companion-variant exchange; the Waiter is the conversation trigger, not the speaker."
+  },
+  {
+   "convo": "565f3a6b62663208210043e7",
+   "convo_name": "MC_Hub_PirateBarge-QiuInCommandTrailer",
+   "nodes": [
+    14,
+    15,
+    31,
+    56,
+    71,
+    79
+   ],
+   "from": "name_qiu",
+   "to": "name_computer",
+   "nonvoiceable": true,
+   "reason": "Mailbox menus, search results, and live-chat navigation displayed on Lam's terminal are interface text, not Qiu dialogue."
+  },
+  {
+   "convo": "55440e133234317419003c72",
+   "convo_name": "a2_GobbetTrust_s1-AnsonMailClient",
+   "nodes": [
+    1
+   ],
+   "from": "name_gobbet",
+   "to": "name_computer",
+   "nonvoiceable": true,
+   "reason": "This is the POSTSERV inbox menu for Anson Chung-Sun's account, not Gobbet dialogue."
+  },
+  {
+   "convo": "556757983234374437006423",
+   "convo_name": "a2_GaichuTrust_s1-QuarantineTerminal",
+   "nodes": [
+    0
+   ],
+   "from": "name_gaichu",
+   "to": "name_computer",
+   "nonvoiceable": true,
+   "reason": "The Renraku NaviOS connection banner and input prompt are terminal interface text, before Gaichu begins speaking at node 2."
+  },
+  {
+   "convo": "5595ddb430303184110076b4",
+   "convo_name": "a3_TsangTower_s1-CoreSystem_TsangBusinessRecords",
+   "nodes": [
+    1,
+    11,
+    19
+   ],
+   "from": "name_talker",
+   "to": "name_computer",
+   "nonvoiceable": true,
+   "reason": "Document headers, ledger values, and the missing-file status are datastore interface content; Talker is a generic extraction placeholder, not a character."
+  },
+  {
+   "convo": "54da9323323437d884007add",
+   "convo_name": "a1_WalledCity_s1-Streets_ClothingVendor",
+   "nodes": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "from": "name_merchant",
+   "to": "name_merchant2",
+   "to_name": "Merchant 2",
+   "reason": "The clothing-vendor conversation explicitly presents its speaker as a bedraggled old woman. She is distinct from the male trinket vendor in a1_WalledCity_s1-Streets_TrinketVendor, despite both using the displayed name Merchant."
+  },
+  {
+   "convo": "54dbe235303031a019006c74",
+   "convo_name": "HK_Hub-Global_SailorsDiscussingDreams",
+   "nodes": [
+    2,
+    7,
+    9,
+    15,
+    16
+   ],
+   "from": "name_sailor",
+   "to": "name_sailor2",
+   "to_name": "Sailor 2",
+   "reason": "All five nodes carry the same hidden speaker UID 559f144d6236656409000ab4. Node 15 explicitly calls him the second sailor, while node 2 calls him a man; the alternating conversation context confirms the grouping."
+  },
+  {
+   "convo": "54dbe235303031a019006c74",
+   "convo_name": "HK_Hub-Global_SailorsDiscussingDreams",
+   "nodes": [
+    4,
+    6,
+    11,
+    13,
+    17
+   ],
+   "from": "name_sailor",
+   "to": "name_sailor3",
+   "to_name": "Sailor 3",
+   "reason": "All five nodes carry the same hidden speaker UID 559f145f6236656409000ab5. Node 4 explicitly identifies this speaker as the third sailor and uses she/her; the alternating conversation context confirms the grouping."
+  },
+  {
+   "convo": "54e4ced9343061c011000f9d",
+   "convo_name": "a2_ShangriLa_s1-TalonFinalFightConvo",
+   "nodes": [
+    16
+   ],
+   "from": "name_triadenforcer",
+   "to": "name_triadenforcer2",
+   "to_name": "Triad Enforcer 2",
+   "reason": "This combat rally is explicitly sourced to actor 54e273ce653937bc16000278, a human-pistol gantry guard. He is a different scene actor from Rooster's dining-room guard 54dd4299653937e813004237, who speaks the five cowardly lines in DiningRoomConvo."
+  },
+  {
+   "convo": "559d838062663268440067b9",
+   "convo_name": "HK_Hub-a3_Transients_TriadEnforcer",
+   "nodes": [
+    2,
+    4,
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "from": "name_triadenforcer",
+   "to": "name_triadenforcer3",
+   "to_name": "Triad Enforcer 3",
+   "reason": "This entire exchange belongs to actor 55a59e21306364900e006202, the Heoi gate enforcer who owns the conversation and blocks refugees on Kindly Cheng's orders. He is distinct from both Shangri-La guards in the other two conversations."
+  },
+  {
+   "convo": "54bd886b323437742d0012df",
+   "convo_name": "a1_Docks_s1-RunnersMeeting",
+   "nodes": [
+    31
+   ],
+   "from": "name_huskytroll",
+   "to": "name_gobbet",
+   "reason": "Verified against the game’s active conversation speaker record (Young Ork). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54bd886b323437742d0012df",
+   "convo_name": "a1_Docks_s1-RunnersMeeting",
+   "nodes": [
+    43
+   ],
+   "from": "name_gobbet",
+   "to": "name_huskytroll",
+   "reason": "Verified against the game’s active conversation speaker record (Husky Troll). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54c2c193323437f024003921",
+   "convo_name": "a1_Docks_s1-SceneExit_Recap",
+   "nodes": [
+    67
+   ],
+   "from": "name_gobbet",
+   "to": "name_is0bel",
+   "reason": "Verified against the game’s active conversation speaker record (Is0bel). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54c2c193323437f024003921",
+   "convo_name": "a1_Docks_s1-SceneExit_Recap",
+   "nodes": [
+    72
+   ],
+   "from": "name_gobbet",
+   "to": "name_is0bel",
+   "reason": "Verified against the game’s active conversation speaker record (Is0bel). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54c2c193323437f024003921",
+   "convo_name": "a1_Docks_s1-SceneExit_Recap",
+   "nodes": [
+    74
+   ],
+   "from": "name_gobbet",
+   "to": "name_is0bel",
+   "reason": "Verified against the game’s active conversation speaker record (Is0bel). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54d55f873030311411003a6c",
+   "convo_name": "HK_Hub-Global_SpiderShen",
+   "nodes": [
+    42
+   ],
+   "from": "name_spidershen",
+   "to": "name_yanglawyer",
+   "reason": "Verified against the game’s active conversation speaker record (Handsome Elf). Spider Shen calls this male elf Yang and explicitly identifies him as his lawyer in nodes 43 and 46. He is a separate person from Spider Shen and from the troll interrogator Mr. Yang.",
+   "to_name": "Yang (Lawyer)",
+   "to_portrait": null
+  },
+  {
+   "convo": "54dcfec1303031bc0a006c6f",
+   "convo_name": "HK_Hub-Global_MissionComputer",
+   "nodes": [
+    558
+   ],
+   "from": "name_newscaster",
+   "to": "name_krait",
+   "reason": "Verified against the game’s active conversation speaker record (Chief Inspector Krait). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54dcfec1303031bc0a006c6f",
+   "convo_name": "HK_Hub-Global_MissionComputer",
+   "nodes": [
+    559
+   ],
+   "from": "name_newscaster",
+   "to": "name_krait",
+   "reason": "Verified against the game’s active conversation speaker record (Chief Inspector Krait). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "54dcfec1303031bc0a006c6f",
+   "convo_name": "HK_Hub-Global_MissionComputer",
+   "nodes": [
+    560
+   ],
+   "from": "name_newscaster",
+   "to": "name_krait",
+   "reason": "Verified against the game’s active conversation speaker record (Chief Inspector Krait). The game displays this registry speaker without requiring field 14."
+  },
+  {
+   "convo": "5530352a323431c41a003ddb",
+   "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
+   "nodes": [
+    1
+   ],
+   "from": "name_oldshipinhabitant",
+   "to": "name_youngshipinhabitant",
+   "reason": "Verified against the game’s active conversation speaker record (Young Squatter). Young Squatter is the hostile opening label in the same trash-can crew conversation. It belongs with the young local, not the explicitly decrepit older man; no evidence of another named identity."
+  },
+  {
+   "convo": "5530352a323431c41a003ddb",
+   "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
+   "nodes": [
+    6
+   ],
+   "from": "name_youngshipinhabitant",
+   "to": "name_oldshipinhabitant",
+   "reason": "Verified against the game’s active conversation speaker record (Decrepit Local). Decrepit Local is the old man in the trash-can crew; nodes 8, 19, 24 and 31 identify his age and protective relationship explicitly."
+  },
+  {
+   "convo": "5530352a323431c41a003ddb",
+   "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
+   "nodes": [
+    26
+   ],
+   "from": "name_youngshipinhabitant",
+   "to": "name_oldshipinhabitant",
+   "reason": "Verified against the game’s active conversation speaker record (Decrepit Local). Decrepit Local is the old man in the trash-can crew; nodes 8, 19, 24 and 31 identify his age and protective relationship explicitly."
+  },
+  {
+   "convo": "5530352a323431c41a003ddb",
+   "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
+   "nodes": [
+    33
+   ],
+   "from": "name_oldshipinhabitant",
+   "to": "name_youngshipinhabitant",
+   "reason": "Verified against the game’s active conversation speaker record (Young Raft-Dweller). Young Raft-Dweller is the younger trash-can crew member; nodes 11, 12 and 18 establish his age, five years on the raft, and relationship to the old local."
+  },
+  {
+   "convo": "5530352a323431c41a003ddb",
+   "convo_name": "a2_GobbetTrust_s1-FirstDeck_TrashCanCrewConvo",
+   "nodes": [
+    35
+   ],
+   "from": "name_oldshipinhabitant",
+   "to": "name_youngshipinhabitant",
+   "reason": "Verified against the game’s active conversation speaker record (Young Raft-Dweller). Young Raft-Dweller is the younger trash-can crew member; nodes 11, 12 and 18 establish his age, five years on the raft, and relationship to the old local."
+  },
+  {
+   "convo": "557109403234316c1c0044d9",
+   "convo_name": "a2_Is0belTrust_s1-RhombusConvo",
+   "nodes": [
+    25
+   ],
+   "from": "name_rhombus",
+   "to": "name_is0bel",
+   "reason": "Verified against the game’s active conversation speaker record (Is0bel). The game displays this registry speaker without requiring field 14."
   }
  ]
 }

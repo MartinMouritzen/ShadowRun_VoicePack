@@ -1,0 +1,1760 @@
+{
+  "date": "2026-09-06",
+  "scope": "Hong Kong characters with locked casting",
+  "coverage": {
+    "required": 27832,
+    "selected": 27749
+  },
+  "generation": {
+    "newSelectedTakes": 175,
+    "reusedTakesSelected": 8,
+    "barks": 153,
+    "dialogueAndNarratorSegments": 22
+  },
+  "remainingGeneratable": [],
+  "remainingUnassigned": [],
+  "blocked": [
+    {
+      "charId": "_barks",
+      "lineKey": "bark_8c62b486da2e05da",
+      "text": "You gots the uniforms on now, placeholder.",
+      "voiceId": "mag_591",
+      "voiceName": "Ethan Cole",
+      "speakerId": "bark:Unknown",
+      "reason": "Speaker attribution requires review: Explicit developer placeholder text targeted at Player 0. No final dialogue or named companion attribution is supported; requires source/reachability review before voicing."
+    },
+    {
+      "charId": "_barks",
+      "lineKey": "bark_4c1e9077724c18b8",
+      "text": "Freeze!",
+      "voiceId": "mag_591",
+      "voiceName": "Ethan Cole",
+      "speakerId": "bark:Unknown",
+      "reason": "Speaker attribution requires review: Trigger compares to actor ID 560daac9643661e016004ea5, which has no actor definition in the shipped scene/maps. Context suggests an HKPF patrol, but cannot establish the exact officer."
+    },
+    {
+      "charId": "_barks",
+      "lineKey": "bark_f75f77dbd768222e",
+      "text": "We have company!",
+      "voiceId": "mag_591",
+      "voiceName": "Ethan Cole",
+      "speakerId": "bark:Unknown",
+      "reason": "Speaker attribution requires review: Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+    },
+    {
+      "charId": "_barks",
+      "lineKey": "bark_fe13741ffaf90a43",
+      "text": "We got company!",
+      "voiceId": "mag_591",
+      "voiceName": "Ethan Cole",
+      "speakerId": "bark:Unknown",
+      "reason": "Speaker attribution requires review: Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_3~c0",
+      "text": "Sorry, I'm just a waiter. Seems you need someone from maintenance, but most of our janitors and handymen are off-site tonight.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_3~c1",
+      "text": "Can't risk the beautiful people bumping into them. It might offend their delicate sensibilities.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_5",
+      "text": "Tell you what. Try talking to Chef Kang in the kitchen. He's got keys to just about every door in the place. On VIP request, he's expected to personally deliver their meal. It's a status thing. \"Compliments of the chef,\" or whatever. Poor guy spends as much time delivering food as he does cooking it.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_6",
+      "text": "No problem. Just, uh... don't mention I sent you, alright? Chef's a vengeful man, so I don't wanna get on his bad side.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_11",
+      "text": "Just how do you know about that? When were *you* in Ma's apartment?",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_17",
+      "text": "There's a private party outside, and our establishment provides security for any event that requires it. But don't worry, the balcony will be free again in a few hours.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_18",
+      "text": "Certainly. *Everyone* knows Mr. Ma.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_20~c0",
+      "text": "Between you and me, he's... difficult. Which is putting it lightly. Man runs the staff ragged.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_20~c1",
+      "text": "That's his party out there. Richies like him love to display their wealth.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_21",
+      "text": "Like you wouldn't believe. He once made a handful of us walk all the way out to Shek O to fetch dumplings for his guests. It was pouring out, with winds blowing around fifty kilometers per hour. Practically a death march in that weather.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_23",
+      "text": "Ma said the kitchen's dumplings weren't good enough. Called them \"peasant food\" in front of all his guests. Chef Kang was furious, of course. But since Ma's rich, hotel management told us to give him whatever he wanted.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_24",
+      "text": "By the time we got back from Shek O, the dumplings were cold, the party was over, and Ma had retired to his suite with a pair of starlets. We had to pay for those dumplings out of our own damn pockets. Couple days later, Kevin came down with pneumonia from the trip. Lost his job over it.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_25~c0",
+      "text": "And that's just *one* of our experiences with him. Needless to say, no one here's a fan of the man. But we're paid to serve the tenants here, so that's what we do.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_25~c1",
+      "text": "It's a living.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_33~c0",
+      "text": "Not yet. [weary] I can't afford to miss any tips.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_33~c1",
+      "text": "[weary] I went to Macau last week, and it wiped me out. Bad luck with the horses, you know?",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_34",
+      "text": "I'm listening...",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_36",
+      "text": "Alright. Whose apartment?",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_37",
+      "text": "Five hundred nuyen and the code is yours.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_38~c0",
+      "text": "The code is 1635.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_38~c1",
+      "text": "[excited] Oh, and if you get caught, I didn't tell you anything.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_39",
+      "text": "Have fun with Ma's things. If some were to go missing, maybe wind up at a pawn shop, I doubt they'd be missed.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_40~c0",
+      "text": "\"Nuyen to spare\" my ass. That makes you a liar *and* a cheapskate.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_40~c1",
+      "text": "But... I'm willing to work with this. Every bit helps.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_41",
+      "text": "[incredulous] Seriously? Where's your \"nuyen to spare\"? You must be a special kind of deadbeat to show up at a high-class hotel and attempt to bribe its staff with an empty wallet and hot air.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_42",
+      "text": "Aaw, hell. If you're really that bad off, you need the money more than I do. The code is 1635. If you get caught, we never talked. Got it? Now, if you'll excuse me, I have work to do.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_43",
+      "text": "Suit yourself.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_44#m",
+      "text": "Alright, sir. Enjoy your day.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_44#f",
+      "text": "Alright, ma'am. Enjoy your day.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_45",
+      "text": "Well, it can only get better from here.",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_46",
+      "text": "Yeah? What about them?",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_47#m",
+      "text": "Good evening, sir. Welcome to the Veranda at... Oh, it's you again. What do you need this time?",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_waiter",
+      "lineKey": "54beba923063641c1f0019a1_47#f",
+      "text": "Good evening, ma'am. Welcome to the Veranda at... Oh, it's you again. What do you need this time?",
+      "voiceId": "mag_206",
+      "voiceName": "Henry Carter",
+      "reason": "The locked voice is no longer offered by its provider: Henry Carter"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_4~c0",
+      "text": "I'm glad you're still alive. When you chose to walk your own path, I was disappointed. But I still understood why you had to leave.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_4~c1",
+      "text": "I hope my lessons have helped you prosper.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_10",
+      "text": "I'm certain you have some questions. Ask, and we'll do our best to tell you what we know.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_12~c0",
+      "text": "They started two weeks ago. The first to go was Gan. [through pain] We found him in his apartment, eviscerated...",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_12~c1",
+      "text": "[through pain] He'd been torn apart. His head had been ripped completely off, and most of his skin flayed away. There was so much blood it took us a week to clean out his apartment.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_16",
+      "text": "...Inside looked like a bad horror sim. Just like all the other murders. It had to have happened after sundown, because I saw his shop was open when I was on my way to get some noodles for dinner.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_26",
+      "text": "[amused] I can see why Is0bel is on your team. You and she are very much alike, I suspect.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_34~c0",
+      "text": "As for me, I serve as the Resplendent Voltage Spike.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_34~c1",
+      "text": "[warm] That means I shoot people who try to screw with us. It's a fancy title for \"head of security.\"",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_41",
+      "text": "They didn't say, and we didn't ask. The HKPF isn't exactly forthcoming about their business, and we've found that the less we know about their interests, the safer Whampoa Garden is. When you take an interest in the police, they return the favor.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_52",
+      "text": "That definitely belonged to Magpie. Here, take the key to her shop and look around. Just don't break anything, and don't shut off the servers.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_54~c0",
+      "text": "Well, for one, she really wanted me removed from the council of Elders. She said I was too prone to violence.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_54~c1",
+      "text": "I guess she never saw all the times I kept the Red Dragon from robbing her blind.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_57",
+      "text": "That definitely belonged to Magpie. Here, take the key to her shop. Just don't break anything, and don't shut off the servers.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_74",
+      "text": "You dare to accuse us of conspiring with a monster and covering it up? You're insane! The very idea is preposterous.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_80",
+      "text": "Of course it's not proof. The number of things lost down storm drains in Hong Kong must number in the tens of thousands per year. While unusual, it's hardly evidence of foul play.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_81",
+      "text": "So what? Perhaps she cut herself, and washed the cut off. Or perhaps you are mistaken about it being blood. You're simply guessing as to what happened!",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_92",
+      "text": "Obviously, THEY knew what they were searching for. That doesn't mean we did.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_101",
+      "text": "Come on, you can't possibly believe this crazy story! It's absolutely insane.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_107",
+      "text": "I concur. Porter, you know me! You know the kind of person I am! I wouldn't be party to the killing of another Elder!",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_111",
+      "text": "I was only trying to protect you from the Red Spears! They're dangerous, which is why I wanted to deal with them directly.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_119",
+      "text": "[warm] Thank you, Porter. You disappoint me. You're obviously a fool and a poor choice for hired help. I regret ever contacting you.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_122",
+      "text": "Porter! Do as you're ordered! We are your Elders!",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "5525b55b30636400170026dc_128",
+      "text": "Don't you dare talk to me like that, you disgusting beast!",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "55392f6b306364bc13007583_5",
+      "text": "So ends the terror of Whampoa Garden. After all that blood and death, it's finally over... Thank you. Thank you for your service. I will ensure your payment is wired to your account, and that you will always be welcome here.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_elderip",
+      "lineKey": "55392f6b306364bc13007583_10",
+      "text": "So ends the terror of Whampoa Garden. After all that blood and death, it's finally over... We'll see that justice is meted out on this killer. Thank you. Thank you for your service. I will ensure your payment is wired to your account, and that you will always be welcome here.",
+      "voiceId": "mag_276",
+      "voiceName": "Sipho Dlamini",
+      "reason": "The locked voice is no longer offered by its provider: Sipho Dlamini"
+    },
+    {
+      "charId": "name_exec",
+      "lineKey": "56afcfb2643661a01700140e_2",
+      "text": "HONG KONG SDU TO BE DISCARDED/RESTAFFED WITH KNIGHT ERRANT PERSONNEL. TARGET DATE: WITHIN 2 MONTHS OF HKPTE. KRAIT TO BE LIQUIDATED. SHE IS CURRENTLY USEFUL, BUT ULTIMATELY DISPOSABLE. POSES A POTENTIAL LIABILITY. TARGET DATE: UPON FINALIZATION OF HKPTE.",
+      "voiceId": "mag_179",
+      "voiceName": "Grace O'Neil",
+      "reason": "The locked voice is no longer offered by its provider: Grace O'Neil"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_1~c0",
+      "text": "The man's a machine.",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_1~c1",
+      "text": "[amused] Not *literally.* But he might as well be the way he sprang back after being t-boned at 140 klicks an hour.",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_2",
+      "text": "I don't know how, but here he is. Alive and kicking. Or dining - regaling - what have you. If you ask me, it's all that positive qi the fans have stirred up. I heard there were entire message boards praying for him and making offerings at temples.",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_3",
+      "text": "The Matrix is nuts for Promises in Moonlight. If Ma hadn't negotiated a second season, his fans would just as easily have turned on him.",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_4~c0",
+      "text": "Isn't that why we're all here? [weary] To be famous, become famous, or make someone else famous?",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_4~c1",
+      "text": "[weary] Lisa! [urgency rising] Over here!",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_4~c2",
+      "text": "Nice talking to you.",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_producer",
+      "lineKey": "54bd7aa03063648803001766_5",
+      "text": "Call it qi, or luck, or whatever you want. Ma's here, so he must be doing *something* right. All I know for sure is that I'm glad he's back in the business and serving us buckets full of Cabernet.",
+      "voiceId": "mag_542",
+      "voiceName": "Selene Vex",
+      "reason": "The locked voice is no longer offered by its provider: Selene Vex"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_203",
+      "text": "Just... trust me. It happens. For some reason, these things always draw the worst sort of attention.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_205",
+      "text": "All right. I've got one. Wait for it...",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_206",
+      "text": "Synthmuscle. Smartlinks. Neural boosters. Cyberlimbs. All fall to grenades.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_214",
+      "text": "Told you.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_241",
+      "text": "A thief on the run. A silencer in the dark. The rat shaman lurks.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_242",
+      "text": "Got one for the coyote shamans, too. An unbound Trickster, This shaman fears no peril: Wily coyote.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_249",
+      "text": "O graveyard creeper, Ashen skin, spindly fingers, And claws freak me out.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_293",
+      "text": "There's something kind of sad about that. End of an era.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_295",
+      "text": "Snozzy! You shouldn’t have!",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_298",
+      "text": "Ha ha! That’s brilliant! Now I can hang up my quill.",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    },
+    {
+      "charId": "name_jivebert",
+      "lineKey": "54dcfec1303031bc0a006c6f_305",
+      "text": "Um. Well. Look on the bright side... how much damage can a runaway poetry bot do, anyway?",
+      "voiceId": "mag_252",
+      "voiceName": "Noah Jackson",
+      "reason": "The locked voice is no longer offered by its provider: Noah Jackson"
+    }
+  ],
+  "validation": {
+    "generatedAndSelected": 175,
+    "barkRowsChecked": 153,
+    "decodedFiles": 342,
+    "gaichu": {
+      "barks": 23,
+      "voiced": 23,
+      "fullyVoiced": true,
+      "qiVisible": true
+    },
+    "retakePayloadChecks": 2,
+    "heldNarratorSegments": [
+      {
+        "key": "5525b55b30636400170026dc_4~g0",
+        "waitingFor": [
+          "5525b55b30636400170026dc_4~c0",
+          "5525b55b30636400170026dc_4~c1"
+        ]
+      },
+      {
+        "key": "5525b55b30636400170026dc_12~g0",
+        "waitingFor": [
+          "5525b55b30636400170026dc_12~c0",
+          "5525b55b30636400170026dc_12~c1"
+        ]
+      },
+      {
+        "key": "5525b55b30636400170026dc_54~g0",
+        "waitingFor": [
+          "5525b55b30636400170026dc_54~c0",
+          "5525b55b30636400170026dc_54~c1"
+        ]
+      },
+      {
+        "key": "5525b55b30636400170026dc_122~g0",
+        "waitingFor": [
+          "5525b55b30636400170026dc_122"
+        ]
+      },
+      {
+        "key": "5525b55b30636400170026dc_128~g0",
+        "waitingFor": [
+          "5525b55b30636400170026dc_128"
+        ]
+      },
+      {
+        "key": "54bd7aa03063648803001766_1~g0",
+        "waitingFor": [
+          "54bd7aa03063648803001766_1~c0",
+          "54bd7aa03063648803001766_1~c1"
+        ]
+      },
+      {
+        "key": "54bd7aa03063648803001766_4~g0",
+        "waitingFor": [
+          "54bd7aa03063648803001766_4~c0",
+          "54bd7aa03063648803001766_4~c1",
+          "54bd7aa03063648803001766_4~c2"
+        ]
+      },
+      {
+        "key": "54bd7aa03063648803001766_4~g1",
+        "waitingFor": [
+          "54bd7aa03063648803001766_4~c0",
+          "54bd7aa03063648803001766_4~c1",
+          "54bd7aa03063648803001766_4~c2"
+        ]
+      }
+    ]
+  },
+  "takes": [
+    {
+      "character": "name_gaichu",
+      "key": "bark_3e2f2069baca0bb0",
+      "file": "_barks/takes/bark_3e2f2069baca0bb0__mMdTuD2nnFiC__1788694362.mp3",
+      "clip": "clips/e464e767fce4da88.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_2d89f3d31ceccd03@gaichu",
+      "file": "_barks/takes/bark_2d89f3d31ceccd03@gaichu__mMdTuD2nnFiC__1788694362.mp3",
+      "clip": "clips/a2d987a0219187e3.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_aa7d5fbd1998dc9f@gaichu",
+      "file": "_barks/takes/bark_aa7d5fbd1998dc9f@gaichu__mMdTuD2nnFiC__1788694362.mp3",
+      "clip": "clips/4580fae6287e3b32.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_052babe4058294dd@gaichu",
+      "file": "_barks/takes/bark_052babe4058294dd@gaichu__mMdTuD2nnFiC__1788694362.mp3",
+      "clip": "clips/71f85a686933cb1c.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_ade40288949efff4@gaichu",
+      "file": "_barks/takes/bark_ade40288949efff4@gaichu__mMdTuD2nnFiC__1788694364.mp3",
+      "clip": "clips/c2430e449b68f962.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_e0dfd02880ab38e1@gaichu",
+      "file": "_barks/takes/bark_e0dfd02880ab38e1@gaichu__mMdTuD2nnFiC__1788694364.mp3",
+      "clip": "clips/a5336e8b82eb20ef.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_a09954fee0b93336@gaichu",
+      "file": "_barks/takes/bark_a09954fee0b93336@gaichu__mMdTuD2nnFiC__1788694365.mp3",
+      "clip": "clips/fdbd99b4c5bfd1ab.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_2d104d7e3403088a@gaichu",
+      "file": "_barks/takes/bark_2d104d7e3403088a@gaichu__mMdTuD2nnFiC__1788694365.mp3",
+      "clip": "clips/39242fe56e8477f1.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_a74fce5388301926@gaichu",
+      "file": "_barks/takes/bark_a74fce5388301926@gaichu__mMdTuD2nnFiC__1788694366.mp3",
+      "clip": "clips/f167f006a6ceb400.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_b454c6226ce9168a@gaichu",
+      "file": "_barks/takes/bark_b454c6226ce9168a@gaichu__mMdTuD2nnFiC__1788694367.mp3",
+      "clip": "clips/b096e14289dd384a.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_f9c844017c889cc0@gaichu",
+      "file": "_barks/takes/bark_f9c844017c889cc0@gaichu__mMdTuD2nnFiC__1788694367.mp3",
+      "clip": "clips/c165d9b4d3cc95b8.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_798ec61ec2f7dcff@gaichu",
+      "file": "_barks/takes/bark_798ec61ec2f7dcff@gaichu__mMdTuD2nnFiC__1788694367.mp3",
+      "clip": "clips/c51366399fcb588d.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_ce26725af1db0515@gaichu",
+      "file": "_barks/takes/bark_ce26725af1db0515@gaichu__mMdTuD2nnFiC__1788694368.mp3",
+      "clip": "clips/32f52505310326f9.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_051550d0201a6a3b@gaichu",
+      "file": "_barks/takes/bark_051550d0201a6a3b@gaichu__mMdTuD2nnFiC__1788694369.mp3",
+      "clip": "clips/93d8db3dfb2a494a.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_ec38928a7d7f78bc@gaichu",
+      "file": "_barks/takes/bark_ec38928a7d7f78bc@gaichu__mMdTuD2nnFiC__1788694369.mp3",
+      "clip": "clips/db0d31aa00cd0b46.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_e940aafbc217ecac@gaichu",
+      "file": "_barks/takes/bark_e940aafbc217ecac@gaichu__mMdTuD2nnFiC__1788694370.mp3",
+      "clip": "clips/774d551039fa271b.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_559b3394af1c1f92@gaichu",
+      "file": "_barks/takes/bark_559b3394af1c1f92@gaichu__mMdTuD2nnFiC__1788694370.mp3",
+      "clip": "clips/f0eb13257af0b323.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_60ac90e9261a83d4@gaichu",
+      "file": "_barks/takes/bark_60ac90e9261a83d4@gaichu__mMdTuD2nnFiC__1788694371.mp3",
+      "clip": "clips/b8f47fb6a86473fb.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_cbaafdb41303212e@gaichu",
+      "file": "_barks/takes/bark_cbaafdb41303212e@gaichu__mMdTuD2nnFiC__1788694371.mp3",
+      "clip": "clips/dc6f6f668d778db5.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_93a1e5edf254ec29@gaichu",
+      "file": "_barks/takes/bark_93a1e5edf254ec29@gaichu__mMdTuD2nnFiC__1788694372.mp3",
+      "clip": "clips/5204376aacce9ec1.ogg"
+    },
+    {
+      "character": "name_gaichu",
+      "key": "bark_4e2974eac256bbd8@gaichu",
+      "file": "_barks/takes/bark_4e2974eac256bbd8@gaichu__mMdTuD2nnFiC__1788694373.mp3",
+      "clip": "clips/a214ca5c486b5459.ogg"
+    },
+    {
+      "character": "bark:Mage",
+      "key": "bark_a047cb5c4071abc7",
+      "file": "_barks/takes/bark_a047cb5c4071abc7__mag391__1788694409.mp3",
+      "clip": "clips/c5213b2712c7275b.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_7165181612e89703",
+      "file": "_barks/takes/bark_7165181612e89703__0aXOy31Cjamp__1788694409.mp3",
+      "clip": "clips/e184d0c7b5256252.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_134157531837b9b7",
+      "file": "_barks/takes/bark_134157531837b9b7__0aXOy31Cjamp__1788694409.mp3",
+      "clip": "clips/369285b784ac452a.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_5b74b4ccf39621ea",
+      "file": "_barks/takes/bark_5b74b4ccf39621ea__mag503__1788694409.mp3",
+      "clip": "clips/5a7d5f8f8d9ebc9a.ogg"
+    },
+    {
+      "character": "name_bull",
+      "key": "bark_c595cdacdcc57e7c",
+      "file": "_barks/takes/bark_c595cdacdcc57e7c__mag338__1788694412.mp3",
+      "clip": "clips/7a8af68a25d3a86a.ogg"
+    },
+    {
+      "character": "name_opti",
+      "key": "bark_c645ea646ead8246",
+      "file": "_barks/takes/bark_c645ea646ead8246__0hh7H4ZVAtaG__1788694412.mp3",
+      "clip": "clips/845a14098f20d44b.ogg"
+    },
+    {
+      "character": "name_dizzy",
+      "key": "bark_d8d50e7580c85f8d",
+      "file": "_barks/takes/bark_d8d50e7580c85f8d__mag157__1788694415.mp3",
+      "clip": "clips/f1fc18a5500e0873.ogg"
+    },
+    {
+      "character": "name_thejarl",
+      "key": "bark_4039cf5f6310e960",
+      "file": "_barks/takes/bark_4039cf5f6310e960__mag390__1788694416.mp3",
+      "clip": "clips/5c715e1007848656.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_16b6fd4a9b185204",
+      "file": "_barks/takes/bark_16b6fd4a9b185204__mag536__1788694417.mp3",
+      "clip": "clips/f815ae7e243d56b3.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_8a9aa0e492c32d7a",
+      "file": "_barks/takes/bark_8a9aa0e492c32d7a__0aXOy31Cjamp__1788694420.mp3",
+      "clip": "clips/fa2cf660dc01ffd4.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_307f0749b18d90e7",
+      "file": "_barks/takes/bark_307f0749b18d90e7__0aXOy31Cjamp__1788694421.mp3",
+      "clip": "clips/5e2e95eec8d05107.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_292be986ce683a71",
+      "file": "_barks/takes/bark_292be986ce683a71__mag536__1788694422.mp3",
+      "clip": "clips/449292e2b4ef5106.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_9a71021f1f1d2733",
+      "file": "_barks/takes/bark_9a71021f1f1d2733__mag687__1788694423.mp3",
+      "clip": "clips/ab4dba7931a3228b.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_b03a8723a21f4ad4",
+      "file": "_barks/takes/bark_b03a8723a21f4ad4__0aXOy31Cjamp__1788694425.mp3",
+      "clip": "clips/0cacb03999f5de3c.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_7c3a94457d1fa5d0",
+      "file": "_barks/takes/bark_7c3a94457d1fa5d0__mag536__1788694425.mp3",
+      "clip": "clips/5bbdb8329431d15f.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_a08aed7f9c816a69",
+      "file": "_barks/takes/bark_a08aed7f9c816a69__mag535__1788694427.mp3",
+      "clip": "clips/1300c5d085240e8f.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_ceaed999ffdd6931",
+      "file": "_barks/takes/bark_ceaed999ffdd6931__mag687__1788694428.mp3",
+      "clip": "clips/18f62530dadc9c3f.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_85a18cfbbbb51823",
+      "file": "_barks/takes/bark_85a18cfbbbb51823__mag132__1788694429.mp3",
+      "clip": "clips/040f2a2895d25ef9.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_9fbd1ced6be9b26b",
+      "file": "_barks/takes/bark_9fbd1ced6be9b26b__mag536__1788694431.mp3",
+      "clip": "clips/99e7fb491f386a9f.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_2a095c04b89c99a7",
+      "file": "_barks/takes/bark_2a095c04b89c99a7__mag687__1788694433.mp3",
+      "clip": "clips/d8625540518f9be2.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_cca9d455fd2c394f",
+      "file": "_barks/takes/bark_cca9d455fd2c394f__mag503__1788694433.mp3",
+      "clip": "clips/86be08e2a9b77572.ogg"
+    },
+    {
+      "character": "name_yellowlotussoldier",
+      "key": "bark_9bfafe47d3e88b77",
+      "file": "_barks/takes/bark_9bfafe47d3e88b77__nHIe7B3Hzjld__1788694434.mp3",
+      "clip": "clips/b1675cf924644d19.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_6cd6b42837f7c4b5",
+      "file": "_barks/takes/bark_6cd6b42837f7c4b5__mag535__1788694436.mp3",
+      "clip": "clips/8d2c502fada6a9a7.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_0915c8b7b077374b",
+      "file": "_barks/takes/bark_0915c8b7b077374b__mag536__1788694437.mp3",
+      "clip": "clips/ad89d471ace2c04b.ogg"
+    },
+    {
+      "character": "name_tsangenforcer",
+      "key": "bark_6324000b8830c19c",
+      "file": "_barks/takes/bark_6324000b8830c19c__mag507__1788694437.mp3",
+      "clip": "clips/7da83ed9fa3306a6.ogg"
+    },
+    {
+      "character": "name_tsangenforcer",
+      "key": "bark_3267c445a68dfc85",
+      "file": "_barks/takes/bark_3267c445a68dfc85__mag507__1788694438.mp3",
+      "clip": "clips/eb27ca667ec5ce61.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_738f2aa1870a3ec4",
+      "file": "_barks/takes/bark_738f2aa1870a3ec4__0aXOy31Cjamp__1788694441.mp3",
+      "clip": "clips/97f55e34844463a0.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "bark_263a7181a1cdfda3",
+      "file": "_barks/takes/bark_263a7181a1cdfda3__0aXOy31Cjamp__1788694441.mp3",
+      "clip": "clips/7f8f87d141d16b4f.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_2b13b674402d56a2",
+      "file": "_barks/takes/bark_2b13b674402d56a2__mag503__1788694443.mp3",
+      "clip": "clips/5c6ade3d392ebfd6.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_49229cbac57638a9",
+      "file": "_barks/takes/bark_49229cbac57638a9__mag503__1788694443.mp3",
+      "clip": "clips/924291f549e58321.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_46dc69de210f9b65",
+      "file": "_barks/takes/bark_46dc69de210f9b65__mag503__1788694444.mp3",
+      "clip": "clips/f1ba94fa8a2f6be6.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_000b7278c87f8f53",
+      "file": "_barks/takes/bark_000b7278c87f8f53__mag503__1788694445.mp3",
+      "clip": "clips/524e7003c81b1a99.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_a4e3924f2589a8ba",
+      "file": "_barks/takes/bark_a4e3924f2589a8ba__mag503__1788694448.mp3",
+      "clip": "clips/8332d1868bc2f083.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_303c579459a1d079",
+      "file": "_barks/takes/bark_303c579459a1d079__mag503__1788694452.mp3",
+      "clip": "clips/1779e464f86a2556.ogg"
+    },
+    {
+      "character": "bark:Tutorial",
+      "key": "bark_369d1aa3d0e652ec",
+      "file": "_barks/takes/bark_369d1aa3d0e652ec__mag503__1788694453.mp3",
+      "clip": "clips/847a43a53b28ee2f.ogg"
+    },
+    {
+      "character": "name_sdumage",
+      "key": "bark_2c895fe47fe53550",
+      "file": "_barks/takes/bark_2c895fe47fe53550__mag920__1788694453.mp3",
+      "clip": "clips/c65520bd9a06152d.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_3~c0",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_3~c0__mag541__1788694460.mp3",
+      "clip": "clips/3e11636b1033f363.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "54dbe235303031a019006c74_3~g0",
+      "file": "narrator/takes/54dbe235303031a019006c74_3~g0__0aXOy31Cjamp__1788694461.mp3",
+      "clip": "clips/685f3d58dfbaea0c.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_3~c1",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_3~c1__mag541__1788694462.mp3",
+      "clip": "clips/facb4de77efb33b2.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_8",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_8__mag541__1788694462.mp3",
+      "clip": "clips/1133ff88dbdac385.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_10",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_10__mag541__1788694463.mp3",
+      "clip": "clips/5d8742a6ae99084d.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_12~c0",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_12~c0__mag541__1788694468.mp3",
+      "clip": "clips/5a8528021c25ed53.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "54dbe235303031a019006c74_12~g0",
+      "file": "narrator/takes/54dbe235303031a019006c74_12~g0__0aXOy31Cjamp__1788694469.mp3",
+      "clip": "clips/c0a3743eeb417b7a.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_12~c1",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_12~c1__mag541__1788694469.mp3",
+      "clip": "clips/02b63ca256e0e17b.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_14",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_14__mag541__1788694470.mp3",
+      "clip": "clips/2291712a93a2f207.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "54dbe235303031a019006c74_14~g0",
+      "file": "narrator/takes/54dbe235303031a019006c74_14~g0__0aXOy31Cjamp__1788694471.mp3",
+      "clip": "clips/6a4f09d8ff7cafb6.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_18~c0",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_18~c0__mag541__1788694474.mp3",
+      "clip": "clips/e757625b22ba5b3a.ogg"
+    },
+    {
+      "character": "narrator",
+      "key": "54dbe235303031a019006c74_18~g0",
+      "file": "narrator/takes/54dbe235303031a019006c74_18~g0__0aXOy31Cjamp__1788694476.mp3",
+      "clip": "clips/630c378220d6cdef.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_18~c1",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_18~c1__mag541__1788694478.mp3",
+      "clip": "clips/d24e87eeca36a9af.ogg"
+    },
+    {
+      "character": "name_sailor1",
+      "key": "54dbe235303031a019006c74_21",
+      "file": "name_sailor1/takes/54dbe235303031a019006c74_21__mag541__1788694478.mp3",
+      "clip": "clips/14f531976e7b9262.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_2d89f3d31ceccd03@duncan",
+      "file": "_barks/takes/bark_2d89f3d31ceccd03@duncan__mag535__1788694482.mp3",
+      "clip": "clips/663beecc5e93f17f.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_2d89f3d31ceccd03@gobbet",
+      "file": "_barks/takes/bark_2d89f3d31ceccd03@gobbet__mag687__1788694483.mp3",
+      "clip": "clips/2f8825ffd9d2ec28.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_2d89f3d31ceccd03@is0bel",
+      "file": "_barks/takes/bark_2d89f3d31ceccd03@is0bel__mag536__1788694485.mp3",
+      "clip": "clips/e8345f1dba411fdb.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_2d89f3d31ceccd03@racter",
+      "file": "_barks/takes/bark_2d89f3d31ceccd03@racter__mag132__1788694488.mp3",
+      "clip": "clips/9f09f353208693de.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_aa7d5fbd1998dc9f@duncan",
+      "file": "_barks/takes/bark_aa7d5fbd1998dc9f@duncan__mag535__1788694489.mp3",
+      "clip": "clips/0691a77dd09852a1.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_aa7d5fbd1998dc9f@gobbet",
+      "file": "_barks/takes/bark_aa7d5fbd1998dc9f@gobbet__mag687__1788694491.mp3",
+      "clip": "clips/afa032825ec2eae3.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_aa7d5fbd1998dc9f@is0bel",
+      "file": "_barks/takes/bark_aa7d5fbd1998dc9f@is0bel__mag536__1788694492.mp3",
+      "clip": "clips/5d076018cb308208.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_aa7d5fbd1998dc9f@racter",
+      "file": "_barks/takes/bark_aa7d5fbd1998dc9f@racter__mag132__1788694496.mp3",
+      "clip": "clips/edc86e7f6630f054.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_052babe4058294dd@duncan",
+      "file": "_barks/takes/bark_052babe4058294dd@duncan__mag535__1788694497.mp3",
+      "clip": "clips/0bd1d7e1e2f783b2.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_052babe4058294dd@gobbet",
+      "file": "_barks/takes/bark_052babe4058294dd@gobbet__mag687__1788694498.mp3",
+      "clip": "clips/97a38c5c11b2291b.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_052babe4058294dd@is0bel",
+      "file": "_barks/takes/bark_052babe4058294dd@is0bel__mag536__1788694499.mp3",
+      "clip": "clips/8de2cb2bfec77f24.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_052babe4058294dd@racter",
+      "file": "_barks/takes/bark_052babe4058294dd@racter__mag132__1788694501.mp3",
+      "clip": "clips/a3056421d51b1c37.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_ade40288949efff4@duncan",
+      "file": "_barks/takes/bark_ade40288949efff4@duncan__mag535__1788694502.mp3",
+      "clip": "clips/7e7b89bce2051021.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_ade40288949efff4@gobbet",
+      "file": "_barks/takes/bark_ade40288949efff4@gobbet__mag687__1788694503.mp3",
+      "clip": "clips/b0e1244d521a420f.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_ade40288949efff4@is0bel",
+      "file": "_barks/takes/bark_ade40288949efff4@is0bel__mag536__1788694503.mp3",
+      "clip": "clips/fa8175aebe68f3c4.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_ade40288949efff4@racter",
+      "file": "_barks/takes/bark_ade40288949efff4@racter__mag132__1788694506.mp3",
+      "clip": "clips/0cb2da415b611bef.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_e0dfd02880ab38e1@duncan",
+      "file": "_barks/takes/bark_e0dfd02880ab38e1@duncan__mag535__1788694507.mp3",
+      "clip": "clips/05eb5d04f343e772.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_e0dfd02880ab38e1@gobbet",
+      "file": "_barks/takes/bark_e0dfd02880ab38e1@gobbet__mag687__1788694508.mp3",
+      "clip": "clips/4cb250d442655c2b.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_e0dfd02880ab38e1@is0bel",
+      "file": "_barks/takes/bark_e0dfd02880ab38e1@is0bel__mag536__1788694508.mp3",
+      "clip": "clips/3225da1bc7aecdba.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_e0dfd02880ab38e1@racter",
+      "file": "_barks/takes/bark_e0dfd02880ab38e1@racter__mag132__1788694511.mp3",
+      "clip": "clips/c119f23826067613.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_a09954fee0b93336@duncan",
+      "file": "_barks/takes/bark_a09954fee0b93336@duncan__mag535__1788694513.mp3",
+      "clip": "clips/77721da2660c67f4.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_a09954fee0b93336@gobbet",
+      "file": "_barks/takes/bark_a09954fee0b93336@gobbet__mag687__1788694513.mp3",
+      "clip": "clips/fb2a883a5c9e1da2.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_a09954fee0b93336@is0bel",
+      "file": "_barks/takes/bark_a09954fee0b93336@is0bel__mag536__1788694514.mp3",
+      "clip": "clips/ff31b3aced3ad39e.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_a09954fee0b93336@racter",
+      "file": "_barks/takes/bark_a09954fee0b93336@racter__mag132__1788694516.mp3",
+      "clip": "clips/8ce81d88541ad706.ogg"
+    },
+    {
+      "character": "name_knighterrantenforcer",
+      "key": "bark_6b7acb280d88c7c5@knighterrantenforcer",
+      "file": "_barks/takes/bark_6b7acb280d88c7c5@knighterrantenforcer__1H55NhSPCOfl__1788694519.mp3",
+      "clip": "clips/5f449648f20f26ad.ogg"
+    },
+    {
+      "character": "name_knighterrantcaptain",
+      "key": "bark_6b7acb280d88c7c5@knighterrantcaptain",
+      "file": "_barks/takes/bark_6b7acb280d88c7c5@knighterrantcaptain__pNInz6obpgDQ__1788694520.mp3",
+      "clip": "clips/94362dbc745b5398.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_2d104d7e3403088a@duncan",
+      "file": "_barks/takes/bark_2d104d7e3403088a@duncan__mag535__1788694521.mp3",
+      "clip": "clips/7ae13cd92375e42b.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_2d104d7e3403088a@gobbet",
+      "file": "_barks/takes/bark_2d104d7e3403088a@gobbet__mag687__1788694521.mp3",
+      "clip": "clips/4963079d52fc636b.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_2d104d7e3403088a@is0bel",
+      "file": "_barks/takes/bark_2d104d7e3403088a@is0bel__mag536__1788694522.mp3",
+      "clip": "clips/5247aa04b97db8fd.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_2d104d7e3403088a@racter",
+      "file": "_barks/takes/bark_2d104d7e3403088a@racter__mag132__1788694522.mp3",
+      "clip": "clips/b22425bb499da8c1.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_a74fce5388301926@duncan",
+      "file": "_barks/takes/bark_a74fce5388301926@duncan__mag535__1788694526.mp3",
+      "clip": "clips/c18c30f4ab1d2076.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_a74fce5388301926@gobbet",
+      "file": "_barks/takes/bark_a74fce5388301926@gobbet__mag687__1788694526.mp3",
+      "clip": "clips/4e273c7c6288b6d1.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_a74fce5388301926@is0bel",
+      "file": "_barks/takes/bark_a74fce5388301926@is0bel__mag536__1788694527.mp3",
+      "clip": "clips/25db9b54b063b1fe.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_a74fce5388301926@racter",
+      "file": "_barks/takes/bark_a74fce5388301926@racter__mag132__1788694527.mp3",
+      "clip": "clips/872dec28c4118061.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_b454c6226ce9168a@duncan",
+      "file": "_barks/takes/bark_b454c6226ce9168a@duncan__mag535__1788694531.mp3",
+      "clip": "clips/a1fb72562fbc089a.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_b454c6226ce9168a@gobbet",
+      "file": "_barks/takes/bark_b454c6226ce9168a@gobbet__mag687__1788694531.mp3",
+      "clip": "clips/3deb12c3f2c1b999.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_b454c6226ce9168a@is0bel",
+      "file": "_barks/takes/bark_b454c6226ce9168a@is0bel__mag536__1788694532.mp3",
+      "clip": "clips/29fcb1bdccedbd06.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_b454c6226ce9168a@racter",
+      "file": "_barks/takes/bark_b454c6226ce9168a@racter__mag132__1788694532.mp3",
+      "clip": "clips/dedd98fbfd23f19a.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_f9c844017c889cc0@duncan",
+      "file": "_barks/takes/bark_f9c844017c889cc0@duncan__mag535__1788694536.mp3",
+      "clip": "clips/2b5309d0b9dcaec8.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_f9c844017c889cc0@gobbet",
+      "file": "_barks/takes/bark_f9c844017c889cc0@gobbet__mag687__1788694536.mp3",
+      "clip": "clips/a120340332b004b2.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_f9c844017c889cc0@is0bel",
+      "file": "_barks/takes/bark_f9c844017c889cc0@is0bel__mag536__1788694538.mp3",
+      "clip": "clips/b2bddff56a35377e.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_f9c844017c889cc0@racter",
+      "file": "_barks/takes/bark_f9c844017c889cc0@racter__mag132__1788694538.mp3",
+      "clip": "clips/43c7be1361508148.ogg"
+    },
+    {
+      "character": "name_securityguard",
+      "key": "bark_b8a1b4ba58364b4e@securityguard",
+      "file": "_barks/takes/bark_b8a1b4ba58364b4e@securityguard__mag685__1788694542.mp3",
+      "clip": "clips/7f02009dace66330.ogg"
+    },
+    {
+      "character": "name_securityguard",
+      "key": "bark_c14776ff7297deeb@securityguard",
+      "file": "_barks/takes/bark_c14776ff7297deeb@securityguard__mag685__1788694542.mp3",
+      "clip": "clips/ae6e9ddb609be0af.ogg"
+    },
+    {
+      "character": "name_securityguard",
+      "key": "bark_10ebbb97db411af2@securityguard",
+      "file": "_barks/takes/bark_10ebbb97db411af2@securityguard__mag685__1788694543.mp3",
+      "clip": "clips/a18ed07b2c5f93a0.ogg"
+    },
+    {
+      "character": "name_securityguard",
+      "key": "bark_354f052dfb33748c@securityguard",
+      "file": "_barks/takes/bark_354f052dfb33748c@securityguard__mag685__1788694545.mp3",
+      "clip": "clips/9953691ae83812ab.ogg"
+    },
+    {
+      "character": "bark:Security Enforcer",
+      "key": "bark_9307ed946a6b7dfb@securityenforcer",
+      "file": "_barks/takes/bark_9307ed946a6b7dfb@securityenforcer__mag600__1788694547.mp3",
+      "clip": "clips/fed9263d53b0d99e.ogg"
+    },
+    {
+      "character": "bark:Security Enforcer",
+      "key": "bark_0e4bd8765b46a4cd@securityenforcer",
+      "file": "_barks/takes/bark_0e4bd8765b46a4cd@securityenforcer__mag600__1788694548.mp3",
+      "clip": "clips/57dfebf83734ce58.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_798ec61ec2f7dcff@duncan",
+      "file": "_barks/takes/bark_798ec61ec2f7dcff@duncan__mag535__1788694549.mp3",
+      "clip": "clips/85fd03995103a0b1.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_798ec61ec2f7dcff@gobbet",
+      "file": "_barks/takes/bark_798ec61ec2f7dcff@gobbet__mag687__1788694553.mp3",
+      "clip": "clips/a84c5acd21eb42d6.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_798ec61ec2f7dcff@is0bel",
+      "file": "_barks/takes/bark_798ec61ec2f7dcff@is0bel__mag536__1788694554.mp3",
+      "clip": "clips/cb016c06105e5f19.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_798ec61ec2f7dcff@racter",
+      "file": "_barks/takes/bark_798ec61ec2f7dcff@racter__mag132__1788694558.mp3",
+      "clip": "clips/ef7a80f13a22933b.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_ce26725af1db0515@duncan",
+      "file": "_barks/takes/bark_ce26725af1db0515@duncan__mag535__1788694558.mp3",
+      "clip": "clips/3d0b960fa68fb916.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_ce26725af1db0515@gobbet",
+      "file": "_barks/takes/bark_ce26725af1db0515@gobbet__mag687__1788694560.mp3",
+      "clip": "clips/fa5dfab5fc223811.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_ce26725af1db0515@is0bel",
+      "file": "_barks/takes/bark_ce26725af1db0515@is0bel__mag536__1788694561.mp3",
+      "clip": "clips/e03216d204041961.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_ce26725af1db0515@racter",
+      "file": "_barks/takes/bark_ce26725af1db0515@racter__mag132__1788694564.mp3",
+      "clip": "clips/e53bb654ea11809e.ogg"
+    },
+    {
+      "character": "bark:Security Enforcer",
+      "key": "bark_7f3ed02865435bbe@securityenforcer",
+      "file": "_barks/takes/bark_7f3ed02865435bbe@securityenforcer__mag600__1788694564.mp3",
+      "clip": "clips/736ed044dcd06b1d.ogg"
+    },
+    {
+      "character": "name_securityguard",
+      "key": "bark_7f3ed02865435bbe@securityguard",
+      "file": "_barks/takes/bark_7f3ed02865435bbe@securityguard__mag685__1788694565.mp3",
+      "clip": "clips/d0e04d5766e5aeb2.ogg"
+    },
+    {
+      "character": "bark:Security Enforcer",
+      "key": "bark_9200e18861a6c731@securityenforcer",
+      "file": "_barks/takes/bark_9200e18861a6c731@securityenforcer__mag600__1788694566.mp3",
+      "clip": "clips/e7648c965b924176.ogg"
+    },
+    {
+      "character": "name_securityguard",
+      "key": "bark_9200e18861a6c731@securityguard",
+      "file": "_barks/takes/bark_9200e18861a6c731@securityguard__mag685__1788694569.mp3",
+      "clip": "clips/f0c036760bfaa83b.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_051550d0201a6a3b@duncan",
+      "file": "_barks/takes/bark_051550d0201a6a3b@duncan__mag535__1788694569.mp3",
+      "clip": "clips/7f15f5297acf312b.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_051550d0201a6a3b@gobbet",
+      "file": "_barks/takes/bark_051550d0201a6a3b@gobbet__mag687__1788694571.mp3",
+      "clip": "clips/d550b948ce0d9f52.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_051550d0201a6a3b@is0bel",
+      "file": "_barks/takes/bark_051550d0201a6a3b@is0bel__mag536__1788694571.mp3",
+      "clip": "clips/8926588baa6171ec.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_051550d0201a6a3b@racter",
+      "file": "_barks/takes/bark_051550d0201a6a3b@racter__mag132__1788694574.mp3",
+      "clip": "clips/624e29cfc7814baa.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_ec38928a7d7f78bc@duncan",
+      "file": "_barks/takes/bark_ec38928a7d7f78bc@duncan__mag535__1788694575.mp3",
+      "clip": "clips/bf56bae37ba5198d.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_ec38928a7d7f78bc@gobbet",
+      "file": "_barks/takes/bark_ec38928a7d7f78bc@gobbet__mag687__1788694577.mp3",
+      "clip": "clips/61f8a30a057bf61a.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_ec38928a7d7f78bc@is0bel",
+      "file": "_barks/takes/bark_ec38928a7d7f78bc@is0bel__mag536__1788694578.mp3",
+      "clip": "clips/0d3783a460faac35.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_ec38928a7d7f78bc@racter",
+      "file": "_barks/takes/bark_ec38928a7d7f78bc@racter__mag132__1788694581.mp3",
+      "clip": "clips/a0034621d9b76516.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_6d63da263de6d791@gobbet",
+      "file": "_barks/takes/bark_6d63da263de6d791@gobbet__mag687__1788694582.mp3",
+      "clip": "clips/39239eb255c73a11.ogg"
+    },
+    {
+      "character": "name_tsangguard",
+      "key": "bark_6d63da263de6d791@tsangguard",
+      "file": "_barks/takes/bark_6d63da263de6d791@tsangguard__mag698__1788694583.mp3",
+      "clip": "clips/73c1cb66a6ccf9ca.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_e940aafbc217ecac@duncan",
+      "file": "_barks/takes/bark_e940aafbc217ecac@duncan__mag535__1788694584.mp3",
+      "clip": "clips/442d76b26bdb4803.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_e940aafbc217ecac@gobbet",
+      "file": "_barks/takes/bark_e940aafbc217ecac@gobbet__mag687__1788694588.mp3",
+      "clip": "clips/27c340a19237ec0f.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_e940aafbc217ecac@is0bel",
+      "file": "_barks/takes/bark_e940aafbc217ecac@is0bel__mag536__1788694588.mp3",
+      "clip": "clips/6c2a32a45f3fb621.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_e940aafbc217ecac@racter",
+      "file": "_barks/takes/bark_e940aafbc217ecac@racter__mag132__1788694590.mp3",
+      "clip": "clips/8c17d278c1b92b4f.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_559b3394af1c1f92@duncan",
+      "file": "_barks/takes/bark_559b3394af1c1f92@duncan__mag535__1788694592.mp3",
+      "clip": "clips/5a6ac3339c06cf82.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_559b3394af1c1f92@gobbet",
+      "file": "_barks/takes/bark_559b3394af1c1f92@gobbet__mag687__1788694594.mp3",
+      "clip": "clips/825196fd7ec1b4db.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_559b3394af1c1f92@is0bel",
+      "file": "_barks/takes/bark_559b3394af1c1f92@is0bel__mag536__1788694594.mp3",
+      "clip": "clips/edcf903960c0bd18.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_559b3394af1c1f92@racter",
+      "file": "_barks/takes/bark_559b3394af1c1f92@racter__mag132__1788694595.mp3",
+      "clip": "clips/4369482c381d2845.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_60ac90e9261a83d4@duncan",
+      "file": "_barks/takes/bark_60ac90e9261a83d4@duncan__mag535__1788694596.mp3",
+      "clip": "clips/a9183de473946768.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_60ac90e9261a83d4@gobbet",
+      "file": "_barks/takes/bark_60ac90e9261a83d4@gobbet__mag687__1788694598.mp3",
+      "clip": "clips/66568f43be5b8f0d.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_60ac90e9261a83d4@is0bel",
+      "file": "_barks/takes/bark_60ac90e9261a83d4@is0bel__mag536__1788694598.mp3",
+      "clip": "clips/455d146d531286b6.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_60ac90e9261a83d4@racter",
+      "file": "_barks/takes/bark_60ac90e9261a83d4@racter__mag132__1788694601.mp3",
+      "clip": "clips/25f09ee7bffeff37.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_cbaafdb41303212e@duncan",
+      "file": "_barks/takes/bark_cbaafdb41303212e@duncan__mag535__1788694601.mp3",
+      "clip": "clips/d3ff32630ae8ebd9.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_cbaafdb41303212e@gobbet",
+      "file": "_barks/takes/bark_cbaafdb41303212e@gobbet__mag687__1788694602.mp3",
+      "clip": "clips/ff72b21b012fcf3d.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_cbaafdb41303212e@is0bel",
+      "file": "_barks/takes/bark_cbaafdb41303212e@is0bel__mag536__1788694603.mp3",
+      "clip": "clips/2b4e18dfecd92943.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_cbaafdb41303212e@racter",
+      "file": "_barks/takes/bark_cbaafdb41303212e@racter__mag132__1788694604.mp3",
+      "clip": "clips/ae0d47a8af9022a0.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_93a1e5edf254ec29@duncan",
+      "file": "_barks/takes/bark_93a1e5edf254ec29@duncan__mag535__1788694606.mp3",
+      "clip": "clips/a8862c60c1e9aea0.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_93a1e5edf254ec29@gobbet",
+      "file": "_barks/takes/bark_93a1e5edf254ec29@gobbet__mag687__1788694607.mp3",
+      "clip": "clips/3c91e85235428fa6.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_93a1e5edf254ec29@is0bel",
+      "file": "_barks/takes/bark_93a1e5edf254ec29@is0bel__mag536__1788694608.mp3",
+      "clip": "clips/0b5a57248932e64e.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_93a1e5edf254ec29@racter",
+      "file": "_barks/takes/bark_93a1e5edf254ec29@racter__mag132__1788694608.mp3",
+      "clip": "clips/9a438df87ee7374d.ogg"
+    },
+    {
+      "character": "name_duncan",
+      "key": "bark_4e2974eac256bbd8@duncan",
+      "file": "_barks/takes/bark_4e2974eac256bbd8@duncan__mag535__1788694610.mp3",
+      "clip": "clips/57b776c68775ec67.ogg"
+    },
+    {
+      "character": "name_gobbet",
+      "key": "bark_4e2974eac256bbd8@gobbet",
+      "file": "_barks/takes/bark_4e2974eac256bbd8@gobbet__mag687__1788694612.mp3",
+      "clip": "clips/e7179ac18c506208.ogg"
+    },
+    {
+      "character": "name_is0bel",
+      "key": "bark_4e2974eac256bbd8@is0bel",
+      "file": "_barks/takes/bark_4e2974eac256bbd8@is0bel__mag536__1788694613.mp3",
+      "clip": "clips/bfc9b5a798e9f9a8.ogg"
+    },
+    {
+      "character": "name_racter",
+      "key": "bark_4e2974eac256bbd8@racter",
+      "file": "_barks/takes/bark_4e2974eac256bbd8@racter__mag132__1788694614.mp3",
+      "clip": "clips/4bfd8954632c6968.ogg"
+    },
+    {
+      "character": "name_cheungsingroosterlo",
+      "key": "bark_4e2974eac256bbd8@cheungsingroosterlo",
+      "file": "_barks/takes/bark_4e2974eac256bbd8@cheungsingroosterlo__mag583__1788694615.mp3",
+      "clip": "clips/759f311ff0099ba1.ogg"
+    },
+    {
+      "character": "name_rapidresponsetsangcaptain",
+      "key": "bark_638cad19f8f23403@rapidresponsetsangcaptain",
+      "file": "_barks/takes/bark_638cad19f8f23403@rapidresponsetsangcaptain__pNInz6obpgDQ__1788694620.mp3",
+      "clip": "clips/c9c33723593f94ab.ogg"
+    }
+  ]
+}

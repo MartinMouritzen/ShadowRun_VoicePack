@@ -1,0 +1,1728 @@
+{
+  "auditedAtUTC": "2026-09-06T14:56:35.249524+00:00",
+  "fullyVoiced": false,
+  "generatedThisRun": 72,
+  "generationFailures": 0,
+  "estimatedGenerationCredits": 4271,
+  "generatedByOwner": {
+    "name_waiter": 26,
+    "name_elderip": 24,
+    "name_jivebert": 10,
+    "bark:Security Mage": 5,
+    "bark:Security Rigger": 3,
+    "bark:Security Captain": 4
+  },
+  "castProfiles": 459,
+  "allDisplayedProfilesLocked": true,
+  "lockFlagsFinalized": [
+    "bark:Grendel resident in the second small crowd",
+    "bark:Rapid Response Tsang Enforcer"
+  ],
+  "castingAssignmentsUnchanged": true,
+  "recordingGaps": 4,
+  "additionalUnconfiguredPlayerBarkCases": 2,
+  "remainingLines": [
+    {
+      "key": "bark_8c62b486da2e05da",
+      "surface": "actor",
+      "character": "Unknown",
+      "sourceKey": "bark_8c62b486da2e05da",
+      "text": "You gots the uniforms on now, placeholder.",
+      "attribution": "unresolved",
+      "reason": "Speaker attribution requires review",
+      "sourceReason": "Explicit developer placeholder text targeted at Player 0. No final dialogue or named companion attribution is supported; requires source/reachability review before voicing.",
+      "sources": [
+        {
+          "scene": "a3_tsangtower_s1.srt.bytes",
+          "trigger": "SubBasement_GiveCrewUniforms",
+          "target": {
+            "call": {
+              "fn": "Get Map Item (Player)",
+              "args": [
+                {
+                  "i": 0
+                }
+              ]
+            }
+          },
+          "actors": {}
+        }
+      ],
+      "voiceLabURL": "http://localhost:3719/lab/lab.html?game=srr-hk#bark%3AUnknown%2Fbark_8c62b486da2e05da"
+    },
+    {
+      "key": "bark_4c1e9077724c18b8",
+      "surface": "actor",
+      "character": "Unknown",
+      "sourceKey": "bark_4c1e9077724c18b8",
+      "text": "Freeze!",
+      "attribution": "unresolved",
+      "reason": "Speaker attribution requires review",
+      "sourceReason": "Trigger compares to actor ID 560daac9643661e016004ea5, which has no actor definition in the shipped scene/maps. Context suggests an HKPF patrol, but cannot establish the exact officer.",
+      "sources": [
+        {
+          "scene": "mc_a1_intro_s1.srt.bytes",
+          "trigger": "Street1_PatrolBubble_1",
+          "target": {
+            "call": {
+              "fn": "Triggering Actor",
+              "args": []
+            }
+          },
+          "actors": {}
+        }
+      ],
+      "voiceLabURL": "http://localhost:3719/lab/lab.html?game=srr-hk#bark%3AUnknown%2Fbark_4c1e9077724c18b8"
+    },
+    {
+      "key": "bark_f75f77dbd768222e",
+      "surface": "actor",
+      "character": "Unknown",
+      "sourceKey": "bark_f75f77dbd768222e",
+      "text": "We have company!",
+      "attribution": "unresolved",
+      "reason": "Speaker attribution requires review",
+      "sourceReason": "Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker.",
+      "sources": [
+        {
+          "scene": "mc_a2_stationrun_s2.srt.bytes",
+          "trigger": "RoofTop1_TeamArrives",
+          "target": {
+            "call": {
+              "fn": "Get Map Item (Actor)",
+              "args": [
+                {
+                  "s": "56a15d776436619405001e32"
+                }
+              ]
+            }
+          },
+          "actors": {
+            "56a15d776436619405001e32": null
+          }
+        }
+      ],
+      "voiceLabURL": "http://localhost:3719/lab/lab.html?game=srr-hk#bark%3AUnknown%2Fbark_f75f77dbd768222e"
+    },
+    {
+      "key": "bark_fe13741ffaf90a43",
+      "surface": "actor",
+      "character": "Unknown",
+      "sourceKey": "bark_fe13741ffaf90a43",
+      "text": "We got company!",
+      "attribution": "unresolved",
+      "reason": "Speaker attribution requires review",
+      "sourceReason": "Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker.",
+      "sources": [
+        {
+          "scene": "mc_a2_stationrun_s2.srt.bytes",
+          "trigger": "MotorPool_TeamArrives",
+          "target": {
+            "call": {
+              "fn": "Get Map Item (Actor)",
+              "args": [
+                {
+                  "s": "56a15d776436619405001e32"
+                }
+              ]
+            }
+          },
+          "actors": {
+            "56a15d776436619405001e32": null
+          }
+        }
+      ],
+      "voiceLabURL": "http://localhost:3719/lab/lab.html?game=srr-hk#bark%3AUnknown%2Fbark_fe13741ffaf90a43"
+    }
+  ],
+  "runtimeCoverage": {
+    "game": "srr-hk",
+    "checkedAtUTC": "2026-09-06T14:56:35.237714+00:00",
+    "requiredRuntimeLines": 19871,
+    "packedRuntimeLines": 19867,
+    "surfaces": {
+      "dialogue": {
+        "required": 19285,
+        "packed": 19285
+      },
+      "runtime dialogue": {
+        "required": 35,
+        "packed": 35
+      },
+      "screen": {
+        "required": 21,
+        "packed": 21
+      },
+      "actor": {
+        "required": 151,
+        "packed": 147
+      },
+      "runtime bark": {
+        "required": 148,
+        "packed": 148
+      },
+      "point": {
+        "required": 3,
+        "packed": 3
+      },
+      "prop": {
+        "required": 35,
+        "packed": 35
+      },
+      "loadscreen": {
+        "required": 89,
+        "packed": 89
+      },
+      "epilogue": {
+        "required": 26,
+        "packed": 26
+      },
+      "popup": {
+        "required": 3,
+        "packed": 3
+      },
+      "inspection": {
+        "required": 62,
+        "packed": 62
+      },
+      "help tutorial": {
+        "required": 13,
+        "packed": 13
+      }
+    },
+    "missingRuntimeLines": [
+      {
+        "key": "bark_8c62b486da2e05da",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_8c62b486da2e05da",
+        "text": "You gots the uniforms on now, placeholder.",
+        "attribution": "unresolved",
+        "reason": "Speaker attribution requires review"
+      },
+      {
+        "key": "bark_4c1e9077724c18b8",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_4c1e9077724c18b8",
+        "text": "Freeze!",
+        "attribution": "unresolved",
+        "reason": "Speaker attribution requires review"
+      },
+      {
+        "key": "bark_f75f77dbd768222e",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_f75f77dbd768222e",
+        "text": "We have company!",
+        "attribution": "unresolved",
+        "reason": "Speaker attribution requires review"
+      },
+      {
+        "key": "bark_fe13741ffaf90a43",
+        "surface": "actor",
+        "character": "Unknown",
+        "sourceKey": "bark_fe13741ffaf90a43",
+        "text": "We got company!",
+        "attribution": "unresolved",
+        "reason": "Speaker attribution requires review"
+      }
+    ],
+    "forbiddenPackedKeys": [],
+    "unconfiguredRuntimeSpeakers": [
+      {
+        "sourceKey": "bark_bd452c22d5791272",
+        "text": "Light and dark balance is key to maintain good Qi.",
+        "actorName": "Player character",
+        "reason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+      },
+      {
+        "sourceKey": "bark_4e2974eac256bbd8",
+        "text": "It's open! Let's go!",
+        "actorName": "Player character",
+        "reason": "The protagonist can own this bubble. Their name and voice are player-defined; no protagonist voice mapping is configured."
+      }
+    ],
+    "excludedNonvoiceable": [
+      {
+        "key": "554151b23234370831001a80_4",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_14",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_15",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_31",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_56",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_71",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_79",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "55440e133234317419003c72_1",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "556757983234374437006423_0",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "5595ddb430303184110076b4_1",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "5595ddb430303184110076b4_11",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "5595ddb430303184110076b4_19",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "565f3a6b62663208210043e7_63",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "54dcfec1303031bc0a006c6f_539",
+        "reason": "No spoken text"
+      },
+      {
+        "key": "55241a7a303031fc22003b34_0",
+        "reason": "Both nodes are instructions from one designer to another about what dialogue should eventually be written, not in-world lines."
+      },
+      {
+        "key": "55241a7a303031fc22003b34_1",
+        "reason": "Both nodes are instructions from one designer to another about what dialogue should eventually be written, not in-world lines."
+      },
+      {
+        "key": "55411f7b303031e412004e47_0",
+        "reason": "Literal development placeholder: 'You have scary placeholder dreams.' It is not shipped dialogue."
+      },
+      {
+        "key": "bark_b0b8f26b21ecb77a",
+        "reason": "Non-speech text"
+      },
+      {
+        "key": "bark_119658e6d99b7e40",
+        "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isSubBasementGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting."
+      },
+      {
+        "key": "bark_5cedec612e6df2a8",
+        "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isOfficeGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting."
+      },
+      {
+        "key": "bark_5d4f21bd572dc24a",
+        "reason": "Unused guard dialogue in the installed Tsang Tower scene. The nearest actor tagged isMagicLabGuard would speak, but this legacy trigger requires false IS NOT false. The engine ANDs its conditions and implements that comparison as inequality, so the normal event cannot execute its dialogue. No other source references to this trigger name or ID were found in HongKong or hk_coda. Retained as excluded source evidence, not a character awaiting casting."
+      },
+      {
+        "key": "bark_7e85a094aa581ea8",
+        "reason": "Electrical sound-effect caption, not dialogue or a player instruction. Conversation node 14 inflicts electric damage, plays HongKong:decker / Matrix_DumpShock, and displays *ZAPPED* in style 2 over the affected actor. The same node narrates the electrical injury and pain; that narration is handled by Narrator. Keep the caption as source evidence without inventing a speaking character."
+      }
+    ],
+    "missingAudioFiles": [],
+    "fullyVoiced": false,
+    "runtimeSetup": {
+      "installationFound": true,
+      "missingFiles": [],
+      "playbackVerified": false
+    }
+  },
+  "lockedGenerationQueue": {
+    "coverage": {
+      "required": 27944,
+      "selected": 27940
+    },
+    "jobs": [],
+    "promotions": [],
+    "blocked": [
+      {
+        "charId": "_barks",
+        "lineKey": "bark_8c62b486da2e05da",
+        "text": "You gots the uniforms on now, placeholder.",
+        "voiceId": "mag_591",
+        "voiceName": "Ethan Cole",
+        "speakerId": "bark:Unknown",
+        "reason": "Speaker attribution requires review: Explicit developer placeholder text targeted at Player 0. No final dialogue or named companion attribution is supported; requires source/reachability review before voicing."
+      },
+      {
+        "charId": "_barks",
+        "lineKey": "bark_4c1e9077724c18b8",
+        "text": "Freeze!",
+        "voiceId": "mag_591",
+        "voiceName": "Ethan Cole",
+        "speakerId": "bark:Unknown",
+        "reason": "Speaker attribution requires review: Trigger compares to actor ID 560daac9643661e016004ea5, which has no actor definition in the shipped scene/maps. Context suggests an HKPF patrol, but cannot establish the exact officer."
+      },
+      {
+        "charId": "_barks",
+        "lineKey": "bark_f75f77dbd768222e",
+        "text": "We have company!",
+        "voiceId": "mag_591",
+        "voiceName": "Ethan Cole",
+        "speakerId": "bark:Unknown",
+        "reason": "Speaker attribution requires review: Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+      },
+      {
+        "charId": "_barks",
+        "lineKey": "bark_fe13741ffaf90a43",
+        "text": "We got company!",
+        "voiceId": "mag_591",
+        "voiceName": "Ethan Cole",
+        "speakerId": "bark:Unknown",
+        "reason": "Speaker attribution requires review: Explicit actor ID 56a15d776436619405001e32 is absent from the indexed shipped scene/maps. This may be a stale reference; the words alone do not identify a known speaker."
+      }
+    ],
+    "noVoice": []
+  },
+  "validation": {
+    "newRecordings": {
+      "checkedAtUTC": "2026-09-06T14:51:17.405505+00:00",
+      "generated": 72,
+      "validated": 72,
+      "timingFlags": [],
+      "rows": [
+        {
+          "key": "54beba923063641c1f0019a1_20~c0",
+          "runtimeKey": "54beba923063641c1f0019a1_20",
+          "owner": "name_waiter",
+          "text": "Between you and me, he's... difficult. Which is putting it lightly. Man runs the staff ragged.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_20~c0__mag234__1788705844.mp3",
+          "clip": "clips/a27d70660934f6f2.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 7.04,
+          "peakDb": -1.222393,
+          "rmsDb": -15.949607,
+          "charsPerSecond": 13.35,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_20~c1",
+          "runtimeKey": "54beba923063641c1f0019a1_20",
+          "owner": "name_waiter",
+          "text": "That's his party out there. Richies like him love to display their wealth.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_20~c1__mag234__1788705844.mp3",
+          "clip": "clips/f2bcf62df5839b09.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.32,
+          "peakDb": -1.371528,
+          "rmsDb": -15.511357,
+          "charsPerSecond": 17.13,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_21",
+          "runtimeKey": "54beba923063641c1f0019a1_21",
+          "owner": "name_waiter",
+          "text": "Like you wouldn't believe. He once made a handful of us walk all the way out to Shek O to fetch dumplings for his guests. It was pouring out, with winds blowing around fifty kilometers per hour. Practically a death march in that weather.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_21__mag234__1788705844.mp3",
+          "clip": "clips/f8a32cfeb5ab7149.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 14.56,
+          "peakDb": -1.319255,
+          "rmsDb": -14.680156,
+          "charsPerSecond": 16.28,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_23",
+          "runtimeKey": "54beba923063641c1f0019a1_23",
+          "owner": "name_waiter",
+          "text": "Ma said the kitchen's dumplings weren't good enough. Called them \"peasant food\" in front of all his guests. Chef Kang was furious, of course. But since Ma's rich, hotel management told us to give him whatever he wanted.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_23__mag234__1788705844.mp3",
+          "clip": "clips/54a7d8137d47f643.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 14.48,
+          "peakDb": -1.311251,
+          "rmsDb": -15.315084,
+          "charsPerSecond": 15.12,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_24",
+          "runtimeKey": "54beba923063641c1f0019a1_24",
+          "owner": "name_waiter",
+          "text": "By the time we got back from Shek O, the dumplings were cold, the party was over, and Ma had retired to his suite with a pair of starlets. We had to pay for those dumplings out of our own damn pockets. Couple days later, Kevin came down with pneumonia from the trip. Lost his job over it.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_24__mag234__1788705852.mp3",
+          "clip": "clips/6ec0d9bf496069ec.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 17.28,
+          "peakDb": -1.297838,
+          "rmsDb": -15.191739,
+          "charsPerSecond": 16.67,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_25~c0",
+          "runtimeKey": "54beba923063641c1f0019a1_25",
+          "owner": "name_waiter",
+          "text": "And that's just *one* of our experiences with him. Needless to say, no one here's a fan of the man. But we're paid to serve the tenants here, so that's what we do.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_25~c0__mag234__1788705852.mp3",
+          "clip": "clips/757a7ff0f0f14aba.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 10.08,
+          "peakDb": -1.299284,
+          "rmsDb": -14.987834,
+          "charsPerSecond": 16.17,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_25~c1",
+          "runtimeKey": "54beba923063641c1f0019a1_25",
+          "owner": "name_waiter",
+          "text": "It's a living.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_25~c1__mag234__1788705855.mp3",
+          "clip": "clips/29a513780a55b011.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 0.64,
+          "peakDb": -1.41996,
+          "rmsDb": -14.788391,
+          "charsPerSecond": 21.88,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_33~c0",
+          "runtimeKey": "54beba923063641c1f0019a1_33",
+          "owner": "name_waiter",
+          "text": "Not yet. [weary] I can't afford to miss any tips.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_33~c0__mag234__1788705856.mp3",
+          "clip": "clips/4675148c3181bfae.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.96,
+          "peakDb": -1.327191,
+          "rmsDb": -14.689592,
+          "charsPerSecond": 14.19,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_33~c1",
+          "runtimeKey": "54beba923063641c1f0019a1_33",
+          "owner": "name_waiter",
+          "text": "[weary] I went to Macau last week, and it wiped me out. Bad luck with the horses, you know?",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_33~c1__mag234__1788705861.mp3",
+          "clip": "clips/797f0f4fa5099392.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.64,
+          "peakDb": -1.318379,
+          "rmsDb": -15.040218,
+          "charsPerSecond": 17.89,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_34",
+          "runtimeKey": "54beba923063641c1f0019a1_34",
+          "owner": "name_waiter",
+          "text": "I'm listening...",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_34__mag234__1788705861.mp3",
+          "clip": "clips/87bfe8b3689fd635.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 0.64,
+          "peakDb": -1.458234,
+          "rmsDb": -14.68244,
+          "charsPerSecond": 25.0,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_36",
+          "runtimeKey": "54beba923063641c1f0019a1_36",
+          "owner": "name_waiter",
+          "text": "Alright. Whose apartment?",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_36__mag234__1788705863.mp3",
+          "clip": "clips/0619de2d7c05a233.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.52,
+          "peakDb": -1.399483,
+          "rmsDb": -15.124324,
+          "charsPerSecond": 16.45,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_37",
+          "runtimeKey": "54beba923063641c1f0019a1_37",
+          "owner": "name_waiter",
+          "text": "Five hundred nuyen and the code is yours.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_37__mag234__1788705865.mp3",
+          "clip": "clips/58227a31ecb589a7.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.64,
+          "peakDb": -1.333341,
+          "rmsDb": -14.34094,
+          "charsPerSecond": 15.53,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_38~c0",
+          "runtimeKey": "54beba923063641c1f0019a1_38",
+          "owner": "name_waiter",
+          "text": "The code is 1635.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_38~c0__mag234__1788705868.mp3",
+          "clip": "clips/dc4cb3a5a50dab0b.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.24,
+          "peakDb": -1.33619,
+          "rmsDb": -15.118882,
+          "charsPerSecond": 7.59,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_38~c1",
+          "runtimeKey": "54beba923063641c1f0019a1_38",
+          "owner": "name_waiter",
+          "text": "[excited] Oh, and if you get caught, I didn't tell you anything.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_38~c1__mag234__1788705868.mp3",
+          "clip": "clips/c1da7984d459dc52.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.88,
+          "peakDb": -1.375195,
+          "rmsDb": -13.713895,
+          "charsPerSecond": 18.75,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_39",
+          "runtimeKey": "54beba923063641c1f0019a1_39",
+          "owner": "name_waiter",
+          "text": "Have fun with Ma's things. If some were to go missing, maybe wind up at a pawn shop, I doubt they'd be missed.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_39__mag234__1788705868.mp3",
+          "clip": "clips/50f3dca77f443dcd.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.56,
+          "peakDb": -1.345182,
+          "rmsDb": -14.775257,
+          "charsPerSecond": 16.77,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_40~c0",
+          "runtimeKey": "54beba923063641c1f0019a1_40",
+          "owner": "name_waiter",
+          "text": "\"Nuyen to spare\" my ass. That makes you a liar *and* a cheapskate.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_40~c0__mag234__1788705872.mp3",
+          "clip": "clips/14513566f0a37d91.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.4,
+          "peakDb": -1.367218,
+          "rmsDb": -14.182114,
+          "charsPerSecond": 15.0,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_40~c1",
+          "runtimeKey": "54beba923063641c1f0019a1_40",
+          "owner": "name_waiter",
+          "text": "But... I'm willing to work with this. Every bit helps.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_40~c1__mag234__1788705875.mp3",
+          "clip": "clips/efd19921951ae440.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.08,
+          "peakDb": -1.35164,
+          "rmsDb": -15.75265,
+          "charsPerSecond": 13.24,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_41",
+          "runtimeKey": "54beba923063641c1f0019a1_41",
+          "owner": "name_waiter",
+          "text": "[incredulous] Seriously? Where's your \"nuyen to spare\"? You must be a special kind of deadbeat to show up at a high-class hotel and attempt to bribe its staff with an empty wallet and hot air.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_41__mag234__1788705875.mp3",
+          "clip": "clips/e44e26188683147e.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 10.32,
+          "peakDb": -1.383265,
+          "rmsDb": -14.359195,
+          "charsPerSecond": 17.25,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_42",
+          "runtimeKey": "54beba923063641c1f0019a1_42",
+          "owner": "name_waiter",
+          "text": "Aaw, hell. If you're really that bad off, you need the money more than I do. The code is 1635. If you get caught, we never talked. Got it? Now, if you'll excuse me, I have work to do.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_42__mag234__1788705877.mp3",
+          "clip": "clips/214d6ebe746ce31c.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 12.32,
+          "peakDb": -1.277044,
+          "rmsDb": -15.313209,
+          "charsPerSecond": 14.85,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_43",
+          "runtimeKey": "54beba923063641c1f0019a1_43",
+          "owner": "name_waiter",
+          "text": "Suit yourself.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_43__mag234__1788705879.mp3",
+          "clip": "clips/27eac8a697149b53.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 0.96,
+          "peakDb": -1.292917,
+          "rmsDb": -16.815206,
+          "charsPerSecond": 14.58,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_44#m",
+          "runtimeKey": "54beba923063641c1f0019a1_44#m",
+          "owner": "name_waiter",
+          "text": "Alright, sir. Enjoy your day.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_44#m__mag234__1788705883.mp3",
+          "clip": "clips/471c10b96b995361.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.84,
+          "peakDb": -1.432091,
+          "rmsDb": -14.1995,
+          "charsPerSecond": 15.76,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_44#f",
+          "runtimeKey": "54beba923063641c1f0019a1_44#f",
+          "owner": "name_waiter",
+          "text": "Alright, ma'am. Enjoy your day.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_44#f__mag234__1788705884.mp3",
+          "clip": "clips/db78717890a56065.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.6,
+          "peakDb": -1.448747,
+          "rmsDb": -13.417613,
+          "charsPerSecond": 19.38,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_45",
+          "runtimeKey": "54beba923063641c1f0019a1_45",
+          "owner": "name_waiter",
+          "text": "Well, it can only get better from here.",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_45__mag234__1788705885.mp3",
+          "clip": "clips/9c9ff9448bb6942b.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.92,
+          "peakDb": -1.376748,
+          "rmsDb": -14.688072,
+          "charsPerSecond": 20.31,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_46",
+          "runtimeKey": "54beba923063641c1f0019a1_46",
+          "owner": "name_waiter",
+          "text": "Yeah? What about them?",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_46__mag234__1788705886.mp3",
+          "clip": "clips/9b29e282cae839c3.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.28,
+          "peakDb": -1.423022,
+          "rmsDb": -15.551381,
+          "charsPerSecond": 17.19,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_47#m",
+          "runtimeKey": "54beba923063641c1f0019a1_47#m",
+          "owner": "name_waiter",
+          "text": "Good evening, sir. Welcome to the Veranda at... Oh, it's you again. What do you need this time?",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_47#m__mag234__1788705888.mp3",
+          "clip": "clips/5bff2b06a1dff5b5.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.56,
+          "peakDb": -1.338255,
+          "rmsDb": -15.519979,
+          "charsPerSecond": 14.48,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54beba923063641c1f0019a1_47#f",
+          "runtimeKey": "54beba923063641c1f0019a1_47#f",
+          "owner": "name_waiter",
+          "text": "Good evening, ma'am. Welcome to the Veranda at... Oh, it's you again. What do you need this time?",
+          "voiceName": "Michael Botha",
+          "voiceId": "mag_234",
+          "selected": "name_waiter/takes/54beba923063641c1f0019a1_47#f__mag234__1788705889.mp3",
+          "clip": "clips/1380d07f9e41970d.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.48,
+          "peakDb": -1.356611,
+          "rmsDb": -14.813818,
+          "charsPerSecond": 14.97,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_10",
+          "runtimeKey": "5525b55b30636400170026dc_10",
+          "owner": "name_elderip",
+          "text": "I'm certain you have some questions. Ask, and we'll do our best to tell you what we know.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_10__qxePw1S1QmBg__1788705892.mp3",
+          "clip": "clips/73bff1eef185e7bd.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 8.72,
+          "peakDb": -1.361344,
+          "rmsDb": -15.519244,
+          "charsPerSecond": 10.21,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_12~c0",
+          "runtimeKey": "5525b55b30636400170026dc_12",
+          "owner": "name_elderip",
+          "text": "They started two weeks ago. The first to go was Gan. [through pain] We found him in his apartment, eviscerated...",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_12~c0__qxePw1S1QmBg__1788705892.mp3",
+          "clip": "clips/a9bce7328a28e942.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 8.72,
+          "peakDb": -1.32227,
+          "rmsDb": -14.980711,
+          "charsPerSecond": 11.35,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_12~c1",
+          "runtimeKey": "5525b55b30636400170026dc_12",
+          "owner": "name_elderip",
+          "text": "[through pain] He'd been torn apart. His head had been ripped completely off, and most of his skin flayed away. There was so much blood it took us a week to clean out his apartment.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_12~c1__qxePw1S1QmBg__1788705898.mp3",
+          "clip": "clips/e55d40c41349929e.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 13.28,
+          "peakDb": -1.314639,
+          "rmsDb": -14.342986,
+          "charsPerSecond": 12.5,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_16",
+          "runtimeKey": "5525b55b30636400170026dc_16",
+          "owner": "name_elderip",
+          "text": "...Inside looked like a bad horror sim. Just like all the other murders. It had to have happened after sundown, because I saw his shop was open when I was on my way to get some noodles for dinner.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_16__qxePw1S1QmBg__1788705898.mp3",
+          "clip": "clips/cfac925655e71e98.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 13.36,
+          "peakDb": -1.404639,
+          "rmsDb": -14.236035,
+          "charsPerSecond": 14.67,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_26",
+          "runtimeKey": "5525b55b30636400170026dc_26",
+          "owner": "name_elderip",
+          "text": "[amused] I can see why Is0bel is on your team. You and she are very much alike, I suspect.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_26__qxePw1S1QmBg__1788705900.mp3",
+          "clip": "clips/cbae1ea0634930ac.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.0,
+          "peakDb": -1.44125,
+          "rmsDb": -13.828502,
+          "charsPerSecond": 13.5,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_34~c0",
+          "runtimeKey": "5525b55b30636400170026dc_34",
+          "owner": "name_elderip",
+          "text": "As for me, I serve as the Resplendent Voltage Spike.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_34~c0__qxePw1S1QmBg__1788705900.mp3",
+          "clip": "clips/e6adf5f227dd54e2.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.0,
+          "peakDb": -1.402176,
+          "rmsDb": -14.164971,
+          "charsPerSecond": 13.0,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_34~c1",
+          "runtimeKey": "5525b55b30636400170026dc_34",
+          "owner": "name_elderip",
+          "text": "[warm] That means I shoot people who try to screw with us. It's a fancy title for \"head of security.\"",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_34~c1__qxePw1S1QmBg__1788705902.mp3",
+          "clip": "clips/4a8fa4b409f459ce.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.24,
+          "peakDb": -1.46293,
+          "rmsDb": -14.19792,
+          "charsPerSecond": 15.06,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_41",
+          "runtimeKey": "5525b55b30636400170026dc_41",
+          "owner": "name_elderip",
+          "text": "They didn't say, and we didn't ask. The HKPF isn't exactly forthcoming about their business, and we've found that the less we know about their interests, the safer Whampoa Garden is. When you take an interest in the police, they return the favor.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_41__qxePw1S1QmBg__1788705904.mp3",
+          "clip": "clips/a154468c659d3573.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 17.68,
+          "peakDb": -1.391491,
+          "rmsDb": -14.187659,
+          "charsPerSecond": 13.91,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_52",
+          "runtimeKey": "5525b55b30636400170026dc_52",
+          "owner": "name_elderip",
+          "text": "That definitely belonged to Magpie. Here, take the key to her shop and look around. Just don't break anything, and don't shut off the servers.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_52__qxePw1S1QmBg__1788705904.mp3",
+          "clip": "clips/dc62d35799e675d5.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 9.36,
+          "peakDb": -1.430039,
+          "rmsDb": -14.357676,
+          "charsPerSecond": 15.17,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_54~c0",
+          "runtimeKey": "5525b55b30636400170026dc_54",
+          "owner": "name_elderip",
+          "text": "Well, for one, she really wanted me removed from the council of Elders. She said I was too prone to violence.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_54~c0__qxePw1S1QmBg__1788705905.mp3",
+          "clip": "clips/e635f8dfe3267543.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 7.44,
+          "peakDb": -1.417932,
+          "rmsDb": -13.833023,
+          "charsPerSecond": 14.65,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_54~c1",
+          "runtimeKey": "5525b55b30636400170026dc_54",
+          "owner": "name_elderip",
+          "text": "I guess she never saw all the times I kept the Red Dragon from robbing her blind.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_54~c1__qxePw1S1QmBg__1788705906.mp3",
+          "clip": "clips/2198b0fb0161521b.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.96,
+          "peakDb": -1.400812,
+          "rmsDb": -13.195537,
+          "charsPerSecond": 16.33,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_57",
+          "runtimeKey": "5525b55b30636400170026dc_57",
+          "owner": "name_elderip",
+          "text": "That definitely belonged to Magpie. Here, take the key to her shop. Just don't break anything, and don't shut off the servers.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_57__qxePw1S1QmBg__1788705909.mp3",
+          "clip": "clips/815bfa7d5b394289.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 9.12,
+          "peakDb": -1.33959,
+          "rmsDb": -14.581324,
+          "charsPerSecond": 13.82,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_74",
+          "runtimeKey": "5525b55b30636400170026dc_74",
+          "owner": "name_elderip",
+          "text": "You dare to accuse us of conspiring with a monster and covering it up? You're insane! The very idea is preposterous.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_74__qxePw1S1QmBg__1788705910.mp3",
+          "clip": "clips/a334026951dd6abe.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 8.32,
+          "peakDb": -1.338905,
+          "rmsDb": -13.6918,
+          "charsPerSecond": 13.94,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_80",
+          "runtimeKey": "5525b55b30636400170026dc_80",
+          "owner": "name_elderip",
+          "text": "Of course it's not proof. The number of things lost down storm drains in Hong Kong must number in the tens of thousands per year. While unusual, it's hardly evidence of foul play.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_80__qxePw1S1QmBg__1788705910.mp3",
+          "clip": "clips/d3af0031331b8e9a.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 11.28,
+          "peakDb": -1.381867,
+          "rmsDb": -14.112365,
+          "charsPerSecond": 15.87,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_81",
+          "runtimeKey": "5525b55b30636400170026dc_81",
+          "owner": "name_elderip",
+          "text": "So what? Perhaps she cut herself, and washed the cut off. Or perhaps you are mistaken about it being blood. You're simply guessing as to what happened!",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_81__qxePw1S1QmBg__1788705911.mp3",
+          "clip": "clips/baaf6cb04025f3e9.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 10.48,
+          "peakDb": -1.351869,
+          "rmsDb": -14.620701,
+          "charsPerSecond": 14.41,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_92",
+          "runtimeKey": "5525b55b30636400170026dc_92",
+          "owner": "name_elderip",
+          "text": "Obviously, THEY knew what they were searching for. That doesn't mean we did.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_92__qxePw1S1QmBg__1788705914.mp3",
+          "clip": "clips/17b7c5528d2be6f5.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.88,
+          "peakDb": -1.36596,
+          "rmsDb": -14.110089,
+          "charsPerSecond": 15.57,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_101",
+          "runtimeKey": "5525b55b30636400170026dc_101",
+          "owner": "name_elderip",
+          "text": "Come on, you can't possibly believe this crazy story! It's absolutely insane.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_101__qxePw1S1QmBg__1788705915.mp3",
+          "clip": "clips/61d568ad7a47d5ca.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 5.44,
+          "peakDb": -1.435435,
+          "rmsDb": -14.418243,
+          "charsPerSecond": 14.15,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_107",
+          "runtimeKey": "5525b55b30636400170026dc_107",
+          "owner": "name_elderip",
+          "text": "I concur. Porter, you know me! You know the kind of person I am! I wouldn't be party to the killing of another Elder!",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_107__qxePw1S1QmBg__1788705915.mp3",
+          "clip": "clips/9dd4fa637f043160.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 8.8,
+          "peakDb": -1.646547,
+          "rmsDb": -14.120429,
+          "charsPerSecond": 13.3,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_111",
+          "runtimeKey": "5525b55b30636400170026dc_111",
+          "owner": "name_elderip",
+          "text": "I was only trying to protect you from the Red Spears! They're dangerous, which is why I wanted to deal with them directly.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_111__qxePw1S1QmBg__1788705916.mp3",
+          "clip": "clips/d93e2c444666ce2e.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.64,
+          "peakDb": -1.729722,
+          "rmsDb": -13.593751,
+          "charsPerSecond": 18.37,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_119",
+          "runtimeKey": "5525b55b30636400170026dc_119",
+          "owner": "name_elderip",
+          "text": "[warm] Thank you, Porter. You disappoint me. You're obviously a fool and a poor choice for hired help. I regret ever contacting you.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_119__qxePw1S1QmBg__1788705917.mp3",
+          "clip": "clips/e5509218606b00ef.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 10.4,
+          "peakDb": -1.289904,
+          "rmsDb": -14.53587,
+          "charsPerSecond": 12.02,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_122",
+          "runtimeKey": "5525b55b30636400170026dc_122",
+          "owner": "name_elderip",
+          "text": "Porter! Do as you're ordered! We are your Elders!",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_122__qxePw1S1QmBg__1788705918.mp3",
+          "clip": "clips/be38e973d1d6dbdf.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.32,
+          "peakDb": -2.449755,
+          "rmsDb": -14.091469,
+          "charsPerSecond": 11.34,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "5525b55b30636400170026dc_128",
+          "runtimeKey": "5525b55b30636400170026dc_128",
+          "owner": "name_elderip",
+          "text": "Don't you dare talk to me like that, you disgusting beast!",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/5525b55b30636400170026dc_128__qxePw1S1QmBg__1788705920.mp3",
+          "clip": "clips/d0db87eef79aa549.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 3.68,
+          "peakDb": -1.412366,
+          "rmsDb": -13.74189,
+          "charsPerSecond": 15.76,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "55392f6b306364bc13007583_5",
+          "runtimeKey": "55392f6b306364bc13007583_5",
+          "owner": "name_elderip",
+          "text": "So ends the terror of Whampoa Garden. After all that blood and death, it's finally over... Thank you. Thank you for your service. I will ensure your payment is wired to your account, and that you will always be welcome here.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/55392f6b306364bc13007583_5__qxePw1S1QmBg__1788705921.mp3",
+          "clip": "clips/29a975774a840418.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 18.96,
+          "peakDb": -1.29104,
+          "rmsDb": -14.734793,
+          "charsPerSecond": 11.81,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "55392f6b306364bc13007583_10",
+          "runtimeKey": "55392f6b306364bc13007583_10",
+          "owner": "name_elderip",
+          "text": "So ends the terror of Whampoa Garden. After all that blood and death, it's finally over... We'll see that justice is meted out on this killer. Thank you. Thank you for your service. I will ensure your payment is wired to your account, and that you will always be welcome here.",
+          "voiceName": "Older Joe - Calm Authoritative Narrator",
+          "voiceId": "qxePw1S1QmBgjlU3GIy5",
+          "selected": "name_elderip/takes/55392f6b306364bc13007583_10__qxePw1S1QmBg__1788705921.mp3",
+          "clip": "clips/aafcd7a14a0465da.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 24.0,
+          "peakDb": -1.391434,
+          "rmsDb": -14.713432,
+          "charsPerSecond": 11.5,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_205",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_205",
+          "owner": "name_jivebert",
+          "text": "All right. I've got one. Wait for it...",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_205__ZeuXau4q92a8__1788705922.mp3",
+          "clip": "clips/a3373a54aebb176f.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.72,
+          "peakDb": -1.351651,
+          "rmsDb": -14.09753,
+          "charsPerSecond": 14.34,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_206",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_206",
+          "owner": "name_jivebert",
+          "text": "Synthmuscle. Smartlinks. Neural boosters. Cyberlimbs. All fall to grenades.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_206__ZeuXau4q92a8__1788705923.mp3",
+          "clip": "clips/04aab89d0b98c0bb.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.72,
+          "peakDb": -1.37185,
+          "rmsDb": -14.052594,
+          "charsPerSecond": 11.16,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_214",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_214",
+          "owner": "name_jivebert",
+          "text": "Told you.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_214__ZeuXau4q92a8__1788705925.mp3",
+          "clip": "clips/510e5f154742cf4b.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 0.96,
+          "peakDb": -2.144533,
+          "rmsDb": -15.514331,
+          "charsPerSecond": 9.38,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_241",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_241",
+          "owner": "name_jivebert",
+          "text": "A thief on the run. A silencer in the dark. The rat shaman lurks.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_241__ZeuXau4q92a8__1788705926.mp3",
+          "clip": "clips/da63f8de91ec9490.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.0,
+          "peakDb": -1.345223,
+          "rmsDb": -14.702532,
+          "charsPerSecond": 10.83,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_242",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_242",
+          "owner": "name_jivebert",
+          "text": "Got one for the coyote shamans, too. An unbound Trickster, This shaman fears no peril: Wily coyote.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_242__ZeuXau4q92a8__1788705927.mp3",
+          "clip": "clips/5add07ed92114b9b.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 7.52,
+          "peakDb": -1.370642,
+          "rmsDb": -13.986418,
+          "charsPerSecond": 13.16,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_249",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_249",
+          "owner": "name_jivebert",
+          "text": "O graveyard creeper, Ashen skin, spindly fingers, And claws freak me out.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_249__ZeuXau4q92a8__1788705931.mp3",
+          "clip": "clips/e1b8ce2262c6a0d6.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 5.52,
+          "peakDb": -1.400072,
+          "rmsDb": -13.338274,
+          "charsPerSecond": 13.22,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_293",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_293",
+          "owner": "name_jivebert",
+          "text": "There's something kind of sad about that. End of an era.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_293__ZeuXau4q92a8__1788705932.mp3",
+          "clip": "clips/dcc553d81d4397e7.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 3.6,
+          "peakDb": -1.406929,
+          "rmsDb": -13.925002,
+          "charsPerSecond": 15.56,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_295",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_295",
+          "owner": "name_jivebert",
+          "text": "Snozzy! You shouldn’t have!",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_295__ZeuXau4q92a8__1788705933.mp3",
+          "clip": "clips/5ffe37dcbe4a837d.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.16,
+          "peakDb": -1.309318,
+          "rmsDb": -14.56642,
+          "charsPerSecond": 12.5,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_298",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_298",
+          "owner": "name_jivebert",
+          "text": "Ha ha! That’s brilliant! Now I can hang up my quill.",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_298__ZeuXau4q92a8__1788705933.mp3",
+          "clip": "clips/6ed1c4456c12569d.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 4.56,
+          "peakDb": -1.339107,
+          "rmsDb": -14.639431,
+          "charsPerSecond": 11.4,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "54dcfec1303031bc0a006c6f_305",
+          "runtimeKey": "54dcfec1303031bc0a006c6f_305",
+          "owner": "name_jivebert",
+          "text": "Um. Well. Look on the bright side... how much damage can a runaway poetry bot do, anyway?",
+          "voiceName": "Jeff - Narrator",
+          "voiceId": "ZeuXau4q92a8oJSHpjqc",
+          "selected": "name_jivebert/takes/54dcfec1303031bc0a006c6f_305__ZeuXau4q92a8__1788705934.mp3",
+          "clip": "clips/7720d703cd97e83f.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 6.32,
+          "peakDb": -1.281172,
+          "rmsDb": -14.713594,
+          "charsPerSecond": 14.08,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_c14776ff7297deeb@securitymage",
+          "runtimeKey": "bark_c14776ff7297deeb@securitymage",
+          "owner": "bark:Security Mage",
+          "text": "Control, we're under attack!",
+          "voiceName": "Desmond Ashford",
+          "voiceId": "mag_916",
+          "selected": "_barks/takes/bark_c14776ff7297deeb@securitymage__mag916__1788705935.mp3",
+          "clip": "clips/282b30275be9fdf5.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.44,
+          "peakDb": -4.667423,
+          "rmsDb": -14.339138,
+          "charsPerSecond": 19.44,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_10ebbb97db411af2@securitymage",
+          "runtimeKey": "bark_10ebbb97db411af2@securitymage",
+          "owner": "bark:Security Mage",
+          "text": "I said there are intruders aboard!",
+          "voiceName": "Desmond Ashford",
+          "voiceId": "mag_916",
+          "selected": "_barks/takes/bark_10ebbb97db411af2@securitymage__mag916__1788705936.mp3",
+          "clip": "clips/37a15e575e340474.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.0,
+          "peakDb": -4.184809,
+          "rmsDb": -14.149578,
+          "charsPerSecond": 17.0,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_354f052dfb33748c@securitymage",
+          "runtimeKey": "bark_354f052dfb33748c@securitymage",
+          "owner": "bark:Security Mage",
+          "text": "We've got intruders aboard!",
+          "voiceName": "Desmond Ashford",
+          "voiceId": "mag_916",
+          "selected": "_barks/takes/bark_354f052dfb33748c@securitymage__mag916__1788705936.mp3",
+          "clip": "clips/b43a51f6719cd87c.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.44,
+          "peakDb": -5.846159,
+          "rmsDb": -13.964801,
+          "charsPerSecond": 18.75,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_354f052dfb33748c@securityrigger",
+          "runtimeKey": "bark_354f052dfb33748c@securityrigger",
+          "owner": "bark:Security Rigger",
+          "text": "We've got intruders aboard!",
+          "voiceName": "Jack Rawlins",
+          "voiceId": "mag_600",
+          "selected": "_barks/takes/bark_354f052dfb33748c@securityrigger__mag600__1788705938.mp3",
+          "clip": "clips/0c4cb0b2c9553ce5.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.52,
+          "peakDb": -1.463065,
+          "rmsDb": -14.95093,
+          "charsPerSecond": 17.76,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_9307ed946a6b7dfb@securitycaptain",
+          "runtimeKey": "bark_9307ed946a6b7dfb@securitycaptain",
+          "owner": "bark:Security Captain",
+          "text": "I said we're under attack!",
+          "voiceName": "Jack Thornhill",
+          "voiceId": "mag_541",
+          "selected": "_barks/takes/bark_9307ed946a6b7dfb@securitycaptain__mag541__1788705941.mp3",
+          "clip": "clips/e4e28c2024c7cf6a.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.52,
+          "peakDb": -3.196346,
+          "rmsDb": -14.47418,
+          "charsPerSecond": 17.11,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_0e4bd8765b46a4cd@securitycaptain",
+          "runtimeKey": "bark_0e4bd8765b46a4cd@securitycaptain",
+          "owner": "bark:Security Captain",
+          "text": "Raise the alarm, we're under attack!",
+          "voiceName": "Jack Thornhill",
+          "voiceId": "mag_541",
+          "selected": "_barks/takes/bark_0e4bd8765b46a4cd@securitycaptain__mag541__1788705942.mp3",
+          "clip": "clips/bdc6dcff9521b0d0.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 1.92,
+          "peakDb": -2.75888,
+          "rmsDb": -14.404404,
+          "charsPerSecond": 18.75,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_7f3ed02865435bbe@securitycaptain",
+          "runtimeKey": "bark_7f3ed02865435bbe@securitycaptain",
+          "owner": "bark:Security Captain",
+          "text": "Here they are! I've found the intruders!",
+          "voiceName": "Jack Thornhill",
+          "voiceId": "mag_541",
+          "selected": "_barks/takes/bark_7f3ed02865435bbe@securitycaptain__mag541__1788705942.mp3",
+          "clip": "clips/894e1f40123ab154.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.24,
+          "peakDb": -1.397545,
+          "rmsDb": -14.582261,
+          "charsPerSecond": 17.86,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_7f3ed02865435bbe@securitymage",
+          "runtimeKey": "bark_7f3ed02865435bbe@securitymage",
+          "owner": "bark:Security Mage",
+          "text": "Here they are! I've found the intruders!",
+          "voiceName": "Desmond Ashford",
+          "voiceId": "mag_916",
+          "selected": "_barks/takes/bark_7f3ed02865435bbe@securitymage__mag916__1788705943.mp3",
+          "clip": "clips/11aa2a8d5b1ea9cc.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.0,
+          "peakDb": -4.265598,
+          "rmsDb": -13.981754,
+          "charsPerSecond": 20.0,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_7f3ed02865435bbe@securityrigger",
+          "runtimeKey": "bark_7f3ed02865435bbe@securityrigger",
+          "owner": "bark:Security Rigger",
+          "text": "Here they are! I've found the intruders!",
+          "voiceName": "Jack Rawlins",
+          "voiceId": "mag_600",
+          "selected": "_barks/takes/bark_7f3ed02865435bbe@securityrigger__mag600__1788705946.mp3",
+          "clip": "clips/d01db154ea89a7b8.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.4,
+          "peakDb": -1.349005,
+          "rmsDb": -14.852177,
+          "charsPerSecond": 16.67,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_9200e18861a6c731@securitycaptain",
+          "runtimeKey": "bark_9200e18861a6c731@securitycaptain",
+          "owner": "bark:Security Captain",
+          "text": "We've got intruders aboard! Call for backup!",
+          "voiceName": "Jack Thornhill",
+          "voiceId": "mag_541",
+          "selected": "_barks/takes/bark_9200e18861a6c731@securitycaptain__mag541__1788705948.mp3",
+          "clip": "clips/60d33fb725590033.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.56,
+          "peakDb": -2.897696,
+          "rmsDb": -14.53818,
+          "charsPerSecond": 17.19,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_9200e18861a6c731@securitymage",
+          "runtimeKey": "bark_9200e18861a6c731@securitymage",
+          "owner": "bark:Security Mage",
+          "text": "We've got intruders aboard! Call for backup!",
+          "voiceName": "Desmond Ashford",
+          "voiceId": "mag_916",
+          "selected": "_barks/takes/bark_9200e18861a6c731@securitymage__mag916__1788705949.mp3",
+          "clip": "clips/a7a2d40d2239c0f2.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.32,
+          "peakDb": -4.314291,
+          "rmsDb": -13.9185,
+          "charsPerSecond": 18.97,
+          "timingReviewNeeded": false
+        },
+        {
+          "key": "bark_9200e18861a6c731@securityrigger",
+          "runtimeKey": "bark_9200e18861a6c731@securityrigger",
+          "owner": "bark:Security Rigger",
+          "text": "We've got intruders aboard! Call for backup!",
+          "voiceName": "Jack Rawlins",
+          "voiceId": "mag_600",
+          "selected": "_barks/takes/bark_9200e18861a6c731@securityrigger__mag600__1788705949.mp3",
+          "clip": "clips/8c05b4597d43220e.ogg",
+          "textHashMatches": true,
+          "installedAudioMatches": true,
+          "durationSeconds": 2.72,
+          "peakDb": -1.418689,
+          "rmsDb": -14.950703,
+          "charsPerSecond": 16.18,
+          "timingReviewNeeded": false
+        }
+      ],
+      "installedIndexMatchesBuild": true,
+      "castsAndLocksUnchanged": true
+    },
+    "packStructure": {
+      "game": "hk",
+      "lines": 19880,
+      "clips": 27950,
+      "decoded": 0,
+      "findings": {
+        "manifestIndexMismatch": false,
+        "duplicateIndexKeys": [],
+        "missingClips": [],
+        "orphanClips": [],
+        "audio": []
+      },
+      "durationSec": {
+        "p05": null,
+        "median": null,
+        "p95": null,
+        "max": null
+      },
+      "rmsDb": {
+        "p01": null,
+        "median": null,
+        "p99": null
+      },
+      "maxPeakDb": null
+    },
+    "voiceLab": {
+      "castProfiles": 459,
+      "allDisplayedProfilesLocked": true,
+      "incompleteProfiles": [
+        {
+          "id": "bark:Unknown",
+          "name": "Unknown",
+          "locked": true,
+          "voice": "Ethan Cole",
+          "done": false
+        }
+      ],
+      "linkedGaps": [
+        {
+          "line": "You gots the uniforms on now, placeholder.",
+          "character": "Unknown",
+          "evidenceVisible": true
+        },
+        {
+          "line": "Freeze!",
+          "character": "Unknown",
+          "evidenceVisible": true
+        },
+        {
+          "line": "We have company!",
+          "character": "Unknown",
+          "evidenceVisible": true
+        },
+        {
+          "line": "We got company!",
+          "character": "Unknown",
+          "evidenceVisible": true
+        },
+        {
+          "line": "Light and dark balance is key to maintain good Qi.",
+          "character": "Gobbet",
+          "playerCaseVisible": true
+        },
+        {
+          "line": "It's open! Let's go!",
+          "character": "Gobbet",
+          "playerCaseVisible": true
+        }
+      ],
+      "javascriptErrors": []
+    },
+    "staleSelectedTakes": 0,
+    "selectedTakesCheckedForStaleness": 27219,
+    "historicalSelectedTakesWithoutTextHash": 184,
+    "completeInGamePlaythroughPerformed": false
+  },
+  "sourceAudit": {
+    "campaigns": [
+      "HongKong",
+      "hk_coda"
+    ],
+    "conversationSourceKeys": 19068,
+    "trackedConversationKeys": 19068,
+    "missingConversationSourceKeys": 0,
+    "sceneAndConversationBarks": 251,
+    "loadingScreenKeys": 89,
+    "endingKeys": 26,
+    "combinedBarkKeys": 366,
+    "missingBarkSourceKeys": 0,
+    "inspectionKeys": 62,
+    "missingInspectionSourceKeys": 0,
+    "reviewedEngineHelpBodies": 13
+  },
+  "priorAuditAtUTC": "2026-09-06T13:13:46.599707+00:00",
+  "voiceLabCoverageURL": "http://localhost:3719/lab/lab.html?game=srr-hk#game-coverage",
+  "runtimeSetupFollowup": {
+    "checkedAtUTC": "2026-09-06T15:05:01.519372+00:00",
+    "startupVerified": true,
+    "audioWarmupVerified": true,
+    "gameplayListeningVerified": false,
+    "report": "HK_RUNTIME_SETUP_2026-09-06.json"
+  }
+}

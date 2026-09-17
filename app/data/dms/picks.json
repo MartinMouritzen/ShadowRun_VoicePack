@@ -538,5 +538,305 @@
  "name_brothermike": {
   "voiceId": "mag_507",
   "voiceName": "Dylan Hayes"
+ },
+ "bark:Coyote Ugly": {
+  "voiceId": "1EZBFEhLjqjzuG8HBNbj",
+  "voiceName": "Gabby"
+ },
+ "bark:Mugger": {
+  "voiceId": "mag_544",
+  "voiceName": "Jack Riker"
+ },
+ "bark:Renraku Security": {
+  "voiceId": "mag_276",
+  "voiceName": "Sipho Dlamini"
+ },
+ "bark:Brotherhood Follower": {
+  "voiceId": "mag_518",
+  "voiceName": "Dr. Cosmo Fizzlebaum"
+ },
+ "bark:Hooker": {
+  "voiceId": "mag_316",
+  "voiceName": "Merry Cooper"
+ },
+ "bark:Old Guy": {
+  "voiceId": "mag_841",
+  "voiceName": "Walter Hansen"
+ },
+ "bark:Patron": {
+  "voiceId": "mag_378",
+  "voiceName": "Arthur Kensington"
+ },
+ "bark:Homey Wanderer": {
+  "voiceId": "mag_545",
+  "voiceName": "Elias Thornwell"
+ },
+ "bark:UBC 5": {
+  "voiceId": "mag_26",
+  "voiceName": "Austin Lane"
+ },
+ "bark:C5": {
+  "voiceId": "mag_859",
+  "voiceName": "Archer Harrison"
+ },
+ "bark:Mage Thug": {
+  "voiceId": "mag_361",
+  "voiceName": "Olivia Roberts"
+ },
+ "bark:NPC5": {
+  "voiceId": "mag_535",
+  "voiceName": "Walter Briggs"
+ },
+ "bark:NPC15": {
+  "voiceId": "mag_584",
+  "voiceName": "Titan Steele"
+ },
+ "bark:Guest01": {
+  "voiceId": "mag_36",
+  "voiceName": "Blake Hudson"
+ },
+ "bark:Guest07": {
+  "voiceId": "gDQfVolj9RbmXgumLcOq",
+  "voiceName": "Elinor | The Gruff Aunt "
+ },
+ "bark:Guest09": {
+  "voiceId": "mag_256",
+  "voiceName": "Mason Wyatt"
+ },
+ "bark:Guest10": {
+  "voiceId": "mag_261",
+  "voiceName": "Harper Olivia"
+ },
+ "bark:Guest05": {
+  "voiceId": "mag_42",
+  "voiceName": "Ryan Fox"
+ },
+ "bark:NPC1": {
+  "voiceId": "mag_294",
+  "voiceName": "Alexander Davis"
+ },
+ "bark:Spectator01": {
+  "voiceId": "mag_359",
+  "voiceName": "Jacob Harrison"
+ },
+ "bark:Spectator03": {
+  "voiceId": "mag_31",
+  "voiceName": "Jake Morrison"
+ },
+ "bark:Spectator05": {
+  "voiceId": "mag_583",
+  "voiceName": "Reginald Ashworth"
+ },
+ "bark:Spectator02": {
+  "voiceId": "mag_685",
+  "voiceName": "Dusty Baxter"
+ },
+ "bark:Spectator04": {
+  "voiceId": "mag_161",
+  "voiceName": "Riley Monroe"
+ },
+ "bark:NPC16": {
+  "voiceId": "mag_319",
+  "voiceName": "Benjamin Walker"
+ },
+ "bark:NPC17": {
+  "voiceId": "mag_176",
+  "voiceName": "Connor Keane"
+ },
+ "bark:NPC18": {
+  "voiceId": "mag_267",
+  "voiceName": "Sophia Grace"
+ },
+ "bark:Tweaker": {
+  "voiceId": "mag_531",
+  "voiceName": "Vera Raze"
+ },
+ "bark:Sad Old Woman": {
+  "voiceId": "mag_687",
+  "voiceName": "Clara Devon"
+ },
+ "bark:DwarfAdept": {
+  "voiceId": "mag_44",
+  "voiceName": "Chloe Bennett"
+ },
+ "bark:Heavy Runner": {
+  "voiceId": "mag_441",
+  "voiceName": "Noah Reed"
+ },
+ "bark:Elf Prostitue": {
+  "voiceId": "mag_206",
+  "voiceName": "Henry Carter"
+ },
+ "bark:WealthTouristLady": {
+  "voiceId": "mag_631",
+  "voiceName": "Rhea Sterling"
+ },
+ "bark:RunnerPatron": {
+  "voiceId": "mag_24",
+  "voiceName": "Patrick International"
+ },
+ "bark:OrkSam1": {
+  "voiceId": "mag_516",
+  "voiceName": "Dominic Blaze"
+ },
+ "bark:OrkSam2": {
+  "voiceId": "mag_260",
+  "voiceName": "Theodore William"
+ },
+ "bark:HumanDeckerLady2": {
+  "voiceId": "mag_160",
+  "voiceName": "Vanessa Hayes"
+ },
+ "bark:HumanDeckerLady1": {
+  "voiceId": "mag_160",
+  "voiceName": "Vanessa Hayes"
+ },
+ "bark:Troll Mage Lady": {
+  "voiceId": "EQx6HGDYjkDpcli6vorJ",
+  "voiceName": "Lizzie - Cockney Character"
+ },
+ "bark:Chiphead Woman": {
+  "voiceId": "mag_245",
+  "voiceName": "Ava Madison"
+ },
+ "bark:Brother Shane": {
+  "voiceId": "mag_182",
+  "voiceName": "Liam Parker"
+ },
+ "bark:ElfRigger": {
+  "voiceId": "mag_164",
+  "voiceName": "Maya Collins"
+ },
+ "bark:DwarfSam": {
+  "voiceId": "mag_337",
+  "voiceName": "Jackson Cooper"
+ },
+ "bark:Elf Muscle": {
+  "voiceId": "mag_447",
+  "voiceName": "Caleb Morgan"
+ },
+ "bark:BTL Operator": {
+  "voiceId": "mag_177",
+  "voiceName": "Adam Hughes"
+ },
+ "bark:Lonestar Mage": {
+  "voiceId": "mag_446",
+  "voiceName": "Logan Scott"
+ },
+ "bark:Brotherhood Gunner": {
+  "voiceId": "mag_366",
+  "voiceName": "Ethan Parker"
+ },
+ "bark:Chiphead Dwarf": {
+  "voiceId": "mag_586",
+  "voiceName": "Dexter Glitch"
+ },
+ "bark:Chiphead Man": {
+  "voiceId": "mag_436",
+  "voiceName": "Jamie Clarke"
+ },
+ "bark:Violent Patient": {
+  "voiceId": "mag_252",
+  "voiceName": "Noah Jackson"
+ },
+ "bark:Krund": {
+  "voiceId": "mag_35",
+  "voiceName": "Grant Walker"
+ },
+ "bark:Shadowrunner": {
+  "voiceId": "mag_390",
+  "voiceName": "James Carter"
+ },
+ "bark:Runner": {
+  "voiceId": "mag_174",
+  "voiceName": "Aidan Doyle"
+ },
+ "bark:Hospital Guard": {
+  "voiceId": "mag_281",
+  "voiceName": "Logan Anderson"
+ },
+ "bark:Hospital Security": {
+  "voiceId": "mag_264",
+  "voiceName": "Caleb Ryan"
+ },
+ "bark:Tourist2": {
+  "voiceId": "mag_29",
+  "voiceName": "Ava Jordan"
+ },
+ "bark:Guest02": {
+  "voiceId": "mag_332",
+  "voiceName": "Charlotte Winslow"
+ },
+ "bark:Guest03": {
+  "voiceId": "mag_329",
+  "voiceName": "Daniel Richardson"
+ },
+ "bark:Guest06": {
+  "voiceId": "mag_385",
+  "voiceName": "Ethan Fraser"
+ },
+ "bark:Guest08": {
+  "voiceId": "mag_350",
+  "voiceName": "Henry Beckett"
+ },
+ "bark:Guest11": {
+  "voiceId": "mag_436",
+  "voiceName": "Jamie Clarke"
+ },
+ "bark:Concert3": {
+  "voiceId": "mag_179",
+  "voiceName": "Grace O'Neil"
+ },
+ "bark:Concert5": {
+  "voiceId": "mag_266",
+  "voiceName": "Aiden Samuel"
+ },
+ "bark:NPC": {
+  "voiceId": "mag_318",
+  "voiceName": "Oliver Whitmore"
+ },
+ "bark:NPC3": {
+  "voiceId": "mag_334",
+  "voiceName": "Madison Taylor"
+ },
+ "bark:NPC4": {
+  "voiceId": "mag_35",
+  "voiceName": "Grant Walker"
+ },
+ "bark:NPC5a": {
+  "voiceId": "mag_245",
+  "voiceName": "Ava Madison"
+ },
+ "bark:NPC5b": {
+  "voiceId": "mag_266",
+  "voiceName": "Aiden Samuel"
+ },
+ "bark:C3": {
+  "voiceId": "mag_364",
+  "voiceName": "Sophia Morgan"
+ },
+ "bark:UBC4": {
+  "voiceId": "mag_163",
+  "voiceName": "Vivian Lane"
+ },
+ "bark:Guest04": {
+  "voiceId": "mag_319",
+  "voiceName": "Benjamin Walker"
+ },
+ "bark:Female-Worker": {
+  "voiceId": "mag_245",
+  "voiceName": "Ava Madison"
+ },
+ "bark:Female-Rich": {
+  "voiceId": "mag_332",
+  "voiceName": "Charlotte Winslow"
+ },
+ "bark:Male-Worker": {
+  "voiceId": "mag_294",
+  "voiceName": "Alexander Davis"
+ },
+ "bark:Lonestar Captain": {
+  "voiceId": "mag_441",
+  "voiceName": "Noah Reed"
  }
 }

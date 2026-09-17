@@ -1,0 +1,16 @@
+{
+ "_comment": "Runtime-speaking party actors that can receive Triggering Actor or numbered Player-slot barks. Race uses the trigger preset values: Human=0, Dwarf=1, Elf=2, Ork=3, Troll=4, Spirit=7, Drone=8. Spirits, drones, the player, dead Monika, and non-speaking Dante are intentionally absent.",
+ "fixedTriggerSpeakers": [
+  {"scene":"a3_rabbithole_s1.srt.bytes","trigger":"Bubble_DietrichJoined","speaker":"Dietrich","characterId":"name_dietrich"},
+  {"scene":"a3_rabbithole_s1.srt.bytes","trigger":"Bubble_GloryJoined","speaker":"Glory","characterId":"name_glory"},
+  {"scene":"bonus_trust_eiger_s1.srt.bytes","trigger":"Streets_BombPlanted","speaker":"Eiger","characterId":"name_eiger"},
+  {"scene":"bonus_trust_glory_s1.srt.bytes","trigger":"SetPictureObjective","speaker":"Glory","characterId":"name_glory"}
+ ],
+ "candidates": [
+  {"characterId":"name_blitz","actorName":"Blitz","runtimeKey":"blitz","race":0},
+  {"characterId":"name_dietrich","actorName":"Dietrich","runtimeKey":"dietrich","race":1},
+  {"characterId":"name_eiger","actorName":"Eiger","runtimeKey":"eiger","race":4},
+  {"characterId":"name_glory","actorName":"Glory","runtimeKey":"glory","race":0},
+  {"characterId":"name_luckystrike","actorName":"Lucky Strike","runtimeKey":"luckystrike","race":2}
+ ]
+}

@@ -72,6 +72,7 @@ GM = re.compile(r'\{\{GM\}\}[\s\S]*?(?:\{\{/GM\}\}|$)')
 BBS = 'bbs'
 MAIL = 'mail'
 TRANSCRIPT_KIND = 'transcript'
+LABELED = 'labeled'
 MACHINE = 'machine'
 UNKNOWN = 'unknown'
 
@@ -337,6 +338,10 @@ def spoken_body(text, kind):
     (Martin, 2026-08-10). {{GM}} spans are left alone — the segmenter owns those.
     """
     t = text
+    if kind == LABELED:
+        # A one-speaker-per-node transcript such as "Maintenance: ...". The hand file owns the
+        # identity decision; only the on-screen label is removed here.
+        t = re.sub(r'^[ \t]*[^:\n]{1,40}:[ \t]*', '', t, count=1)
     if kind == MAIL:
         for rx in (MAIL_STAR, MAIL_FROM):
             m = rx.search(t)
@@ -353,6 +358,11 @@ def spoken_body(text, kind):
     t = OPEN.sub(' ', t)
     t = CLOSE.sub(' ', t)
     t = re.sub(r'^[ \t]*>+[ \t]*', '', t, flags=re.M)
+    # Wire-service posts sometimes put their routing/byline inside the same BBS brackets as the
+    # article opener: ``[from: HK NEWSWIRE ...]``. Once the brackets come off this otherwise
+    # becomes audible metadata. It is a header only when it occupies the first line and is
+    # separated from the body, so ordinary prose beginning with "from" is untouched.
+    t = re.sub(r'^\s*from:[^\n]*(?:\n\s*)+', '', t, flags=re.I)
     # Routing preamble left behind once the >> comes off: ">>//-preface:null_field". It is the
     # envelope, not the message, and reads as "slash slash dash preface colon null underscore field".
     t = '\n'.join(l for l in t.split('\n') if not re.match(r'^[ \t]*//', l))

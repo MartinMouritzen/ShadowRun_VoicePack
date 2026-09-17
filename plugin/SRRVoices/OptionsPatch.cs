@@ -381,6 +381,7 @@ namespace SRRVoices
             Refresh();
             // apply straight away, so the next line of dialogue already reflects the change
             if (Plugin.CfgPortraits.Value) PortraitPatches.FixupScene();
+            else PortraitPatches.RestoreScene();
         }
 
         public void Refresh()

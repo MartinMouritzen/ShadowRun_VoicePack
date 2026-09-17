@@ -1,7 +1,25 @@
 {
   "_comment": "Human-reviewed timing outliers, keyed by exact take path so any replacement is audited afresh.",
   "hk": {
+    "name_craftyxu/takes/54d579a43030314013003045_116~c1__mag158__1788207395.mp3": "ASR verified the complete question; the 28.33 chars/sec timing is only marginally above the calibrated band and a second generation produced the same duration.",
+    "name_is0bel/takes/54ff5820306364a01b004921_85~c0__mag536__1788121853.mp3": "ASR verified the spoken 'You guys... You...' fragment; the slow timing and trailing hesitation are explicit in 'You guys... You... Uh...' and its nervous stage context.",
+    "name_gobbet/takes/554d1cae323431b417000fc2_6~c0__mag687__1788120844.mp3": "ASR verified the complete line 'Well... shit. Sorry, Cad.'; the pauses are intentional emotional delivery.",
+    "name_jomo/takes/55943ab8306364c82b0008b2_10~c1__mag702__1788118872.mp3": "ASR verified the complete line 'Woosh! Rocket fuel!'; the clip also contains the stage-directed coughs that precede Jomo's speech.",
+    "name_tenarmedambrose/takes/54d545e23030312c0c00300c_322__mag37__1788207385.mp3": "ASR verified the complete line 'Shanti, shanti, shanti... Amen.'; the repeated prayer and explicit pause explain the slightly slow 5.82 chars/sec timing.",
     "name_tsangvp/takes/5588a592303031e827004f11_0__mag385__1786436266.mp3": "ASR verified the complete line 'Well? I'm waiting.'; the slow timing is a valid dramatic delivery.",
-    "narrator/takes/556f6b96323431a812000f9b_1__0aXOy31Cjamp__1788098444.mp3": "ASR verified the complete kiosk keycode; spelling an alphanumeric code is intentionally much slower than prose."
+    "narrator/takes/556f6b96323431a812000f9b_1__0aXOy31Cjamp__1788098444.mp3": "ASR verified the complete kiosk keycode; spelling an alphanumeric code is intentionally much slower than prose.",
+    "name_apartmentexecutive/takes/563a7eb8306364fc140006b9_9__mag372__1788208473.mp3": "ASR verified the complete line 'Uh, yes, quite.'; the nervous direction and explicit pauses explain the slow 5.12 chars/sec timing.",
+    "name_tsangresearcher/takes/559f14f7303031181b0064f0_23~c0__TDTTIZEngvvW__1788285461.mp3": "ASR verified the complete line 'Give it some thought.'; the 30.92 chars/sec delivery is only marginally above the calibrated timing band.",
+    "name_middeckcroaker/takes/554411cc3234317419003d68_4__mag329__1788285129.mp3": "ASR verified the complete line 'My name? Ivan. Ivan Fu. That all? Can I go?'; the hoarse, pain-strained direction and pauses explain the slow 5.94 chars/sec timing.",
+    "name_middeckcroaker/takes/554411cc3234317419003d68_10~c0__mag329__1788285209.mp3": "ASR verified the complete line 'Taken, lost. I don't know.'; the hoarse, pain-strained direction and explicit pauses explain the slow 5.85 chars/sec timing.",
+    "name_grocer/takes/5564c9c5323431a81f00212a_29__mag27__1788339940.mp3": "ASR verified the complete line 'So what do you need?'; the 29.45 chars/sec delivery is only marginally above the calibrated timing band.",
+    "name_gamege/takes/559f06bd626632c036007020_15~c0__mag288__1788340289.mp3": "ASR verified the complete line 'If it ain't broke...'; the 29.45 chars/sec delivery is only marginally above the calibrated timing band.",
+    "name_redpoletriad/takes/555a76a5323431800800153f_5__mag721__1788340518.mp3": "ASR verified the complete countdown 'Five. Four. Three.'; deliberate pauses between each number explain the slow 4.77 chars/sec timing.",
+    "name_forlornspirit/takes/54d5426a323437e81a005d05_17~c1__mag522__1788450716.mp3": "ASR verified the complete description and both repetitions of '5-4-6-5'; the explicit ellipses and disembodied-spirit delivery explain the slow 5.45 chars/sec timing.",
+    "name_forlornspirit/takes/54d5426a323437e81a005d05_18__mag522__1788451795.mp3": "ASR verified all three repetitions of '5-4-6-5'; the punctuation-heavy countdown contains few scored characters and deliberate pauses, explaining the slow 5.00 chars/sec timing.",
+    "name_theratking/takes/554d5b71323431f8180000ab_5__HH3kybY6uEJ2__1788357550.mp3": "ASR verified the complete line; the ancient-witch delivery and emphatic all-caps phrases explain the slow 5.74 chars/sec timing.",
+    "name_theratking/takes/554d5b71323431f8180000ab_9~c0__HH3kybY6uEJ2__1788360848.mp3": "ASR verified the complete line; the angry direction and emphatic all-caps phrases explain the slow 5.36 chars/sec timing.",
+    "name_youngshipinhabitant/takes/5530352a323431c41a003ddb_18__wSqOdjeNqDrH__1788437113.mp3": "ASR verified the complete line; the nervous direction and explicit hesitations explain the slow 5.40 chars/sec timing.",
+    "name_sunnycheung/takes/55a5eef9623666b819004add_9~c1__mag709__1788439715.mp3": "ASR verified the complete game-show shout; the direction deliberately elongates 'for' and 'Giga-Ball', explaining the slow 5.49 chars/sec timing."
   }
 }

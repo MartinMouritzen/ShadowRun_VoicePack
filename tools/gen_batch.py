@@ -3,23 +3,26 @@
 
 Usage: gen_batch.py <lab-game-id> <charId>[,<charId>...] [--limit N] [--workers N] [--dry-run]
    e.g. gen_batch.py srr-dragonfall name_glory,name_eiger --workers 4
+        gen_batch.py srr-hk --locked --workers 4 --report-json /tmp/hk-coverage.json
 
 The lab server owns the Magnific credentials and the take store, so generation goes through it
 rather than reimplementing the call here: one writer, one lock, one set of tokens. The job list is
-rebuilt from disk on every run and anything that already has a take is skipped, so an interrupted
-run is resumed simply by running it again.
+rebuilt from disk on every run. --locked includes dialogue, explicit variants, fixed/dynamic barks,
+inspection and tutorials. It checks the selected recording's voice, script hash and local file,
+promotes suitable existing takes before buying more, and reports unavailable locked voices.
 
 Text is derived with lab/spoken.py - the same module the lab and the dedup use - so what is
 generated is exactly what the lab shows. Repeated lines (dupes.json) and officially voiced lines
 are skipped, because the pack gets those from the canonical take and the game's own VO.
 """
-import argparse, hashlib, json, math, os, queue, random, re, sys, threading, time, urllib.error, urllib.request
+import argparse, hashlib, json, math, os, queue, random, re, sys, threading, time, unicodedata, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", "..", ".."))     # ~/dev/voices
 sys.path.insert(0, os.path.join(ROOT, "lab"))
 import spoken                                                      # noqa: E402
 import attribution_guard                                            # noqa: E402
+from bark_casting import BarkCasting
 
 LAB = os.environ.get("LAB_URL", "http://localhost:3719")
 def credits(n, voice_id=""):
@@ -34,13 +37,16 @@ def credits(n, voice_id=""):
 
 ap = argparse.ArgumentParser()
 ap.add_argument("game")
-ap.add_argument("chars")
+ap.add_argument("chars", nargs="?", default="all")
+ap.add_argument("--locked", action="store_true",
+                help="complete every surface owned by a character with locked casting, including barks")
+ap.add_argument("--report-json", help="write the exact remaining jobs, reusable takes and blockers")
 ap.add_argument("--limit", type=int, default=0)
 ap.add_argument("--workers", type=int, default=4)
 ap.add_argument("--dry-run", action="store_true")
 # Auditions: force a voice and ignore "already has a take", so several candidates can be heard
 # side by side on the same line in the lab, which is where the choice actually gets made.
-ap.add_argument("--voice", help="voiceId to use instead of the character's casting, e.g. mag_537")
+ap.add_argument("--voice", help="audition voiceId for dialogue; barks always use character casting, e.g. mag_537")
 ap.add_argument("--voice-name", default="")
 ap.add_argument("--redo", action="store_true", help="generate even for lines that already have takes")
 # A recast is not the same request as --redo. "Has a take" is true for every line of a character
@@ -53,6 +59,7 @@ ap.add_argument("--recast", action="store_true",
                 help="regenerate lines that have no take in the bucket's CURRENT voice, and make "
                      "the new take the keeper")
 ap.add_argument("--keys", help="comma-separated segment keys to restrict to")
+ap.add_argument("--keys-file", help="JSON list (or audit records with a key field) to restrict to")
 ap.add_argument("--pace", type=float, default=0.0,
                 help="minimum seconds between request starts, across all workers. The provider's "
                      "cap replenishes in a lump; bursting drains it in minutes and then everything "
@@ -61,11 +68,16 @@ ap.add_argument("--stall-minutes", type=float, default=45.0,
                 help="give up if nothing at all succeeds for this long")
 a = ap.parse_args()
 only = set(a.keys.split(",")) if a.keys else None
+if a.keys_file:
+    key_doc = json.load(open(a.keys_file, encoding="utf-8"))
+    file_keys = {item.get("key") if isinstance(item, dict) else item for item in key_doc}
+    file_keys.discard(None)
+    only = file_keys if only is None else only & file_keys
 
 def already_voiced(entry, voice=None):
     """Is this key done, for the purposes of THIS run?"""
     ts = (entry or {}).get("takes") or []
-    if a.redo or not ts:
+    if a.locked or a.redo or not ts:
         return False
     if a.recast and voice and voice.get("voiceId"):
         return any(str(t.get("voiceId")) == str(voice["voiceId"]) for t in ts)
@@ -75,29 +87,6 @@ def already_voiced(entry, voice=None):
 def text_hash(text):
     """The server's hash of the words a take says (lab/server.py text_hash)."""
     return hashlib.sha1(re.sub(r"\s+", " ", text or "").strip().encode()).hexdigest()[:10]
-
-
-def unreachable_fallback(bucket, skey):
-    """Is this segment's generic take dead code, so buying it buys silence?
-
-    A line with template variables ships one clip per value ("<key>#m", "<key>#f") and the plugin
-    plays the matching one, falling back to the plain key only when that variant was never
-    generated. Once EVERY variant has a keeper the generic can never be reached, so recasting a
-    character and regenerating only the variants is complete work (Martin, 2026-08-11 - the rule
-    that fa18620 gave the lab and audit_stale_takes.py). This driver never learned it, so a recast
-    kept listing voiced-out fallbacks as outstanding work and would have bought a clip nothing can
-    play: the Company Man recast read as one line short when it was finished.
-
-    Deliberately NOT applied under --redo or --voice. The fallback is not owed, but it stays
-    auditionable and regenerable when it is asked for by name.
-    """
-    if a.redo or a.voice:
-        return False
-    want = set(((variants_doc.get(skey) or {}).get("v") or {}))
-    if not want:
-        return False
-    bt = takes.get(bucket) or {}
-    return all((bt.get(f"{skey}#{v}") or {}).get("selected") for v in want)
 
 
 promotions = []
@@ -128,6 +117,7 @@ def needs_promoting(charId, key, entry, voice, text):
 
 gcfg = json.load(open(os.path.join(ROOT, "games", a.game, "game.json")))
 DATA = os.path.normpath(os.path.join(ROOT, "games", a.game, gcfg.get("dataDir") or "data"))
+AUDIO = os.path.normpath(os.path.join(ROOT, "games", a.game, gcfg.get("audioDir") or "audio"))
 J = lambda n, d: json.load(open(os.path.join(DATA, n))) if os.path.exists(os.path.join(DATA, n)) else d
 
 # Retired Magnific rows stay in the shared cache so released packs can display their historical
@@ -140,7 +130,9 @@ def current_voice(voice):
     if not voice:
         return None
     row = _voice_catalog.get(str(voice.get("voiceId") or ""))
-    return None if row and row.get("legacy") else voice
+    # Existing recordings from a retired voice still count. In a locked coverage run, inspect
+    # their keepers first and report only genuinely missing recordings as unavailable below.
+    return None if row and row.get("legacy") and not a.locked else voice
 
 _warned_no_voice = set()
 def warn_no_voice(bucket, message):
@@ -150,39 +142,53 @@ def warn_no_voice(bucket, message):
         _warned_no_voice.add(bucket)
 
 chars = J("characters.json", {"characters": []})
+dynamic_dialogue = J("dialogue_speakers.json", {}).get("lines") or {}
 attribution = attribution_guard.audit(chars, J("char_notes.json", {}), gcfg,
-                                      J("attribution_reviews.json", {}))
+                                      J("attribution_reviews.json", {}),
+                                      {"lines": dynamic_dialogue},
+                                      J("barks.json", {}), J("bark_speakers.json", {}))
 segs, edits = J("line_segments.json", {}), J("text_edits.json", {})
 directed, spoken_ov = J("directed.json", {}), J("spoken_overrides.json", {})
 takes, picks = J("takes.json", {}), J("picks.json", {})
 segov = J("seg_overrides.json", {})
 variants_doc = J("variants.json", {}).get("segments") or {}
-bark_picks = J("bark_picks.json", {})
-bark_over = J("bark_overrides.json", {})
-char_by_name = {c["name"]: c["id"] for c in (chars.get("characters") or [])}
+directed_prefix = J("directed_prefix.json", {})
+casting = BarkCasting(chars, J("barks.json", {}), J("bark_speakers.json", {}).get("barks", {}),
+                      J("merges.json", {}), picks)
+canonical_character_id = casting.canonical
+
+def bark_character_id(speaker):
+    return casting.name_owners.get(speaker) or casting.character_id(speaker)
+
+def bark_owner_id(speaker, explicit=None):
+    return casting.name_owners.get(speaker) or casting.character_id(speaker, explicit)
+
 aliases = (J("dupes.json", {}).get("aliases") or {})
 official = set(J("official_keys.json", []))
 fmt = gcfg.get("textFormat") or "quotes"
 pad = gcfg.get("lineKeyPad")
 pad = 4 if pad is None else int(pad)
 
-# Barks are not lines: load screens, epilogues and screen text live in barks.json under a speaker
-# NAME, are split into beats by the lab (bark_segments.json), and are stored in the "_barks" take
-# bucket. Nothing about the cast walk below can see them, which is how 83 load-screen beats and
-# the entire 24-beat epilogue sat unvoiced while the narrator was reported as finished. Ask for
-# them with the pseudo-id "_barks:<Speaker Name>", e.g. _barks:Narrator.
+# Barks use speaker names and a shared take bucket. Character runs include them automatically;
+# the older _barks:<Speaker Name> selector remains available for a bark-only run.
 BARK_PREFIX = "_barks:"
 
-def bark_jobs(speaker_query):
+def bark_jobs(speaker_query=None, owners=None):
     barks = J("barks.json", {})
     doc = J("bark_segments.json", {})
     beats, aliases = doc.get("beats") or {}, doc.get("aliases") or {}
     bt = takes.get("_barks") or {}
-    want = speaker_query.lower()
+    speakers = J("bark_speakers.json", {}).get("barks") or {}
+    want = speaker_query.lower() if speaker_query is not None else None
     out = []
     for key, b in barks.items():
         sp_name = (b.get("speaker") or "")
-        if b.get("nonverbal") or not sp_name.lower().startswith(want):
+        info = speakers.get(key) or {}
+        cid = bark_owner_id(sp_name, b.get("characterId") or info.get("characterId"))
+        if (b.get("nonverbal") or b.get("nonvoiceable")
+                or info.get("classification") in ("dynamic", "nonvoiceable")
+                or (want is not None and not sp_name.lower().startswith(want))
+                or (owners is not None and cid not in owners)):
             continue
         keys = [f"{key}~g{i}" for i in range(len(beats[key]))] if key in beats else [key]
         texts = beats.get(key) or [b.get("text") or ""]
@@ -194,7 +200,10 @@ def bark_jobs(speaker_query):
                 continue
             if aliases.get(sk):                      # the same words voiced under another key
                 continue
-            text = edits.get(sk) if edits.get(sk) is not None else raw
+            text = spoken.effective_text(sk, raw, edits, directed)
+            prefix = directed_prefix.get(cid) or ""
+            if prefix and not text.startswith(prefix):
+                text = prefix + text
             text = re.sub(r"\s+", " ", text or "").strip()
             if not text or not re.search(r"[^\W_]", re.sub(r"\[[^\]]*\]", "", text)):
                 continue
@@ -207,17 +216,8 @@ def bark_jobs(speaker_query):
             if re.search(r"\$\+*\(", text):
                 print(f"  SKIP {sk}: unresolved variable — {text[:60]}", file=sys.stderr)
                 continue
-            # bark_overrides.json is the per-BARK voice, which is how one speaker's barks can be
-            # split - the MKVI's system messages are a machine and its reactions are Blitz. It was
-            # not consulted here at all, so every bark took the speaker's voice regardless.
-            voice = current_voice((({"voiceId": a.voice, "voiceName": a.voice_name or a.voice} if a.voice else None)
-                     or bark_over.get(key) or bark_over.get(sk) or segov.get(sk)
-                     or bark_picks.get(sp_name)
-                     # A bark speaker is a NAME; when a character of that name exists, the bark is
-                     # that character talking and belongs in their voice. Without this the fallback
-                     # was the narrator, so Blitz's combat barks would have been read by Matt.
-                     or picks.get(char_by_name.get(sp_name, ""))
-                     or picks.get("narrator")))
+            # One cast choice for all of this character's dialogue and barks.
+            voice = current_voice(picks.get(cid))
             if not voice:
                 warn_no_voice(f"bark:{sp_name}", f"  WARN: no current voice for bark speaker '{sp_name}'")
                 break
@@ -226,7 +226,8 @@ def bark_jobs(speaker_query):
             if already_voiced(bt.get(sk), voice):
                 continue
             out.append({"charId": "_barks", "lineKey": sk, "text": text,
-                        "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName")})
+                        "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName"),
+                        "speakerId": cid})
     return out
 
 # Inspect one-liners are a third surface, alongside dialogue and barks: the floating GM text the
@@ -243,14 +244,19 @@ TUTORIAL_ID = "_tutorial"
 def tutorial_jobs():
     tut = J("tutorials.json", {})
     done = takes.get("narrator") or {}
-    voice = current_voice(bark_picks.get("Tutorial") or picks.get("narrator"))
+    voice = current_voice(picks.get(bark_character_id("Tutorial")))
     out = []
     for key, entry in tut.items():
+        if only is not None and key not in only:
+            continue
         if entry.get("nonverbal"):
             continue
         if already_voiced(done.get(key), voice):
             continue
         text = spoken.effective_text(key, entry.get("text") or "", edits, directed)
+        prefix = directed_prefix.get("bark:Tutorial") or ""
+        if prefix and not text.startswith(prefix):
+            text = prefix + text
         text = re.sub(r"\s+", " ", text or "").strip()
         if not text or not re.search(r"[^\W_]", re.sub(r"\[[^\]]*\]", "", text), re.UNICODE):
             continue
@@ -272,7 +278,8 @@ def inspect_jobs():
         # the voice first: after a recast, whether a key still needs generating depends on it
         v = current_voice({"voiceId": a.voice, "voiceName": a.voice_name or a.voice} if a.voice
                           else segov.get(key) or voice)
-        if already_voiced(done.get(key), v):
+        declared_variants = (variants_doc.get(key) or {}).get("v") or {}
+        if not declared_variants and already_voiced(done.get(key), v):
             continue
         raw = entry.get("spoken") if isinstance(entry, dict) else entry
         text = spoken.effective_text(key, raw, edits, directed)
@@ -283,34 +290,41 @@ def inspect_jobs():
         # times as you play (caramel soykaf, apple pie chai, Wyrm-Rock energy cola...). One clip
         # cannot be right for all of them, and speaking the wrong drink over the on-screen text is
         # worse than silence, so leave it unvoiced rather than guess.
-        if re.search(r"\$\+*\(", text):
-            if not (variants_doc.get(key) or {}).get("v"):
-                print(f"  SKIP {key}: unresolved variable — {text[:60]}", file=sys.stderr)
-                continue
-            # It has a closed value set, so the variants below carry the real words and the
-            # generic take is skipped rather than reading the token aloud.
-            for vid, vtext in variants_doc[key]["v"].items():
-                vk = f"{key}#{vid}"
-                vv = v
-                if already_voiced(done.get(vk), vv):
-                    continue
-                out.append({"charId": "narrator", "lineKey": vk,
-                            "text": re.sub(r"\s+", " ", vtext).strip(),
-                            "voiceId": vv["voiceId"], "voiceName": vv.get("voiceName")})
+        if re.search(r"\$\+*\(", text) and not declared_variants:
+            print(f"  SKIP {key}: unresolved variable — {text[:60]}", file=sys.stderr)
             continue
-        if not v:
+        if not v and not declared_variants:
             warn_no_voice("inspect", "  WARN: no current narrator voice for inspect lines"); break
-        if not unreachable_fallback("narrator", key):
-            out.append({"charId": "narrator", "lineKey": key, "text": text,
-                        "voiceId": v["voiceId"], "voiceName": v.get("voiceName")})
-        for vid, vtext in (variants_doc.get(key, {}).get("v") or {}).items():
-            vk = f"{key}#{vid}"
-            if already_voiced(done.get(vk), v):
-                continue
-            vtext = re.sub(r"\s+", " ", vtext or "").strip()
-            if vtext and vtext != text:
-                out.append({"charId": "narrator", "lineKey": vk, "text": vtext,
-                            "voiceId": v["voiceId"], "voiceName": v.get("voiceName")})
+        if declared_variants:
+            # A closed value set is stored only under explicit runtime keys. The plain inspect key
+            # remains a text template and is never generated.
+            for vid, vtext in declared_variants.items():
+                vk = f"{key}#{vid}"
+                if only is not None and vk not in only:
+                    continue
+                variant_voice = current_voice({"voiceId": a.voice, "voiceName": a.voice_name or a.voice}
+                                              if a.voice else segov.get(vk) or segov.get(key) or voice)
+                if not variant_voice:
+                    warn_no_voice("inspect", "  WARN: no current narrator voice for inspect variants")
+                    continue
+                if already_voiced(done.get(vk), variant_voice):
+                    continue
+                vtext = spoken.variant_effective_text(key, vk, vtext, edits, directed)
+                prefix = directed_prefix.get("narrator") or ""
+                if prefix and not vtext.startswith(prefix):
+                    vtext = prefix + vtext
+                vtext = re.sub(r"\s+", " ", vtext or "").strip()
+                if vtext:
+                    out.append({"charId": "narrator", "lineKey": vk, "text": vtext,
+                                "voiceId": variant_voice["voiceId"], "voiceName": variant_voice.get("voiceName")})
+            continue
+        if only is not None and key not in only:
+            continue
+        prefix = directed_prefix.get("narrator") or ""
+        if prefix and not text.startswith(prefix):
+            text = prefix + text
+        out.append({"charId": "narrator", "lineKey": key, "text": text,
+                    "voiceId": v["voiceId"], "voiceName": v.get("voiceName")})
     return out
 
 # Some packs keep the narrator as a top-level object rather than a cast entry (the Shadowrun
@@ -325,16 +339,33 @@ by_id = {c["id"]: c for c in cast}
 jobs = []
 wanted = [x for x in a.chars.split(",")
           if not x.startswith(BARK_PREFIX) and x not in (INSPECT_ID, TUTORIAL_ID)]
+if "all" in wanted:
+    wanted = list(by_id)
+if a.locked:
+    locks = J("voice_locks.json", {})
+    scope = set(by_id) | set(picks) | {bark_character_id(b.get("speaker") or "") for b in J("barks.json", {}).values()}
+    locked = scope - set(locks.get("unlocked") or []) if locks.get("all") else set(locks.get("locked") or [])
+    wanted = sorted({canonical_character_id(cid) for cid in locked}
+                    & (scope if a.chars == "all" else set(wanted)))
 for spec in a.chars.split(","):
     if spec.startswith(BARK_PREFIX):
-        jobs += bark_jobs(spec[len(BARK_PREFIX):])
+        jobs += bark_jobs(spec[len(BARK_PREFIX):], owners=set(wanted) if a.locked else None)
     elif spec == INSPECT_ID:
-        jobs += inspect_jobs()
+        if not a.locked or "narrator" in wanted:
+            jobs += inspect_jobs()
     elif spec == TUTORIAL_ID:
-        jobs += tutorial_jobs()
+        if not a.locked or "narrator" in wanted:
+            jobs += tutorial_jobs()
 for cid in wanted:
-    if cid not in by_id:
+    if cid not in by_id and not cid.startswith("bark:"):
         print(f"  WARN: no character '{cid}'", file=sys.stderr)
+# Asking for a character includes all of their voiceable surfaces. Previously fixed barks
+# required a separate, easily forgotten _barks:Name invocation.
+jobs += bark_jobs(owners=set(wanted))
+if "narrator" in wanted:
+    jobs += inspect_jobs()
+if "narrator" in wanted or "bark:Tutorial" in wanted:
+    jobs += tutorial_jobs()
 # A take store bucket is not the same thing as the character who owns the line. Narration is the
 # case that matters: {{GM}} segments inside anyone's dialogue belong to the 'narrator' bucket, and
 # in Dragonfall that is three quarters of everything the narrator says. Walking only the requested
@@ -351,9 +382,14 @@ for owner in cast:
                 continue
             cid = bucket
             alias, done = aliases.get(cid) or {}, takes.get(cid) or {}
-            if only is not None and sk not in only:
+            requested_base = only is None or sk in only
+            requested_variants = only is None or any(k.startswith(sk + "#") for k in only)
+            if not requested_base and not requested_variants:
                 continue
             if alias.get(sk):
+                # Duplicate identity includes every declared variant's resolved text. The
+                # canonical segment owns both the plain key (for non-variable lines) and all
+                # explicit #variant keys; never buy parallel takes for the duplicate node.
                 continue
             text = spoken.effective_text(sk, raw, edits, directed)
             if not text.strip():
@@ -365,38 +401,134 @@ for owner in cast:
             # in Dragonfall and each was a hard failure that no number of retries could clear.
             if not re.search(r"[^\W_]", re.sub(r"\[[^\]]*\]", "", text), re.UNICODE):
                 continue
+            declared_variants = (variants_doc.get(sk, {}).get("v") or {})
             voice = current_voice({"voiceId": a.voice, "voiceName": a.voice_name or a.voice}
                                   if a.voice else segov.get(sk) or picks.get(cid))
-            if not voice:
+            if not voice and not declared_variants:
                 warn_no_voice(cid, f"  WARN: {cid} has no current voice — skipped")
                 break
-            # A segment can need its variants even when its generic take is already made, so the
-            # "already voiced" test is applied per KEY rather than skipping the segment outright.
-            if unreachable_fallback(cid, sk):
-                pass          # every variant has a keeper: the generic clip can never play
-            elif not already_voiced(done.get(sk), voice):
-                jobs.append({"charId": cid, "lineKey": sk, "text": text,
-                             "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName")})
-            else:
-                needs_promoting(cid, sk, done.get(sk), voice, text)
+            # Variable-bearing segments are addressed only through explicit #variant keys. Their
+            # plain key is a shared text/direction template in Voice Lab, never a generatable or
+            # shippable fallback. Non-varying segments continue to use their plain key.
+            if requested_base and not declared_variants:
+                if not already_voiced(done.get(sk), voice):
+                    jobs.append({"charId": cid, "lineKey": sk, "text": text,
+                                 "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName")})
+                else:
+                    needs_promoting(cid, sk, done.get(sk), voice, text)
             # Template-variable variants: the same segment said once per value the game can
             # substitute (five metatypes, two genders...). Keyed "<segKey>#<variantId>"; the pack
-            # ships them alongside the generic take and the plugin falls back to the generic when
-            # a variant was never generated.
-            for vid, vtext in (variants_doc.get(sk, {}).get("v") or {}).items():
+            # ships only these explicit variants for a variable-bearing segment.
+            for vid, vtext in declared_variants.items():
                 vk = f"{sk}#{vid}"
-                if alias.get(vk) or already_voiced(done.get(vk), voice):
+                if only is not None and vk not in only:
                     continue
+                variant_voice = current_voice(
+                    {"voiceId": a.voice, "voiceName": a.voice_name or a.voice} if a.voice
+                    else segov.get(vk) or segov.get(sk) or picks.get(cid))
+                if not variant_voice:
+                    warn_no_voice(cid, f"  WARN: {cid} has no current voice — skipped")
+                    break
+                if alias.get(vk) or already_voiced(done.get(vk), variant_voice):
+                    continue
+                vtext = spoken.variant_effective_text(sk, vk, vtext, edits, directed)
+                prefix = directed_prefix.get(cid) or ""
+                if prefix and not vtext.startswith(prefix):
+                    vtext = prefix + vtext
                 vtext = re.sub(r"\s+", " ", vtext or "").strip()
-                if not vtext or vtext == text:
+                # Materialize every declared runtime variant, even when two resolved forms happen
+                # to contain the same words. Completeness is per explicit runtime key.
+                if not vtext:
                     continue
                 jobs.append({"charId": cid, "lineKey": vk, "text": vtext,
-                             "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName")})
+                             "voiceId": variant_voice["voiceId"],
+                             "voiceName": variant_voice.get("voiceName")})
+# Runtime party slots are stored once as source text but generated once per eligible speaker. They
+# do not enter characters[] because that would give the same node several static owners; this is
+# the qualified equivalent of the ordinary cast walk above.
+for base_key, info in dynamic_dialogue.items():
+    raw = ((spoken_ov.get(base_key) or {}).get("spoken") or info.get("text") or "")
+    for candidate in info.get("candidates") or []:
+        cid, runtime = candidate.get("characterId"), candidate.get("runtimeKey")
+        if cid not in wanted or not runtime:
+            continue
+        qkey = f"{base_key}@{runtime}"
+        if only is not None and qkey not in only:
+            continue
+        voice = current_voice({"voiceId": a.voice, "voiceName": a.voice_name or a.voice}
+                              if a.voice else segov.get(qkey) or picks.get(cid))
+        if not voice:
+            warn_no_voice(cid, f"  WARN: {cid} has no current voice — skipped")
+            continue
+        if already_voiced((takes.get(cid) or {}).get(qkey), voice):
+            continue
+        text = spoken.effective_text(qkey, raw, edits, directed)
+        prefix = directed_prefix.get(cid) or ""
+        if prefix and not text.startswith(prefix):
+            text = prefix + text
+        text = re.sub(r"\s+", " ", text or "").strip()
+        if text and not re.search(r"\$\+*\(", text):
+            jobs.append({"charId": cid, "lineKey": qkey, "text": text,
+                         "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName")})
+
+# Actor-targeted barks can also resolve only at runtime. They use the same qualified-key contract
+# as dynamic dialogue, but live in the shared _barks take bucket. The old cast walk never reached
+# them: Gaichu's "HKPF is inbound" row was visible on his profile yet a locked-cast batch omitted it.
+dynamic_barks = J("bark_speakers.json", {}).get("barks") or {}
+raw_barks = J("barks.json", {})
+for base_key, info in dynamic_barks.items():
+    if info.get("classification") != "dynamic":
+        continue
+    raw = info.get("text") or (raw_barks.get(base_key) or {}).get("text") or ""
+    for candidate in info.get("candidates") or []:
+        cid, runtime = bark_owner_id(candidate.get("actorName") or "", candidate.get("characterId")), candidate.get("runtimeKey")
+        if cid not in wanted or not runtime:
+            continue
+        qkey = f"{base_key}@{runtime}"
+        if only is not None and qkey not in only:
+            continue
+        voice = current_voice(picks.get(cid))
+        if not voice:
+            warn_no_voice(cid, f"  WARN: {cid} has no current voice — skipped")
+            continue
+        text = spoken.effective_text(qkey, spoken.effective_text(base_key, raw, edits, directed), edits, directed)
+        prefix = directed_prefix.get(cid) or ""
+        if prefix and not text.startswith(prefix):
+            text = prefix + text
+        text = re.sub(r"\s+", " ", text or "").strip()
+        if not text or re.search(r"\$\+*\(", text):
+            continue
+        entry = (takes.get("_barks") or {}).get(qkey)
+        if not already_voiced(entry, voice):
+            jobs.append({"charId": "_barks", "lineKey": qkey, "text": text,
+                         "voiceId": voice["voiceId"], "voiceName": voice.get("voiceName"),
+                         "speakerId": cid})
+        else:
+            needs_promoting("_barks", qkey, entry, voice, text)
 if os.environ.get("GEN_BREAKDOWN"):
     v=[j for j in jobs if "#" in j["lineKey"]]
     print(f"  breakdown: {len(jobs)-len(v)} generic, {len(v)} variant clips", file=sys.stderr)
-if a.limit:
-    jobs = jobs[:a.limit]
+jobs = list({(j["charId"], j["lineKey"]): j for j in jobs}.values())
+coverage = {"required": len(jobs), "selected": 0}
+if a.locked:
+    remaining = []
+    for job in jobs:
+        entry = (takes.get(job["charId"]) or {}).get(job["lineKey"]) or {}
+        expected = text_hash(job["text"])
+        matches = [t for t in entry.get("takes") or []
+                   if t.get("voiceId") == job["voiceId"]
+                   and t.get("textHash") in (None, expected)
+                   and os.path.isfile(os.path.join(AUDIO, t.get("file") or ""))]
+        if not a.redo and matches and not attribution_guard.generation_issue(
+                attribution, job["charId"], job["lineKey"]):
+            if any(t["file"] == entry.get("selected") for t in matches):
+                coverage["selected"] += 1
+            else:
+                promotions.append({"charId": job["charId"], "lineKey": job["lineKey"],
+                                   "file": matches[-1]["file"]})
+        else:
+            remaining.append(job)
+    jobs = remaining
 
 # Paid generation has two independent attribution gates: filter here so the estimate and queue are
 # truthful, and enforce again in lab/server.py so stale clients and hand-written requests cannot
@@ -405,10 +537,21 @@ safe_jobs, blocked_jobs = [], []
 for job in jobs:
     issue = attribution_guard.generation_issue(
         attribution, job["charId"], job["lineKey"])
+    if not issue and (_voice_catalog.get(job["voiceId"]) or {}).get("legacy"):
+        issue = "The locked voice is no longer offered by its provider: " + (job.get("voiceName") or job["voiceId"])
+    if not issue and any(v.get("voiceId") == job["voiceId"] for v in gcfg.get("bannedVoices") or []):
+        issue = "The assigned voice is banned for this game: " + (job.get("voiceName") or job["voiceId"])
     (blocked_jobs if issue else safe_jobs).append((job, issue) if issue else job)
 jobs = safe_jobs
+if a.report_json:
+    with open(a.report_json, "w") as f:
+        json.dump({"coverage": coverage, "jobs": jobs, "promotions": promotions,
+                   "blocked": [{**j, "reason": issue} for j, issue in blocked_jobs],
+                   "noVoice": sorted(_warned_no_voice)}, f, ensure_ascii=False, indent=2)
+if a.limit:
+    jobs = jobs[:a.limit]
 if blocked_jobs:
-    print(f"  BLOCKED {len(blocked_jobs)} segment(s) pending attribution review:", file=sys.stderr)
+    print(f"  BLOCKED {len(blocked_jobs)} segment(s) by attribution or voice availability:", file=sys.stderr)
     for job, issue in blocked_jobs[:25]:
         print(f"    {job['charId']}/{job['lineKey']}: {issue}", file=sys.stderr)
     if len(blocked_jobs) > 25:
@@ -504,7 +647,7 @@ def worker():
                 # --voice means this is an AUDITION: several candidates on one line, compared in
                 # the lab. The keeper is the user's decision there, so forcing it here would mean
                 # whichever candidate ran last silently became the shipped take.
-                if res.get("ok") and (a.redo or a.recast) and not a.voice and res.get("file"):
+                if res.get("ok") and (a.locked or a.redo or a.recast) and not a.voice and res.get("file"):
                     # A retake does not become the keeper on its own: /api/generate only fills
                     # `selected` when it was empty, so that auditioning in the lab never silently
                     # replaces a chosen take. But --redo exists precisely because the current

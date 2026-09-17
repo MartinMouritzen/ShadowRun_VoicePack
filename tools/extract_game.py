@@ -12,7 +12,8 @@ Schema (ShadowrunDTO, identical across SRR/Dragonfall/Hong Kong):
 """
 import glob, json, os, re, sys
 
-from speaker_registry import load_speaker_registry, resolve_node_actor
+from attribution_scope import resolve_scoped_trigger
+from speaker_registry import load_speaker_registry, resolve_node_actor, decode_node_source
 
 args = [a for a in sys.argv[1:] if a != "--force"]
 FORCE = "--force" in sys.argv
@@ -130,7 +131,7 @@ def is_placeholder(a):
     return (not n) or n.startswith("player") or n == "new actor"
 
 # 2. scenes -> actors, tags, owners
-actors = {}; tag_map = {}; owner_map = {}; owner_candidates = {}; trigger_pairs = {}
+actors = {}; tag_map = {}; owner_map = {}; owner_candidates = {}; trigger_candidates = {}
 scene_files = []
 for p in PACKS:
     scene_files += glob.glob(os.path.join(SR, p, "data/scenes/*.srt.bytes"))
@@ -180,7 +181,7 @@ for sf in scene_files:
 
 START_FNS = {"Start Conversation", "Start Conversation Between Actors",
              "Assign Conversation to Actor", "Start Conversation From Actor"}
-def scan_calls(msg, depth=0):
+def scan_calls(scene, msg, depth=0):
     if depth > 12: return
     try: items = list(fields(msg))
     except IndexError: return
@@ -191,11 +192,14 @@ def scan_calls(msg, depth=0):
         convo_hits = sorted(set(h for h in hexes if h not in actors))
         actor_hits = sorted(set(h for h in hexes if h in actors and not is_placeholder(actors[h])))
         if len(actor_hits) == 1 and len(convo_hits) == 1:
-            trigger_pairs.setdefault(convo_hits[0], actor_hits[0])
+            pair = (scene, actor_hits[0])
+            trigger_candidates.setdefault(convo_hits[0], [])
+            if pair not in trigger_candidates[convo_hits[0]]:
+                trigger_candidates[convo_hits[0]].append(pair)
     for f, wt, v in items:
-        if wt == 2: scan_calls(v, depth + 1)
+        if wt == 2: scan_calls(scene, v, depth + 1)
 for scene, data in scene_datas:
-    for trig in subs(data, 1): scan_calls(trig)
+    for trig in subs(data, 1): scan_calls(scene, trig)
 
 import unicodedata
 def norm(t):
@@ -204,13 +208,15 @@ def norm(t):
     t = ''.join(c for c in t if not unicodedata.combining(c))
     return re.sub(r'[^a-z0-9]', '', t.lower())
 
-# Hong Kong (and some later content packs) carries a conversation speaker registry in addition to
-# scene actors. Node field 15 points into it, but it is active ONLY with field 14's override flag.
-# The current HK packs ship 890 field-15 values and zero active field-14 flags: every one is dormant
-# editor state. Registry records are therefore gated on the flag below and accepted only when name
-# or portrait resolves to one existing actor. Screen furniture such as "Terminal" and "Datastore"
-# retains the established fallback behavior.
+# Registry IDs and embedded speaker records are alternate speaker sources. Their field numbers
+# are not an enable flag: see speaker_registry.py and the runtime schema regression tests.
 speaker_registry = load_speaker_registry(SR, PACKS, fields, s_)
+# Reviewed aliases include off-screen people with no scene actor (notably Yang, Spider Shen's
+# lawyer). Keep their identity separate from whichever actor owns the surrounding conversation.
+speaker_people = {}
+if 'HongKong' in PACKS or 'hk_coda' in PACKS:
+    with open(os.path.join(os.path.dirname(__file__), 'speaker_registry_review_hk.json')) as handle:
+        speaker_people = json.load(handle).get('people', {})
 name_index = {}
 for aid, a in actors.items():
     if is_placeholder(a): continue   # else "a1_Intro_s2-AudranSeesThePlayer" matches the spawner "Player", not Audran
@@ -266,19 +272,22 @@ stats = {"nodes": 0, "attributed": 0, "narrator": 0, "input": 0, "empty": 0, "un
          "placeholder": 0}
 placeholder_nodes = []
 name_vs_owner = []   # convo-name match overruled by the conversation's own owner
+rejected_triggers = []
 def actor_key(aid):
     a = actors.get(aid)
     if not a: return None
     n = norm(a.get("name"))
     return ("name_" + n) if n else (a["sheet_id"] or ("actor_" + aid))
-def add_line(bucket_key, aid, convo_id, convo_name, node_idx, text, ntype, attribution):
+def add_line(bucket_key, aid, convo_id, convo_name, node_idx, text, ntype, attribution,
+             identity=None, source_speaker=None):
     rec = {"c": convo_id, "n": node_idx, "cn": convo_name, "t": text,
            "attribution": attribution}
     if ntype != 1: rec["y"] = ntype
+    if source_speaker: rec['sourceSpeaker'] = source_speaker
     if bucket_key == "narrator": narrator["lines"].append(rec); return
     if bucket_key is None: unattributed["lines"].append(rec); return
     if bucket_key not in chars_out:
-        a = actors.get(aid) or {}; sheet = sheets.get(a.get("sheet_id") or "", {})
+        a = identity or actors.get(aid) or {}; sheet = sheets.get(a.get("sheet_id") or "", {})
         nm = a.get("name") or sheet.get("name") or bucket_key
         chars_out[bucket_key] = {"id": bucket_key, "name": nm, "portrait": a.get("portrait") or sheet.get("portrait"),
                                  "archetype": sheet.get("archetype"), "bio": a.get("bio"), "lines": []}
@@ -296,17 +305,21 @@ for cf in convo_files:
     for f, wt, v in fields(data):
         if f == 2 and wt == 2: convo_name = s_(v)
     scene_prefix = (convo_name or "").split('_')[0].lower()
-    default_owner = resolve_owner(convo_id, convo_name) or trigger_pairs.get(convo_id)
+    direct_owner = resolve_owner(convo_id, convo_name)
+    trigger_owner, trigger_reason = resolve_scoped_trigger(
+        convo_name, trigger_candidates.get(convo_id) or [])
+    default_owner = direct_owner or trigger_owner
+    if not direct_owner and not trigger_owner and trigger_candidates.get(convo_id):
+        rejected_triggers.append((convo_id, convo_name, trigger_reason,
+                                  [(scene, (actors.get(aid) or {}).get("name"))
+                                   for scene, aid in trigger_candidates[convo_id]]))
     for node in subs(data, 3):
         stats["nodes"] += 1
         idx = varint_field(node, 2, None); ntype = varint_field(node, 6, 1)
-        text = None; src_ref = None; src_tag = None; override_speaker = False; speaker_uid = None
+        text = None
+        src_ref, src_tag, override_speaker, speaker_uid = decode_node_source(node, fields, s_)
         for f, wt, v in fields(node):
             if f == 4 and wt == 2: text = s_(v)
-            elif f == 12 and wt == 2: src_ref = s_(sub(v, 1))
-            elif f == 13 and wt == 2: src_tag = s_(v)
-            elif f == 14 and wt == 0: override_speaker = bool(v)
-            elif f == 15 and wt == 2: speaker_uid = s_(v)
         if not text or not text.strip(): stats["empty"] += 1; continue
         if ntype in GM_TYPES or ntype in INPUT_TYPES:
             stats["narrator" if ntype in GM_TYPES else "input"] += 1
@@ -325,14 +338,23 @@ for cf in convo_files:
                 if t == tag and sc and sc.lower().startswith(scene_prefix): hit = a; break
             return hit or tag_map.get((None, tag))
 
-        # Explicit node source > active speaker override (fields 14+15) > descriptive/owner
-        # fallback. Field 15 by itself is stale editor state on many HK nodes; it is only meaningful
-        # when the DTO's field-14 override flag is true. The override is intentionally consulted
-        # only after the placeholder guard: a runtime party slot is not made static merely because
-        # the editor happened to leave a speaker portrait selected.
+        # Explicit scene sources shadow registry IDs; IDs shadow embedded speaker records.
         aid, provenance = resolve_node_actor(
             src_ref, src_tag, override_speaker, speaker_uid, actors, lookup_tag,
             speaker_registry, norm)
+        displayed = None
+        if src_ref is None and not src_tag and (speaker_uid or override_speaker):
+            displayed = dict(speaker_registry.get(speaker_uid) or override_speaker or {})
+            displayed['id'] = speaker_uid or displayed.get('id')
+            alias = speaker_people.get(speaker_uid)
+            if alias:
+                displayed.update(characterId=alias['characterId'], reason=alias['reason'])
+                identity = next((a for a in actors.values() if norm(a.get('name')) == norm(alias['name'])),
+                                {'name': alias['name'], 'portrait': displayed.get('portrait')})
+                stats['attributed'] += 1
+                add_line(alias['characterId'], None, convo_id, convo_name, idx, text, ntype,
+                         'speaker-registry-reviewed', identity=identity, source_speaker=displayed)
+                continue
         if aid is None and convo_name:
             tail = norm(re.sub(r'^c?\d+-?s?\d*[_ ]?', '', re.sub(r'^a\d+_', '', convo_name), flags=re.I))
             tail = re.sub(r'\d+$', '', tail)
@@ -367,10 +389,11 @@ for cf in convo_files:
                                           actors[best[1]]["scene"], actors[default_owner]["name"]))
         if aid is None and default_owner:
             aid = default_owner
-            provenance = "conversation-owner"
+            provenance = "conversation-owner" if direct_owner else "scene-trigger"
         if aid:
             stats["attributed"] += 1
-            add_line(actor_key(aid), aid, convo_id, convo_name, idx, text, ntype, provenance)
+            add_line(actor_key(aid), aid, convo_id, convo_name, idx, text, ntype, provenance,
+                     source_speaker=displayed)
         else:
             stats["unattributed"] += 1
             add_line(None, None, convo_id, convo_name, idx, text, ntype, "unresolved")
@@ -405,3 +428,8 @@ if owner_warnings:
           file=sys.stderr)
     for cid, cn, names in owner_warnings:
         print(f"  {cn or cid}: candidates={names}", file=sys.stderr)
+if rejected_triggers:
+    print(f"SAFETY: rejected {len(rejected_triggers)} cross-scene/ambiguous trigger binding(s); "
+          "their actorless nodes stayed unattributed instead of being guessed:", file=sys.stderr)
+    for cid, cn, reason, candidates in rejected_triggers:
+        print(f"  {cn or cid}: {reason}; candidates={candidates}", file=sys.stderr)

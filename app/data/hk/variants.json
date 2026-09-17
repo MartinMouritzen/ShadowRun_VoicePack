@@ -46,15 +46,6 @@
     "f": "It's all right, Izz. She's right - it *was* a bad idea. One that Malvina's to blame for. I gave her the damned thing to fight Tsui. I didn't tell her to keep it."
    }
   },
-  "5543c201323431601600390f_12~g0": {
-   "axes": [
-    "gender"
-   ],
-   "v": {
-    "m": "Helpless tears stream down his cheeks, clinging to his skin like beads of dew on a leaf.",
-    "f": "Helpless tears stream down her cheeks, clinging to her skin like beads of dew on a leaf."
-   }
-  },
   "555a5164323437080f00276b_77": {
    "axes": [
     "gender"
@@ -458,24 +449,6 @@
    "v": {
     "m": "[I didn't authorize anything, Lam. And unless we have a second magical interrogator that I don't know about on the task force, I'm gonna go ahead and guess that he's making it up.] - Qiu_Fiona",
     "f": "[I didn't authorize anything, Lam. And unless we have a second magical interrogator that I don't know about on the task force, I'm gonna go ahead and guess that she's making it up.] - Qiu_Fiona"
-   }
-  },
-  "566f0c4f643661780f0042a2_26": {
-   "axes": [
-    "gender"
-   ],
-   "v": {
-    "m": "Please repeat your statement, sir.",
-    "f": "Please repeat your statement, ma'am."
-   }
-  },
-  "566f0c4f643661780f0042a2_28": {
-   "axes": [
-    "gender"
-   ],
-   "v": {
-    "m": "Please stay on the line, sir. I'm going to get my manager--",
-    "f": "Please stay on the line, ma'am. I'm going to get my manager--"
    }
   },
   "54d56f243030316013003007_55": {
@@ -886,31 +859,31 @@
     "f": "Sorry, ma'am. This area's off limits."
    }
   },
-  "54fe12ff343061c813005052_0": {
+  "54b99f9a306364e41b0002be_0~c0": {
    "axes": [
     "gender"
    ],
    "v": {
-    "m": "You seem confused, sir. Something I can help you with?",
-    "f": "You seem confused, ma'am. Something I can help you with?"
+    "m": "Still invitation only, sir.",
+    "f": "Still invitation only, ma'am."
    }
   },
-  "54fe12ff343061c813005052_4": {
+  "54b99f9a306364e41b0002be_1": {
    "axes": [
     "gender"
    ],
    "v": {
-    "m": "You seem confused, sir. Something I can help you with?",
-    "f": "You seem confused, ma'am. Something I can help you with?"
+    "m": "Yeah... Yeah, I remember you. Talking to Kevin Chiu. Terribly sorry, sir. Won't happen again.",
+    "f": "Yeah... Yeah, I remember you. Talking to Kevin Chiu. Terribly sorry, ma'am. Won't happen again."
    }
   },
-  "54fe12ff343061c813005052_11": {
+  "54b99f9a306364e41b0002be_2": {
    "axes": [
     "gender"
    ],
    "v": {
-    "m": "I... I don't... please forgive me, sir. Just let me see your ID, and I'll let you through.",
-    "f": "I... I don't... please forgive me, ma'am. Just let me see your ID, and I'll let you through."
+    "m": "Enjoy the party, sir.",
+    "f": "Enjoy the party, ma'am."
    }
   },
   "5525b32a30636444150020a1_18~c1": {
@@ -1424,15 +1397,6 @@
    "v": {
     "m": "You owe me fifty nuyen, Hwang - he actually bought it! All personnel, open fire!",
     "f": "You owe me fifty nuyen, Hwang - she actually bought it! All personnel, open fire!"
-   }
-  },
-  "559d82ed62663268440067a6_7": {
-   "axes": [
-    "gender"
-   ],
-   "v": {
-    "m": "Smart man. Nothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort.",
-    "f": "Smart woman. Nothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort."
    }
   },
   "54bd54a5306364641300167d_1": {
@@ -2021,6 +1985,147 @@
     "dwarf": "[Ming Pao said there were four of them that got away - one dwarf, two orks and a dwarf. A troll, an elf and a human were all killed on the scene. Word is that they're members of the White Star out of Henan, coming here to start trouble against the Executive Council.] - Wharf Rat 08:24:12/08-12-56",
     "ork": "[Ming Pao said there were four of them that got away - one ork, two orks and a dwarf. A troll, an elf and a human were all killed on the scene. Word is that they're members of the White Star out of Henan, coming here to start trouble against the Executive Council.] - Wharf Rat 08:24:12/08-12-56",
     "troll": "[Ming Pao said there were four of them that got away - one troll, two orks and a dwarf. A troll, an elf and a human were all killed on the scene. Word is that they're members of the White Star out of Henan, coming here to start trouble against the Executive Council.] - Wharf Rat 08:24:12/08-12-56"
+   }
+  },
+  "566f0c4f643661780f0042a2_26": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Please repeat your statement, sir.",
+    "f": "Please repeat your statement, ma'am."
+   }
+  },
+  "566f0c4f643661780f0042a2_28": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Please stay on the line, sir. I'm going to get my manager--",
+    "f": "Please stay on the line, ma'am. I'm going to get my manager--"
+   }
+  },
+  "54fe12ff343061c813005052_0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "You seem confused, sir. Something I can help you with?",
+    "f": "You seem confused, ma'am. Something I can help you with?"
+   }
+  },
+  "54fe12ff343061c813005052_4": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "You seem confused, sir. Something I can help you with?",
+    "f": "You seem confused, ma'am. Something I can help you with?"
+   }
+  },
+  "54fe12ff343061c813005052_11": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "I... I don't... please forgive me, sir. Just let me see your ID, and I'll let you through.",
+    "f": "I... I don't... please forgive me, ma'am. Just let me see your ID, and I'll let you through."
+   }
+  },
+  "5543c201323431601600390f_12~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Helpless tears stream down his cheeks, clinging to his skin like beads of dew on a leaf.",
+    "f": "Helpless tears stream down her cheeks, clinging to her skin like beads of dew on a leaf."
+   }
+  },
+  "559d82ed62663268440067a6_7": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Smart man. Nothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort.",
+    "f": "Smart woman. Nothing can fix what's coming for the Walled City, and Heoi is *way* too close to that place for comfort."
+   }
+  },
+  "5543c201323431601600390f_12@552ee52a323431d017007182~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Helpless tears stream down his cheeks, clinging to his skin like beads of dew on a leaf.",
+    "f": "Helpless tears stream down her cheeks, clinging to her skin like beads of dew on a leaf."
+   }
+  },
+  "5543c201323431601600390f_12@552ee5c9323431d017007184~g0": {
+   "axes": [
+    "gender"
+   ],
+   "v": {
+    "m": "Helpless tears stream down his cheeks, clinging to his skin like beads of dew on a leaf.",
+    "f": "Helpless tears stream down her cheeks, clinging to her skin like beads of dew on a leaf."
+   }
+  },
+  "54dcfec1303031bc0a006c6f_1": {
+   "axes": [
+    "unread-messages"
+   ],
+   "v": {
+    "unread0": "A blinking message in the upper-right corner notifies you that you have zero unread messages.",
+    "unread1": "A blinking message in the upper-right corner notifies you that you have one unread message.",
+    "unread2": "A blinking message in the upper-right corner notifies you that you have two unread messages.",
+    "unread3": "A blinking message in the upper-right corner notifies you that you have three unread messages.",
+    "unread4": "A blinking message in the upper-right corner notifies you that you have four unread messages.",
+    "unread5": "A blinking message in the upper-right corner notifies you that you have five unread messages.",
+    "unread6": "A blinking message in the upper-right corner notifies you that you have six unread messages.",
+    "unreadmany": "A blinking message in the upper-right corner notifies you that you have unread messages."
+   }
+  },
+  "54dcfec1303031bc0a006c6f_2": {
+   "axes": [
+    "unread-messages"
+   ],
+   "v": {
+    "unread0": "You have zero unread messages.",
+    "unread1": "You have one unread message.",
+    "unread2": "You have two unread messages.",
+    "unread3": "You have three unread messages.",
+    "unread4": "You have four unread messages.",
+    "unread5": "You have five unread messages.",
+    "unread6": "You have six unread messages.",
+    "unreadmany": "You have unread messages."
+   }
+  },
+  "5601e315626632941e0014eb_1": {
+   "axes": [
+    "unread-messages"
+   ],
+   "v": {
+    "unread0": "A blinking message in the upper-right corner notifies you that you have zero unread messages.",
+    "unread1": "A blinking message in the upper-right corner notifies you that you have one unread message.",
+    "unread2": "A blinking message in the upper-right corner notifies you that you have two unread messages.",
+    "unread3": "A blinking message in the upper-right corner notifies you that you have three unread messages.",
+    "unread4": "A blinking message in the upper-right corner notifies you that you have four unread messages.",
+    "unread5": "A blinking message in the upper-right corner notifies you that you have five unread messages.",
+    "unread6": "A blinking message in the upper-right corner notifies you that you have six unread messages.",
+    "unreadmany": "A blinking message in the upper-right corner notifies you that you have unread messages."
+   }
+  },
+  "5601e315626632941e0014eb_2": {
+   "axes": [
+    "unread-messages"
+   ],
+   "v": {
+    "unread0": "You have zero unread messages.",
+    "unread1": "You have one unread message.",
+    "unread2": "You have two unread messages.",
+    "unread3": "You have three unread messages.",
+    "unread4": "You have four unread messages.",
+    "unread5": "You have five unread messages.",
+    "unread6": "You have six unread messages.",
+    "unreadmany": "You have unread messages."
    }
   }
  }

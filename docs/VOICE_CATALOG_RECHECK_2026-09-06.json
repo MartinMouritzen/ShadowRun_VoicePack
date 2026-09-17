@@ -1,0 +1,615 @@
+{
+  "checkedAtUTC": "2026-09-06T13:40:05.869965+00:00",
+  "previousElevenLabsRefresh": 1788550359,
+  "magnific": {
+    "liveCatalogVoices": 599,
+    "newVoices": 0,
+    "restoredVoices": 0,
+    "newlyUnavailableVoices": 0,
+    "privateVoicesChecked": 4,
+    "directGenerationTests": [
+      {
+        "voiceId": "mag_206",
+        "error": "Voice not found or not available.",
+        "failed": true,
+        "name": "Henry Carter",
+        "character": "Waiter"
+      },
+      {
+        "voiceId": "mag_276",
+        "error": "Voice not found or not available.",
+        "failed": true,
+        "name": "Sipho Dlamini",
+        "character": "Elder Ip"
+      },
+      {
+        "voiceId": "mag_252",
+        "error": "Voice not found or not available.",
+        "failed": true,
+        "name": "Noah Jackson",
+        "character": "Jivebert"
+      },
+      {
+        "voiceId": "mag_542",
+        "error": "Voice not found or not available.",
+        "failed": true,
+        "name": "Selene Vex",
+        "character": "Producer"
+      },
+      {
+        "voiceId": "mag_179",
+        "error": "Voice not found or not available.",
+        "failed": true,
+        "name": "Grace O'Neil",
+        "character": "Exec"
+      }
+    ],
+    "conclusion": "All five original shared-catalog voices are currently unavailable. Permanent retirement is not established by this response."
+  },
+  "elevenlabs": {
+    "englishSharedVoicesChecked": 10253,
+    "pagesChecked": 103,
+    "newEnglishListingsSincePreviousRefresh": 23,
+    "olderNewlyDiscoveredVoices": 2,
+    "addedToVoiceLab": [
+      {
+        "voice_id": "uXyz4TK9DrupDXnf2LE4",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Siddharth - Deep and Clear",
+        "category": "high_quality",
+        "gender": "male",
+        "age": "young",
+        "accent": "indian",
+        "use": "conversational",
+        "desc": "A smooth, warm voice of an adult male with a clear Indian accent.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/uXyz4TK9DrupDXnf2LE4/8f3f0686-32c1-4234-9bb5-1cea21f51cd1.mp3",
+        "source": "library",
+        "date_unix": 1788651387
+      },
+      {
+        "voice_id": "t0eCaS57KWbQQc1wRkah",
+        "public_owner_id": "7d547e8db23cd951a6ca3d58429e17a9ca36823ce2b243444f3d4064fbc54798",
+        "name": "Russ - Deep American Narrator",
+        "category": "high_quality",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "narrative_story",
+        "desc": "A deep, grounded American male narrator with a mature baritone, crisp diction, and a steady, purposeful pace. Calm and authoritative with a subtle natural texture, creating tension without sounding theatrical. Best for documentaries, history, mysteries, true crime, investigative YouTube videos, nonfiction audiobooks, podcasts, and long-form storytelling.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/cf04c5e5b0214ca4b39089a5ae853ae3/voices/t0eCaS57KWbQQc1wRkah/lwb12X8Wm4zggwMFhXvO.mp3",
+        "source": "library",
+        "date_unix": 1788187504
+      },
+      {
+        "voice_id": "dWi43pgmQOjZTMYtl9lg",
+        "public_owner_id": "1bdf478ac5e1a81b0b8423faadde277a29cb25195ed2c86adcb0622464c9b930",
+        "name": "Matthew Schmitz - Old Outlaw Cowboy",
+        "category": "professional",
+        "gender": "male",
+        "age": "old",
+        "accent": "american",
+        "use": "characters_animation",
+        "desc": "Low, gravelly, slow, restrained, reflective, and weathered, intimate Western storyteller voice, old outlaw who has lived hard, lost people, and no longer feels the need to impress anyone. Gold rush, rancher, Frontier, western. Great for campfire tales, gaming, characters, and narrations about memories, reflection, and nostalgia. Created by Matthew Schmitz, a professional voice actor with a large following.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/dWi43pgmQOjZTMYtl9lg/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJkMzA5ZWEyNTY4M2Q0ZDk3YjkyZTQ0NzcyYTQzMGM3NCIsImZpbGVuYW1lIjoiWXN0dGVhQzBuZnFGSmhZTmFpZXAubXAzIiwidGltZXN0YW1wIjoxNzg4Njk5NjAwMDAwMDAwfQ%3D%3D",
+        "source": "library",
+        "date_unix": 1788631172
+      },
+      {
+        "voice_id": "oqZQnEg1WK3eXtOOW4x8",
+        "public_owner_id": "58620bf921695b3a8562befe7b54e1b964179d65e7c6deda08086a3717bdfe49",
+        "name": "Kitty - Sweet, Sultry & Playful",
+        "category": "professional",
+        "gender": "female",
+        "age": "young",
+        "accent": "american",
+        "use": "conversational",
+        "desc": "She plays the ditzy blonde, but don't be fooled - every breathy giggle and wide-eyed \"who, me?\" is calculated. Husky, sultry, alluring and seductive, with old-Hollywood glamour and a knowing edge underneath the innocent act. Perfect for flirty femme fatale characters, seductive roleplay, and playful manipulation. Soft spoken, this girl is all rizz.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/48038530438d4b8f8cbb6bd7d5df8a6d/voices/oqZQnEg1WK3eXtOOW4x8/PolCiIoMOoi3PO2Y1JZH.mp3",
+        "source": "library",
+        "date_unix": 1788560669
+      },
+      {
+        "voice_id": "hEVeuEwuN5rfDgwQ85v8",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Arjun - Warm and Clear",
+        "category": "high_quality",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "indian",
+        "use": "narrative_story",
+        "desc": "A smooth, warm voice of an adult male with a clear Indian accent.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/hEVeuEwuN5rfDgwQ85v8/82d47ba3-6408-4c1b-b034-d8304392a677.mp3",
+        "source": "library",
+        "date_unix": 1788651314
+      },
+      {
+        "voice_id": "SghYLzHiVHKikC7viQh2",
+        "public_owner_id": "e33eb547f8af39719b57253a6230915455d19c17d3f7781cabe273337a2e5df2",
+        "name": "Willow - Warm Southern Alto",
+        "category": "professional",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "us southern",
+        "use": "conversational",
+        "desc": "Willow is a soft, gently Southern voice with an easy warmth that makes everything feel a little more personal.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/bb3de32d375e4462a5d1aebc77eb7b0a/voices/SghYLzHiVHKikC7viQh2/MCkvJk2mm49X1E95EdT4.mp3",
+        "source": "library",
+        "date_unix": 1788627584
+      },
+      {
+        "voice_id": "g13eU1vqqPnKUayNR22I",
+        "public_owner_id": "c8199b516b9cff237e3ff5bbb4ce41ee6cb3dd28518e23af3832d03f0c7e77fc",
+        "name": "Fil - Warm Versatile Commercial",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "social_media",
+        "desc": "Professional voice actor with 10+ years of experience. Warm, versatile male voice with natural authority. Clean, expressive delivery with a wide emotional range — from intimate and soft to energetic and powerful. Ideal for commercials, narration, e-learning, gaming, audiobooks, and dubbing. Based in Los Angeles.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/61486d4733414d008a20a6d982669337/voices/g13eU1vqqPnKUayNR22I/wBRlZZk3rMrI2oP1yqbs.mp3",
+        "source": "library",
+        "date_unix": 1788570450
+      },
+      {
+        "voice_id": "467tX2b9Bky3cD6jXpNa",
+        "public_owner_id": "94cac854a846c60ea2c64da65bfa1970ab5caa5f1c8df41afb18ef56093e7774",
+        "name": "Max - USA Energetic Animated Cartoon",
+        "category": "professional",
+        "gender": "male",
+        "age": "young",
+        "accent": "american",
+        "use": "social_media",
+        "desc": "Max is a high-energy, versatile American character voice engineered specifically for animation, social media, gaming, and dynamic commercial content. Delivering punchy articulation, vibrant dynamic range, and cinematic presence, Max is built to bring animated leads, zany cartoon heroes, and fast-paced social media promos to life. Recorded in a broadcast-spec booth with a pristine signal chain for zero-lag, studio-grade renders every time.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/467tX2b9Bky3cD6jXpNa/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJjYjM2Y2ZlNjA3MmM0MTJjODcyMmU0NDg4NWRlZDY2YiIsImZpbGVuYW1lIjoiZGQwNmVhNVczY0tnSkwxRW9pQlcubXAzIiwidGltZXN0YW1wIjoxNzg4Njk5NjAwMDAwMDAwfQ%3D%3D",
+        "source": "library",
+        "date_unix": 1788602902
+      },
+      {
+        "voice_id": "lr9R9XywXNmRjqlQKkgF",
+        "public_owner_id": "466b7e2d0461f85940591b20773921b9abfc20c088ddd23a1bd9b0ebb844990b",
+        "name": "Mosquito Freemen - Regal & Charismatic",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "characters_animation",
+        "desc": "An interesting, unique Cartoon character voice, perfect for a Main Cast Character and absolutely addictive to listen to.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/7d4c129ffe4840e69ae172ec1e9e09b4/voices/lr9R9XywXNmRjqlQKkgF/bq5EBsczGKOr1mkoLwDW.mp3",
+        "source": "library",
+        "date_unix": 1788546473
+      },
+      {
+        "voice_id": "84fzuBWFLVJkKssGvKAV",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Poppy - Bright and Dynamic",
+        "category": "high_quality",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "british",
+        "use": "advertisement",
+        "desc": "A lively, energetic voice of a young British female with a clear and engaging tone.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/84fzuBWFLVJkKssGvKAV/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiIxZGEwNmVhNjc5YTU0OTc1YWQ5NmEyMjIxZmU2NTMwZCIsImZpbGVuYW1lIjoibkRDMDhjN0F3S0ptVUVMWnVHZ3cubXAzIiwidGltZXN0YW1wIjoxNzg4Njk5NjAwMDAwMDAwfQ%3D%3D",
+        "source": "library",
+        "date_unix": 1788651627
+      },
+      {
+        "voice_id": "Qgg2Tb3UNSkQVZcrV4H0",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Kieran - Energetic and Dynamic",
+        "category": "high_quality",
+        "gender": "male",
+        "age": "young",
+        "accent": "british",
+        "use": "advertisement",
+        "desc": "A bright, high-energy voice of a young British male with an upbeat tone.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/Qgg2Tb3UNSkQVZcrV4H0/57f4e5a8-cb5b-4677-900d-e4a64d005843.mp3",
+        "source": "library",
+        "date_unix": 1788651541
+      },
+      {
+        "voice_id": "uGA0BTw0auurBhSTFN7g",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Archie - Energetic and Dynamic",
+        "category": "high_quality",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "british",
+        "use": "advertisement",
+        "desc": "A bright, high-energy voice of a young British male with a lively, upbeat tone.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/uGA0BTw0auurBhSTFN7g/c96c9a00-fa60-4122-83b4-2b236bcb8dd3.mp3",
+        "source": "library",
+        "date_unix": 1788651503
+      },
+      {
+        "voice_id": "O0HDGZKCNpSHnOXD6aq6",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Kavya - Clear and Articulate",
+        "category": "high_quality",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "indian",
+        "use": "conversational",
+        "desc": "A smooth, clear voice of an adult female with a natural Indian accent.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/O0HDGZKCNpSHnOXD6aq6/2f219b56-ce22-428b-9355-61fd79463061.mp3",
+        "source": "library",
+        "date_unix": 1788651437
+      },
+      {
+        "voice_id": "tm4rC0Q4St1T4Nq6wyLZ",
+        "public_owner_id": "64cbc624eb5aab4e95a968e1f41d75402277cca6e549036ed17e56ea33bbbc9e",
+        "name": "Ananya - Smooth and Clear",
+        "category": "high_quality",
+        "gender": "female",
+        "age": "young",
+        "accent": "indian",
+        "use": "narrative_story",
+        "desc": "A smooth, clear voice of an adult female with a natural Indian accent.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/1da06ea679a54975ad96a2221fe6530d/voices/tm4rC0Q4St1T4Nq6wyLZ/6c3e553e-5520-4680-8749-6ecf376b36c2.mp3",
+        "source": "library",
+        "date_unix": 1788651254
+      },
+      {
+        "voice_id": "KLdWtAstZMPBbfqaBs59",
+        "public_owner_id": "e00621c6458b938eab86b4fe34547b1da38e5bbcea8a4631b7b8a188b7079aa7",
+        "name": "Klara - Tech Executive & Scientist",
+        "category": "professional",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "informative_educational",
+        "desc": "A crisp, articulate, and authoritative West Coast voice radiating executive confidence and deep intellectual clarity. Perfect for complex B2B tech explainers, biotech corporate training, medical narrations, and premium educational content. Tone: Articulate, grounded, and engagingly analytical.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/6aba21e11df44e59bbe8486e92bdb7e5/voices/KLdWtAstZMPBbfqaBs59/XlbzAJ1XBdVdIsrnLeHK.mp3",
+        "source": "library",
+        "date_unix": 1788636698
+      },
+      {
+        "voice_id": "3S9naCjn5idCdcYA6Ojp",
+        "public_owner_id": "8a574cf428b58a10ef6106b9ddbeb86e5244a8a54f87751520b9681258451ca4",
+        "name": "Jawhny - Professional great for Podcasts",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "conversational",
+        "desc": "A warm baritone, equally at home in conversation, narration, and social media content.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/f9e8c4ce6dc2481a8b4cde940e115e21/voices/3S9naCjn5idCdcYA6Ojp/y4OdzIoZHRlxMhidtAGr.mp3",
+        "source": "library",
+        "date_unix": 1788631100
+      },
+      {
+        "voice_id": "1F6ICYcG1L87qIjB4n2t",
+        "public_owner_id": "e33eb547f8af39719b57253a6230915455d19c17d3f7781cabe273337a2e5df2",
+        "name": "Colette - Call center agent",
+        "category": "professional",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "conversational",
+        "desc": "Ultra-real, naturally conversational, and built for genuine human connection.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/bb3de32d375e4462a5d1aebc77eb7b0a/voices/1F6ICYcG1L87qIjB4n2t/LQUReBsUys793as3txRV.mp3",
+        "source": "library",
+        "date_unix": 1788630900
+      },
+      {
+        "voice_id": "zFCKaRYKuQ9pPFFgSQhP",
+        "public_owner_id": "d0aae4d143dd1561eb5fff3d18850d5fc5c675eba1153e2f82f23189266f22ec",
+        "name": "Hashmi",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "indian",
+        "use": "narrative_story",
+        "desc": "A clear and authoritative voice suited for legal lectures, case laws, academic explanations and professional narration.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/zFCKaRYKuQ9pPFFgSQhP/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI2YzYzNjIyMWYxNjM0MDFhODIxNDk3OWNiMTQ5YWYxMyIsImZpbGVuYW1lIjoiN2Q3MDAwZDYtYzIzYi00NzY0LWE3NTUtOThmZjdmMjlmMjEwLm1wMyIsInRpbWVzdGFtcCI6MTc4ODY5OTYwMDAwMDAwMH0%3D",
+        "source": "library",
+        "date_unix": 1788630778
+      },
+      {
+        "voice_id": "z5qaXwSY3kxWLk1ziZOr",
+        "public_owner_id": "13c045058eeb73f0ed6a3d5f9173d278ad5405351a56bcf7e4a06e0f8cc5255a",
+        "name": "Nicola",
+        "category": "professional",
+        "gender": "female",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "narrative_story",
+        "desc": "A natural, calm, and friendly female voice with a clear, approachable delivery.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/8977be35af9348f0acab7ce12204fe29/voices/z5qaXwSY3kxWLk1ziZOr/0f624b7f-cf4b-4d4a-ae2e-50184f488c04.mp3",
+        "source": "library",
+        "date_unix": 1788629929
+      },
+      {
+        "voice_id": "jTTfIxmppkp2m2wYhssT",
+        "public_owner_id": "ac3e8f0125133a6fdf96cac64c69567a1506babb5f51070649909a62d9b025d8",
+        "name": "Karthik",
+        "category": "professional",
+        "gender": "male",
+        "age": "young",
+        "accent": "indian",
+        "use": "narrative_story",
+        "desc": "Indian male storyteller in mid 30s.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/jTTfIxmppkp2m2wYhssT/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJhMzYxN2ZmZWU2N2E0YTFmODk3NjdiYmU3YjEyMWVjYSIsImZpbGVuYW1lIjoiNmI4Njc5NWYtMzYzNy00MzI1LTk3ZTAtMmMxOWIxNjJiNTgxLm1wMyIsInRpbWVzdGFtcCI6MTc4ODY5OTYwMDAwMDAwMH0%3D",
+        "source": "library",
+        "date_unix": 1788625384
+      },
+      {
+        "voice_id": "NR7OTAKARHMcW2eDvcOc",
+        "public_owner_id": "4a23675a3b0163a1a9163080efb19faf8effaf301f47255c151c53898a178f47",
+        "name": "Daniel - Elegant, Chill",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "american",
+        "use": "narrative_story",
+        "desc": "Confident, warm, smooth, expressive, captivating. A natural storyteller who uses emotion, dramatic pauses, and energetic delivery to keep listeners hooked.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/NR7OTAKARHMcW2eDvcOc/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmZDdlMTFkZmQ1NTc0Y2E1YjJiN2E4NDNlZjE3NDY5YSIsImZpbGVuYW1lIjoiYjR1c2pMWk5VMXdhRGJRZlduc0YubXAzIiwidGltZXN0YW1wIjoxNzg4Njk5NjAwMDAwMDAwfQ%3D%3D",
+        "source": "library",
+        "date_unix": 1788622389
+      },
+      {
+        "voice_id": "40lgdJOC1ND7hPOQX92p",
+        "public_owner_id": "b4b55cbc184ce5bdeb339f7217f71b6145c9ec8de1fd97d01ff5c1da015215ac",
+        "name": "Schemaja",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "german",
+        "use": "informative_educational",
+        "desc": "Smooth German Accent.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/40lgdJOC1ND7hPOQX92p/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI5Y2MxOTBkMjk3ZGY0ZjQyODk2YzFjNzliZDY5OTJkOCIsImZpbGVuYW1lIjoiem5RWGpmNDdaV05NNE9PQ0JNeG4ubXAzIiwidGltZXN0YW1wIjoxNzg4Njk5NjAwMDAwMDAwfQ%3D%3D",
+        "source": "library",
+        "date_unix": 1788619003
+      },
+      {
+        "voice_id": "I8IkFrvxuVnP07sx7Lbk",
+        "public_owner_id": "db42e4a3cf3e7aa283e4b8273e9ff59185adb74efc3bcb21d70b3fa4f82d0f33",
+        "name": "Alex John - Crisp, Clear, Neutral",
+        "category": "professional",
+        "gender": "male",
+        "age": "middle_aged",
+        "accent": "british",
+        "use": "narrative_story",
+        "desc": "Crisp, clear British voice with a medium pitch and neutral articulation. Well suited to narration, explainers, audiobooks, and conversational AI use cases.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/960b32dbda244202b9004bd3e16651c3/voices/I8IkFrvxuVnP07sx7Lbk/2e95bfaf-a4e0-459c-b785-68e160762a06.mp3",
+        "source": "library",
+        "date_unix": 1788614504
+      },
+      {
+        "voice_id": "tMSJwjBGNGcJ7WVIJhg4",
+        "public_owner_id": "d1f3616e809223b63a5cfb6197c841e93c6b8d42ca35ecb255168ff1bf6a716a",
+        "name": "Lajos - Hungarian Accent",
+        "category": "professional",
+        "gender": "male",
+        "age": "young",
+        "accent": "received pronunciation",
+        "use": "conversational",
+        "desc": "A great voice if you need a Hungarian accent.",
+        "preview": "https://api.us.elevenlabs.io/v1/voices/tMSJwjBGNGcJ7WVIJhg4/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJmYmY5MjA3MGE2YTE0NmU0YjQ3NzgzZmEwYWM5M2ZmYyIsImZpbGVuYW1lIjoiMzFkNjEyYTgtOTRhMi00NTdiLWJlOGUtMGY0OTY3ZTg3MWZiLm1wMyIsInRpbWVzdGFtcCI6MTc4ODY5OTYwMDAwMDAwMH0%3D",
+        "source": "library",
+        "date_unix": 1788612920
+      },
+      {
+        "voice_id": "1tEdumyb3zz3XJTISR2O",
+        "public_owner_id": "1a3300289b2ada66385fad08597fb75153c4cd2c864beef5239815ac259cb9a2",
+        "name": "Lana - Narration, Calm, Storytelling",
+        "category": "professional",
+        "gender": "female",
+        "age": "young",
+        "accent": "american",
+        "use": "narrative_story",
+        "desc": "A nice, soothing young female voice for storytelling. Best used in episode narration, podcasts, and voiceovers.",
+        "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/c1785b8d4e6b4891932293d21012fb83/voices/1tEdumyb3zz3XJTISR2O/6e90b351-eeb1-470c-a641-1b6ae9d0649a.mp3",
+        "source": "library",
+        "date_unix": 1788580515
+      }
+    ],
+    "liveVoiceLabCatalogVoices": 641,
+    "newlyUnavailableVoices": [],
+    "restoredVoices": [],
+    "originalMagnificNamesMatchedInEnglishLibrary": [],
+    "nameMatchingLimitation": "Magnific does not expose the upstream ElevenLabs voice IDs in these catalog rows. An exact-name search cannot establish whether an equivalent voice is published under a different name."
+  },
+  "previewValidation": [
+    {
+      "name": "Siddharth - Deep and Clear",
+      "voice_id": "uXyz4TK9DrupDXnf2LE4",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 106623,
+      "decoded": true
+    },
+    {
+      "name": "Russ - Deep American Narrator",
+      "voice_id": "t0eCaS57KWbQQc1wRkah",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 140781,
+      "decoded": true
+    },
+    {
+      "name": "Matthew Schmitz - Old Outlaw Cowboy",
+      "voice_id": "dWi43pgmQOjZTMYtl9lg",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 171710,
+      "decoded": true
+    },
+    {
+      "name": "Kitty - Sweet, Sultry & Playful",
+      "voice_id": "oqZQnEg1WK3eXtOOW4x8",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 107763,
+      "decoded": true
+    },
+    {
+      "name": "Arjun - Warm and Clear",
+      "voice_id": "hEVeuEwuN5rfDgwQ85v8",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 132746,
+      "decoded": true
+    },
+    {
+      "name": "Willow - Warm Southern Alto",
+      "voice_id": "SghYLzHiVHKikC7viQh2",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 151648,
+      "decoded": true
+    },
+    {
+      "name": "Fil - Warm Versatile Commercial",
+      "voice_id": "g13eU1vqqPnKUayNR22I",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 184249,
+      "decoded": true
+    },
+    {
+      "name": "Max - USA Energetic Animated Cartoon",
+      "voice_id": "467tX2b9Bky3cD6jXpNa",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 170038,
+      "decoded": true
+    },
+    {
+      "name": "Mosquito Freemen - Regal & Charismatic",
+      "voice_id": "lr9R9XywXNmRjqlQKkgF",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 120719,
+      "decoded": true
+    },
+    {
+      "name": "Poppy - Bright and Dynamic",
+      "voice_id": "84fzuBWFLVJkKssGvKAV",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 119883,
+      "decoded": true
+    },
+    {
+      "name": "Kieran - Energetic and Dynamic",
+      "voice_id": "Qgg2Tb3UNSkQVZcrV4H0",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 127521,
+      "decoded": true
+    },
+    {
+      "name": "Archie - Energetic and Dynamic",
+      "voice_id": "uGA0BTw0auurBhSTFN7g",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 128566,
+      "decoded": true
+    },
+    {
+      "name": "Kavya - Clear and Articulate",
+      "voice_id": "O0HDGZKCNpSHnOXD6aq6",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 125431,
+      "decoded": true
+    },
+    {
+      "name": "Ananya - Smooth and Clear",
+      "voice_id": "tm4rC0Q4St1T4Nq6wyLZ",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 134836,
+      "decoded": true
+    },
+    {
+      "name": "Klara - Tech Executive & Scientist",
+      "voice_id": "KLdWtAstZMPBbfqaBs59",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 136184,
+      "decoded": true
+    },
+    {
+      "name": "Jawhny - Professional great for Podcasts",
+      "voice_id": "3S9naCjn5idCdcYA6Ojp",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 152693,
+      "decoded": true
+    },
+    {
+      "name": "Colette - Call center agent",
+      "voice_id": "1F6ICYcG1L87qIjB4n2t",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 150394,
+      "decoded": true
+    },
+    {
+      "name": "Hashmi",
+      "voice_id": "zFCKaRYKuQ9pPFFgSQhP",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 132746,
+      "decoded": true
+    },
+    {
+      "name": "Nicola",
+      "voice_id": "z5qaXwSY3kxWLk1ziZOr",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 154689,
+      "decoded": true
+    },
+    {
+      "name": "Karthik",
+      "voice_id": "jTTfIxmppkp2m2wYhssT",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 137970,
+      "decoded": true
+    },
+    {
+      "name": "Daniel - Elegant, Chill",
+      "voice_id": "NR7OTAKARHMcW2eDvcOc",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 164187,
+      "decoded": true
+    },
+    {
+      "name": "Schemaja",
+      "voice_id": "40lgdJOC1ND7hPOQX92p",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 174225,
+      "decoded": true
+    },
+    {
+      "name": "Alex John - Crisp, Clear, Neutral",
+      "voice_id": "I8IkFrvxuVnP07sx7Lbk",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 190215,
+      "decoded": true
+    },
+    {
+      "name": "Lajos - Hungarian Accent",
+      "voice_id": "tMSJwjBGNGcJ7WVIJhg4",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 144240,
+      "decoded": true
+    },
+    {
+      "name": "Lana - Narration, Calm, Storytelling",
+      "voice_id": "1tEdumyb3zz3XJTISR2O",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 130656,
+      "decoded": true
+    }
+  ],
+  "castingChanged": false
+}
