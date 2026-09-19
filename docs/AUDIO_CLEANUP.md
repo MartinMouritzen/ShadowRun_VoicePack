@@ -1,8 +1,8 @@
 # Dialogue cleanup auditions
 
 Hong Kong now supports reversible moderate and strong cleanup takes in the shared Voice Lab.
-These are listening candidates. No cleanup treatment has been approved for every speaker,
-and the 2026-09-17 audition import changes no selected keeper or installed game audio.
+The listener approved Strong across the audition set. Production rollout is paused at the user's
+request. The 2026-09-17 audition import changed no selected keeper or installed game audio.
 
 The previous pipeline repaired abrupt endings and normalized delivery toward -14 LUFS using
 constant gain plus a peak limiter (up to 6 dB allowed reduction). It did not apply the requested
@@ -52,7 +52,7 @@ tradeoff. Do not quietly add limiting to hide the difference or apply this prese
 ## Voice Lab and generation
 
 In the shared Voice Lab, choose Hong Kong and open a character's dialogue. Each original take
-has **Clean M** and **Clean D**. These render alternate takes without replacing the original
+has **Clean moderate** and **Clean strong** in its **⋯** menu. These render alternate takes without replacing the original
 or changing the keeper. Open **Measurements and A/B** on a result for original, matched-control
 and game-encode playback. Click the take's name to select it through the usual keeper workflow.
 The original remains selectable and cannot be deleted while cleanup takes reference it.
@@ -61,10 +61,13 @@ Processing an existing cleanup variant resolves back to its original, preventing
 **Dialogue cleanup auditions** exposes both recipes and an optional Generate/Retake preference.
 The preference adds an unselected cleanup candidate alongside each requested generation and
 preserves the existing speaker, edited script, direction prefix and exact qualified output key.
-The original generation is saved even if cleanup fails, so retries must use Clean M/D rather than
+The original generation is saved even if cleanup fails, so retries must use the cleanup menu rather than
 purchase the performance again. Provider bytes are preserved for new Hong Kong takes; any
 existing end-click fade is written to lossless WAV before further processing. The raw provider
-audio is also playable in the lab. New filename suffixes avoid same-second take collisions.
+audio is also playable in the take's menu. Voice names remain unchanged in the compact take
+label; processing settings and errors appear only in the menu. New filenames retain the existing
+key, voice ID and numeric timestamp format, without added suffixes. Exclusive creation advances
+to the next free numeric timestamp if two requests would otherwise overwrite the same file.
 
 ## Pack and runtime contract
 
@@ -85,9 +88,12 @@ sample count in a DOM fixture. This is not an in-game listening or Unity playbac
 ## Resource limits and commands
 
 Workers and command-line pack builds run serially with a shared advisory lock, under a verified
-systemd user cgroup quota of 25% of one CPU core, 512 MiB memory and a 120-second job deadline.
-FFmpeg uses one decoder/filter thread. A conflicting audio job fails explicitly rather than
-starting another worker; retry when the current job finishes. The worker refuses to run without
+systemd user cgroup quota of 50% of one CPU core, 512 MiB memory and a 120-second job deadline.
+The user approved raising the quota from 25% to 50% on 2026-09-19.
+FFmpeg uses one decoder/filter thread. A conflicting audio job sleeps while waiting for the shared
+lock, for up to ten minutes. Its 120-second processing deadline starts after acquiring the lock.
+The service and client deadlines include both allowances, and termination cleans up the whole
+worker process group. The worker refuses to run without
 the enforced quota on this Linux/WSL workflow. Existing completed bundles are reusable.
 
 From this repository:
@@ -95,6 +101,7 @@ From this repository:
 ```bash
 python3 tools/voice_cleanup.py app/audio/hk/CHARACTER/takes/TAKE.mp3 --strength strong --out app/audio/hk/_cleanup/TRIAL
 python3 tools/test_voice_cleanup.py
+python3 tools/test_audio_budget.py
 python3 tools/build_voicepack.py hk
 ```
 

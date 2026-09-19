@@ -592,7 +592,10 @@ def post(job):
     req = urllib.request.Request(f"{LAB}/api/generate", data=body,
                                  headers={"Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=300) as r:
+        # A paid take can be waiting for end-click repair after the provider finishes.
+        # Keep the client alive for the server's queue + processing + cleanup allowance.
+        timeout = 300 + (740 if gcfg.get('audioCleanup') else 0)
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
         # The server answers a refused generation with 502 AND a JSON body saying why. urlopen
