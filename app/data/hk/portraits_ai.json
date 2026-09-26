@@ -1635,7 +1635,8 @@
   "name_drunkheoismuggler": {
     "files": [
       "name_drunkheoismuggler_7792f8a7.png",
-      "name_drunkheoismuggler_7ba8b9c3.png"
+      "name_drunkheoismuggler_7ba8b9c3.png",
+      "name_drunkheoismuggler_model_20260920.png"
     ],
     "usedRef": false,
     "details": {
@@ -1674,6 +1675,28 @@
           "updatedAt": 1788779763.7955344
         },
         "sourceFile": "name_drunkheoismuggler_7792f8a7.png"
+      },
+      "name_drunkheoismuggler_model_20260920.png": {
+        "briefId": "name_drunkheoismuggler",
+        "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: weathered angular face, medium brown skin, deep-set dark eyes, strong furrowed brows, swept-back black hair with a receding hairline, full thick gray beard and mustache, and the visible long facial creases/scars. Worn dark brown long coat with broad raised lapels, muted green fringed neck scarf, faded blue-teal shirt. He is an older drunken dockside smuggler, slightly slumped with heavy eyelids and a small crooked, overconfident smile, still recognizably this rugged man. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront street background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKPoor_HumanMalePoorCivilian3_reference.png",
+            "reason": "Primary likeness and costume evidence: swept-back black hair, full gray beard, angular weathered face, dark coat, green scarf and blue-teal shirt."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "Compared with recovered HumanMalePoorCivilian3 model: swept-back black hair, full gray beard, weathered angular face, dark coat, green scarf and blue-teal shirt. Matte painted finish and blurred Heoi background.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "dtbv2n3XSL",
+        "webUrl": "https://www.magnific.com/app/creation/dtbv2n3XSL",
+        "sha256": "eb8ccb5f40893eed2f5fd2649b800a69849588859bfe121c13cdb66eb845e2d8",
+        "createdAt": 1789891194.1778936,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/drunk-heoi-smuggler-portrait-20260920/source-notes.json"
       }
     }
   },
@@ -3765,7 +3788,8 @@
   "name_cherryignacio": {
     "files": [
       "name_cherryignacio_776b04e0.png",
-      "name_cherryignacio_7b47d17d.png"
+      "name_cherryignacio_7b47d17d.png",
+      "name_cherryignacio_model_20260922.png"
     ],
     "usedRef": false,
     "details": {
@@ -3802,6 +3826,28 @@
         "model": "auto",
         "visualReview": "approved-option",
         "reviewNotes": "Visually compared against prior portrait, recorded original references, and available model renders. New facial design: Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting. Face is distinct; source metatype, gender and costume checked. Rounded adult female ork face retains small tusks, neat bob, firm expression and chrome fist."
+      },
+      "name_cherryignacio_model_20260922.png": {
+        "briefId": "name_cherryignacio",
+        "prompt": "Paint one close head-and-upper-chest dialogue portrait of Cherry Ignacio for Shadowrun Hong Kong. Follow the supplied recovered game model for her visible likeness, hairstyle and outfit. She is an adult Filipina female ork in her forties, short and sturdy, warm medium-brown skin, broad nose, prominent pointed ears and two small lower tusks, distinctly feminine face with rounded cheeks and a sharp challenging protective expression, chin slightly raised. Match the model hair: short dark blue-black asymmetrical swept hair with a strong burgundy-red streak across the long side-swept fringe and swept-up crown. Match the blue-gray high standing collar short-sleeved tunic with angular black shoulder patches and broad asymmetrical black diagonal torso panel, made of practical matte leather. Her story specifically describes massive chrome cybernetic hands: show the upper part of one substantial chrome fist at the lower edge of the portrait without obscuring her face or costume. No facial cyberware. Relaxed three-quarter dialogue pose, whole head and ears visible. Hand-painted gritty roleplaying-game portrait with textured brushwork and restrained highlights. Softly blurred Heoi waterfront street background with subdued teal and warm lights. Single person, no T-pose, no model sheet, no text, border or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKCivilians_OrkFemaleCivilian_reference.png",
+            "reason": "Primary model likeness, swept red-black hair, ork ears and tusks, blue-gray tunic with black angular panels. Dialogue supplies the chrome cyberfists."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "Compared with recovered female ork scene model for hair, ears, tusks and blue-gray/black costume. Rounded feminine face and protective expression retain dialogue identity. Chrome fist follows explicit narration. Painted finish and blurred Heoi background.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "IfrM6aMtvE",
+        "webUrl": "https://www.magnific.com/app/creation/IfrM6aMtvE",
+        "sha256": "69d3cb20ba7f35748eeccce0d8e2b0f1bd394798fb7d5d7ab53fde048e85a099",
+        "createdAt": 1790078608.5306666,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/cherry-ignacio-portrait-20260922/source-notes.json"
       }
     }
   },
@@ -3879,7 +3925,10 @@
   },
   "name_kitchenmanager": {
     "files": [
-      "name_kitchenmanager_7787059a.png"
+      "name_kitchenmanager_7787059a.png",
+      "name_kitchenmanager_expression_20260922.png",
+      "name_kitchenmanager_bold_20260922.png",
+      "name_kitchenmanager_bold_character_20260922.png"
     ],
     "usedRef": false,
     "details": {
@@ -3899,6 +3948,67 @@
         "model": "seedream-4-5",
         "visualReview": "approved-option",
         "reviewNotes": "Immaculate white high-starched coat follows explicit narrator text over generic waiter model. Male human and stern controlled expression correct."
+      },
+      "name_kitchenmanager_expression_20260922.png": {
+        "briefId": "name_kitchenmanager",
+        "prompt": "Revise this painted Shadowrun Hong Kong kitchen manager portrait with a delicate character-design change to suit his high-pitched, almost comical, exasperated scolding voice. Preserve the textured hand-painted style, middle-aged East Asian identity, immaculate white catering coat and extremely stiff high starched collar. Give him a slightly narrower lower face and smaller chin, alert expressive eyes, thin mobile eyebrows with one sharply raised in affronted disbelief, and a neat fine black moustache with slightly drooping ends, long enough at the corners to chew when thinking as described in his dialogue. His lips are tightly pursed as if holding back a shrill reprimand, one corner slightly tense, cheeks faintly flushed. Precisely combed dark hair with gray temples, upright fussy posture, shoulders slightly lifted, chin tucked a little against his starched collar. The comedy comes from his self-important fastidiousness and barely contained irritation. Subtle believable human proportions, sympathetic personality, no grotesque caricature, no huge eyes, no open-mouth scream. Close head-and-shoulders three-quarter dialogue portrait, whole head visible. Softly blurred busy hotel-kitchen backdrop in muted warm gray tones. Matte painted skin and cloth, restrained highlights. One person, no chef hat, no food props, no lettering, border or watermark.",
+        "refs": [
+          {
+            "path": "games/srr-hk/portraits_ai/name_kitchenmanager_7787059a.png",
+            "reason": "Preserve painted style, middle-aged identity, immaculate white coat and starched collar. Revise expression and add the moustache described by dialogue."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "Reviewed for restrained comic expressiveness suited to high-pitched scolding, fine moustache required by dialogue, pristine white coat and stiff collar. Narration overrides reused orange waiter outfit.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "JNcly1TOq4",
+        "webUrl": "https://www.magnific.com/app/creation/JNcly1TOq4",
+        "sha256": "0e8bc3fd02a8b709a5e82a616e5186f3b7fd591d80c2433a2b8709f85fe90ede",
+        "createdAt": 1790083486.2965875,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/kitchen-manager-portrait-20260922/source-notes.json"
+      },
+      "name_kitchenmanager_bold_character_20260922.png": {
+        "briefId": "name_kitchenmanager",
+        "prompt": "Use the reference ONLY for painting technique and white coat. Do not retain its face, head shape, hairstyle or body proportions. Paint a completely NEW character portrait for the Kitchen Manager in Shadowrun Hong Kong. A middle-aged East Asian human man with a compact plump build, balding crown with meticulously combed short dark hair at the sides, round flushed cheeks, small pointed chin, prominent bushy dark moustache, expressive arched eyebrows and alert dark eyes. Strong comic personality: a fussy self-important catering manager caught in theatrical affronted indignation, chin pulled back, eyebrows lifted unevenly, mouth open just a little mid high-pitched scolding, shoulders raised. Believably human but unmistakably comical, like a character actor giving an indignant performance. Clearly distinct memorable new face, not a handsome stern action hero. Immaculately spotless WHITE catering coat with an absurdly stiff high starched collar, no chef hat. Close head-and-shoulders three-quarter dialogue portrait, whole head visible. Rich hand-painted Shadowrun roleplaying-game portrait, textured brushwork, matte skin and cloth, restrained highlights, softly blurred hotel kitchen background. One person, no text, no border, no watermark.",
+        "refs": [
+          {
+            "path": "games/srr-hk/portraits_ai/name_kitchenmanager_7787059a.png",
+            "reason": "Painting style only; new character requested."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "visualReview": "user-approved-character",
+        "reviewNotes": "User approved the character, requesting only a softer blue background.",
+        "sha256": "64980e83455f19ee0e6a2771e120daab3f0e0bbec57e10e93af9acb3ca8e5b44",
+        "creationId": "w4YLvwL7EI",
+        "unlimited": true,
+        "creditsConsumed": 0
+      },
+      "name_kitchenmanager_bold_20260922.png": {
+        "briefId": "name_kitchenmanager",
+        "prompt": "Edit only the background of this exact approved painted character portrait. Preserve the man completely unchanged: exact face, expression, eyes, moustache, balding hairstyle, skin color, white coat, pose, proportions, composition and all character brushwork. Make the entire background much more softly blurred, with indistinct shapes and no sharp kitchen details. Shift only the background palette toward cool muted blue-gray and dusty slate blue, with soft subdued light. Retain the existing painted texture and natural separation around the head and shoulders. No blue tint on the man or his white coat. No other changes.",
+        "refs": [
+          {
+            "path": "games/srr-hk/portraits_ai/name_kitchenmanager_bold_character_20260922.png",
+            "reason": "User-approved new character. Preserve him; edit only the background to a softer blue-gray blur."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "New face with deliberately stronger comic indignation, balding crown, plump cheeks and prominent moustache. White coat and stiff collar follow dialogue.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "Ifren4btvE",
+        "webUrl": "https://www.magnific.com/app/creation/Ifren4btvE",
+        "sha256": "2e272c225596fa4cde169a34d1768f568f4ff3da0d8881c351fe291de6d70e30",
+        "createdAt": 1790085007.5341601,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/kitchen-manager-bold-20260922/source-notes.json"
       }
     }
   },
@@ -4090,7 +4200,8 @@
   },
   "name_producer": {
     "files": [
-      "name_producer_776a8909.png"
+      "name_producer_776a8909.png",
+      "name_producer_model_20260921.png"
     ],
     "usedRef": false,
     "details": {
@@ -4110,6 +4221,28 @@
         "model": "seedream-4-5",
         "visualReview": "approved-option",
         "reviewNotes": "Male human with socially knowing expression and expensive party clothes fits role. Modular model supplies no specific outfit; original choices recorded."
+      },
+      "name_producer_model_20260921.png": {
+        "briefId": "name_producer",
+        "prompt": "Paint one head-and-upper-chest dialogue portrait of Producer for Shadowrun Hong Kong, matching the man and outfit in the supplied model reference sheet. Middle-aged clean-shaven human man, angular lined face, medium tan skin, long nose, knowing subtly amused expression. Crucial costume details: raised deep charcoal-purple hood surrounding his head, broad hood rim embossed with small dark arcane symbols; red illuminated rectangular glasses with black frames and faint circular circuitry within both red lenses; black long coat with broad angular lapels and structured shoulders; dark burgundy waistcoat with red buttons over a black collared shirt and red necktie. Hair concealed by hood. Preserve all these distinctive costume layers and colors faithfully. Relaxed three-quarter dialogue pose with arms down, whole hood and shoulders visible. Hand-painted gritty roleplaying-game portrait with textured brushwork and matte materials, restrained highlights, no glossy 3D finish or photographic skin. Softly blurred luxurious Hong Kong party interior with muted warm lights. Single portrait, no model sheet, no extra people, no text outside the subtle embossed hood symbols, no border or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_3c2473e90e6fcfd055e4_reference.png",
+            "reason": "Primary likeness and costume evidence: red illuminated glasses, embossed raised hood, black coat, burgundy waistcoat and red tie."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "Compared with recovered scene actor: red rectangular illuminated glasses, embossed raised hood, black broad-lapelled coat, burgundy waistcoat, black shirt and red tie. Painted finish and blurred party background.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "vQsUxTYa47",
+        "webUrl": "https://www.magnific.com/app/creation/vQsUxTYa47",
+        "sha256": "0fc7bb00b9e3dacb882b1de73400f904d059149dbe3c211537db55dc0dd22d6d",
+        "createdAt": 1789978248.8641415,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/producer-portrait-20260921/source-notes.json"
       }
     }
   },
@@ -4397,7 +4530,8 @@
   },
   "name_minhvuong": {
     "files": [
-      "name_minhvuong_77749d3f.png"
+      "name_minhvuong_77749d3f.png",
+      "name_minhvuong_model_20260918.png"
     ],
     "usedRef": false,
     "details": {
@@ -4417,6 +4551,28 @@
         "model": "seedream-4-5",
         "visualReview": "approved-option",
         "reviewNotes": "Human shopkeeper, bored eyes and practical electronics workwear fit role. Exact glasses and garment are documented custom choices for modular model."
+      },
+      "name_minhvuong_model_20260918.png": {
+        "briefId": "name_minhvuong",
+        "prompt": "Edit this painted portrait of Minh Vuong, preserving his exact Asian facial identity, rectangular glasses, tired eyes, bored expression, lowered chin, skin tone and matte hand-painted style. Make him completely bald. Replace his blue shop jacket and pale shirt with his dark charcoal-teal DECKER JACKET: broad lapels, utility chest pockets, and an olive-gray segmented protective underlayer with small dark horizontal fastenings. IMPORTANT COSTUME DETAIL: a wide dark equipment strap starts at the shoulder on the LEFT SIDE OF THE PICTURE and descends diagonally across his chest toward the LOWER RIGHT corner. Near the upper LEFT shoulder it carries THREE clearly visible cyan-blue block-shaped equipment modules with silver-gray angular mounts, and a small rectangular blue-violet display. Further down the strap is a chunky rectangular silver-gray buckle. The modules sit on the LEFT side of the picture, not the right. This is practical cyberpunk computer equipment, not ammunition. Keep his head and shoulders relaxed, with the full bald scalp visible. Preserve the original softly blurred dark background and painterly rendering. No readable text, no extra people, no glossy photographic skin.",
+        "refs": [
+          {
+            "path": "games/srr-hk/portraits_ai/name_minhvuong_77749d3f.png",
+            "reason": "Preserve this Asian face, rectangular glasses, bored expression, painting style and blurred backdrop. Remove the hair and use the model-outfit description in the prompt."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "Bald scalp and recovered decker outfit checked against the model. The existing Asian facial identity, rectangular glasses, bored expression and painted style remain the identity reference, per the user note.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "SyGr1PTUb8",
+        "webUrl": "https://www.magnific.com/app/creation/SyGr1PTUb8",
+        "sha256": "6025bafd937006b2ff1bc156a89140773913d7926ed9af02924a91ceeaf53407",
+        "createdAt": 1789762781.5357206,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/minh-vuong-portrait-20260918/source-notes.json"
       }
     }
   },
@@ -4547,7 +4703,8 @@
   },
   "name_smuggler": {
     "files": [
-      "name_smuggler_77b1c73a.png"
+      "name_smuggler_77b1c73a.png",
+      "name_smuggler_model_20260926.png"
     ],
     "usedRef": false,
     "details": {
@@ -4567,6 +4724,28 @@
         "model": "seedream-4-5",
         "visualReview": "approved-option",
         "reviewNotes": "Human proportions, black bushy beard, white smile and multicultural patchwork clothing match narrator and correct mixed-vendor actor."
+      },
+      "name_smuggler_model_20260926.png": {
+        "briefId": "name_smuggler",
+        "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_ca6c22e5309c46e60ce9_reference.png",
+            "reason": "Primary likeness and costume evidence: shaved sides, slicked-back black hair with short ponytail, clean-shaven lean weathered face, charcoal rigger jumpsuit with tall collar, gray side panels, diagonal chest straps and red indicator light."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "aspectRatio": "3:4",
+        "visualReview": "agent-reviewed",
+        "reviewNotes": "Compared with recovered scene appearance s4h6c4 (NPC_HK_Tech_RiggerJumpsuit): shaved sides, slicked-back ponytail, clean-shaven lean weathered tan face, tall-collared charcoal jumpsuit, gray side panels, diagonal straps, red indicator light and wrist band. Broad grin kept from narration. Painted finish, blurred Heoi waterfront background.",
+        "provider": "Magnific website Unlimited",
+        "creationId": "gOnzhq9SXO",
+        "webUrl": "https://www.magnific.com/app/creation/gOnzhq9SXO",
+        "sha256": "048712bcc0633ece970c65bf884e413d7f8e221eb5b5422bed24f197ad07f4cf",
+        "createdAt": 1790430131.268725,
+        "unlimited": true,
+        "creditsConsumed": 0,
+        "sourceEvidence": "games/shadowrun/docs/smuggler-portrait-20260926/source-notes.json"
       }
     }
   },

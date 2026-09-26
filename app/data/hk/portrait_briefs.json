@@ -159,7 +159,7 @@
     "eligible": true,
     "status": "brief-reviewed",
     "canon": "Rosario \"Cherry Pink\" Ignacio, a diminutive adult Filipino female ork who has worked as a tough protective nanny and transport runner for over twenty years. Sweet rounded face and neat bob haircut contrasting with a fierce challenging look. Compact sturdy build, leather clothing and massive chrome cybernetic hands. Small ork tusks and pointed ears; distinctly feminine face.",
-    "designChoices": "Apparent age late forties, warm brown skin, neat chin-length black bob, dark practical leather jacket and muted cherry-coloured shirt. Determined chin slightly lifted, warmly rounded cheeks, skeptical protective eyes. Include the upper portion of one chrome fist held at chest level so the cyberfists are legible without changing the close portrait composition.",
+    "designChoices": "Adult Filipina female ork, warm brown skin, rounded feminine face with a challenging protective expression, two small lower tusks and prominent pointed ears. Model-matched short asymmetrical dark hair with burgundy-red swept fringe, blue-gray high-collared tunic with angular black shoulders and diagonal torso panel. Large chrome cyberfist per dialogue. Matte painted finish and blurred Heoi waterfront background.",
     "evidence": [
       {
         "key": "55924258303035cc1d003f3c_0",
@@ -195,22 +195,19 @@
     "refs": [
       {
         "path": "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKCivilians_OrkFemaleCivilian_reference.png",
-        "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
-      },
-      {
-        "path": "games/srr-hk/portraits_ai/name_cherryignacio_7b453de5.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+        "reason": "Primary model likeness, swept red-black hair, ork ears and tusks, blue-gray tunic with black angular panels. Dialogue supplies the chrome cyberfists."
       }
     ],
-    "prompt": "Paint one close head-and-shoulders portrait of Cherry Ignacio for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: CherryIgnacio owns her conversation; her display name is a scene variable.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
-    "model": "auto",
+    "prompt": "Paint one close head-and-upper-chest dialogue portrait of Cherry Ignacio for Shadowrun Hong Kong. Follow the supplied recovered game model for her visible likeness, hairstyle and outfit. She is an adult Filipina female ork in her forties, short and sturdy, warm medium-brown skin, broad nose, prominent pointed ears and two small lower tusks, distinctly feminine face with rounded cheeks and a sharp challenging protective expression, chin slightly raised. Match the model hair: short dark blue-black asymmetrical swept hair with a strong burgundy-red streak across the long side-swept fringe and swept-up crown. Match the blue-gray high standing collar short-sleeved tunic with angular black shoulder patches and broad asymmetrical black diagonal torso panel, made of practical matte leather. Her story specifically describes massive chrome cybernetic hands: show the upper part of one substantial chrome fist at the lower edge of the portrait without obscuring her face or costume. No facial cyberware. Relaxed three-quarter dialogue pose, whole head and ears visible. Hand-painted gritty roleplaying-game portrait with textured brushwork and restrained highlights. Softly blurred Heoi waterfront street background with subdued teal and warm lights. Single person, no T-pose, no model sheet, no text, border or watermark.",
+    "model": "imagen-nano-banana-2-flash",
     "review": {
-      "status": "visually-reviewed",
+      "status": "agent-reviewed",
       "approvedOptions": [
         "name_cherryignacio_776b04e0.png",
         "name_cherryignacio_7b47d17d.png"
       ],
-      "reviewedAt": 1788774991.5001664
+      "reviewedAt": 1790078608.5306666,
+      "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
     },
     "actorIds": [],
     "sourceModels": [
@@ -265,12 +262,13 @@
       }
     ],
     "modelReview": {
-      "status": "reference-recovered",
-      "notes": "CherryIgnacio owns her conversation; her display name is a scene variable.",
-      "requiresPortraitReview": true
+      "status": "visually-reviewed",
+      "notes": "Compared with recovered female ork scene model for hair, ears, tusks and blue-gray/black costume. Rounded feminine face and protective expression retain dialogue identity. Chrome fist follows explicit narration. Painted finish and blurred Heoi background.",
+      "requiresPortraitReview": false,
+      "reviewedAt": 1790078608.5306666
     },
-    "identityDesign": "Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting.",
-    "latestCorrection": "Identity separation pass: Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting.",
+    "identityDesign": "Adult Filipina female ork, warm brown skin, rounded feminine face with a challenging protective expression, two small lower tusks and prominent pointed ears. Model-matched short asymmetrical dark hair with burgundy-red swept fringe, blue-gray high-collared tunic with angular black shoulders and diagonal torso panel. Large chrome cyberfist per dialogue. Matte painted finish and blurred Heoi waterfront background.",
+    "latestCorrection": "2026-09-22 user note: doesn't look like the model.",
     "modelRecovery": {
       "status": "awaiting-portrait-review",
       "previousPrompt": "Edit this exact image with ONLY this correction: Change only her expression: remove the happy smile and give her a firm challenging protective look, mouth set with corners level, brows slightly lowered, chin raised in quiet defiance. Preserve the sweet rounded facial shape, plump cheeks, female ork anatomy and small tusks, neat bob with bangs, skin, jacket, shirt and chrome fist. Keep same face identity and hand-painted style. Preserve all other details, composition, lighting and background. No text or watermark.",
@@ -280,6 +278,40 @@
           "reason": "Exact new identity. Apply only the specified final correction."
         }
       ]
+    },
+    "reviewHistory": [
+      {
+        "review": {
+          "status": "visually-reviewed",
+          "approvedOptions": [
+            "name_cherryignacio_776b04e0.png",
+            "name_cherryignacio_7b47d17d.png"
+          ],
+          "reviewedAt": 1788774991.5001664
+        },
+        "prompt": "Paint one close head-and-shoulders portrait of Cherry Ignacio for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: CherryIgnacio owns her conversation; her display name is a scene variable.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKCivilians_OrkFemaleCivilian_reference.png",
+            "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
+          },
+          {
+            "path": "games/srr-hk/portraits_ai/name_cherryignacio_7b453de5.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          }
+        ],
+        "model": "auto",
+        "identityDesign": "Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting.",
+        "latestCorrection": "Identity separation pass: Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting.",
+        "userCorrectionSource": null,
+        "archivedAt": 1790078608.5306666
+      }
+    ],
+    "userCorrectionSource": {
+      "file": "name_cherryignacio_776b04e0.png",
+      "status": "minor-change",
+      "note": "doesn't look like the model.",
+      "updatedAt": 1790077509.7614636
     }
   },
   "name_leung": {
@@ -1755,7 +1787,7 @@
     "eligible": true,
     "status": "brief-reviewed",
     "canon": "Human male kitchen manager at Harbour Spires. Completely still and controlled amidst busy staff; extraordinarily pristine white catering coat and an extremely stiff starched high collar.",
-    "designChoices": "Chinese-looking man in his late forties, lean upright posture, long oval face and pursed disapproving mouth. Immaculate neatly combed black hair with a little gray at temples. His luminous spotless white high-collared coat dominates the shoulders; no chef hat, no food props.",
+    "designChoices": "Completely new middle-aged East Asian man: compact plump build, balding crown, round flushed cheeks, small chin, bushy moustache and theatrical indignant expression. Spotless white coat and rigid high collar; painted finish and more strongly blurred blue-gray kitchen.",
     "evidence": [
       {
         "key": "556d09653234312c01003b35_0",
@@ -1769,16 +1801,12 @@
     ],
     "refs": [
       {
-        "path": "games/shadowrun/app/portraits/hk/npc_humanmale_is0beltrust_caterer.png",
-        "reason": "starched high-collared catering uniform and exact game fabric painting"
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/npc_humanmale_hub_gin.png",
-        "reason": "older narrow facial planes and severity, no beard or traditional robe"
+        "path": "games/srr-hk/portraits_ai/name_kitchenmanager_bold_character_20260922.png",
+        "reason": "User-approved new character. Preserve him; edit only the background to a softer blue-gray blur."
       }
     ],
-    "prompt": "Painted head-and-shoulders portrait for Shadowrun: Hong Kong. One character, full head and shoulders visible.\nSubject: Kitchen Manager. Human male kitchen manager at Harbour Spires. Completely still and controlled amidst busy staff; extraordinarily pristine white catering coat and an extremely stiff starched high collar.\nDesign choices where the source leaves details open: Chinese-looking man in his late forties, lean upright posture, long oval face and pursed disapproving mouth. Immaculate neatly combed black hair with a little gray at temples. His luminous spotless white high-collared coat dominates the shoulders; no chef hat, no food props.\n@img1: starched high-collared catering uniform and exact game fabric painting. @img2: older narrow facial planes and severity, no beard or traditional robe.\nCreate a COMPLETELY NEW character with a distinct face. Match the supplied game portraits' painting technique, brushwork, colour treatment, lighting and framing exactly. All references guide the artwork; do not reproduce their identities or unrequested accessories. Quiet indistinct background. One person only; no lettering, readable nameplate, logos, signature, border or watermark. Natural eye colours and normal pupils unless explicitly specified otherwise. No photographic skin or glossy 3D rendering.",
-    "model": "seedream-4-5",
+    "prompt": "Edit only the background of this exact approved painted character portrait. Preserve the man completely unchanged: exact face, expression, eyes, moustache, balding hairstyle, skin color, white coat, pose, proportions, composition and all character brushwork. Make the entire background much more softly blurred, with indistinct shapes and no sharp kitchen details. Shift only the background palette toward cool muted blue-gray and dusty slate blue, with soft subdued light. Retain the existing painted texture and natural separation around the head and shoulders. No blue tint on the man or his white coat. No other changes.",
+    "model": "imagen-nano-banana-2-flash",
     "nodeKeys": [
       "556d09653234312c01003b35_2",
       "556d09653234312c01003b35_4",
@@ -1806,11 +1834,12 @@
     ],
     "actorIds": [],
     "review": {
-      "status": "visually-reviewed",
+      "status": "agent-reviewed",
       "approvedOptions": [
         "name_kitchenmanager_7787059a.png"
       ],
-      "reviewedAt": 1788719252.1403246
+      "reviewedAt": 1790085007.5341601,
+      "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
     },
     "sourceModels": [
       {
@@ -1828,8 +1857,67 @@
       }
     ],
     "modelReview": {
-      "status": "reviewed",
-      "notes": "Narrator explicitly describes a pristine white coat and very stiff high collar; these override the reused orange waiter vest."
+      "status": "visually-reviewed",
+      "notes": "New face with deliberately stronger comic indignation, balding crown, plump cheeks and prominent moustache. White coat and stiff collar follow dialogue.",
+      "requiresPortraitReview": false,
+      "reviewedAt": 1790085007.5341601
+    },
+    "reviewHistory": [
+      {
+        "review": {
+          "status": "visually-reviewed",
+          "approvedOptions": [
+            "name_kitchenmanager_7787059a.png"
+          ],
+          "reviewedAt": 1788719252.1403246
+        },
+        "prompt": "Painted head-and-shoulders portrait for Shadowrun: Hong Kong. One character, full head and shoulders visible.\nSubject: Kitchen Manager. Human male kitchen manager at Harbour Spires. Completely still and controlled amidst busy staff; extraordinarily pristine white catering coat and an extremely stiff starched high collar.\nDesign choices where the source leaves details open: Chinese-looking man in his late forties, lean upright posture, long oval face and pursed disapproving mouth. Immaculate neatly combed black hair with a little gray at temples. His luminous spotless white high-collared coat dominates the shoulders; no chef hat, no food props.\n@img1: starched high-collared catering uniform and exact game fabric painting. @img2: older narrow facial planes and severity, no beard or traditional robe.\nCreate a COMPLETELY NEW character with a distinct face. Match the supplied game portraits' painting technique, brushwork, colour treatment, lighting and framing exactly. All references guide the artwork; do not reproduce their identities or unrequested accessories. Quiet indistinct background. One person only; no lettering, readable nameplate, logos, signature, border or watermark. Natural eye colours and normal pupils unless explicitly specified otherwise. No photographic skin or glossy 3D rendering.",
+        "refs": [
+          {
+            "path": "games/shadowrun/app/portraits/hk/npc_humanmale_is0beltrust_caterer.png",
+            "reason": "starched high-collared catering uniform and exact game fabric painting"
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/npc_humanmale_hub_gin.png",
+            "reason": "older narrow facial planes and severity, no beard or traditional robe"
+          }
+        ],
+        "model": "seedream-4-5",
+        "latestCorrection": null,
+        "userCorrectionSource": null,
+        "archivedAt": 1790083486.2965875
+      },
+      {
+        "review": {
+          "status": "agent-reviewed",
+          "approvedOptions": [
+            "name_kitchenmanager_7787059a.png"
+          ],
+          "reviewedAt": 1790083486.2965875,
+          "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
+        },
+        "prompt": "Revise this painted Shadowrun Hong Kong kitchen manager portrait with a delicate character-design change to suit his high-pitched, almost comical, exasperated scolding voice. Preserve the textured hand-painted style, middle-aged East Asian identity, immaculate white catering coat and extremely stiff high starched collar. Give him a slightly narrower lower face and smaller chin, alert expressive eyes, thin mobile eyebrows with one sharply raised in affronted disbelief, and a neat fine black moustache with slightly drooping ends, long enough at the corners to chew when thinking as described in his dialogue. His lips are tightly pursed as if holding back a shrill reprimand, one corner slightly tense, cheeks faintly flushed. Precisely combed dark hair with gray temples, upright fussy posture, shoulders slightly lifted, chin tucked a little against his starched collar. The comedy comes from his self-important fastidiousness and barely contained irritation. Subtle believable human proportions, sympathetic personality, no grotesque caricature, no huge eyes, no open-mouth scream. Close head-and-shoulders three-quarter dialogue portrait, whole head visible. Softly blurred busy hotel-kitchen backdrop in muted warm gray tones. Matte painted skin and cloth, restrained highlights. One person, no chef hat, no food props, no lettering, border or watermark.",
+        "refs": [
+          {
+            "path": "games/srr-hk/portraits_ai/name_kitchenmanager_7787059a.png",
+            "reason": "Preserve painted style, middle-aged identity, immaculate white coat and starched collar. Revise expression and add the moustache described by dialogue."
+          }
+        ],
+        "model": "imagen-nano-banana-2-flash",
+        "latestCorrection": "2026-09-22 user note: can you make this character look like a high pitched almost comical yelling voice would fit him?",
+        "userCorrectionSource": {
+          "file": "name_kitchenmanager_7787059a.png",
+          "status": "minor-change",
+          "note": "can you make this character look like a high pitched almost comical yelling voice would fit him?",
+          "updatedAt": 1790083052.9265175
+        },
+        "archivedAt": 1790085007.5341601
+      }
+    ],
+    "latestCorrection": "User approved this new character and requested a more blurred blue-ish background.",
+    "userCorrectionSource": {
+      "file": "name_kitchenmanager_bold_character_20260922.png",
+      "note": "User: this one is great; blur the background more and make it more blue-ish."
     }
   },
   "name_trolldecker": {
@@ -4686,7 +4774,7 @@
     "eligible": true,
     "status": "brief-reviewed",
     "canon": "Human male television producer attending Neville Ma's lavish party. Raises an eyebrow and comments on expensive old Cabernet, socially knowing and observant.",
-    "designChoices": "Chinese-looking man in his forties with an elongated rounded face, carefully waved black hair, slight clean-shaven jowls. Stylish midnight-blue dinner jacket, open cream collar and a muted copper pocket square. One appraising raised eyebrow and a subtle wry smile; no film camera.",
+    "designChoices": "Follow the recovered model: clean-shaven angular face, raised charcoal-purple hood with dark embossed symbols, red illuminated rectangular glasses with circular circuitry, black broad-lapelled coat, burgundy waistcoat with red buttons, black shirt and red tie. Knowing expression, matte painted finish and softly blurred party interior.",
     "evidence": [
       {
         "key": "54bd7aa03063648803001766_0",
@@ -4701,19 +4789,11 @@
     "refs": [
       {
         "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_3c2473e90e6fcfd055e4_reference.png",
-        "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/npc_humanmale_exitstageleft_nevillema.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/backer_humanmale_rickardjohansson.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+        "reason": "Primary likeness and costume evidence: red illuminated glasses, embossed raised hood, black coat, burgundy waistcoat and red tie."
       }
     ],
-    "prompt": "Paint one close head-and-shoulders portrait of Producer for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: Recovered the scene actor’s original mesh and textures. Modular bodies include their own skin, hair, beard/horns and equipped outfit; the shared base body alone does not identify a person.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\n@img3: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
-    "model": "seedream-4-5",
+    "prompt": "Paint one head-and-upper-chest dialogue portrait of Producer for Shadowrun Hong Kong, matching the man and outfit in the supplied model reference sheet. Middle-aged clean-shaven human man, angular lined face, medium tan skin, long nose, knowing subtly amused expression. Crucial costume details: raised deep charcoal-purple hood surrounding his head, broad hood rim embossed with small dark arcane symbols; red illuminated rectangular glasses with black frames and faint circular circuitry within both red lenses; black long coat with broad angular lapels and structured shoulders; dark burgundy waistcoat with red buttons over a black collared shirt and red necktie. Hair concealed by hood. Preserve all these distinctive costume layers and colors faithfully. Relaxed three-quarter dialogue pose with arms down, whole hood and shoulders visible. Hand-painted gritty roleplaying-game portrait with textured brushwork and matte materials, restrained highlights, no glossy 3D finish or photographic skin. Softly blurred luxurious Hong Kong party interior with muted warm lights. Single portrait, no model sheet, no extra people, no text outside the subtle embossed hood symbols, no border or watermark.",
+    "model": "imagen-nano-banana-2-flash",
     "nodeKeys": [
       "54bd7aa03063648803001766_0",
       "54bd7aa03063648803001766_1",
@@ -4725,11 +4805,12 @@
     ],
     "actorIds": [],
     "review": {
-      "status": "visually-reviewed",
+      "status": "agent-reviewed",
       "approvedOptions": [
         "name_producer_776a8909.png"
       ],
-      "reviewedAt": 1788719252.1405911
+      "reviewedAt": 1789978248.8641415,
+      "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
     },
     "sourceModels": [
       {
@@ -4817,9 +4898,10 @@
       }
     ],
     "modelReview": {
-      "status": "reference-recovered",
-      "notes": "Recovered the scene actor’s original mesh and textures. Modular bodies include their own skin, hair, beard/horns and equipped outfit; the shared base body alone does not identify a person.",
-      "requiresPortraitReview": true
+      "status": "visually-reviewed",
+      "notes": "Compared with recovered scene actor: red rectangular illuminated glasses, embossed raised hood, black broad-lapelled coat, burgundy waistcoat, black shirt and red tie. Painted finish and blurred party background.",
+      "requiresPortraitReview": false,
+      "reviewedAt": 1789978248.8641415
     },
     "modelRecovery": {
       "status": "awaiting-portrait-review",
@@ -4834,6 +4916,43 @@
           "reason": "polished formal clothing and smooth adult facial rendering, different hairstyle"
         }
       ]
+    },
+    "reviewHistory": [
+      {
+        "review": {
+          "status": "visually-reviewed",
+          "approvedOptions": [
+            "name_producer_776a8909.png"
+          ],
+          "reviewedAt": 1788719252.1405911
+        },
+        "prompt": "Paint one close head-and-shoulders portrait of Producer for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: Recovered the scene actor’s original mesh and textures. Modular bodies include their own skin, hair, beard/horns and equipped outfit; the shared base body alone does not identify a person.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\n@img3: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_3c2473e90e6fcfd055e4_reference.png",
+            "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/npc_humanmale_exitstageleft_nevillema.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/backer_humanmale_rickardjohansson.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          }
+        ],
+        "model": "seedream-4-5",
+        "latestCorrection": null,
+        "userCorrectionSource": null,
+        "archivedAt": 1789978248.8641415
+      }
+    ],
+    "latestCorrection": "2026-09-21 user note: the model looks very very different. Can we make sure he has the right glasses, hood and clothes?",
+    "userCorrectionSource": {
+      "file": "name_producer_776a8909.png",
+      "status": "minor-change",
+      "note": "the model looks very very different. Can we make sure he has the right glasses, hood and clothes?",
+      "updatedAt": 1789977924.541161
     }
   },
   "name_unknowncaller": {
@@ -8047,7 +8166,7 @@
     "eligible": true,
     "status": "brief-reviewed",
     "canon": "Sea-worn male HUMAN smuggler, the separate mixed-goods vendor by the Heoi docks. Huge smile, white teeth against thick black beard; clothes combine many cultures, colours and fabrics.",
-    "designChoices": "Middle-aged HUMAN man, warm weathered skin, long broad face of ordinary human proportions, very thick bushy black beard, white teeth in an enormous grin. Patterned teal scarf, rust-orange patchwork travel coat, indigo shirt, several mismatched fabrics. Sea-salt flecks in beard. No dwarf skull or exaggerated dwarf jaw.",
+    "designChoices": "Follow the recovered in-game model over the conflicting narration: lean weathered tan face, clean-shaven, black hair shaved at the sides and slicked back into a short ponytail. Charcoal rigger jumpsuit with tall collar, gray side panels, diagonal chest straps and red indicator light. Keeps the narrated broad white grin; painted finish and softly blurred Heoi waterfront background.",
     "evidence": [
       {
         "key": "54d3f03730303128060031df_0",
@@ -8067,19 +8186,11 @@
     "refs": [
       {
         "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_ca6c22e5309c46e60ce9_reference.png",
-        "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/npc_humanmale_hub_gin.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/npc_humanmale_hub_shyu.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+        "reason": "Primary likeness and costume evidence: shaved sides, slicked-back black hair with short ponytail, clean-shaven lean weathered face, charcoal rigger jumpsuit with tall collar, gray side panels, diagonal chest straps and red indicator light."
       }
     ],
-    "prompt": "Paint one close head-and-shoulders portrait of Smuggler for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: Verified against the user’s in-game screenshot: shaved sides and tied-back dark hair, clean-shaven face, dark rigger jumpsuit, shoulder straps and gloves. Scene appearance s4h6c4 with NPC_HK_Tech_RiggerJumpsuit. The prose describes a thick beard and colourful clothing, which conflict with the visible game model. The existing portrait followed the prose; its likeness needs correction against this model.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\n@img3: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
-    "model": "seedream-4-5",
+    "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+    "model": "imagen-nano-banana-2-flash",
     "nodeKeys": [
       "54d3f03730303128060031df_1",
       "54d3f03730303128060031df_3",
@@ -8111,11 +8222,12 @@
       "54c95ab4303031041b003010"
     ],
     "review": {
-      "status": "visually-reviewed",
+      "status": "agent-reviewed",
       "approvedOptions": [
         "name_smuggler_77b1c73a.png"
       ],
-      "reviewedAt": 1788719252.1409585
+      "reviewedAt": 1790430131.268725,
+      "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
     },
     "sourceModels": [
       {
@@ -8217,9 +8329,10 @@
       }
     ],
     "modelReview": {
-      "status": "reference-recovered",
-      "notes": "Verified against the user’s in-game screenshot: shaved sides and tied-back dark hair, clean-shaven face, dark rigger jumpsuit, shoulder straps and gloves. Scene appearance s4h6c4 with NPC_HK_Tech_RiggerJumpsuit. The prose describes a thick beard and colourful clothing, which conflict with the visible game model. The existing portrait followed the prose; its likeness needs correction against this model.",
-      "requiresPortraitReview": true
+      "status": "visually-reviewed",
+      "notes": "Compared with recovered scene appearance s4h6c4 (NPC_HK_Tech_RiggerJumpsuit): shaved sides, slicked-back ponytail, clean-shaven lean weathered tan face, tall-collared charcoal jumpsuit, gray side panels, diagonal straps, red indicator light and wrist band. Broad grin kept from narration. Painted finish, blurred Heoi waterfront background.",
+      "requiresPortraitReview": false,
+      "reviewedAt": 1790430131.268725
     },
     "modelRecovery": {
       "status": "awaiting-portrait-review",
@@ -8234,6 +8347,43 @@
           "reason": "warm merchant smile and painted fabric"
         }
       ]
+    },
+    "reviewHistory": [
+      {
+        "review": {
+          "status": "visually-reviewed",
+          "approvedOptions": [
+            "name_smuggler_77b1c73a.png"
+          ],
+          "reviewedAt": 1788719252.1409585
+        },
+        "prompt": "Paint one close head-and-shoulders portrait of Smuggler for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: Verified against the user’s in-game screenshot: shaved sides and tied-back dark hair, clean-shaven face, dark rigger jumpsuit, shoulder straps and gloves. Scene appearance s4h6c4 with NPC_HK_Tech_RiggerJumpsuit. The prose describes a thick beard and colourful clothing, which conflict with the visible game model. The existing portrait followed the prose; its likeness needs correction against this model.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\n@img3: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_ca6c22e5309c46e60ce9_reference.png",
+            "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/npc_humanmale_hub_gin.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/npc_humanmale_hub_shyu.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          }
+        ],
+        "model": "seedream-4-5",
+        "latestCorrection": null,
+        "userCorrectionSource": null,
+        "archivedAt": 1790430131.268725
+      }
+    ],
+    "latestCorrection": "2026-09-26 user note: needs to look more like model",
+    "userCorrectionSource": {
+      "file": "name_smuggler_77b1c73a.png",
+      "status": "minor-change",
+      "note": "needs to look more like model",
+      "updatedAt": 1790429840.2694466
     }
   },
   "name_merchant1": {
@@ -9776,7 +9926,7 @@
     "eligible": true,
     "status": "brief-reviewed",
     "canon": "Minh Vuong, human male owner of a Matrix materials shop in Whampoa, barely looks up from his PDA and sounds immensely bored.",
-    "designChoices": "Vietnamese-looking man in his forties, slim rectangular face, straight black hair neatly combed to the side, narrow tired eyes. Slate-blue shop jacket over a pale green shirt, simple thin rimless glasses and small electronics-tool clip. Bored closed-mouth expression, chin lowered, no giant headset.",
+    "designChoices": "Preserve the existing Asian face, narrow tired eyes, rectangular glasses, bored expression and matte painted finish. Completely bald scalp. Dark charcoal-teal decker jacket, broad lapels, olive-gray segmented underlayer and dark cross-body equipment strap with cyan modules, angular metal fittings and a blue-violet display. Keep the softly blurred dark background.",
     "evidence": [
       {
         "key": "5525b4c930636400170026cc_0",
@@ -9790,30 +9940,23 @@
     ],
     "refs": [
       {
-        "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_8befa2d4dacf60e06e2d_reference.png",
-        "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/npc_humanmale_falseflag_receptionist.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
-      },
-      {
-        "path": "games/shadowrun/app/portraits/hk/backer_humanmale_adamdettman.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+        "path": "games/srr-hk/portraits_ai/name_minhvuong_77749d3f.png",
+        "reason": "Preserve this Asian face, rectangular glasses, bored expression, painting style and blurred backdrop. Remove the hair and use the model-outfit description in the prompt."
       }
     ],
-    "prompt": "Paint one close head-and-shoulders portrait of Minh Vuong for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: Recovered the scene actor’s original mesh and textures. Modular bodies include their own skin, hair, beard/horns and equipped outfit; the shared base body alone does not identify a person.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\n@img3: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
-    "model": "seedream-4-5",
+    "prompt": "Edit this painted portrait of Minh Vuong, preserving his exact Asian facial identity, rectangular glasses, tired eyes, bored expression, lowered chin, skin tone and matte hand-painted style. Make him completely bald. Replace his blue shop jacket and pale shirt with his dark charcoal-teal DECKER JACKET: broad lapels, utility chest pockets, and an olive-gray segmented protective underlayer with small dark horizontal fastenings. IMPORTANT COSTUME DETAIL: a wide dark equipment strap starts at the shoulder on the LEFT SIDE OF THE PICTURE and descends diagonally across his chest toward the LOWER RIGHT corner. Near the upper LEFT shoulder it carries THREE clearly visible cyan-blue block-shaped equipment modules with silver-gray angular mounts, and a small rectangular blue-violet display. Further down the strap is a chunky rectangular silver-gray buckle. The modules sit on the LEFT side of the picture, not the right. This is practical cyberpunk computer equipment, not ammunition. Keep his head and shoulders relaxed, with the full bald scalp visible. Preserve the original softly blurred dark background and painterly rendering. No readable text, no extra people, no glossy photographic skin.",
+    "model": "imagen-nano-banana-2-flash",
     "nodeKeys": [
       "5525b4c930636400170026cc_0"
     ],
     "actorIds": [],
     "review": {
-      "status": "visually-reviewed",
+      "status": "agent-reviewed",
       "approvedOptions": [
         "name_minhvuong_77749d3f.png"
       ],
-      "reviewedAt": 1788719252.1411896
+      "reviewedAt": 1789762781.5357206,
+      "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
     },
     "sourceModels": [
       {
@@ -9905,9 +10048,10 @@
       }
     ],
     "modelReview": {
-      "status": "reference-recovered",
-      "notes": "Recovered the scene actor’s original mesh and textures. Modular bodies include their own skin, hair, beard/horns and equipped outfit; the shared base body alone does not identify a person.",
-      "requiresPortraitReview": true
+      "status": "visually-reviewed",
+      "notes": "Bald scalp and recovered decker outfit checked against the model. The existing Asian facial identity, rectangular glasses, bored expression and painted style remain the identity reference, per the user note.",
+      "requiresPortraitReview": false,
+      "reviewedAt": 1789762781.5357206
     },
     "modelRecovery": {
       "status": "awaiting-portrait-review",
@@ -9922,7 +10066,36 @@
           "reason": "subtle glasses and professional rendering, black hair and darker complexion"
         }
       ]
-    }
+    },
+    "reviewHistory": [
+      {
+        "review": {
+          "status": "visually-reviewed",
+          "approvedOptions": [
+            "name_minhvuong_77749d3f.png"
+          ],
+          "reviewedAt": 1788719252.1411896
+        },
+        "prompt": "Paint one close head-and-shoulders portrait of Minh Vuong for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: Recovered the scene actor’s original mesh and textures. Modular bodies include their own skin, hair, beard/horns and equipped outfit; the shared base body alone does not identify a person.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\n@img3: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_8befa2d4dacf60e06e2d_reference.png",
+            "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/npc_humanmale_falseflag_receptionist.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          },
+          {
+            "path": "games/shadowrun/app/portraits/hk/backer_humanmale_adamdettman.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          }
+        ],
+        "model": "seedream-4-5",
+        "archivedAt": 1789762781.5357206
+      }
+    ],
+    "latestCorrection": "2026-09-18 user note: not a minor change, but it doesn't look like the model at all. Let's give him the correct clothes and make him bald, but keep the asian face and how he looks now."
   },
   "name_tsangcommandocaptain": {
     "characterId": "name_tsangcommandocaptain",
@@ -11238,7 +11411,7 @@
     "eligible": true,
     "status": "brief-reviewed",
     "canon": "Second, drunk male Heoi smuggler chatting with his companion. Haggard, stubbly face and dirty synthleather clothing; smells strongly of alcohol.",
-    "designChoices": "Human Chinese-looking man in his forties with a broad rounded nose, heavy eyelids, uneven short black hair and several days of stubble. Cracked dark chocolate synthleather jacket over a faded mustard shirt. Slightly slack lopsided grin, ruddy cheeks, slumped shoulders. Distinct from the sharper-faced companion; no bottle obscuring the face.",
+    "designChoices": "Follow the recovered model likeness: older weathered angular face, medium brown skin, swept-back black hair, full gray beard and mustache. Dark brown coat with broad raised lapels, green fringed scarf and faded blue-teal shirt. Slightly drunken, overconfident expression; matte painted finish and softly blurred Heoi waterfront background.",
     "evidence": [
       {
         "key": "5585e03e626632881500678d_7",
@@ -11249,27 +11422,24 @@
     "refs": [
       {
         "path": "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKPoor_HumanMalePoorCivilian3_reference.png",
-        "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
-      },
-      {
-        "path": "games/srr-hk/portraits_ai/name_drunkheoismuggler_7792f8a7.png",
-        "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+        "reason": "Primary likeness and costume evidence: swept-back black hair, full gray beard, angular weathered face, dark coat, green scarf and blue-teal shirt."
       }
     ],
-    "prompt": "Paint one close head-and-shoulders portrait of Drunk Heoi Smuggler for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: The second member of the paired Transient3_Smuggler1/2 actors is labelled Transient. The dialogue identifies him as the first smuggler’s drunken companion; this association uses the paired scene labels and their adjacent placement.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
-    "model": "seedream-4-5",
+    "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: weathered angular face, medium brown skin, deep-set dark eyes, strong furrowed brows, swept-back black hair with a receding hairline, full thick gray beard and mustache, and the visible long facial creases/scars. Worn dark brown long coat with broad raised lapels, muted green fringed neck scarf, faded blue-teal shirt. He is an older drunken dockside smuggler, slightly slumped with heavy eyelids and a small crooked, overconfident smile, still recognizably this rugged man. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront street background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+    "model": "imagen-nano-banana-2-flash",
     "nodeKeys": [
       "5585e03e626632881500678d_7",
       "5585e03e626632881500678d_9"
     ],
     "actorIds": [],
     "review": {
-      "status": "visually-reviewed",
+      "status": "agent-reviewed",
       "approvedOptions": [
         "name_drunkheoismuggler_7792f8a7.png",
         "name_drunkheoismuggler_7ba8b9c3.png"
       ],
-      "reviewedAt": 1788781980.362909
+      "reviewedAt": 1789891194.1778936,
+      "note": "Prior candidate approvals retained. This new candidate has been checked by the agent and remains pending user review."
     },
     "sourceModels": [
       {
@@ -11317,16 +11487,17 @@
       }
     ],
     "modelReview": {
-      "status": "reference-recovered",
-      "notes": "The second member of the paired Transient3_Smuggler1/2 actors is labelled Transient. The dialogue identifies him as the first smuggler’s drunken companion; this association uses the paired scene labels and their adjacent placement.",
-      "requiresPortraitReview": true
+      "status": "visually-reviewed",
+      "notes": "Compared with recovered HumanMalePoorCivilian3 model: swept-back black hair, full gray beard, weathered angular face, dark coat, green scarf and blue-teal shirt. Matte painted finish and blurred Heoi background.",
+      "requiresPortraitReview": false,
+      "reviewedAt": 1789891194.1778936
     },
-    "latestCorrection": "Remove the odd pale glowing light patches and mottled bright spots from his forehead. Repaint that small forehead area as ordinary warm skin under the existing soft light, with subtle natural expression lines. Preserve the exact tipsy male face, laughing squint, dark wavy hair, moustache and stubble, brown leather jacket, mustard shirt, pose and painted background. Do not remove ordinary face shading or change his expression.",
+    "latestCorrection": "2026-09-20 user note: needs to look a lot more like the model",
     "userCorrectionSource": {
-      "file": "name_drunkheoismuggler_7792f8a7.png",
+      "file": "name_drunkheoismuggler_7ba8b9c3.png",
       "status": "minor-change",
-      "note": "he has some weird light artifacts on the forehead, they should be removed",
-      "updatedAt": 1788779763.7955344
+      "note": "needs to look a lot more like the model",
+      "updatedAt": 1789890735.4849815
     },
     "modelRecovery": {
       "status": "awaiting-portrait-review",
@@ -11337,7 +11508,39 @@
           "reason": "Edit target: this character’s existing portrait. Preserve identity and all details except the requested correction."
         }
       ]
-    }
+    },
+    "reviewHistory": [
+      {
+        "review": {
+          "status": "visually-reviewed",
+          "approvedOptions": [
+            "name_drunkheoismuggler_7792f8a7.png",
+            "name_drunkheoismuggler_7ba8b9c3.png"
+          ],
+          "reviewedAt": 1788781980.362909
+        },
+        "prompt": "Paint one close head-and-shoulders portrait of Drunk Heoi Smuggler for Shadowrun: Hong Kong. Use the recovered model reference(s) for visible face, hair, clothing and equipment. Source qualification: The second member of the paired Transient3_Smuggler1/2 actors is labelled Transient. The dialogue identifies him as the first smuggler’s drunken companion; this association uses the paired scene labels and their adjacent placement.\nKeep the character’s established identity, expression and narrative role. Where earlier painted portraits conflict with a confirmed individual model, correct the painted likeness. A group reference establishes costume only; preserve the narrated individual identity when its face is not identified.\n@img1: Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty.\n@img2: Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications.\nMatch the game’s painted portrait technique. One person, full head and shoulders, no T-pose, extra people, text, borders or watermark.",
+        "refs": [
+          {
+            "path": "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKPoor_HumanMalePoorCivilian3_reference.png",
+            "reason": "Recovered original game model. Match its visible appearance; see source notes for any group or identity uncertainty."
+          },
+          {
+            "path": "games/srr-hk/portraits_ai/name_drunkheoismuggler_7792f8a7.png",
+            "reason": "Painted style reference only. Do not copy this other character’s face, hair, beard or clothing; use the recovered model and its identity qualifications."
+          }
+        ],
+        "model": "seedream-4-5",
+        "latestCorrection": "Remove the odd pale glowing light patches and mottled bright spots from his forehead. Repaint that small forehead area as ordinary warm skin under the existing soft light, with subtle natural expression lines. Preserve the exact tipsy male face, laughing squint, dark wavy hair, moustache and stubble, brown leather jacket, mustard shirt, pose and painted background. Do not remove ordinary face shading or change his expression.",
+        "userCorrectionSource": {
+          "file": "name_drunkheoismuggler_7792f8a7.png",
+          "status": "minor-change",
+          "note": "he has some weird light artifacts on the forehead, they should be removed",
+          "updatedAt": 1788779763.7955344
+        },
+        "archivedAt": 1789891194.1778936
+      }
+    ]
   },
   "name_tsunamicaptain": {
     "characterId": "name_tsunamicaptain",

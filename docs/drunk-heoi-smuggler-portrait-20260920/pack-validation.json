@@ -1,0 +1,29 @@
+{
+  "characterId": "name_drunkheoismuggler",
+  "selected": "name_drunkheoismuggler_model_20260920.png",
+  "packedFile": "srrv_design_5ef31d65769fdfb8.png",
+  "sha256": "a2cf421899cc9636c0259b60a84a71789b69a501df33f1b9d220e654c363dd7c",
+  "size": [
+    424,
+    556
+  ],
+  "checkedRuntimeMappings": {
+    "workspace": {
+      "nodeKeys": 2,
+      "file": "srrv_design_5ef31d65769fdfb8.png",
+      "indexSha256": "27330ddb965fd81660323e27a58f2e95e1197f7c9ea159db1db68743848b1d73"
+    },
+    "installed": {
+      "nodeKeys": 2,
+      "file": "srrv_design_5ef31d65769fdfb8.png",
+      "indexSha256": "27330ddb965fd81660323e27a58f2e95e1197f7c9ea159db1db68743848b1d73"
+    }
+  },
+  "exactNodeKeys": [
+    "node:5585e03e626632881500678d_7",
+    "node:5585e03e626632881500678d_9"
+  ],
+  "nativePortraitProtected": true,
+  "builder": "games/shadowrun/tools/build_portraits.py, isolated Drunk Heoi Smuggler fixture",
+  "runtimeExecuted": false
+}

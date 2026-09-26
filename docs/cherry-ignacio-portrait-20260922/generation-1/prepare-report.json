@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-09-22T11:46:31.942Z",
+  "mode": "generate",
+  "generationEnabled": true,
+  "blockedRequests": [],
+  "blockedClicks": 0,
+  "steps": [],
+  "success": false,
+  "error": "Protocol error (Target.getBrowserContexts): Target closed",
+  "finishedAt": "2026-09-22T11:46:32.059Z"
+}

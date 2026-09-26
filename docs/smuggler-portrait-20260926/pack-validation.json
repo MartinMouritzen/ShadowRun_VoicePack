@@ -1,0 +1,53 @@
+{
+  "characterId": "name_smuggler",
+  "selected": "name_smuggler_model_20260926.png",
+  "packedFile": "srrv_design_dff3a7dfd5f78914.png",
+  "sha256": "0d85c23d27f9739fe3cf9ab71c9fad254bcf5e87902ddd0d0dcb9033744d4e33",
+  "size": [
+    424,
+    556
+  ],
+  "checkedRuntimeMappings": {
+    "workspace": {
+      "nodeKeys": 26,
+      "file": "srrv_design_dff3a7dfd5f78914.png",
+      "indexSha256": "27330ddb965fd81660323e27a58f2e95e1197f7c9ea159db1db68743848b1d73"
+    },
+    "installed": {
+      "nodeKeys": 26,
+      "file": "srrv_design_dff3a7dfd5f78914.png",
+      "indexSha256": "27330ddb965fd81660323e27a58f2e95e1197f7c9ea159db1db68743848b1d73"
+    }
+  },
+  "exactNodeKeys": [
+    "actor:54c95ab4303031041b003010",
+    "node:54d3f03730303128060031df_1",
+    "node:54d3f03730303128060031df_10",
+    "node:54d3f03730303128060031df_11",
+    "node:54d3f03730303128060031df_12",
+    "node:54d3f03730303128060031df_13",
+    "node:54d3f03730303128060031df_14",
+    "node:54d3f03730303128060031df_15",
+    "node:54d3f03730303128060031df_16",
+    "node:54d3f03730303128060031df_17",
+    "node:54d3f03730303128060031df_18",
+    "node:54d3f03730303128060031df_19",
+    "node:54d3f03730303128060031df_20",
+    "node:54d3f03730303128060031df_21",
+    "node:54d3f03730303128060031df_22",
+    "node:54d3f03730303128060031df_23",
+    "node:54d3f03730303128060031df_24",
+    "node:54d3f03730303128060031df_25",
+    "node:54d3f03730303128060031df_26",
+    "node:54d3f03730303128060031df_3",
+    "node:54d3f03730303128060031df_4",
+    "node:54d3f03730303128060031df_5",
+    "node:54d3f03730303128060031df_6",
+    "node:54d3f03730303128060031df_7",
+    "node:54d3f03730303128060031df_8",
+    "node:54d3f03730303128060031df_9"
+  ],
+  "nativePortraitProtected": true,
+  "builder": "games/shadowrun/tools/build_portraits.py, isolated Smuggler fixture",
+  "runtimeExecuted": false
+}

@@ -1,0 +1,42 @@
+{
+  "pickerChecks": [
+    {
+      "cid": "name_drunkheoismuggler",
+      "kind": "generated",
+      "segment": null,
+      "src": "/games/srr-hk/portraits_ai/name_drunkheoismuggler_model_20260920.png?v=name_drunkheoismuggler_model_20260920.png"
+    }
+  ],
+  "selectedPortrait": "name_drunkheoismuggler_model_20260920.png",
+  "selectedPortraitLoaded": true,
+  "modelSourceLoaded": true,
+  "designChoicesVisible": true,
+  "correctionVisible": true,
+  "promptMatches": true,
+  "model": "imagen-nano-banana-2-flash",
+  "references": [
+    "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKPoor_HumanMalePoorCivilian3_reference.png"
+  ],
+  "interceptedGeneration": {
+    "url": "http://localhost:3719/api/portrait/generate",
+    "body": {
+      "charId": "name_drunkheoismuggler",
+      "briefId": "name_drunkheoismuggler",
+      "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: weathered angular face, medium brown skin, deep-set dark eyes, strong furrowed brows, swept-back black hair with a receding hairline, full thick gray beard and mustache, and the visible long facial creases/scars. Worn dark brown long coat with broad raised lapels, muted green fringed neck scarf, faded blue-teal shirt. He is an older drunken dockside smuggler, slightly slumped with heavy eyelids and a small crooked, overconfident smile, still recognizably this rugged man. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront street background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+      "refs": [
+        "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKPoor_HumanMalePoorCivilian3_reference.png"
+      ],
+      "model": "imagen-nano-banana-2-flash",
+      "game": "srr-hk"
+    }
+  },
+  "realWrites": 0,
+  "errors": [],
+  "renderer": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "status": "hardware",
+    "ok": true,
+    "software": false
+  }
+}

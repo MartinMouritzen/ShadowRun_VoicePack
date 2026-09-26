@@ -1,0 +1,93 @@
+{
+  "status": 200,
+  "imageIndex": 0,
+  "body": {
+    "creation": {
+      "id": 3615523844,
+      "identifier": "dtbv2n3XSL",
+      "family": "a2ca259e-340b-4a6e-8dd9-e334ff9c159a",
+      "tool": "text-to-image",
+      "metadata": {
+        "inputPrompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: weathered angular face, medium brown skin, deep-set dark eyes, strong furrowed brows, swept-back black hair with a receding hairline, full thick gray beard and mustache, and the visible long facial creases/scars. Worn dark brown long coat with broad raised lapels, muted green fringed neck scarf, faded blue-teal shirt. He is an older drunken dockside smuggler, slightly slumped with heavy eyelids and a small crooked, overconfident smile, still recognizably this rugged man. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront street background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+        "aspectRatio": "3:4",
+        "mode": "imagen-nano-banana-2-flash",
+        "unlimited": true,
+        "smartPrompt": false,
+        "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: weathered angular face, medium brown skin, deep-set dark eyes, strong furrowed brows, swept-back black hair with a receding hairline, full thick gray beard and mustache, and the visible long facial creases/scars. Worn dark brown long coat with broad raised lapels, muted green fringed neck scarf, faded blue-teal shirt. He is an older drunken dockside smuggler, slightly slumped with heavy eyelids and a small crooked, overconfident smile, still recognizably this rugged man. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront street background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+        "seed": "319149",
+        "index": 0,
+        "width": 1536,
+        "height": 2048,
+        "tags": [
+          "3:4",
+          "imagen-nano-banana-2-flash",
+          "thinking-minimal"
+        ],
+        "thinkingLevel": "minimal",
+        "imageReferences": [
+          {
+            "image": "creation:Syz9FQnUb8",
+            "type": "reference",
+            "category": "image",
+            "label": "img1"
+          }
+        ],
+        "modifiers": [],
+        "transactionId": "36a096ae-6670-4add-b94a-d6c290b18a48",
+        "creditLedger": [
+          {
+            "type": "consume",
+            "occurredAt": "2026-09-20T07:56:22+00:00",
+            "transactionId": "36a096ae-6670-4add-b94a-d6c290b18a48",
+            "credits": 0,
+            "creditsEstimated": 75
+          }
+        ],
+        "creditLedgerTotals": {
+          "credits": 0,
+          "creditsEstimated": 75,
+          "unlimitedCredits": 75
+        },
+        "client_type": "pro_unlimited_relaxed",
+        "expectTime": 167,
+        "resolution": "2k",
+        "queue_priority": 1,
+        "source_metadata": {
+          "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: weathered angular face, medium brown skin, deep-set dark eyes, strong furrowed brows, swept-back black hair with a receding hairline, full thick gray beard and mustache, and the visible long facial creases/scars. Worn dark brown long coat with broad raised lapels, muted green fringed neck scarf, faded blue-teal shirt. He is an older drunken dockside smuggler, slightly slumped with heavy eyelids and a small crooked, overconfident smile, still recognizably this rugged man. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront street background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+          "mode": "imagen-nano-banana-2-flash",
+          "seed": 319149
+        },
+        "request_id": "glb-6b79ac30f8cdcbeebd261e85abb0af05",
+        "platform": "web",
+        "projects_folder_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4",
+        "projects_project_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4"
+      },
+      "url": null,
+      "raw": null,
+      "stored": false,
+      "folder": null,
+      "properties": null,
+      "preview": null,
+      "large_preview": null,
+      "public": 0,
+      "is_last": true,
+      "nsfw": false,
+      "created_at": "2026-09-20T07:56:22.000000Z",
+      "date_for_humans": "0 seconds ago",
+      "persisted": true,
+      "is_watermarked": false,
+      "status": "queued",
+      "user_id": 142384007,
+      "job": null,
+      "conversions": {
+        "svg": null,
+        "png": null
+      },
+      "expectTime": 167,
+      "visible": null,
+      "webUrl": "https://www.magnific.com/app/creation/dtbv2n3XSL",
+      "folder_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4",
+      "user_tags": []
+    }
+  }
+}

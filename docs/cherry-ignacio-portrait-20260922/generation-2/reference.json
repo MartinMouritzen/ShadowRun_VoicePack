@@ -1,0 +1,22 @@
+{
+  "source": "/mnt/c/dev/voices/Review/Cherry-Ignacio-20260922/model-reference.png",
+  "sha256": "e030635db4b2a25d15ec29a909b7c9bbb9f8ec6f2f198feda84de8d278833de6",
+  "preview": {
+    "width": 1560,
+    "height": 735,
+    "bytes": 297388,
+    "sha256": "e030635db4b2a25d15ec29a909b7c9bbb9f8ec6f2f198feda84de8d278833de6"
+  },
+  "identifier": "fHgBROXCDY",
+  "tool": "upload-reference",
+  "public": false,
+  "webUrl": "https://www.magnific.com/app/creation/fHgBROXCDY",
+  "references": [
+    {
+      "image": "creation:fHgBROXCDY",
+      "type": "reference",
+      "category": "image",
+      "label": "img1"
+    }
+  ]
+}

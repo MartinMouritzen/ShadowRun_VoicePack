@@ -1,0 +1,40 @@
+{
+  "state": "responded",
+  "request": {
+    "url": "https://www.magnific.com/app/api/start-tti-v2?lang=en_US&user_id=118993279",
+    "body": {
+      "mode": "imagen-nano-banana-2-flash",
+      "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+      "references": [
+        {
+          "image": "creation:p8bqPZuehw",
+          "type": "reference",
+          "category": "image",
+          "label": "img1"
+        }
+      ],
+      "num_images": 1,
+      "aspect_ratio": "3:4",
+      "color_palette": null,
+      "color_palette_id": null,
+      "variations": false,
+      "force_credits": false
+    },
+    "at": "2026-09-26T13:40:00.736Z"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "sexual": false,
+      "minors": false,
+      "variations": [],
+      "smartStyles": [],
+      "enhancer": [],
+      "family": "a2d6b26e-af90-4086-bed8-2607c9559f0c",
+      "available_slots": 24,
+      "limit": 24,
+      "force_credits": false,
+      "magnific_one_style_classification": null
+    }
+  }
+}

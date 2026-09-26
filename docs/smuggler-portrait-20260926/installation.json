@@ -1,0 +1,17 @@
+{
+  "installedAt": "20260926T134308Z",
+  "file": "/mnt/c/Program Files (x86)/Steam/steamapps/common/Shadowrun Hong Kong/BepInEx/plugins/SRRVoices/portraits/srrv_design_dff3a7dfd5f78914.png",
+  "backup": "/mnt/c/Program Files (x86)/Steam/steamapps/common/Shadowrun Hong Kong/VoicesBackups/smuggler-portrait-20260926T134308Z/srrv_design_dff3a7dfd5f78914.png",
+  "previousSha256": "0d85c23d27f9739fe3cf9ab71c9fad254bcf5e87902ddd0d0dcb9033744d4e33",
+  "installedSha256": "0d85c23d27f9739fe3cf9ab71c9fad254bcf5e87902ddd0d0dcb9033744d4e33",
+  "validatedSha256": "0d85c23d27f9739fe3cf9ab71c9fad254bcf5e87902ddd0d0dcb9033744d4e33",
+  "workspaceSha256": "0d85c23d27f9739fe3cf9ab71c9fad254bcf5e87902ddd0d0dcb9033744d4e33",
+  "size": [
+    424,
+    556
+  ],
+  "verifiedDialogueKeys": 26,
+  "restartRequired": true,
+  "gameRestarted": false,
+  "newMaster": "/home/mmo/dev/voices/games/srr-hk/portraits_ai/name_smuggler_model_20260926.png"
+}

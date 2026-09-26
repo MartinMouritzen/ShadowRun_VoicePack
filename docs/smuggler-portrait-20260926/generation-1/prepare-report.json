@@ -1,0 +1,593 @@
+{
+  "startedAt": "2026-09-26T13:39:54.257Z",
+  "mode": "generate",
+  "generationEnabled": true,
+  "blockedRequests": [
+    {
+      "method": "POST",
+      "url": "https://fpkph.cdnpk.net/flags/",
+      "at": "2026-09-26T13:39:56.129Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:39:56.433Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/broadcasting/auth",
+      "at": "2026-09-26T13:39:56.709Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:39:56.733Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:39:56.734Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://fpkph.cdnpk.net/flags/",
+      "at": "2026-09-26T13:39:57.084Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/broadcasting/auth",
+      "at": "2026-09-26T13:39:57.097Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/api/v2/ai/simulate-generation",
+      "at": "2026-09-26T13:39:58.049Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/api/v2/ai/simulate-generation",
+      "at": "2026-09-26T13:39:58.053Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:39:58.061Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/ccm/collect",
+      "at": "2026-09-26T13:39:58.973Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://ad.doubleclick.net/ccm/s/collect",
+      "at": "2026-09-26T13:39:58.973Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/rmkt/collect/845664086/",
+      "at": "2026-09-26T13:39:59.503Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://region1.analytics.google.com/g/collect",
+      "at": "2026-09-26T13:39:59.516Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://stats.g.doubleclick.net/g/collect",
+      "at": "2026-09-26T13:39:59.516Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/ccm/collect",
+      "at": "2026-09-26T13:39:59.525Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/ccm/collect",
+      "at": "2026-09-26T13:39:59.525Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/ccm/collect",
+      "at": "2026-09-26T13:39:59.525Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://ad.doubleclick.net/ccm/s/collect",
+      "at": "2026-09-26T13:39:59.526Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://t.co/1/i/adsctp",
+      "at": "2026-09-26T13:39:59.593Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.twitter.com/1/i/adsctp",
+      "at": "2026-09-26T13:39:59.593Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://alb.reddit.com/rp",
+      "at": "2026-09-26T13:39:59.596Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/845664086/",
+      "at": "2026-09-26T13:39:59.623Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/pagead/1p-conversion/845664086/",
+      "at": "2026-09-26T13:39:59.625Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.google.com/ccm/collect",
+      "at": "2026-09-26T13:39:59.701Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://ad.doubleclick.net/activity;src=15609471;type=audie0;cat=page_0;rcb=17;ord=2720396180311;npa=0;auiddc=1185240844.1789665490;u1=%2Fapp%2Fai-image-generator;u10=undefined;u11=null;u12=undefined;u3=https%3A%2F%2Fwww.magnific.com%2Fapp%2Fai-image-generator;u4=DK;u5=anonymous;u6=undefined;u7=undefined;u8=undefined;u9=118993279;uaa=x86;uab=64;uafvl=Google%2520Chrome%3B153.0.8010.50%7CNot_A%2520Brand%3B8.0.0.0%7CChromium%3B153.0.8010.50;uamb=0;uam=;uap=Windows;uapv=19.0.0;uaw=0;pscdl=noapi;frm=0;user_data_mode=a;_tu=KFA;gtm=45fe69n1v9226880544za200zd9226880544xecxf1;gcs=G111;gcd=13t3t3Z2t5l1;dma_cps=a;dma=1;dc_fmt=3;tag_exp=115938466~115938469~118897920~118897930~120213116~120385422~120469145~120469153;epver=2;em=tv.1;dc_random=1790429999_I7yhIUzZJGoSuW1jnYnBvrNV-TDOunEccg;~oref=https%3A%2F%2Fwww.magnific.com%2Fapp%2Fai-image-generator",
+      "at": "2026-09-26T13:39:59.721Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.facebook.com/tr/",
+      "at": "2026-09-26T13:39:59.885Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+      "at": "2026-09-26T13:40:00.019Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.tiktok.com/api/v2/pixel",
+      "at": "2026-09-26T13:40:00.023Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.tiktok.com/api/v2/pixel",
+      "at": "2026-09-26T13:40:00.023Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://px.ads.linkedin.com/wa/",
+      "at": "2026-09-26T13:40:00.252Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://px.ads.linkedin.com/wa/",
+      "at": "2026-09-26T13:40:00.263Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sdk.fra-02.braze.eu/api/v3/data/",
+      "at": "2026-09-26T13:40:00.371Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sdk.fra-02.braze.eu/api/v3/data/",
+      "at": "2026-09-26T13:40:00.377Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+      "at": "2026-09-26T13:40:00.564Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.facebook.com/tr/",
+      "at": "2026-09-26T13:40:00.578Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.facebook.com/tr/",
+      "at": "2026-09-26T13:40:00.652Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.facebook.com/tr/",
+      "at": "2026-09-26T13:40:00.750Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+      "at": "2026-09-26T13:40:00.903Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/broadcasting/auth",
+      "at": "2026-09-26T13:40:00.906Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/broadcasting/auth",
+      "at": "2026-09-26T13:40:00.913Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:40:00.916Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:40:00.920Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/api/v2/ai/simulate-generation",
+      "at": "2026-09-26T13:40:01.850Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:40:01.862Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://www.magnific.com/app/api/v2/ai/simulate-generation",
+      "at": "2026-09-26T13:40:03.507Z"
+    },
+    {
+      "method": "POST",
+      "url": "https://sentry.magnific.com/api/19/envelope/",
+      "at": "2026-09-26T13:40:03.518Z"
+    }
+  ],
+  "blockedClicks": 0,
+  "steps": [
+    "Non-headless Chrome minimized; hardware renderer verified.",
+    "Signed-in generator accessible while minimized.",
+    "Selected Google Nano Banana 2, 2K · Fast.",
+    "Unlimited ON verified in minimized Chrome.",
+    "One verified unlimited initialization accepted through the website."
+  ],
+  "renderer": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "status": "hardware",
+    "ok": true,
+    "software": false
+  },
+  "owner": {
+    "id": "60b4920e-5511-414e-ad54-fcb250c02faa",
+    "hostPid": 9892,
+    "runner": {
+      "pid": 4188490,
+      "platform": "linux",
+      "repo": "/home/mmo/dev/voices/games/shadowrun/docs/smuggler-portrait-20260926"
+    },
+    "startedAt": "2026-09-26T13:39:53.718Z",
+    "expiresAt": "2026-09-26T13:41:53.719Z",
+    "chromePid": 30224,
+    "profile": "C:\\Users\\marti\\AppData\\Local\\CodexMagnificBrowser",
+    "lease": "C:\\Users\\marti\\AppData\\Local\\Temp\\codex-graphics.lock"
+  },
+  "windowBefore": {
+    "bounds": {
+      "left": 10,
+      "top": 10,
+      "width": 1282,
+      "height": 722,
+      "windowState": "minimized"
+    }
+  },
+  "initial": {
+    "url": "https://www.magnific.com/app/ai-image-generator",
+    "model": "Google Nano Banana 2",
+    "quality": [],
+    "unlimited": "ON",
+    "unlimitedDisabled": "false",
+    "unlimitedNativeDisabled": false,
+    "generate": "Generate",
+    "generateDisabled": true,
+    "generateIcons": [
+      "ai-stars"
+    ],
+    "countGroup": "1",
+    "prompt": "",
+    "blockedClicks": 0
+  },
+  "referencePreview": {
+    "width": 1560,
+    "height": 735,
+    "bytes": 480177,
+    "sha256": "561c74a73197f65448d0b82a6c037a7630e5f7f3b25b0cd088d147f57a572ce3"
+  },
+  "referenceUploadSent": true,
+  "reference": {
+    "source": "/mnt/c/dev/voices/Review/Smuggler-20260926/model-reference.png",
+    "sha256": "561c74a73197f65448d0b82a6c037a7630e5f7f3b25b0cd088d147f57a572ce3",
+    "preview": {
+      "width": 1560,
+      "height": 735,
+      "bytes": 480177,
+      "sha256": "561c74a73197f65448d0b82a6c037a7630e5f7f3b25b0cd088d147f57a572ce3"
+    },
+    "identifier": "p8bqPZuehw",
+    "tool": "upload-reference",
+    "public": false,
+    "webUrl": "https://www.magnific.com/app/creation/p8bqPZuehw",
+    "references": [
+      {
+        "image": "creation:p8bqPZuehw",
+        "type": "reference",
+        "category": "image",
+        "label": "img1"
+      }
+    ]
+  },
+  "controlDetails": {
+    "unlimited": "<div><button type=\"button\" class=\"inline-flex items-center justify-center gap-2 font-medium transition duration-150 ease-in-out disabled:cursor-default disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface-border-alpha-1 active:outline-none text-nowrap h-8 text-xs bg-default-0 text-default-foreground-0 hover:bg-default-1 disabled:hover:bg-default-0 active:bg-default-2 disabled:active:bg-default-0 rounded-lg w-full px-2 py-2\" aria-disabled=\"false\" data-cy=\"unlimited-mode-toggle-button\" aria-haspopup=\"dialog\" aria-expanded=\"false\" aria-controls=\"\" data-state=\"closed\"><!----><div class=\"relative flex items-center gap-2\"><svg class=\"inline-block fill-current shrink-0 transition-colors size-4 text-surface-foreground-0\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#infinity\"></use></svg><span class=\"w-full font-semibold uppercase transition-colors duration-200 text-xs tracking-wide\">ON</span></div><!----></button></div>",
+    "generate": "<div class=\"group/generate relative w-full\"><button id=\"id-328f83d0-c025-4273-8087-1e4d9c9aac7a\" class=\"w-full text-primary-foreground-0 bg-primary-0 hover:bg-primary-1 min-h-fit h-10 px-4 text-sm font-normal rounded-lg flex items-center justify-center outline-none focus:outline-none transition-all duration-200 z-10\" type=\"button\" data-cy=\"generate-button\" data-state=\"closed\" data-grace-area-trigger=\"\"><!----><div class=\"w-full min-w-0\"><div class=\"flex w-full min-w-0 items-center justify-between\"><span class=\"mr-2 min-w-0 flex-1 truncate text-left\">Generate</span><span class=\"relative flex shrink-0 items-center justify-end\"><svg class=\"inline-block fill-current size-3.5 transition-all duration-200 ease-in-out absolute group-hover/generate:opacity-0\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#ai-stars\"></use></svg><div class=\"flex items-center justify-center gap-1 font-semibold whitespace-nowrap bg-piki-blue-700 text-white rounded-md h-5 text-2xs px-2 transition-all duration-200 ease-in-out -mr-2 opacity-0 group-hover/generate:opacity-100\" data-cy=\"credits-cost-badge\"><svg class=\"inline-block fill-current size-3.5\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#infinity\"></use></svg>Unlimited</div></span></div></div></button><!----></div>",
+    "decrease": "<div class=\"relative flex items-center justify-between gap-0.5 rounded-lg bg-default-0 px-1.5\" role=\"group\" data-cy=\"image-number-of-images-input\"><button type=\"button\" class=\"inline-flex items-center justify-center transition duration-150 ease-in-out disabled:cursor-default disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface-border-alpha-1 active:outline-none size-4 text-[10px] bg-ghost-0 text-ghost-foreground-0 hover:bg-ghost-1 disabled:hover:bg-ghost-0 active:bg-ghost-2 disabled:active:bg-ghost-0 rounded shrink-0 pointer-events-none opacity-50\" disabled=\"\" data-cy=\"decrease-number-images-button\"><span class=\"inline-flex shrink-0 items-center justify-center size-3 [&amp;&gt;*]:h-full [&amp;&gt;*]:w-full [&amp;_svg]:h-full [&amp;_svg]:w-full\"><svg class=\"inline-block size-4.5 fill-current h-3.5 w-3.5\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#minus-small\"></use></svg></span></button><span class=\"w-4 text-center text-xs text-surface-foreground-0\" data-cy=\"number-images-value\" aria-hidden=\"true\">1</span><span class=\"sr-only\" role=\"status\" aria-live=\"polite\" data-cy=\"number-images-announcement\">1</span><button type=\"button\" class=\"inline-flex items-center justify-center transition duration-150 ease-in-out disabled:cursor-default disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface-border-alpha-1 active:outline-none size-4 text-[10px] bg-ghost-0 text-ghost-foreground-0 hover:bg-ghost-1 disabled:hover:bg-ghost-0 active:bg-ghost-2 disabled:active:bg-ghost-0 rounded shrink-0 pointer-events-none opacity-50\" disabled=\"\" data-cy=\"increase-number-images-button\"><span class=\"inline-flex shrink-0 items-center justify-center size-3 [&amp;&gt;*]:h-full [&amp;&gt;*]:w-full [&amp;_svg]:h-full [&amp;_svg]:w-full\"><svg class=\"inline-block size-4.5 fill-current h-3.5 w-3.5\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#plus-small\"></use></svg></span></button></div>",
+    "increase": "<div class=\"relative flex items-center justify-between gap-0.5 rounded-lg bg-default-0 px-1.5\" role=\"group\" data-cy=\"image-number-of-images-input\"><button type=\"button\" class=\"inline-flex items-center justify-center transition duration-150 ease-in-out disabled:cursor-default disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface-border-alpha-1 active:outline-none size-4 text-[10px] bg-ghost-0 text-ghost-foreground-0 hover:bg-ghost-1 disabled:hover:bg-ghost-0 active:bg-ghost-2 disabled:active:bg-ghost-0 rounded shrink-0 pointer-events-none opacity-50\" disabled=\"\" data-cy=\"decrease-number-images-button\"><span class=\"inline-flex shrink-0 items-center justify-center size-3 [&amp;&gt;*]:h-full [&amp;&gt;*]:w-full [&amp;_svg]:h-full [&amp;_svg]:w-full\"><svg class=\"inline-block size-4.5 fill-current h-3.5 w-3.5\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#minus-small\"></use></svg></span></button><span class=\"w-4 text-center text-xs text-surface-foreground-0\" data-cy=\"number-images-value\" aria-hidden=\"true\">1</span><span class=\"sr-only\" role=\"status\" aria-live=\"polite\" data-cy=\"number-images-announcement\">1</span><button type=\"button\" class=\"inline-flex items-center justify-center transition duration-150 ease-in-out disabled:cursor-default disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-surface-border-alpha-1 active:outline-none size-4 text-[10px] bg-ghost-0 text-ghost-foreground-0 hover:bg-ghost-1 disabled:hover:bg-ghost-0 active:bg-ghost-2 disabled:active:bg-ghost-0 rounded shrink-0 pointer-events-none opacity-50\" disabled=\"\" data-cy=\"increase-number-images-button\"><span class=\"inline-flex shrink-0 items-center justify-center size-3 [&amp;&gt;*]:h-full [&amp;&gt;*]:w-full [&amp;_svg]:h-full [&amp;_svg]:w-full\"><svg class=\"inline-block size-4.5 fill-current h-3.5 w-3.5\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\"><use xlink:href=\"/svg-sprite/sprite/b4a5f7323825ffec0769443befb73dbb.svg#plus-small\"></use></svg></span></button></div>"
+  },
+  "final": {
+    "url": "https://www.magnific.com/app/ai-image-generator",
+    "model": "Google Nano Banana 2",
+    "quality": [
+      "2K · Fast"
+    ],
+    "unlimited": "ON",
+    "unlimitedDisabled": "false",
+    "unlimitedNativeDisabled": false,
+    "generate": "Generate\nUnlimited",
+    "generateDisabled": false,
+    "generateIcons": [
+      "ai-stars",
+      "infinity"
+    ],
+    "countGroup": "1",
+    "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+    "blockedClicks": 0
+  },
+  "windowAfter": {
+    "bounds": {
+      "left": 10,
+      "top": 10,
+      "width": 1282,
+      "height": 722,
+      "windowState": "minimized"
+    }
+  },
+  "success": true,
+  "submittedRequest": {
+    "url": "https://www.magnific.com/app/api/start-tti-v2?lang=en_US&user_id=118993279",
+    "body": {
+      "mode": "imagen-nano-banana-2-flash",
+      "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+      "references": [
+        {
+          "image": "creation:p8bqPZuehw",
+          "type": "reference",
+          "category": "image",
+          "label": "img1"
+        }
+      ],
+      "num_images": 1,
+      "aspect_ratio": "3:4",
+      "color_palette": null,
+      "color_palette_id": null,
+      "variations": false,
+      "force_credits": false
+    },
+    "at": "2026-09-26T13:40:00.736Z"
+  },
+  "preSubmitProof": {
+    "references": 1,
+    "model": "Google Nano Banana 2",
+    "quality": "2K · Fast",
+    "unlimited": "ON",
+    "count": 1,
+    "button": "Generate\nUnlimited"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "sexual": false,
+      "minors": false,
+      "variations": [],
+      "smartStyles": [],
+      "enhancer": [],
+      "family": "a2d6b26e-af90-4086-bed8-2607c9559f0c",
+      "available_slots": 24,
+      "limit": 24,
+      "force_credits": false,
+      "magnific_one_style_classification": null
+    }
+  },
+  "renderCandidate": {
+    "url": "https://ak-data.magnific.com/app/api/render/v4",
+    "queryKeys": [
+      "lang",
+      "user_id"
+    ],
+    "hash": "9ee137c2e6360415841edf1202c6d5f86e3cb975adf0345fdefe85a6ffe7c4df",
+    "body": {
+      "tool": "text-to-image",
+      "mode": "imagen-nano-banana-2-flash",
+      "family": "a2d6b26e-af90-4086-bed8-2607c9559f0c",
+      "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+      "negative_prompt": null,
+      "width": 1536,
+      "height": 2048,
+      "seed": 1104670,
+      "aspect_ratio": "3:4",
+      "resolution": "2k",
+      "thinking_level": "minimal",
+      "use_google_search_tool": false,
+      "image_references": [
+        {
+          "image": "creation:p8bqPZuehw",
+          "type": "reference",
+          "category": "image",
+          "label": "img1"
+        }
+      ],
+      "request_token": "[redacted]",
+      "force_credits": false,
+      "metadata": {
+        "inputPrompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+        "aspectRatio": "3:4",
+        "mode": "imagen-nano-banana-2-flash",
+        "unlimited": true,
+        "smartPrompt": false
+      },
+      "smart_prompt": false,
+      "image_index": 0,
+      "num_images": 1
+    }
+  },
+  "renderCandidates": [
+    {
+      "url": "https://ak-data.magnific.com/app/api/render/v4",
+      "queryKeys": [
+        "lang",
+        "user_id"
+      ],
+      "hash": "9ee137c2e6360415841edf1202c6d5f86e3cb975adf0345fdefe85a6ffe7c4df",
+      "body": {
+        "tool": "text-to-image",
+        "mode": "imagen-nano-banana-2-flash",
+        "family": "a2d6b26e-af90-4086-bed8-2607c9559f0c",
+        "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+        "negative_prompt": null,
+        "width": 1536,
+        "height": 2048,
+        "seed": 1104670,
+        "aspect_ratio": "3:4",
+        "resolution": "2k",
+        "thinking_level": "minimal",
+        "use_google_search_tool": false,
+        "image_references": [
+          {
+            "image": "creation:p8bqPZuehw",
+            "type": "reference",
+            "category": "image",
+            "label": "img1"
+          }
+        ],
+        "request_token": "[redacted]",
+        "force_credits": false,
+        "metadata": {
+          "inputPrompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+          "aspectRatio": "3:4",
+          "mode": "imagen-nano-banana-2-flash",
+          "unlimited": true,
+          "smartPrompt": false
+        },
+        "smart_prompt": false,
+        "image_index": 0,
+        "num_images": 1
+      }
+    }
+  ],
+  "renderSent": true,
+  "renderResponses": [
+    {
+      "status": 200,
+      "imageIndex": 0,
+      "body": {
+        "creation": {
+          "id": 3645686175,
+          "identifier": "gOnzhq9SXO",
+          "family": "a2d6b26e-af90-4086-bed8-2607c9559f0c",
+          "tool": "text-to-image",
+          "metadata": {
+            "mode": "imagen-nano-banana-2-flash",
+            "seed": "1104670",
+            "slug": "imagen-nano-banana-2-flash",
+            "tags": [
+              "3:4",
+              "imagen-nano-banana-2-flash",
+              "thinking-minimal"
+            ],
+            "index": 0,
+            "width": 1536,
+            "height": 2048,
+            "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+            "enhancer": null,
+            "platform": "web",
+            "modelName": "Google Nano Banana 2",
+            "modifiers": [],
+            "unlimited": true,
+            "expectTime": 29,
+            "request_id": "glb-ae4627a5bcfba320f0d9aaa211c05c04",
+            "resolution": "2k",
+            "aspectRatio": "3:4",
+            "client_type": "pro_unlimited_fast",
+            "inputPrompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+            "smartPrompt": false,
+            "content_slot": null,
+            "creditLedger": [
+              {
+                "type": "consume",
+                "credits": 0,
+                "occurredAt": "2026-09-26T13:40:03+00:00",
+                "transactionId": "ab42219c-e54b-4385-a1df-915ff267deef",
+                "creditsEstimated": 75
+              }
+            ],
+            "thinkingLevel": "minimal",
+            "transactionId": "ab42219c-e54b-4385-a1df-915ff267deef",
+            "queue_priority": 1,
+            "imageReferences": [
+              {
+                "type": "image",
+                "image": "creation:p8bqPZuehw",
+                "label": "img1",
+                "category": "image"
+              }
+            ],
+            "source_metadata": {
+              "mode": "imagen-nano-banana-2-flash",
+              "seed": 1104670,
+              "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame."
+            },
+            "creditLedgerTotals": {
+              "credits": 0,
+              "creditsEstimated": 75,
+              "unlimitedCredits": 75
+            },
+            "projects_folder_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4",
+            "projects_project_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4"
+          },
+          "url": null,
+          "raw": null,
+          "stored": false,
+          "folder": null,
+          "properties": null,
+          "preview": null,
+          "large_preview": null,
+          "public": 0,
+          "is_last": 1,
+          "nsfw": false,
+          "created_at": "2026-09-26T13:40:03.000000Z",
+          "date_for_humans": "1 second ago",
+          "persisted": true,
+          "is_watermarked": false,
+          "status": "processing",
+          "user_id": 142384007,
+          "job": null,
+          "conversions": {
+            "svg": null,
+            "png": null
+          },
+          "expectTime": 29,
+          "visible": 1,
+          "webUrl": "https://www.magnific.com/app/creation/gOnzhq9SXO",
+          "folder_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4",
+          "user_tags": []
+        }
+      }
+    }
+  ],
+  "postProbeText": "Personal project\nShare\nImage\nVideo\nAudio\nSpaces\nDesign\n3D\nFlows\n\nTools\n\nImage Generator\n\nSave\nMODEL\nGoogle Nano Banana 2\nREFERENCES\n\n1/14\n\nStyle\nDrop here\nCharacter\nDrop here\n@img1\nDrop here\nEdit\nAdd\nDrop here\nPROMPT\nCreate a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.\nAI prompt\n1\n1\n3:4\n2K · Fast\nON\nGenerate\nUnlimited\n\nUnlimited generations\n\nCreations\nMy templates\nAcademy\nLayout\nFilters\nCreate a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.\n3:4\ngoogle nano banana 2\nthinking fast\n\nnow\n\nA vast rainforest canopy far below seen from high above at night, filling the ENTIRE image edge to edge: a dark rolling sea of fern crowns and broad leaves with hundreds of small glowing lantern fruits scattered through it in every colour of the rainbow, red, orange, yellow, green, cyan, blue and violet, faint mist in the hollows. Seen from directly overhead, exactly like a satellite photograph or a map: the camera points straight down at 90 degrees like a drone hovering above the centre, so only the top surfaces are visible. No s",
+  "finishedAt": "2026-09-26T13:40:06.244Z"
+}

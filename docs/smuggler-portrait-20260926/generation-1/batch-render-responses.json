@@ -1,0 +1,99 @@
+[
+  {
+    "status": 200,
+    "imageIndex": 0,
+    "body": {
+      "creation": {
+        "id": 3645686175,
+        "identifier": "gOnzhq9SXO",
+        "family": "a2d6b26e-af90-4086-bed8-2607c9559f0c",
+        "tool": "text-to-image",
+        "metadata": {
+          "mode": "imagen-nano-banana-2-flash",
+          "seed": "1104670",
+          "slug": "imagen-nano-banana-2-flash",
+          "tags": [
+            "3:4",
+            "imagen-nano-banana-2-flash",
+            "thinking-minimal"
+          ],
+          "index": 0,
+          "width": 1536,
+          "height": 2048,
+          "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+          "enhancer": null,
+          "platform": "web",
+          "modelName": "Google Nano Banana 2",
+          "modifiers": [],
+          "unlimited": true,
+          "expectTime": 29,
+          "request_id": "glb-ae4627a5bcfba320f0d9aaa211c05c04",
+          "resolution": "2k",
+          "aspectRatio": "3:4",
+          "client_type": "pro_unlimited_fast",
+          "inputPrompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame.",
+          "smartPrompt": false,
+          "content_slot": null,
+          "creditLedger": [
+            {
+              "type": "consume",
+              "credits": 0,
+              "occurredAt": "2026-09-26T13:40:03+00:00",
+              "transactionId": "ab42219c-e54b-4385-a1df-915ff267deef",
+              "creditsEstimated": 75
+            }
+          ],
+          "thinkingLevel": "minimal",
+          "transactionId": "ab42219c-e54b-4385-a1df-915ff267deef",
+          "queue_priority": 1,
+          "imageReferences": [
+            {
+              "type": "image",
+              "image": "creation:p8bqPZuehw",
+              "label": "img1",
+              "category": "image"
+            }
+          ],
+          "source_metadata": {
+            "mode": "imagen-nano-banana-2-flash",
+            "seed": 1104670,
+            "prompt": "Create a single painted dialogue portrait for Shadowrun Hong Kong of the man in the reference model sheet. Match his likeness and clothing closely: lean angular weathered face with deep lines, warm tan skin, dark brown brows, clean-shaven with no beard or mustache. Black hair shaved close at the sides, the top slicked straight back into a short ponytail at the back of the head. Charcoal-black rigger jumpsuit with a tall stiff upturned collar, gray side panels, black diagonal utility straps across the chest and a small glowing red indicator light on the upper chest strap. He is a sea-worn dockside smuggler and vendor, grinning broadly with white teeth, friendly but a little spooked. Head-and-upper-chest portrait, relaxed three-quarter pose with arms down. Traditional textured digital painting matching a gritty roleplaying-game dialogue portrait, natural matte skin and fabric, restrained highlights. Softly blurred dark Heoi waterfront background with subdued teal and amber lights. One person, no model sheet, no text, no frame."
+          },
+          "creditLedgerTotals": {
+            "credits": 0,
+            "creditsEstimated": 75,
+            "unlimitedCredits": 75
+          },
+          "projects_folder_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4",
+          "projects_project_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4"
+        },
+        "url": null,
+        "raw": null,
+        "stored": false,
+        "folder": null,
+        "properties": null,
+        "preview": null,
+        "large_preview": null,
+        "public": 0,
+        "is_last": 1,
+        "nsfw": false,
+        "created_at": "2026-09-26T13:40:03.000000Z",
+        "date_for_humans": "1 second ago",
+        "persisted": true,
+        "is_watermarked": false,
+        "status": "processing",
+        "user_id": 142384007,
+        "job": null,
+        "conversions": {
+          "svg": null,
+          "png": null
+        },
+        "expectTime": 29,
+        "visible": 1,
+        "webUrl": "https://www.magnific.com/app/creation/gOnzhq9SXO",
+        "folder_reference": "3a7ff3d6-ff21-4582-8799-526f0d9b4cb4",
+        "user_tags": []
+      }
+    }
+  }
+]

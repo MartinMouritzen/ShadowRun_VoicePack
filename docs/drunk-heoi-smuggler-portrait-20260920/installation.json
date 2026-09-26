@@ -1,0 +1,17 @@
+{
+  "installedAt": "20260920T080033Z",
+  "file": "/mnt/c/Program Files (x86)/Steam/steamapps/common/Shadowrun Hong Kong/BepInEx/plugins/SRRVoices/portraits/srrv_design_5ef31d65769fdfb8.png",
+  "backup": "/mnt/c/Program Files (x86)/Steam/steamapps/common/Shadowrun Hong Kong/VoicesBackups/drunk-heoi-smuggler-portrait-20260920T080033Z/srrv_design_5ef31d65769fdfb8.png",
+  "previousSha256": "9fd703e777aafc471227324fffaf2068ac4be2c32b8df02f862a61eb99ad94a1",
+  "installedSha256": "a2cf421899cc9636c0259b60a84a71789b69a501df33f1b9d220e654c363dd7c",
+  "validatedSha256": "a2cf421899cc9636c0259b60a84a71789b69a501df33f1b9d220e654c363dd7c",
+  "workspaceSha256": "a2cf421899cc9636c0259b60a84a71789b69a501df33f1b9d220e654c363dd7c",
+  "size": [
+    424,
+    556
+  ],
+  "verifiedDialogueKeys": 2,
+  "restartRequired": true,
+  "gameRestarted": false,
+  "newMaster": "/home/mmo/dev/voices/games/srr-hk/portraits_ai/name_drunkheoismuggler_model_20260920.png"
+}

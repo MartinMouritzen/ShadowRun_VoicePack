@@ -1,0 +1,42 @@
+{
+  "pickerChecks": [
+    {
+      "cid": "name_cherryignacio",
+      "kind": "generated",
+      "segment": null,
+      "src": "/games/srr-hk/portraits_ai/name_cherryignacio_model_20260922.png?v=name_cherryignacio_model_20260922.png"
+    }
+  ],
+  "selectedPortrait": "name_cherryignacio_model_20260922.png",
+  "selectedPortraitLoaded": true,
+  "modelSourceLoaded": true,
+  "designChoicesVisible": true,
+  "correctionVisible": true,
+  "promptMatches": true,
+  "model": "imagen-nano-banana-2-flash",
+  "references": [
+    "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKCivilians_OrkFemaleCivilian_reference.png"
+  ],
+  "interceptedGeneration": {
+    "url": "http://localhost:3719/api/portrait/generate",
+    "body": {
+      "charId": "name_cherryignacio",
+      "briefId": "name_cherryignacio",
+      "prompt": "Paint one close head-and-upper-chest dialogue portrait of Cherry Ignacio for Shadowrun Hong Kong. Follow the supplied recovered game model for her visible likeness, hairstyle and outfit. She is an adult Filipina female ork in her forties, short and sturdy, warm medium-brown skin, broad nose, prominent pointed ears and two small lower tusks, distinctly feminine face with rounded cheeks and a sharp challenging protective expression, chin slightly raised. Match the model hair: short dark blue-black asymmetrical swept hair with a strong burgundy-red streak across the long side-swept fringe and swept-up crown. Match the blue-gray high standing collar short-sleeved tunic with angular black shoulder patches and broad asymmetrical black diagonal torso panel, made of practical matte leather. Her story specifically describes massive chrome cybernetic hands: show the upper part of one substantial chrome fist at the lower edge of the portrait without obscuring her face or costume. No facial cyberware. Relaxed three-quarter dialogue pose, whole head and ears visible. Hand-painted gritty roleplaying-game portrait with textured brushwork and restrained highlights. Softly blurred Heoi waterfront street background with subdued teal and warm lights. Single person, no T-pose, no model sheet, no text, border or watermark.",
+      "refs": [
+        "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKCivilians_OrkFemaleCivilian_reference.png"
+      ],
+      "model": "imagen-nano-banana-2-flash",
+      "game": "srr-hk"
+    }
+  },
+  "realWrites": 0,
+  "errors": [],
+  "renderer": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5080 (0x00002C02) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "vendor": "Google Inc. (NVIDIA)",
+    "status": "hardware",
+    "ok": true,
+    "software": false
+  }
+}

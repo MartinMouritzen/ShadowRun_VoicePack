@@ -58,9 +58,14 @@
   },
   "name_cherryignacio": {
     "name_cherryignacio_776b04e0.png": {
-      "status": "good",
-      "note": "",
-      "updatedAt": 1788783829.8333783
+      "status": "minor-change",
+      "note": "doesn't look like the model.",
+      "updatedAt": 1790077509.7614636
+    },
+    "name_cherryignacio_model_20260922.png": {
+      "status": "unreviewed",
+      "note": "New model-likeness revision. Existing candidate notes are unchanged.",
+      "updatedAt": 1790078608.5306666
     }
   },
   "name_chowsangtsui": {
@@ -166,9 +171,14 @@
       "updatedAt": 1788779763.7955344
     },
     "name_drunkheoismuggler_7ba8b9c3.png": {
-      "status": "good",
-      "note": "",
-      "updatedAt": 1788784217.8778417
+      "status": "minor-change",
+      "note": "needs to look a lot more like the model",
+      "updatedAt": 1789890735.4849815
+    },
+    "name_drunkheoismuggler_model_20260920.png": {
+      "status": "unreviewed",
+      "note": "New model-likeness revision. Existing candidate notes are unchanged.",
+      "updatedAt": 1789891194.1778936
     }
   },
   "name_dwarftransient": {
@@ -514,9 +524,24 @@
   },
   "name_kitchenmanager": {
     "name_kitchenmanager_7787059a.png": {
-      "status": "good",
-      "note": "",
-      "updatedAt": 1788780233.128862
+      "status": "minor-change",
+      "note": "can you make this character look like a high pitched almost comical yelling voice would fit him?",
+      "updatedAt": 1790083052.9265175
+    },
+    "name_kitchenmanager_expression_20260922.png": {
+      "status": "unreviewed",
+      "note": "Subtle comic expression revision matched to the user-described voice. Existing candidate notes are unchanged.",
+      "updatedAt": 1790083486.2965875
+    },
+    "name_kitchenmanager_bold_character_20260922.png": {
+      "status": "minor-change",
+      "note": "User approved the character and requested more background blur and a blue-ish palette.",
+      "updatedAt": 1790085007.5341601
+    },
+    "name_kitchenmanager_bold_20260922.png": {
+      "status": "unreviewed",
+      "note": "Subtle comic expression revision matched to the user-described voice. Existing candidate notes are unchanged.",
+      "updatedAt": 1790085007.5341601
     }
   },
   "name_kitchenworker": {
@@ -676,9 +701,14 @@
   },
   "name_minhvuong": {
     "name_minhvuong_77749d3f.png": {
-      "status": "good",
-      "note": "",
-      "updatedAt": 1788780593.381751
+      "status": "minor-change",
+      "note": "not a minor change, but it doesn't look like the model at all. Let's give him the correct clothes and make him bald, but keep the asian face and how he looks now.",
+      "updatedAt": 1789761032.973959
+    },
+    "name_minhvuong_model_20260918.png": {
+      "status": "unreviewed",
+      "note": "New bald and model-outfit revision, preserving the face as requested. Existing candidate note is unchanged.",
+      "updatedAt": 1789762781.5357206
     }
   },
   "name_mitsuhamacorporate": {
@@ -859,9 +889,14 @@
   },
   "name_producer": {
     "name_producer_776a8909.png": {
-      "status": "good",
-      "note": "",
-      "updatedAt": 1788780770.4416838
+      "status": "minor-change",
+      "note": "the model looks very very different. Can we make sure he has the right glasses, hood and clothes?",
+      "updatedAt": 1789977924.541161
+    },
+    "name_producer_model_20260921.png": {
+      "status": "unreviewed",
+      "note": "New model-likeness revision. Existing candidate notes are unchanged.",
+      "updatedAt": 1789978248.8641415
     }
   },
   "bark:Rapid Response Tsang  Mage": {
@@ -1278,9 +1313,14 @@
   },
   "name_smuggler": {
     "name_smuggler_77b1c73a.png": {
-      "status": "good",
-      "note": "",
-      "updatedAt": 1788784491.97524
+      "status": "minor-change",
+      "note": "needs to look more like model",
+      "updatedAt": 1790429840.2694466
+    },
+    "name_smuggler_model_20260926.png": {
+      "status": "unreviewed",
+      "note": "New model-likeness revision. Existing candidate notes are unchanged.",
+      "updatedAt": 1790430131.268725
     }
   },
   "name_stallvendor": {

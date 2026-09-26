@@ -2001,13 +2001,14 @@
   },
   "name_producer": {
     "file": "name_producer_776a8909.png",
-    "action": "keep",
+    "action": "replace",
     "status": "agent-reviewed",
-    "note": "Curly hair, rounder cheeks and open shirt distinguish producer",
-    "checkedAt": 1788774576.0723116,
+    "recommendedFile": "name_producer_model_20260921.png",
+    "note": "the model looks very very different. Can we make sure he has the right glasses, hood and clothes?",
+    "replacementReview": "Compared with recovered scene actor: red rectangular illuminated glasses, embossed raised hood, black broad-lapelled coat, burgundy waistcoat, black shirt and red tie. Painted finish and blurred party background.",
+    "checkedAt": 1789978248.8641415,
     "referencesChecked": [
-      "games/shadowrun/app/portraits/hk/npc_humanmale_exitstageleft_nevillema.png",
-      "games/shadowrun/app/portraits/hk/backer_humanmale_rickardjohansson.png"
+      "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_3c2473e90e6fcfd055e4_reference.png"
     ]
   },
   "bark:New Civilian@queue_bouncer": {
@@ -2168,13 +2169,15 @@
   },
   "name_minhvuong": {
     "file": "name_minhvuong_77749d3f.png",
-    "action": "keep",
+    "action": "replace",
     "status": "agent-reviewed",
-    "note": "Black neat hair, rectangular glasses and narrower eyes distinguish Minh",
-    "checkedAt": 1788774576.072317,
+    "recommendedFile": "name_minhvuong_model_20260918.png",
+    "note": "not a minor change, but it doesn't look like the model at all. Let's give him the correct clothes and make him bald, but keep the asian face and how he looks now.",
+    "replacementReview": "Bald scalp and recovered decker outfit checked against the model. The existing Asian facial identity, rectangular glasses, bored expression and painted style remain the identity reference, per the user note.",
+    "checkedAt": 1789762781.5357206,
     "referencesChecked": [
-      "games/shadowrun/app/portraits/hk/npc_humanmale_falseflag_receptionist.png",
-      "games/shadowrun/app/portraits/hk/backer_humanmale_adamdettman.png"
+      "games/srr-hk/portraits_ai/name_minhvuong_77749d3f.png",
+      "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_8befa2d4dacf60e06e2d_reference.png"
     ]
   },
   "name_tsanghumanmaintenanceworker": {
@@ -2200,40 +2203,16 @@
     ]
   },
   "name_drunkheoismuggler": {
-    "file": "name_drunkheoismuggler_7792f8a7.png",
+    "file": "name_drunkheoismuggler_7ba8b9c3.png",
     "action": "replace",
     "status": "agent-reviewed",
-    "note": "New version prepared from your correction notes.",
-    "checkedAt": 1788781548.4949844,
+    "recommendedFile": "name_drunkheoismuggler_model_20260920.png",
+    "note": "needs to look a lot more like the model",
+    "replacementReview": "Compared with recovered HumanMalePoorCivilian3 model: swept-back black hair, full gray beard, weathered angular face, dark coat, green scarf and blue-teal shirt. Matte painted finish and blurred Heoi background.",
+    "checkedAt": 1789891194.1778936,
     "referencesChecked": [
-      "games/shadowrun/app/portraits/hk/npc_humanmale_grendel_porterlam.png",
-      "games/shadowrun/app/portraits/hk/backer_humanmale_matthewdimalanta.png"
-    ],
-    "history": [
-      {
-        "file": "name_drunkheoismuggler_7792f8a7.png",
-        "action": "keep",
-        "status": "agent-reviewed",
-        "note": "Laughing mouth, curls and beard differ from stern refs",
-        "checkedAt": 1788774576.0723178,
-        "referencesChecked": [
-          "games/shadowrun/app/portraits/hk/npc_humanmale_grendel_porterlam.png",
-          "games/shadowrun/app/portraits/hk/backer_humanmale_matthewdimalanta.png"
-        ]
-      }
-    ],
-    "proposal": "Remove the odd pale glowing light patches and mottled bright spots from his forehead. Repaint that small forehead area as ordinary warm skin under the existing soft light, with subtle natural expression lines. Preserve the exact tipsy male face, laughing squint, dark wavy hair, moustache and stubble, brown leather jacket, mustard shirt, pose and painted background. Do not remove ordinary face shading or change his expression.",
-    "recommendedFile": "name_drunkheoismuggler_7ba8b9c3.png",
-    "generationStatus": "ready",
-    "replacementReview": "Forehead light patches removed; smiling squint, stubble, brown jacket and mustard shirt retained.",
-    "alternatives": [
-      "name_drunkheoismuggler_7ba8b9c3.png"
-    ],
-    "userCorrection": {
-      "status": "minor-change",
-      "note": "he has some weird light artifacts on the forehead, they should be removed",
-      "updatedAt": 1788779763.7955344
-    }
+      "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKPoor_HumanMalePoorCivilian3_reference.png"
+    ]
   },
   "bark:Grendel resident in the large crowd": {
     "file": "bark_Grendel resident in the large crowd_779aec0d.png",
@@ -2322,13 +2301,14 @@
   },
   "name_smuggler": {
     "file": "name_smuggler_77b1c73a.png",
-    "action": "keep",
+    "action": "replace",
     "status": "agent-reviewed",
-    "note": "Long dark beard, wide grin and dark skin differ from both refs",
-    "checkedAt": 1788774576.0723212,
+    "recommendedFile": "name_smuggler_model_20260926.png",
+    "note": "needs to look more like model",
+    "replacementReview": "Compared with recovered scene appearance s4h6c4 (NPC_HK_Tech_RiggerJumpsuit): shaved sides, slicked-back ponytail, clean-shaven lean weathered tan face, tall-collared charcoal jumpsuit, gray side panels, diagonal straps, red indicator light and wrist band. Broad grin kept from narration. Painted finish, blurred Heoi waterfront background.",
+    "checkedAt": 1790430131.268725,
     "referencesChecked": [
-      "games/shadowrun/app/portraits/hk/npc_humanmale_hub_gin.png",
-      "games/shadowrun/app/portraits/hk/npc_humanmale_hub_shyu.png"
+      "games/shadowrun/docs/model-recovery-hk-20260908/models/appearance_ca6c22e5309c46e60ce9_reference.png"
     ]
   },
   "name_ganger": {
@@ -2478,14 +2458,15 @@
     ]
   },
   "name_kitchenmanager": {
-    "file": "name_kitchenmanager_7787059a.png",
-    "action": "keep",
+    "file": "name_kitchenmanager_expression_20260922.png",
+    "action": "replace",
     "status": "agent-reviewed",
-    "note": "Short hair, smaller eyes and stern mouth differ from caterer reference",
-    "checkedAt": 1788774576.072327,
+    "recommendedFile": "name_kitchenmanager_bold_20260922.png",
+    "note": "can you make this character look like a high pitched almost comical yelling voice would fit him?",
+    "replacementReview": "New face with deliberately stronger comic indignation, balding crown, plump cheeks and prominent moustache. White coat and stiff collar follow dialogue.",
+    "checkedAt": 1790085007.5341601,
     "referencesChecked": [
-      "games/shadowrun/app/portraits/hk/npc_humanmale_is0beltrust_caterer.png",
-      "games/shadowrun/app/portraits/hk/npc_humanmale_hub_gin.png"
+      "games/srr-hk/portraits_ai/name_kitchenmanager_bold_character_20260922.png"
     ]
   },
   "name_fuchienforcer": {
@@ -3310,22 +3291,14 @@
   },
   "name_cherryignacio": {
     "file": "name_cherryignacio_776b04e0.png",
-    "status": "agent-reviewed",
-    "note": "Cherry copies bob-haired ork’s face; requires rounded original identity",
-    "proposal": "Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting.",
-    "comparedWith": [],
-    "checkedAt": 1788774576.0723488,
     "action": "replace",
+    "status": "agent-reviewed",
+    "recommendedFile": "name_cherryignacio_model_20260922.png",
+    "note": "doesn't look like the model.",
+    "replacementReview": "Compared with recovered female ork scene model for hair, ears, tusks and blue-gray/black costume. Rounded feminine face and protective expression retain dialogue identity. Chrome fist follows explicit narration. Painted finish and blurred Heoi background.",
+    "checkedAt": 1790078608.5306666,
     "referencesChecked": [
-      "games/shadowrun/app/portraits/hk/npc_orkfemale_showdown_triadredpole.png",
-      "games/shadowrun/app/portraits/hk/npc_orkfemale_grendel_elderng.png",
-      "games/shadowrun/app/portraits/hk/backer_humanfemale_alisonmcgregor.png"
-    ],
-    "generationStatus": "ready",
-    "recommendedFile": "name_cherryignacio_7b47d17d.png",
-    "replacementReview": "Visually compared against prior portrait, recorded original references, and available model renders. New facial design: Cherry Ignacio: adult Filipina female ork in her late forties with a sweet distinctly ROUND face, plump cheeks, broad small nose with rounded tip, crescent-shaped smiling eyes under gently curved brows, a small mouth and two small lower ork tusks. Warm medium-brown skin, chin-length neat black bob with full straight bangs. A determined protective expression with raised chin, feminine and tough. Dark practical leather jacket, muted cherry-red shirt, the upper part of a MASSIVE chrome cybernetic fist at chest level. Pointed ork ears. Avoid the angular long-nosed thin-cheeked face in the previous painting. Face is distinct; source metatype, gender and costume checked. Rounded adult female ork face retains small tusks, neat bob, firm expression and chrome fist.",
-    "alternatives": [
-      "name_cherryignacio_7b47d17d.png"
+      "games/shadowrun/docs/portrait-review-hk/models/HongKong_HKCivilians_OrkFemaleCivilian_reference.png"
     ]
   },
   "name_tsangorcmaintenanceworker": {

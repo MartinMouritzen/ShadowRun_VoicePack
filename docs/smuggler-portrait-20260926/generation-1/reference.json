@@ -1,0 +1,22 @@
+{
+  "source": "/mnt/c/dev/voices/Review/Smuggler-20260926/model-reference.png",
+  "sha256": "561c74a73197f65448d0b82a6c037a7630e5f7f3b25b0cd088d147f57a572ce3",
+  "preview": {
+    "width": 1560,
+    "height": 735,
+    "bytes": 480177,
+    "sha256": "561c74a73197f65448d0b82a6c037a7630e5f7f3b25b0cd088d147f57a572ce3"
+  },
+  "identifier": "p8bqPZuehw",
+  "tool": "upload-reference",
+  "public": false,
+  "webUrl": "https://www.magnific.com/app/creation/p8bqPZuehw",
+  "references": [
+    {
+      "image": "creation:p8bqPZuehw",
+      "type": "reference",
+      "category": "image",
+      "label": "img1"
+    }
+  ]
+}

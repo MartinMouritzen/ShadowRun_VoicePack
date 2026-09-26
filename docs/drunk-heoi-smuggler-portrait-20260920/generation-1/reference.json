@@ -1,0 +1,22 @@
+{
+  "source": "/mnt/c/dev/voices/Review/Drunk-Heoi-Smuggler-20260920/model-reference.png",
+  "sha256": "bd54d91b9eb4b81b85a336c51799853eb59da62633f63ba8b7666f2d6eaa3366",
+  "preview": {
+    "width": 1560,
+    "height": 735,
+    "bytes": 403832,
+    "sha256": "bd54d91b9eb4b81b85a336c51799853eb59da62633f63ba8b7666f2d6eaa3366"
+  },
+  "identifier": "Syz9FQnUb8",
+  "tool": "upload-reference",
+  "public": false,
+  "webUrl": "https://www.magnific.com/app/creation/Syz9FQnUb8",
+  "references": [
+    {
+      "image": "creation:Syz9FQnUb8",
+      "type": "reference",
+      "category": "image",
+      "label": "img1"
+    }
+  ]
+}
