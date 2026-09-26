@@ -3,7 +3,13 @@
 
 Requires UnityPy, numpy, Pillow and moderngl (EGL). Uses the authored bind pose,
 not a screenshot of a running game. Does not change or foreground the game.
+
+Rendering is forced onto Mesa llvmpipe: in WSL the EGL default can pick the D3D12 driver on
+/dev/dxg, which shares the adapter with the Windows desktop, and a wedge there freezes the
+whole machine. render_modular_models / render_scene_models import this module, so they inherit it.
 """
+import os
+os.environ["LIBGL_ALWAYS_SOFTWARE"]="1";os.environ["GALLIUM_DRIVER"]="llvmpipe";os.environ["MESA_LOADER_DRIVER_OVERRIDE"]="llvmpipe"
 import argparse,json,math,re
 from pathlib import Path
 import numpy as np
