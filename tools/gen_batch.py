@@ -29,8 +29,8 @@ def credits(n, voice_id=""):
     """Magnific's price for n characters — verified against simulate_cost at eight lengths.
     Locally synthesised voices cost nothing, and reporting them as spend makes the run's own
     accounting a lie."""
-    if str(voice_id).startswith("sapi_"):
-        return 0
+    if str(voice_id).startswith(("sapi_", "local_")):
+        return 0          # Windows SAPI and Voice creation lab voices run on this machine
     if not str(voice_id).startswith("mag_"):
         return n          # ElevenLabs bills one credit per character, and it is a much smaller pot
     return 2 * math.ceil(math.ceil(n / 5) / 2)
