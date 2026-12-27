@@ -93,6 +93,25 @@ class LoadScreenTests
         ExpansionState.Text = synopsis;
         Patch_LoadScreen.Postfix(Loader("$(story.HK_HubLoadingText)", true));
         Check(ExpansionState.Calls == 0 && Plugin.Player.Plays == 0, "incompatible overload is not invoked");
+        foreach (string initialKey in File.ReadAllLines(args[2]))
+        {
+            string initialText = File.ReadAllText(initialKey + ".txt");
+            Check("bark_" + Patch_Inspect.Md5Hex16(initialText.Trim()) == initialKey,
+                "initial story value hashes to its extracted key: " + initialKey);
+            Check(Plugin.Pack.TryGet(initialKey, out clips) && clips.Length > 0,
+                "installed initial passage is voiced: " + initialKey);
+            foreach (string clip in clips)
+                Check(File.Exists(Path.Combine(args[0], clip)), "installed initial clip exists: " + clip);
+            Reset(typeof(Utilities5));
+            ExpansionState.Text = initialText;
+            Patch_LoadScreen.Postfix(Loader("$(story.InitialLoadingScreenText)", false));
+            Check(Plugin.Player.Plays == 0, "initial passage waits for Continue");
+            Patch_LoadScreen.RequireContinuePostfix();
+            Check(Plugin.Player.Plays == 1 && string.Join("|", clips) == string.Join("|", Plugin.Player.Clips),
+                "initial passage plays its installed clips in paragraph order");
+            Patch_LoadScreen.ClosePostfix();
+            Check(Plugin.Player.Stops == 1, "initial passage stops when dismissed");
+        }
         Console.WriteLine("PASS: " + checks + " load-screen resolver, pack lookup, sequencing and lifecycle checks");
     }
 }

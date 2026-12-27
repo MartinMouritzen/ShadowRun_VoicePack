@@ -89,6 +89,28 @@ class BarkDuckingTests
         Check(MainSource(p).isPlaying, "mute never interrupts narration");
         Application.loadedLevel++; Frames(p, 2);
         Check(!Barks(p)[0].isPlaying && !Barks(p)[1].isPlaying, "scene change still cancels map barks");
+        // Runtime reports use the selected node, even if two nodes share identical audio.
+        string reportDir = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "srr-playback-" + Guid.NewGuid());
+        System.IO.Directory.CreateDirectory(reportDir);
+        try
+        {
+            System.IO.File.WriteAllText(System.IO.Path.Combine(reportDir, "voicepack.index"),
+                "scene_1@actor#elf\tsame.ogg\nscene_2\tsame.ogg\nfailed\tmissing\n");
+            Plugin.Pack = VoicePack.Load(reportDir, Plugin.Log);
+            string report = System.IO.Path.Combine(reportDir, "last-played.tsv");
+            string[] clips;
+            Plugin.Pack.TryGet("scene_1@actor#elf", out clips);
+            p.PlaySequence(clips); p.StopVoice("cancel-before-start"); Frames(p, 15);
+            Check(!System.IO.File.Exists(report), "cancelled audio is not reported");
+            p.PlaySequence(clips); Frames(p, 15);
+            Check(System.IO.File.ReadAllText(report).Split('\t')[1] == "scene_1@actor#elf", "qualified variant reported on actual start");
+            string previous = System.IO.File.ReadAllText(report);
+            Plugin.Pack.TryGet("failed", out clips); p.PlaySequence(clips); Frames(p, 15);
+            Check(System.IO.File.ReadAllText(report) == previous, "failed decoding preserves last played line");
+            Plugin.Pack.TryGet("scene_2", out clips); p.PlayBark(clips); Frames(p, 15);
+            Check(System.IO.File.ReadAllText(report).Split('\t')[1] == "scene_2", "bark reports requested key, not identical audio's first owner");
+        }
+        finally { Plugin.Pack = null; System.IO.Directory.Delete(reportDir, true); }
         Console.WriteLine("PASS: " + checks + " bark mix, playback lifecycle and configuration checks");
     }
 }

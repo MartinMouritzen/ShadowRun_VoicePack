@@ -1,5 +1,6 @@
 using System;
 using System.Reflection;
+using System.Collections.Generic;
 using System.Globalization;
 using HarmonyLib;
 
@@ -13,9 +14,8 @@ namespace SRRVoices
     // right one plays.
     //
     // The values are not guessed from the player object. The game already owns a substitution
-    // routine, and asking it to expand "$(l.race)" returns exactly the word the on-screen text
-    // will use — so the audio can never disagree with what is written, even if a mod or a later
-    // patch changes how a metatype is spelled. If that method cannot be found the resolver reports
+    // routine, and asking it to expand "$(l.race)" returns the word the English on-screen text
+    // uses, so the audio follows the same player values as what is written. If that method cannot be found the resolver reports
     // "no variant"; variable-bearing nodes then stay silent rather than playing mismatched words.
     //
     // WHICH routine matters, and so does what it is handed. This bound to the private
@@ -33,6 +33,8 @@ namespace SRRVoices
         static string _cached;          // "<gender>.<race>", e.g. "m.elf"
         static int _cachedFrame = -1;
         static string _announced = "";
+        static FieldInfo _culture;
+        static bool _cultureLooked;
 
         static MethodInfo Expander()
         {
@@ -108,15 +110,28 @@ namespace SRRVoices
             return null;
         }
 
-        static object Invoke(MethodInfo m, string text, object listener)
+        // The game's display language (Localize.Strings.culture), or null if this build has none.
+        static FieldInfo CultureField()
+        {
+            if (_cultureLooked) return _culture;
+            _cultureLooked = true;
+            Type t = AccessTools.TypeByName("Localize.Strings");
+            FieldInfo f = t != null ? t.GetField("culture", BindingFlags.Public | BindingFlags.Static) : null;
+            if (f != null && f.FieldType.IsEnum) _culture = f;
+            return _culture;
+        }
+
+        static object Invoke(MethodInfo m, string text, object listener, object speaker, object overrideSpeaker)
         {
             ParameterInfo[] ps = m.GetParameters();
             object[] args = new object[ps.Length];
             args[0] = text;
             args[1] = listener;
-            args[2] = listener;      // $(s....) is the speaker; nothing we probe uses it
+            args[2] = speaker;       // The actual conversation actor, never the listener.
             for (int i = 3; i < ps.Length; i++)
-                args[i] = ps[i].ParameterType.IsValueType ? Activator.CreateInstance(ps[i].ParameterType) : null;
+                args[i] = ps[i].Name == "overrideSpeaker" && overrideSpeaker != null
+                    && ps[i].ParameterType.IsInstanceOfType(overrideSpeaker) ? overrideSpeaker
+                    : ps[i].ParameterType.IsValueType ? Activator.CreateInstance(ps[i].ParameterType) : null;
             object inst = null;
             if (!m.IsStatic)
             {
@@ -124,7 +139,19 @@ namespace SRRVoices
                 inst = UnityEngine.Object.FindObjectOfType(m.DeclaringType);
                 if (inst == null) return null;
             }
-            return m.Invoke(inst, args);
+            // The game passes the words it substitutes through its translation table: in French
+            // $(l.he) is "il" and $(l.race) is "elfe". Every recording is English, so expand with
+            // translation off (Culture.NONE = 0) and put the display language straight back.
+            // Without this no variant ever resolved for anyone playing in another language.
+            FieldInfo culture = CultureField();
+            if (culture == null) return m.Invoke(inst, args);
+            object displayed = culture.GetValue(null);
+            try
+            {
+                culture.SetValue(null, Enum.ToObject(culture.FieldType, 0));
+                return m.Invoke(inst, args);
+            }
+            finally { culture.SetValue(null, displayed); }
         }
 
         static string Expand(string probe)
@@ -135,7 +162,7 @@ namespace SRRVoices
             {
                 object listener = Listener();
                 if (listener == null) return null;      // nothing to expand against
-                string s = Invoke(m, probe, listener) as string;
+                string s = Invoke(m, probe, listener, null, null) as string;
                 if (string.IsNullOrEmpty(s) || s == probe) return null;
                 return s.Trim().ToLowerInvariant();
             }
@@ -147,11 +174,19 @@ namespace SRRVoices
         /// as displayed rather than by a variant id.
         public static string ExpandText(string raw)
         {
+            return ExpandText(raw, null, null);
+        }
+
+        static string ExpandText(string raw, object speaker, object overrideSpeaker)
+        {
+            if (raw != null && raw.IndexOf("$(s.", StringComparison.OrdinalIgnoreCase) >= 0
+                && speaker == null && overrideSpeaker == null)
+                return null;
             MethodInfo m = Expander();
             if (m == null || string.IsNullOrEmpty(raw)) return null;
             try
             {
-                return Invoke(m, raw, Listener()) as string;
+                return Invoke(m, raw, Listener(), speaker, overrideSpeaker) as string;
             }
             catch { return null; }
         }
@@ -208,8 +243,53 @@ namespace SRRVoices
         /// key; the final lookup serves ordinary non-variable lines only.
         public static bool TryGet(VoicePack pack, string key, out string[] clips)
         {
+            return TryGet(pack, key, null, out clips);
+        }
+
+        public static bool TryGet(VoicePack pack, string key, object speaker, out string[] clips)
+        {
+            return TryGet(pack, key, speaker, null, out clips);
+        }
+
+        public static bool TryGet(VoicePack pack, string key, object speaker, object overrideSpeaker, out string[] clips)
+        {
             clips = null;
             if (pack == null || key == null) return false;
+            List<string[]> routes;
+            if (pack.TryVariableRoutes(key, out routes))
+            {
+                // Re-evaluate story/scene values at every line. They can change during
+                // a conversation. Missing values never fall through to a generic take.
+                var values = new Dictionary<string, string>();
+                foreach (string[] route in routes)
+                {
+                    bool matches = true;
+                    for (int i = 3; i < route.Length; i += 2)
+                    {
+                        string actual;
+                        if (!values.TryGetValue(route[i], out actual))
+                        {
+                            actual = ExpandText(route[i], speaker, overrideSpeaker);
+                            values[route[i]] = actual;
+                        }
+                        string expected = route[i + 1];
+                        bool equal = actual != null && string.Equals(actual.Trim(), expected,
+                            StringComparison.OrdinalIgnoreCase);
+                        // The player's chosen free-text nickname keeps the authorized
+                        // Seattle spoken substitute. Fixed boss/killer values stay exact.
+                        if (!equal && route[i].ToLowerInvariant() == "$(story.global_gobbet_nickname)"
+                            && expected == "Seattle")
+                        {
+                            string playerName = ExpandText("$(l.name)");
+                            equal = !string.IsNullOrEmpty(actual) && playerName != "$(l.name)"
+                                && string.Equals(actual, playerName, StringComparison.OrdinalIgnoreCase);
+                        }
+                        if (!equal) { matches = false; break; }
+                    }
+                    if (matches) return pack.TryGet(key + "#" + route[2], out clips);
+                }
+                return false;
+            }
             if (pack.HasUnreadMessageVariants(key))
             {
                 string countVariant = UnreadMessageVariant(ExpandText("$(scene.numUnreadMessages)"));

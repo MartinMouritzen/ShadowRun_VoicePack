@@ -66,8 +66,13 @@ share recordings through the normal duplicate map.
 ## How the plugin picks
 
 `Variants.cs` asks the game's public `Utilities.TextExpansion` to
-expand `$(l.race)` and `$(l.he)` and uses whatever comes back, so the audio cannot disagree with
-the words on screen. It supplies the conversation listener, or the player character outside a
+expand `$(l.race)` and `$(l.he)` and uses whatever comes back, so the audio follows the same player
+values as the words on screen. The game translates those words (`Localize.Strings.T`), so in French
+it answers "il" and "elfe" while every clip is keyed in English. The plugin therefore switches
+`Localize.Strings.culture` to `NONE` for the duration of its own call and restores it afterwards.
+Before 1.10.2 it did not, and every variant was unresolved for players using another language.
+
+It supplies the conversation listener, or the player character outside a
 conversation. If the method is unreachable, variable-bearing lines stay silent.
 
 For a pack key with an unread-message family, it expands `$(scene.numUnreadMessages)` afresh on

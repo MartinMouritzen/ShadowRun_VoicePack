@@ -10,16 +10,37 @@ namespace SRRVoices
     public class VoicePack
     {
         readonly Dictionary<string, string[]> lines = new Dictionary<string, string[]>();
+        readonly Dictionary<string, List<string[]>> variableRoutes = new Dictionary<string, List<string[]>>();
         readonly HashSet<string> unreadMessageKeys = new HashSet<string>();
         // bark key -> the conversation id(s) that bark is allowed to follow. See voicepack.gates.
         readonly Dictionary<string, string[]> gates = new Dictionary<string, string[]>();
+        readonly Dictionary<string[], string> playbackKeys = new Dictionary<string[], string>();
         public string Root;    // absolute dir containing voicepack.index and clips/
         // What the index looked like when this was loaded, so a later sync can be spotted.
         long stampTicks, stampLen;
+        bool narratorIndexPresent;
+        long narratorStampTicks, narratorStampLen;
 
         public int LineCount { get { return lines.Count; } }
 
         public int GateCount { get { return gates.Count; } }
+
+        // Array identity keeps duplicate recordings tied to the node that requested them.
+        // Write only after AudioSource confirms playback, never from preload or lookup.
+        public void RecordPlayed(string[] clips, int segment)
+        {
+            string key;
+            if (!playbackKeys.TryGetValue(clips, out key)) return;
+            try
+            {
+                string path = Path.Combine(Root, "last-played.tsv");
+                string temporary = path + ".tmp";
+                File.WriteAllText(temporary, DateTime.UtcNow.Ticks.ToString() + "\t" + key + "\t" + segment.ToString());
+                if (File.Exists(path)) File.Replace(temporary, path, null);
+                else File.Move(temporary, path);
+            }
+            catch (Exception) { } // Lab availability must never interrupt the game.
+        }
 
         public bool TryGet(string key, out string[] clips)
         {
@@ -29,6 +50,11 @@ namespace SRRVoices
         public bool HasUnreadMessageVariants(string key)
         {
             return unreadMessageKeys.Contains(key);
+        }
+
+        public bool TryVariableRoutes(string key, out List<string[]> routes)
+        {
+            return variableRoutes.TryGetValue(key, out routes);
         }
 
         // Is this bark only meant to be heard after a particular conversation? Most are not, and
@@ -55,6 +81,16 @@ namespace SRRVoices
             foreach (string raw in File.ReadAllLines(idx))
             {
                 string line = raw;
+                if (line.StartsWith("#variant\t", StringComparison.Ordinal))
+                {
+                    string[] route = line.Split('\t');
+                    if (route.Length < 5 || route.Length % 2 != 1) { bad++; continue; }
+                    List<string[]> entries;
+                    if (!vp.variableRoutes.TryGetValue(route[1], out entries))
+                        vp.variableRoutes[route[1]] = entries = new List<string[]>();
+                    entries.Add(route);
+                    continue;
+                }
                 if (line.Length == 0 || line[0] == '#') continue;
                 string[] parts = line.Split('\t');
                 if (parts.Length < 2) { bad++; continue; }
@@ -62,6 +98,7 @@ namespace SRRVoices
                 var clips = new string[parts.Length - 1];
                 Array.Copy(parts, 1, clips, 0, clips.Length);
                 vp.lines[key] = clips;
+                vp.playbackKeys[clips] = key;
                 int variant = key.LastIndexOf("#unread", StringComparison.Ordinal);
                 if (variant >= 0)
                 {
@@ -108,7 +145,183 @@ namespace SRRVoices
                     if (log != null) log.LogWarning("voicepack.gates unreadable: " + e.Message);
                 }
             }
+            vp.LoadNarratorOverlay(log);
             return vp;
+        }
+
+        string NarratorIndexPath()
+        {
+            return Path.Combine(Path.Combine(Root, "narrator"), "narrator.index");
+        }
+
+        // The add-on only supplies replacement narration clips. Every row names the original
+        // base clip as well as its node and segment, so an older add-on cannot replace a newly
+        // attributed character line after the main pack changes. Nothing modifies the base files.
+        void LoadNarratorOverlay(ManualLogSource log)
+        {
+            try
+            {
+                string index = NarratorIndexPath();
+                var fi = new FileInfo(index);
+                narratorIndexPresent = fi.Exists;
+                if (!narratorIndexPresent) return;
+                narratorStampTicks = fi.LastWriteTimeUtc.Ticks;
+                narratorStampLen = fi.Length;
+
+                var replacements = new Dictionary<string, Dictionary<int, string>>();
+                var wholeLines = new Dictionary<string, string[]>();
+                var additions = new Dictionary<string, string[]>();
+                var conflicts = new HashSet<string>();
+                var conflictedNodes = new HashSet<string>();
+                string baseDigest = null;
+                var baseClips = new HashSet<string>();
+                foreach (string[] sequence in lines.Values)
+                    foreach (string clip in sequence) baseClips.Add(clip);
+                int skipped = 0;
+                // Read and validate all rows before changing any sequence. An unreadable optional
+                // index must leave the entire normal pack usable.
+                foreach (string raw in File.ReadAllLines(index))
+                {
+                    if (raw.Length == 0 || raw[0] == '#') continue;
+                    string[] parts = raw.Split('\t');
+                    int segment;
+                    string[] clips;
+                    // New explicit variants can reuse the unchanged character clips of the
+                    // released pack. Additions require its exact index, never overwrite a key,
+                    // and disappear together with the optional narrator folder.
+                    if (parts.Length >= 4 && parts[1] == "+")
+                    {
+                        if (baseDigest == null)
+                        {
+                            using (var sha = System.Security.Cryptography.SHA256.Create())
+                            using (var stream = File.OpenRead(Path.Combine(Root, "voicepack.index")))
+                                baseDigest = BitConverter.ToString(sha.ComputeHash(stream)).Replace("-", "").ToLowerInvariant();
+                        }
+                        bool valid = parts[0].Length > 0 && !lines.ContainsKey(parts[0]) && parts[2] == baseDigest;
+                        var added = new string[parts.Length - 3];
+                        Array.Copy(parts, 3, added, 0, added.Length);
+                        foreach (string clip in added)
+                        {
+                            bool original = ClipPathIn(clip, "clips/") && baseClips.Contains(clip);
+                            var file = original ? new FileInfo(Path.Combine(Root, clip)) : null;
+                            valid &= original ? file.Exists && file.Length > 0 : ReplacementExists(clip);
+                        }
+                        if (!valid) { skipped++; continue; }
+                        string[] previousAddition;
+                        if (additions.TryGetValue(parts[0], out previousAddition)
+                            && String.Join("|", previousAddition) != String.Join("|", added))
+                            conflictedNodes.Add(parts[0]);
+                        else additions[parts[0]] = added;
+                        continue;
+                    }
+                    if (parts.Length < 4 || !lines.TryGetValue(parts[0], out clips))
+                    {
+                        skipped++;
+                        continue;
+                    }
+                    if (parts[1] == "*")
+                    {
+                        bool valid = String.Join("|", clips) == parts[2];
+                        foreach (string clip in clips) valid &= ClipPathIn(clip, "clips/");
+                        var replacement = new string[parts.Length - 3];
+                        Array.Copy(parts, 3, replacement, 0, replacement.Length);
+                        foreach (string clip in replacement) valid &= ReplacementExists(clip);
+                        if (!valid) { skipped++; continue; }
+                        string[] previousLine;
+                        if (wholeLines.TryGetValue(parts[0], out previousLine)
+                            && String.Join("|", previousLine) != String.Join("|", replacement))
+                        {
+                            conflictedNodes.Add(parts[0]);
+                            skipped++;
+                        }
+                        else wholeLines[parts[0]] = replacement;
+                        continue;
+                    }
+                    if (parts.Length != 4 || !int.TryParse(parts[1], out segment)
+                        || segment < 0
+                        || segment >= clips.Length || clips[segment] != parts[2]
+                        || !ClipPathIn(parts[2], "clips/")
+                        || !ReplacementExists(parts[3]))
+                    {
+                        skipped++;
+                        continue;
+                    }
+                    Dictionary<int, string> segments;
+                    if (!replacements.TryGetValue(parts[0], out segments))
+                        replacements[parts[0]] = segments = new Dictionary<int, string>();
+                    string previous;
+                    string slot = parts[0] + "\t" + segment;
+                    if (conflicts.Contains(slot)) { skipped++; continue; }
+                    if (segments.TryGetValue(segment, out previous) && previous != parts[3])
+                    {
+                        // Conflicting duplicates keep the original, regardless of row ordering.
+                        segments.Remove(segment);
+                        conflicts.Add(slot);
+                        skipped++;
+                        continue;
+                    }
+                    segments[segment] = parts[3];
+                }
+                int applied = 0;
+                foreach (KeyValuePair<string, Dictionary<int, string>> node in replacements)
+                {
+                    if (wholeLines.ContainsKey(node.Key))
+                    {
+                        conflictedNodes.Add(node.Key);
+                        skipped++;
+                    }
+                    if (conflictedNodes.Contains(node.Key)) continue;
+                    foreach (KeyValuePair<int, string> segment in node.Value)
+                    {
+                        // Keep array identity for RecordPlayed and normal runtime variant lookup.
+                        lines[node.Key][segment.Key] = segment.Value;
+                        applied++;
+                    }
+                }
+                foreach (KeyValuePair<string, string[]> node in wholeLines)
+                {
+                    if (conflictedNodes.Contains(node.Key)) continue;
+                    playbackKeys.Remove(lines[node.Key]);
+                    lines[node.Key] = node.Value;
+                    playbackKeys[node.Value] = node.Key;
+                    applied += node.Value.Length;
+                }
+                foreach (KeyValuePair<string, string[]> node in additions)
+                {
+                    if (conflictedNodes.Contains(node.Key)) continue;
+                    lines[node.Key] = node.Value;
+                    playbackKeys[node.Value] = node.Key;
+                    applied += node.Value.Length;
+                }
+                if (log != null)
+                {
+                    if (applied > 0) log.LogInfo("Optional narrator: " + applied + " replacement segment(s)");
+                    if (skipped > 0) log.LogWarning("Optional narrator: skipped " + skipped + " invalid or outdated row(s)");
+                }
+            }
+            catch (Exception e)
+            {
+                // A transient installer lock should retry on the next normal index poll.
+                narratorStampTicks = narratorStampLen = -1;
+                if (log != null) log.LogWarning("Optional narrator unavailable: " + e.Message);
+            }
+        }
+
+        bool ReplacementExists(string path)
+        {
+            if (!ClipPathIn(path, "narrator/clips/")) return false;
+            var audio = new FileInfo(Path.Combine(Root, path));
+            return audio.Exists && audio.Length > 0;
+        }
+
+        static bool ClipPathIn(string path, string prefix)
+        {
+            if (String.IsNullOrEmpty(path) || Path.IsPathRooted(path)
+                || !path.StartsWith(prefix, StringComparison.Ordinal)
+                || !path.EndsWith(".ogg", StringComparison.OrdinalIgnoreCase)) return false;
+            string filename = path.Substring(prefix.Length);
+            return filename.Length > 4 && filename.IndexOf('/') < 0 && filename.IndexOf('\\') < 0
+                && filename.IndexOfAny(Path.GetInvalidFileNameChars()) < 0;
         }
 
         // Has the manifest been rewritten since this pack was read?
@@ -116,15 +329,20 @@ namespace SRRVoices
         // The lab syncs itself now, so the file under a live game changes while you play. Before
         // this, the session kept whatever manifest it read at startup: every line voiced since
         // launch logged "no VO" and the mod looked broken, when in fact the clip was sitting on
-        // disk two directories away. Only the index is stat'ed — clips are content-hash named and
-        // immutable, so nothing already loaded can go stale.
+        // disk two directories away. Only the two indexes are stat'ed. The optional narrator can
+        // be installed, updated or removed without rewriting the base pack. Its installer copies
+        // clips first and the index last; both packs use immutable clip names.
         public bool IndexChanged()
         {
             try
             {
                 var fi = new FileInfo(Path.Combine(Root, "voicepack.index"));
                 if (!fi.Exists) return false;
-                return fi.LastWriteTimeUtc.Ticks != stampTicks || fi.Length != stampLen;
+                if (fi.LastWriteTimeUtc.Ticks != stampTicks || fi.Length != stampLen) return true;
+                var narrator = new FileInfo(NarratorIndexPath());
+                if (narrator.Exists != narratorIndexPresent) return true;
+                return narrator.Exists && (narrator.LastWriteTimeUtc.Ticks != narratorStampTicks
+                    || narrator.Length != narratorStampLen);
             }
             catch (Exception) { return false; }
         }

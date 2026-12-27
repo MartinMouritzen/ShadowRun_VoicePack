@@ -391,6 +391,7 @@ namespace SRRVoices
 
         IEnumerator PlayBarkSeq(int slot, string[] relPaths, int myGen)
         {
+            VoicePack playbackPack = Plugin.Pack;
             // A bark can never be audible in the frame it was requested: the clip has to be streamed
             // and decoded first. So "cancelled before it played" is the failure mode to watch for -
             // it means something bumped barkGen in that window and the bark was silent despite being
@@ -423,6 +424,7 @@ namespace SRRVoices
                         s.clip = toPlay;
                         s.pitch = Speed() / factor;
                         s.Play();
+                        if (s.isPlaying && playbackPack != null) playbackPack.RecordPlayed(relPaths, i);
                         played = true;
                         while (myGen == barkGen && s != null && s.isPlaying)
                             yield return null;
@@ -484,6 +486,7 @@ namespace SRRVoices
 
         IEnumerator PlayMainSegments(string[] relPaths, int myToken)
         {
+            VoicePack playbackPack = Plugin.Pack;
             for (int i = 0; i < relPaths.Length; i++)
             {
                 if (myToken != playToken) { CancelLog(relPaths, i, "before load", myToken); yield break; }
@@ -504,6 +507,7 @@ namespace SRRVoices
                     src.clip = toPlay;
                     src.pitch = Speed() / currentClipFactor;
                     src.Play();
+                    if (src.isPlaying && playbackPack != null) playbackPack.RecordPlayed(relPaths, i);
                     // The other way a segment goes silent without a word in the log: Play() on a clip
                     // the streamer has not finished decoding is a no-op, isPlaying stays false, the
                     // wait below falls straight through and the sequence "completes" in one frame.

@@ -13,6 +13,12 @@ source = Path('../SRRVoices/InspectPatch.cs').read_text()
 (stage / 'InspectPatch.cs').write_text(source[:source.index('    // The inline apartment inspects')] + '}\n')
 barks = json.loads(Path('../../app/data/hk/barks.json').read_text())
 (stage / 'sinless.txt').write_text(barks['bark_ed8d3a8df9d63e0e']['text'])
+defaults = []
+for key, entry in barks.items():
+    if entry.get('kind') == 'loadscreen' and any('(initial value)' in src for src in entry.get('setIn', [])):
+        (stage / (key + '.txt')).write_text(entry['text'])
+        defaults.append(key)
+(stage / 'defaults.txt').write_text('\n'.join(defaults))
 PY
 WIN_STAGE=$(wslpath -w "$STAGE")
 PACK_WIN=$(wslpath -w "${1:-/mnt/c/Program Files (x86)/Steam/steamapps/common/Shadowrun Hong Kong/BepInEx/plugins/SRRVoices/voicepack}")
@@ -21,6 +27,6 @@ cat > "$STAGE/test.bat" <<BAT
 cd /d $WIN_STAGE
 C:\Windows\Microsoft.NET\Framework\v3.5\csc.exe /nologo /target:exe /platform:x86 /reference:System.Core.dll /out:LoadScreenTests.exe LoadScreenTests.cs InspectPatch.cs VoicePack.cs
 if errorlevel 1 exit /b 1
-LoadScreenTests.exe "$PACK_WIN" sinless.txt
+LoadScreenTests.exe "$PACK_WIN" sinless.txt defaults.txt
 BAT
 cmd.exe /c "$WIN_STAGE\\test.bat"

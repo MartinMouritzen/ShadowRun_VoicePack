@@ -15,7 +15,23 @@ namespace SRRVoices
         static readonly FieldInfo ConvoField =
             AccessTools.Field(typeof(ConversationManager), "thisConvoDef");
 
-        static Player RuntimeSpeaker(ConversationNode node, Player incoming)
+        static object SpeakerDefinition(Player speaker)
+        {
+            MethodInfo method = typeof(RunManager).GetMethod("GetConversationSpeakerFromPlayer",
+                BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
+            return method != null ? method.Invoke(null, new object[] { speaker }) : null;
+        }
+
+        static object SpeakerMember(object node, string name)
+        {
+            FieldInfo field = AccessTools.Field(node.GetType(), name);
+            if (field != null) return field.GetValue(node);
+            PropertyInfo property = AccessTools.Property(node.GetType(), name);
+            return property != null ? property.GetValue(node, null) : null;
+        }
+
+        static Player RuntimeSpeaker(ConversationManager manager, ConversationNode node, Player incoming,
+            ref object overrideSpeaker)
         {
             Player speaker = incoming;
             var rm = RunManager.Instance;
@@ -24,7 +40,8 @@ namespace SRRVoices
                 if (node.sourceInSceneRef != null)
                 {
                     foreach (Player p in rm.grid.allPlayers)
-                        if (p != null && p.getIdRef().id == node.sourceInSceneRef.id) { speaker = p; break; }
+                        if (p != null && p.getIdRef().id == node.sourceInSceneRef.id)
+                        { speaker = p; overrideSpeaker = SpeakerDefinition(p); break; }
                 }
                 else if (!string.IsNullOrEmpty(node.sourceWithTagInScene))
                 {
@@ -33,9 +50,27 @@ namespace SRRVoices
                     {
                         if (p == null || p.generalTags == null) continue;
                         foreach (string tag in p.generalTags)
-                            if (tag == node.sourceWithTagInScene) { speaker = p; found = true; break; }
+                            if (tag == node.sourceWithTagInScene)
+                            { speaker = p; overrideSpeaker = SpeakerDefinition(p); found = true; break; }
                         if (found) break;
                     }
+                }
+            }
+            // HK can describe a speaker without a scene actor. Mirror ShowNodeText's
+            // override precedence, using reflection to retain older-game compatibility.
+            if (node.sourceInSceneRef == null && string.IsNullOrEmpty(node.sourceWithTagInScene))
+            {
+                string id = SpeakerMember(node, "speaker_override_id") as string;
+                if (!string.IsNullOrEmpty(id))
+                {
+                    MethodInfo method = manager.GetType().GetMethod("GetConversationSpeakerFromID",
+                        BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance);
+                    if (method != null) overrideSpeaker = method.Invoke(manager, new object[] { id });
+                }
+                else
+                {
+                    object value = SpeakerMember(node, "override_speaker");
+                    if (value != null) overrideSpeaker = value;
                 }
             }
             return speaker;
@@ -50,7 +85,7 @@ namespace SRRVoices
             return normalized.Length > 0 ? normalized.ToString() : null;
         }
 
-        static void Postfix(ConversationManager __instance, ConversationNode node, Player thisSpeaker)
+        static void Postfix(ConversationManager __instance, ConversationNode node, Player thisSpeaker, object[] __args)
         {
             if (Plugin.CfgEnabled == null || !Plugin.CfgEnabled.Value) return;
             if (Plugin.Pack == null || Plugin.Player == null || node == null) return;
@@ -68,7 +103,8 @@ namespace SRRVoices
 
             string key = convo.idRef.id + "_" + node.index;
             string[] clips = null;
-            Player speaker = RuntimeSpeaker(node, thisSpeaker);
+            object overrideSpeaker = __args != null && __args.Length > 2 ? __args[2] : null;
+            Player speaker = RuntimeSpeaker(__instance, node, thisSpeaker, ref overrideSpeaker);
             string runtime = RuntimeSpeakerKey(speaker);
             string actorId = speaker != null && speaker.getIdRef() != null
                 ? speaker.getIdRef().id : null;
@@ -77,9 +113,9 @@ namespace SRRVoices
             // Plain keys exist only for lines that do not vary.
             string resolvedKey;
             bool qualifiedFound = SpeakerRouting.TryQualified(key, actorId, runtime,
-                delegate(string candidate, out string[] audio) { return Variants.TryGet(Plugin.Pack, candidate, out audio); },
+                delegate(string candidate, out string[] audio) { return Variants.TryGet(Plugin.Pack, candidate, speaker, overrideSpeaker, out audio); },
                 out resolvedKey, out clips);
-            if (qualifiedFound || Variants.TryGet(Plugin.Pack, key, out clips))
+            if (qualifiedFound || Variants.TryGet(Plugin.Pack, key, speaker, overrideSpeaker, out clips))
             {
                 string playedKey = qualifiedFound ? resolvedKey : key;
                 if (Plugin.CfgLogLines != null && Plugin.CfgLogLines.Value)

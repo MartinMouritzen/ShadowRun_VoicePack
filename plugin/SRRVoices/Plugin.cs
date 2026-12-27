@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace SRRVoices
 {
-    [BepInPlugin(GUID, "SRR AI Voices", "1.9.1")]
+    [BepInPlugin(GUID, "SRR AI Voices", "1.10.2")]
     public class Plugin : BaseUnityPlugin
     {
         public const string GUID = "com.mmo.srrvoices";
