@@ -210,6 +210,23 @@ class OptionalNarratorTests
         File.Delete(index);
         Check(pack.IndexChanged(), "Removing additions triggers reload");
         Check(!Load().TryGet("story_1#human", out clips), "Removing the add-on restores original coverage");
+
+        // Speaker routes: "She nods" follows whoever is talking, not the player.
+        List<string[]> routed;
+        string route = "#variant\tstory_1\thuman\t$(s.he)\the";
+        string onlyAdded = "#variant\tordinary_1\thuman\t$(s.he)\the";
+        WriteOverlay(onlyAdded, addition.Replace("story_1#human", "ordinary_1#human"));
+        pack = VoicePack.Load(root, null);
+        Check(pack.TryVariableRoutes("ordinary_1", out routed) && routed.Count == 1 && routed[0][3] == "$(s.he)", "The add-on can supply a missing route");
+        WriteOverlay(onlyAdded);
+        Check(!Load().TryVariableRoutes("ordinary_1", out routed), "A route to a missing sequence would silence the line");
+        WriteOverlay("#variant\tordinary_1\thuman");
+        Check(!Load().TryVariableRoutes("ordinary_1", out routed), "Malformed route is ignored");
+        WriteOverlay(route, addition);
+        VoicePack.Load(root, null).TryVariableRoutes("story_1", out routed);
+        Check(routed.Count == 1 && routed[0][3] == "$(l.race)", "A route declared by the main pack wins");
+        File.Delete(index);
+        Check(!Load().TryVariableRoutes("ordinary_1", out routed), "Removing the add-on removes its routes");
         Console.WriteLine("Passed " + checks + " optional narrator runtime checks.");
     }
 }

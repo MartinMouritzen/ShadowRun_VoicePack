@@ -48,6 +48,79 @@ page lists engine help popups. These sections support text edits, explicit varia
 previewing and selecting takes, and generation with the character's direction prefix. Tutorial audio
 uses the Tutorial casting even though its historical take-storage bucket is `narrator`.
 
+## Optional Tyranny narrator
+
+Each game has an independent optional narrator project in Voice Lab:
+`srr-hk-tyranny-narrator`, `srr-dragonfall-tyranny-narrator`, and
+`srr-dms-tyranny-narrator`. They use Tyranny's local Elias Thornwell voice. Their
+casting, edits, takes and keepers are separate from the normal packs. Narration,
+inspection descriptions, loading screens and endings are included; character
+dialogue and the separately cast tutorial voice retain their normal recordings.
+
+From `/home/mmo/dev/voices`, refresh the source snapshots and register the local
+generation queue with:
+
+```sh
+python3 games/shadowrun/tools/prepare_optional_narrator.py all --enqueue
+python3 lab/tools/local_voice.py start 1
+```
+
+The existing Voice Lab server on port 3719 must already be running. Review the
+projects in [Voice Lab](http://localhost:3719/lab/lab.html?game=srr-hk-tyranny-narrator#narrator)
+and manage progress on [Local queue](http://localhost:3719/lab/local-queue.html).
+Source refreshes preserve optional takes and manual text edits. After editing
+source extraction, refresh the projects again and rebuild the matching main pack.
+
+Check coverage or create a complete optional archive, substituting `dragonfall`
+or `dms` for `hk` as needed:
+
+```sh
+python3 games/shadowrun/tools/build_optional_narrator.py hk --report
+python3 games/shadowrun/tools/build_voicepack.py hk
+python3 games/shadowrun/tools/build_optional_narrator.py hk --dist /path/to/hk-tyranny-narrator.zip
+```
+
+Archive creation requires every narrator recording, current selected takes,
+matching main-pack source metadata, and complete main-game coverage. Builds
+resume from verified encoded clips if the bounded audio-processing window ends.
+`--allow-partial` builds complete available sequences for local testing only and
+cannot be combined with `--dist`. Building does not install or publish the add-on.
+
+Publish each completed archive as an **Optional file** on that game's existing
+Nexus page. Its file description should explain the contents and installation:
+
+> Replaces narration with the narrator used by the Tyranny voice pack. Requires
+> the matching main voice pack. Includes the compatible plugin. Close the game and
+> extract into the game folder after installing the main pack, replacing files when prompted.
+> To restore the default narrator, remove only
+> BepInEx/plugins/SRRVoices/voicepack/narrator.
+
+The add-on contains its own audio and index under `voicepack/narrator/`. It never
+overwrites the default recordings or manifest. The plugin checks the original
+clip for each replacement, so changed main-pack lines safely retain the default
+narrator until a matching add-on update is installed. Keep version changes in
+the Nexus changelog. Upload only after generation and validation are complete.
+
+For an explicitly requested optional release against an already published main file,
+use its downloaded `voicepack.json`, `voicepack.index` and `archive-members.json`
+(archive paths and uncompressed sizes) as the reference:
+
+```sh
+python3 games/shadowrun/tools/release_optional_narrator.py hk \
+  --reference /path/to/published-main-metadata --dist /path/to/hk-tyranny-narrator.zip
+```
+
+This path requires every optional narrator take and validates the published layout.
+It preserves the published character recordings, includes SRRVoices 1.10.2 and does
+not replace the main index. Where the published pack keeps a generic clip beside its
+gender or metatype variants, the narrator in that clip is replaced too. Lines that
+describe the speaker ("She nods") get a route, so they follow the speaker and not the player. Dragonfall's missing explicit variant sequences can use
+verified, identical existing character recordings alongside the new narration.
+These additions require the exact published index hash and disappear when the add-on
+is removed. Existing main-game coverage limitations remain recorded in the release
+audit; this does not certify or publish a newly complete main pack. The October 2026
+add-ons target Hong Kong 1.0.2, Dragonfall 1.0.2 and Returns 1.8.
+
 ## Mapping a game's conversations
 
 ```

@@ -18,6 +18,8 @@ import json, os, re, sys, hashlib, subprocess, shutil
 from pathlib import Path
 from bark_attribution import bark_key_issue
 from voice_cleanup import verify_bundle
+from narrator_source_manifest import source_snapshot
+import speaker_routes
 
 
 def prepared_cleanup(audio_root, take):
@@ -107,6 +109,7 @@ def collect_dynamic_dialogue(doc, segments, variants, selected, exists):
     return lines, reachable, partial, missing_files
 
 def main():
+    source_fingerprints = source_snapshot(DATA)
     if not shutil.which("ffmpeg"):
         print("ERROR: ffmpeg not found on PATH", file=sys.stderr); sys.exit(1)
     attribution_audit = subprocess.run(
@@ -139,9 +142,28 @@ def main():
                 sys.exit(f"REFUSING: selected take {bucket}/{key} uses production-banned voice "
                          f"{selected_take.get('voiceName') or selected_take.get('voiceId')}")
 
-    def selected(bucket, seg_key):
+    effects = None
+    lab_path = Path(ROOT).resolve().parent.parent / 'lab'
+    if (lab_path / 'voice_effects.py').exists():
+        sys.path.insert(0, str(lab_path))
+        from voice_effects import PackEffects
+        effects = PackEffects(DATA)
+    elif (Path(DATA) / 'voice_effects.json').exists():
+        raise RuntimeError('Voice effect settings require the Voice Lab bake engine')
+
+    def selected(bucket, seg_key, effect_key=None):
         e = takes.get(bucket, {}).get(seg_key)
-        return e.get("selected") if e else None
+        source = e.get("selected") if e else None
+        if not source or not effects:
+            return source
+        original = os.path.join(AUDIO, *source.split('/'))
+        if not os.path.exists(original):
+            return source
+        baked, effect_id = effects.prepare(original, bucket, effect_key or seg_key,
+                                          aliases.get(bucket, {}))
+        # A relative cache path retains all existing existence checks and content-hash naming.
+        # It never becomes a take or changes the user's selected keeper.
+        return os.path.relpath(baked, AUDIO) if effect_id else source
 
     # Repeated lines. Branching dialogue says the same words at many nodes, so the lab shows and
     # generates only one of them; the others get their voice here by reusing that node's keeper.
@@ -167,7 +189,7 @@ def main():
               f"lines may be mapped from stale text. Re-run lab/tools/build_dupes.py --game "
               f"srr-{GAME}", file=sys.stderr)
 
-    def pick(bucket, seg_key, allow_narrator):
+    def pick(bucket, seg_key, allow_narrator, effect_key=None):
         """A node's own keeper take, else the keeper of the node whose line it repeats."""
         canon = (aliases.get(bucket) or {}).get(seg_key)
         if canon is None and allow_narrator:
@@ -175,10 +197,10 @@ def main():
         for k in (seg_key, canon):
             if not k:
                 continue
-            sel = selected(bucket, k)
+            sel = selected(bucket, k, effect_key or seg_key)
             # plain narrator-owned GM lines live under 'narrator' even if char_id differs
             if sel is None and allow_narrator:
-                sel = selected("narrator", k)
+                sel = selected("narrator", k, effect_key or seg_key)
             if sel:
                 return sel
         return None
@@ -193,7 +215,10 @@ def main():
     # "<key>#<variantId>". Variable-bearing segments NEVER ship a plain-key fallback: every
     # declared runtime variant must have its own keeper. Empty when the game has no variants.json,
     # which keeps this repo standalone.
-    VARIANTS = jload_opt("variants.json", {}).get("segments") or {}
+    VARIANT_DOC = jload_opt("variants.json", {})
+    VARIANTS = VARIANT_DOC.get("segments") or {}
+    ROUTES = speaker_routes.with_speaker_routes(
+        VARIANT_DOC, [*chars["characters"], chars.get("narrator") or {}])
     DYNAMIC_DIALOGUE = jload_opt("dialogue_speakers.json", {}).get("lines") or {}
     stats["variant_clips"] = 0
     dynamic_reachable = set()
@@ -253,7 +278,7 @@ def main():
                             canon = (aliases.get("narrator") or {}).get(seg_key)
                         sel = pick(b, f"{seg_key}#{vid}", bucket == "char_or_narr")
                         if not sel and canon:
-                            sel = pick(b, f"{canon}#{vid}", bucket == "char_or_narr")
+                            sel = pick(b, f"{canon}#{vid}", bucket == "char_or_narr", f"{seg_key}#{vid}")
                     else:
                         sel = pick(b, seg_key, bucket == "char_or_narr")
                     if sel and os.path.exists(os.path.join(AUDIO, *sel.split("/"))):
@@ -391,7 +416,7 @@ def main():
         alias = bark_alias.get(seg_key)
         if alias and bark_key_issue(alias, bark_sources, bark_speakers):
             alias = None
-        return on_disk(selected("_barks", seg_key)) or on_disk(selected("_barks", alias))
+        return on_disk(selected("_barks", seg_key)) or on_disk(selected("_barks", alias, seg_key))
 
     beat_takes = {}          # base bark key -> highest beat index that has a take
     for k in takes.get("_barks", {}):
@@ -683,7 +708,12 @@ def main():
     with open(os.path.join(OUT, "voicepack.stamp"), "w", newline="\n") as f:
         f.write("rev=%s target_i=%s ceiling=%s max_limit=%s vorbis_q=%s\n"
                 % (CHAIN_REV, TARGET_I, CEILING, MAX_LIMIT, VORBIS_Q))
-    manifest = {"version": 1, "game": f"srr-{GAME}", "lines": manifest_lines, "gates": gates}
+    if effects:
+        effects.write_manifest(os.path.join(OUT, "effects.json"))
+    if source_snapshot(DATA) != source_fingerprints:
+        sys.exit("REFUSING: narration sources changed during build; rerun before publishing the manifest")
+    manifest = {"version": 1, "game": f"srr-{GAME}", "lines": manifest_lines, "gates": gates,
+                "sourceFingerprints": source_fingerprints}
     with open(os.path.join(OUT, "voicepack.json"), "w") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1)
 
@@ -691,6 +721,10 @@ def main():
     #   <convoId>_<nodeIndex>\t<clip1>\t<clip2>...
     with open(os.path.join(OUT, "voicepack.index"), "w", newline="\n") as f:
         f.write("# SRR voicepack index v1 — key<TAB>clip<TAB>clip...\n")
+        # Routes are comments to older plugins and predicates to current ones.
+        # Include unvoiced declarations too, so a stale generic clip cannot be used.
+        for row in speaker_routes.index_rows(ROUTES):
+            f.write(row + "\n")
         for k in sorted(manifest_lines):
             f.write(k + "\t" + "\t".join(manifest_lines[k]) + "\n")
 

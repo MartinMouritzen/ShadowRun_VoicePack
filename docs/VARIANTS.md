@@ -60,6 +60,9 @@ share recordings through the normal duplicate map.
   axis values joined by `.` in axis order - `elf`, `m`, `m.elf`. The plugin tries most specific
   first. A variable-bearing node ships only explicit variants; a plain key is used for ordinary
   lines. Unread-message IDs are `unread0` through `unread6` and `unreadmany`.
+- **Speaker gender**: `$(s.he)` describes whoever is talking, not the player, but its recordings are
+  also `#m` / `#f`. `tools/speaker_routes.py` writes a `#variant` route for those nodes so the plugin
+  asks the game for `$(s.he)`. Without the route a female player heard "She nods" about a male smuggler.
 - **Inspect** (`insp_<md5>`): keyed by the md5 of the **resolved** sentence. The plugin expands the
   raw text and hashes the result, so it needs to know nothing about which variable was involved.
 

@@ -171,6 +171,7 @@ namespace SRRVoices
                 var replacements = new Dictionary<string, Dictionary<int, string>>();
                 var wholeLines = new Dictionary<string, string[]>();
                 var additions = new Dictionary<string, string[]>();
+                var routes = new Dictionary<string, List<string[]>>();
                 var conflicts = new HashSet<string>();
                 var conflictedNodes = new HashSet<string>();
                 string baseDigest = null;
@@ -182,6 +183,16 @@ namespace SRRVoices
                 // index must leave the entire normal pack usable.
                 foreach (string raw in File.ReadAllLines(index))
                 {
+                    if (raw.StartsWith("#variant\t", StringComparison.Ordinal))
+                    {
+                        string[] route = raw.Split('\t');
+                        if (route.Length < 5 || route.Length % 2 != 1) { skipped++; continue; }
+                        List<string[]> entries;
+                        if (!routes.TryGetValue(route[1], out entries))
+                            routes[route[1]] = entries = new List<string[]>();
+                        entries.Add(route);
+                        continue;
+                    }
                     if (raw.Length == 0 || raw[0] == '#') continue;
                     string[] parts = raw.Split('\t');
                     int segment;
@@ -292,6 +303,18 @@ namespace SRRVoices
                     lines[node.Key] = node.Value;
                     playbackKeys[node.Value] = node.Key;
                     applied += node.Value.Length;
+                }
+                // A main pack published before routes existed picks "She nods" by the player's
+                // gender even when the words describe the speaker. The add-on can supply the
+                // missing route, but never override one the main pack declares, and never point
+                // a line at a sequence that does not exist: a routed line has no plain fallback.
+                foreach (KeyValuePair<string, List<string[]>> node in routes)
+                {
+                    if (variableRoutes.ContainsKey(node.Key)) continue;
+                    bool complete = true;
+                    foreach (string[] route in node.Value) complete &= lines.ContainsKey(node.Key + "#" + route[2]);
+                    if (complete) variableRoutes[node.Key] = node.Value;
+                    else skipped++;
                 }
                 if (log != null)
                 {
